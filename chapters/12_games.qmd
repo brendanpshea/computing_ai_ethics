@@ -130,11 +130,11 @@ Huizinga lived through the Nazi occupation. In 1942 he was interned in the Germa
 :::
 :::
 
-## Features of Play {.build}
+## Features of Play {.build .smaller}
 
 ![](../images/gen/12/magic-circle.png){.illus .pending fig-alt="A circle drawn on the ground with a figure holding a ball inside it and an ordinary street outside."}
 
-Huizinga identifies defining features of **genuine play** [@huizinga_homo_ludens]:
+Building on Huizinga, Roger Caillois lists the defining features of **play** [@caillois_man_play]:
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -146,6 +146,7 @@ Huizinga identifies defining features of **genuine play** [@huizinga_homo_ludens
 - **Separate**: enclosed in its own time and space
 - **Uncertain**: outcome not predetermined
 - **Unproductive**: creates no goods outside itself
+- **Governed by rules**: its own rules suspend ordinary ones
 - **Make-believe**: a “second reality”
 
 :::
@@ -214,7 +215,7 @@ He extended the analysis into a philosophy of human life: in a utopia where all 
 ::: {.box .concept}
 ### Playing a Game — @suits_grasshopper
 
-To play a game is to attempt to bring about a specific state of affairs (**prelusory goal**), using only means permitted by rules (**constitutive rules**), where the rules prohibit more efficient means, and where such rules are accepted because they make the activity possible (**lusory attitude**).
+To play a game is to attempt to bring about a specific state of affairs (**prelusory goal**), using only means permitted by rules (**lusory means**), where the rules prohibit more efficient means (**constitutive rules**), and where such rules are accepted because they make the activity possible (**lusory attitude**).
 :::
 
 :::: {.columns}
@@ -266,7 +267,7 @@ Instead, golfers use **clubs**, start far away, and count every stroke. These ru
 The player who carries the ball to the hole **achieved the prelusory goal** but **abandoned the game**. Cheating means you haven't really won anything.
 :::
 
-Suits' famous summary: a game is “the **voluntary attempt to overcome unnecessary obstacles**.”
+Suits' famous summary: playing a game is “the **voluntary attempt to overcome unnecessary obstacles**.”
 
 ## Caillois: Four Types of Games
 
@@ -667,7 +668,7 @@ McGonigal's four features of game-based meaning:
 3. **Blissful productivity**: satisfying hard work
 4. **Epic meaning**: participating in something larger
 
-Games are “**unnecessary obstacles we volunteer to tackle**” — in tackling them we become more resilient and connected.
+Following Suits, McGonigal treats games as **unnecessary obstacles we volunteer to tackle** — in tackling them we become more resilient and connected.
 :::
 
 :::
@@ -1042,7 +1043,7 @@ This is the last chapter, and its questions are the ones the whole book has been
 :   play is culture's foundation; the **magic circle** is a voluntary, rule-bound space separate from ordinary life.
 
 **Suits**
-:   a game = prelusory goal + constitutive rules + **lusory attitude** (the voluntary attempt to overcome unnecessary obstacles).
+:   a game = prelusory goal + constitutive rules + **lusory attitude**; playing one is “the voluntary attempt to overcome unnecessary obstacles.”
 
 **Caillois**
 :   four types — *agôn*, *alea*, *mimicry*, *ilinx*; video games combine all four.

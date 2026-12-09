@@ -22,9 +22,9 @@ Every information revolution promised liberation, and every one enabled new form
 ::: {.box .quote}
 ### Someone, somewhere, about some new technology
 
-“This invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory.
+“This invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory. …
 
-You offer your pupils the **appearance of wisdom**, not true wisdom, for they will read many things without instruction and will therefore *seem* to know many things, when they are for the most part ignorant.”
+… [Y]ou offer your pupils the **appearance of wisdom**, not true wisdom, for they will read many things without instruction and will therefore *seem* to know many things, when they are for the most part ignorant …”
 :::
 
 ::: {.box .discussion}
@@ -471,7 +471,7 @@ After printing: Books become affordable to the middle class.
 ::: {.box .example}
 ### The Impact
 
-By 1500: \~20 million books printed in Europe (vs. a few thousand manuscripts before)
+By 1500: \~20 million books printed in Europe (vs. a few million manuscripts in the century before)
 :::
 
 :::
@@ -635,9 +635,9 @@ Printing *did* democratize knowledge and enable new forms of intellectual commun
 ::: {.box .alert}
 ### Dark Side of the Printing Revolution
 
-- ***Malleus Maleficarum*** (1487): The witch-hunting manual becomes a bestseller
+- ***Malleus Maleficarum*** (1486–87): The witch-hunting manual becomes a bestseller
 - **Anti-Semitic pamphlets**: Pogroms spread with printed propaganda (e.g., Luther's later writings)
-- **Religious wars**: Thirty Years' War (1618–1648) kills \~8 million
+- **Religious wars**: Thirty Years' War (1618–1648) kills an estimated 4.5–8 million
 - **Propaganda and polarization**: Pamphleteering as political warfare
 - **State power consolidated**: Printed laws, surveillance records, bureaucracy
 :::
@@ -1175,7 +1175,7 @@ In 1989 Tim Berners-Lee, working at the CERN particle physics laboratory, wrote 
 - **Tim Berners-Lee** invents the World Wide Web (1989–1991)
 - **Static pages**, hyperlinks, information retrieval
 - Early **utopian visions**: Free information, democratization, disintermediation
-- “**Information wants to be free**”—Stewart Brand
+- “**Information wants to be free**”—Stewart Brand (1984), who added that it also “wants to be expensive”
 :::
 
 ::: {.box .example}

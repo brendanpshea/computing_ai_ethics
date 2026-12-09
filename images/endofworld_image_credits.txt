@@ -35,11 +35,11 @@ Only public domain, CC0, CC-BY, or CC-BY-SA licensed images are included.
    File: doomsday_clock.png
    Source: https://commons.wikimedia.org/wiki/File:Doomsday_clock_(1.5_minutes).svg
    License: CC BY-SA 4.0
-   Author: Ryanicus Girraficus (Wikimedia Commons user)
+   Author: RicHard-59 (Wikimedia Commons user)
    Description: SVG illustration of the Doomsday Clock set to 90 seconds (1.5 min)
    to midnight, the closest setting ever as of January 2023.
-   Attribution: By Ryanicus Girraficus, CC BY-SA 4.0, via Wikimedia Commons.
-   LaTeX caption: \scriptsize Doomsday Clock at 90 seconds to midnight. CC BY-SA 4.0, by Ryanicus Girraficus, via Wikimedia Commons.
+   Attribution: By RicHard-59, CC BY-SA 4.0, via Wikimedia Commons.
+   LaTeX caption: \scriptsize Doomsday Clock at 90 seconds to midnight. CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons.
 
 4b. DOOMSDAY CLOCK (100 seconds, CC0 alternative)
    File: doomsday_clock_100sec.png

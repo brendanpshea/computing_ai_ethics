@@ -189,17 +189,17 @@ Russell proposes a new approach: design AI systems that are **uncertain about hu
 
 :::: {.columns}
 ::: {.column width="54%"}
-@ord_precipice_2020 gives explicit probability estimates this century:
+@ord_precipice_2020 estimates the chance of existential catastrophe this century (selected rows; they do not sum to the total):
 
 | **Risk Type** | **Est. Probability** |
 |------------------------------|------------------------------|
-| Nuclear war |  0.1% |
-| Climate change |  0.1% |
-| Other natural risks |  0.03% |
-| Engineered pandemics |  3% |
-| **Unaligned AI** |  **10%** |
-| Other future risks |  3% |
-| **Total (rounded)** |  **16%** |
+| Nuclear war |  ~1 in 1,000 |
+| Climate change |  ~1 in 1,000 |
+| All natural risks combined |  ~1 in 10,000 |
+| Engineered pandemics |  ~1 in 30 |
+| **Unaligned AI** |  **~1 in 10** |
+| Unforeseen human-made risks |  ~1 in 30 |
+| **Total** |  **~1 in 6** |
 :::
 
 ::: {.column width="43%"}
@@ -240,7 +240,7 @@ These are rough indicators of relative magnitude, not precise predictions. The c
 ::: {.column width="42%"}
 ![](../images/doomsday_clock.png){.photo fig-alt="A black-and-white Doomsday Clock face, showing a quarter of the dial with its tick dots and the minute hand standing just short of midnight."}
 
-[Doomsday Clock at 90 seconds to midnight. CC BY-SA 4.0, by Ryanicus Girraficus, via Wikimedia Commons.]{.credit}
+[Doomsday Clock at 90 seconds to midnight (the 2023 setting). CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons.]{.credit}
 :::
 
 ::::
@@ -251,7 +251,7 @@ The 2026 statement cites AI directly: language models deployed in critical proce
 
 ![](../images/doomsday_clock_graph.png){.photo width="88%" fig-alt="Step chart of the Doomsday Clock's minutes-to-midnight setting, 1947 to 2023. It starts at 7 minutes in 1947, falls to 2 minutes in 1953, climbs to 12 minutes in 1963 and 1972, peaks at 17 minutes in 1991, then declines steadily to about 1.5 minutes in 2023."}
 
-[Doomsday Clock historical settings. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
+[Doomsday Clock settings, 1947–2023. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
 
 ::: {.prose}
 The Clock does not predict catastrophe; it conveys expert judgment about the direction of risk. It shows both the appeal and the limits of existential-risk framing: attention to irreversible threats, but with the choice of what counts resting on value judgments.
@@ -672,9 +672,9 @@ If every **human** on your list came out near zero, you have just described a ma
 
 In 2021, a UN Panel of Experts report described a 2020 incident in Libya:
 
-- Government-allied forces deployed **Kargu-2** loitering munitions (Turkish-made drones with autonomous targeting)
-- The drones were “programmed to attack targets without requiring data connectivity … no human was in-the-loop”
-- This may have been the first recorded **lethal autonomous strike** on human targets
+- Government-allied forces used **Kargu-2** loitering munitions (Turkish-made drones capable of autonomous targeting)
+- The UN panel: the weapons “were programmed to attack targets without requiring data connectivity between the operator and the munition”
+- Commentators asked whether this was the first **lethal autonomous strike** on human targets; the report itself does not say so
 
 **Ambiguity**: Facts remain disputed; manufacturers denied full autonomy. But the threshold may have quietly already been crossed.
 :::
@@ -1023,7 +1023,7 @@ The existential risk debate is partly *empirical* (will AI become catastrophical
 ## Image Credits
 
 ::: {.credits}
-**Photographs.** Doomsday Clock historical settings: public domain, by Fastfission, via Wikimedia Commons. Doomsday Clock at 90 seconds to midnight: CC BY-SA 4.0, by Ryanicus Girraficus, via Wikimedia Commons. Nick Bostrom at Stanford, 2006: CC BY-SA 2.0, via Wikimedia Commons. MQ-9 Reaper UAV: public domain (U.S. Air Force), via Wikimedia Commons. Campaign to Stop Killer Robots meeting, 2013: CC BY 2.0, via Wikimedia Commons. NIAID researcher in BSL-4 suit: public domain (NIAID/NIH), via Wikimedia Commons. Title background: abstract title graphic drawn for this course (`chapters/theme/titles/10.svg`).
+**Photographs.** Doomsday Clock historical settings: public domain, by Fastfission, via Wikimedia Commons. Doomsday Clock at 90 seconds to midnight: CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons. Nick Bostrom at Stanford, 2006: CC BY-SA 2.0, via Wikimedia Commons. MQ-9 Reaper UAV: public domain (U.S. Air Force), via Wikimedia Commons. Campaign to Stop Killer Robots meeting, 2013: CC BY 2.0, via Wikimedia Commons. NIAID researcher in BSL-4 suit: public domain (NIAID/NIH), via Wikimedia Commons. Title background: abstract title graphic drawn for this course (`chapters/theme/titles/10.svg`).
 
 **Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course; there are no other diagrams in this chapter.
 

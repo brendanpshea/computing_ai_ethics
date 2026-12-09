@@ -627,7 +627,7 @@ Is behavioral equivalence sufficient for attributing thought?
 ::: {.box .case}
 ### Ada Lovelace on the Analytical Engine (1843)
 
-“The Analytical Engine has no pretensions whatever to *originate* anything. It can do whatever we know how to order it to perform... Its province is to assist us in making available what we're already acquainted with.”
+“The Analytical Engine has no pretensions whatever to *originate* anything. It can do whatever we know how to order it to perform. … Its province is to assist us in making available what we are already acquainted with.”
 :::
 
 **The core claim**: Machines merely follow instructions. They cannot create, originate, or do anything genuinely new. They lack *creativity*.
@@ -771,7 +771,7 @@ A thought experiment against “Strong AI”—the claim that a computer running
 
 :::
 
-**Searle's target**: The claim that “the mind is a computer program”—that running the right software is sufficient for mentality.
+**Searle's target**: The claim that “the appropriately programmed computer really is a mind”—that running the right software is sufficient for mentality.
 
 **Modern application**: ChatGPT exhibits remarkably intelligent behavior. But does it *understand* anything? Searle would say no—it's manipulating symbols without grasping their meaning.
 
@@ -789,7 +789,7 @@ A thought experiment against “Strong AI”—the claim that a computer running
 
 **Analogy**: Individual neurons don't understand anything either. Understanding emerges from the system.
 
-**Searle's counter**: “Memorize the rules and do it in your head—still no understanding.”
+**Searle's counter**: Let the person memorize the rules and do it all in their head — still no understanding.
 
 ::: {.box .discussion}
 ### Discussion

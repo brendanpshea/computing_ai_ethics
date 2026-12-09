@@ -11,7 +11,7 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines the political philosophy underlying cryptocurrency technologies. We begin by analyzing money as a social technology and exploring how different monetary systems embody different power relationships. Bitcoin [@nakamoto_bitcoin] and subsequent cryptocurrencies represent an attempt to create money independent of state control through cryptographic proof and decentralized consensus, drawing on ideas from Friedrich Hayek's *Denationalization of Money* [@hayek_denationalization] and the cypherpunk movement [@hughes_cypherpunk]. We evaluate arguments both for and against cryptocurrency from perspectives including financial inclusion, individual liberty, environmental impact, and the appropriate role of state power in monetary systems.
+This lecture examines the political philosophy underlying cryptocurrency technologies. We begin by analyzing money as a social technology and exploring how different monetary systems embody different power relationships. Bitcoin [@nakamoto_bitcoin] and subsequent cryptocurrencies represent an attempt to create money independent of state control through cryptographic proof and decentralized consensus, drawing on ideas from Friedrich Hayek's *Denationalisation of Money* [@hayek_denationalization] and the cypherpunk movement [@hughes_cypherpunk]. We evaluate arguments both for and against cryptocurrency from perspectives including financial inclusion, individual liberty, environmental impact, and the appropriate role of state power in monetary systems.
 :::
 
 ## Before We Begin: Is This Money? {.build}
@@ -377,7 +377,7 @@ Cryptocurrency is **not politically neutral**—it embodies specific values.
 
 **Primary influences**: Libertarianism, Austrian economics, cypherpunk ideology.
 
-**Key thinkers**: Friedrich Hayek (*Denationalization of Money*, 1976) [@hayek_denationalization], Murray Rothbard.
+**Key thinkers**: Friedrich Hayek (*Denationalisation of Money*, 1976) [@hayek_denationalization], Murray Rothbard.
 
 ::: {.box .quote}
 ### Quote
@@ -393,7 +393,7 @@ Cryptocurrency is **not politically neutral**—it embodies specific values.
 ::: {.box .profile}
 ### Friedrich Hayek (1899–1992)
 
-An Austrian-British economist and philosopher who won the 1974 Nobel Prize in Economics, best known for defending free markets and criticizing central planning (*The Road to Serfdom*, 1944). His later *Denationalization of Money* (1976) argued that government monopolies over currency creation inevitably produce inflation and instability, and proposed competing private currencies from which markets would select the most trustworthy. Many Bitcoin advocates see cryptocurrency as the fulfillment of that vision, though he died before digital currencies existed.
+An Austrian-British economist and philosopher who won the 1974 Nobel Prize in Economics, best known for defending free markets and criticizing central planning (*The Road to Serfdom*, 1944). His later *Denationalisation of Money* (1976) argued that government monopolies over currency creation inevitably produce inflation and instability, and proposed competing private currencies from which markets would select the most trustworthy. Many Bitcoin advocates see cryptocurrency as the fulfillment of that vision, though he died before digital currencies existed.
 :::
 :::
 
@@ -793,7 +793,7 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 | 2023 | \$660 million | Multiple exchanges |
 | 2024 | \$1.3 billion | DMM Bitcoin (\$308M) |
 | 2025 | \$2.02 billion | Bybit (≈\$1.4–1.5B) |
-| **Total** | **\$6.75 billion** | Funds weapons programs |
+| **Cumulative, all years** | **\$6.75 billion** | Funds weapons programs |
 
 [Source: Chainalysis year-end data, Dec. 2025]{.credit}
 
@@ -1024,7 +1024,7 @@ The same technology that could democratize finance could enable total financial 
 :   (pseudonym) published the Bitcoin whitepaper in 2008, proposing a peer-to-peer electronic cash system that eliminates the need for trusted third parties through cryptographic proof.
 
 **Friedrich Hayek**
-:   (*Denationalization of Money*, 1976) argued that government monopolies on currency cause inflation and instability; competing private currencies would serve citizens better—a key intellectual ancestor of crypto ideology.
+:   (*Denationalisation of Money*, 1976) argued that government monopolies on currency cause inflation and instability; competing private currencies would serve citizens better—a key intellectual ancestor of crypto ideology.
 
 **The cypherpunk movement**
 :   (1980s–90s) argued that privacy is necessary for an open society and that cryptography is the tool to achieve it. Bitcoin emerged from this tradition.

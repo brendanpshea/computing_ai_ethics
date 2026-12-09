@@ -674,7 +674,7 @@ Unlike a printing press, which anyone could own, a broadcast license was a scarc
 
 **Facts**: Radio station aired personal attack; FCC required reply time.
 
-**Holding**: Supreme Court **upheld** Fairness Doctrine (8–0).
+**Holding**: Supreme Court **upheld** Fairness Doctrine (7–0; Douglas took no part and one seat was vacant).
 
 **Key quote**: “It is the right of the *viewers and listeners*, not the right of the broadcasters, which is paramount.”
 :::
@@ -928,7 +928,7 @@ Necessary safety measure or dangerous precedent? Does the 2023 reinstatement cha
 **The broader issue**: Platform power over entire information ecosystems
 
 - Platforms can “turn off” news for entire countries—Meta has in **Canada** since 2023
-- Australia's 2026 replacement: a **2.5% levy** on platforms that won't pay
+- Australia's 2026 replacement: a **2.75% levy** on platforms that won't pay
 
 ::: {.box .discussion}
 ### Discussion

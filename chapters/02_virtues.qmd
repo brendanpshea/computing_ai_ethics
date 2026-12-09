@@ -1027,9 +1027,9 @@ The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liber
 :::
 
 ::: {.box .quote}
-### Isaiah Berlin, “Two Concepts of Liberty”
+### Isaiah Berlin, “Two Concepts of Liberty” (1958): the worry, paraphrased
 
-“Positive liberty”—the freedom *to* flourish—has historically justified tyranny in the name of people's “true” interests.
+Positive liberty, freedom as **self-mastery**, can be turned against people: rulers who claim to know their “real” selves coerce them in its name. Berlin saw this in the twentieth century's tyrannies.
 :::
 
 ## Responses to the Liberty Objection {.smaller}
@@ -1096,7 +1096,7 @@ Could “doom-scrolling” ever be reframed as a virtue? What would that require
 :   applies Aristotle to technology, arguing that social media and AI can habituate users into intellectual and moral vices that undermine flourishing.
 
 **Negative liberty**
-:   (Isaiah Berlin) is freedom *from* interference; **positive liberty** is freedom *to* flourish. The key objection to virtue-ethics regulation is that positive liberty arguments have historically justified paternalism and tyranny.
+:   (Isaiah Berlin) is freedom *from* interference; **positive liberty** is self-mastery, freedom *to* govern oneself. The key objection to virtue-ethics regulation is that positive liberty arguments have historically justified paternalism and tyranny.
 
 **Nietzsche's challenge**
 :   who decides what counts as virtue? Historical “virtues” often reflected power structures; calling doom-scrolling a vice may simply reflect conservative bias.
