@@ -128,6 +128,14 @@ of preference: trim the text; put two boxes side by side in columns; add
 A slide that overflows at `.dense` must be split. `check-slides.js` reports
 every overflow and how many slides use each tier, so creeping density is visible.
 
+## Terminology
+
+Write "artificial intelligence" and "AI" throughout. U.S. federal sources began
+relabelling AI as "super intelligence (SI)" in late 2026 (the FDA's device list
+is now headed "Super Intelligence-Enabled Medical Devices"); the course does not
+adopt that usage. Cite such pages under their established titles, and keep
+"superintelligence" for its ordinary meaning, as in chapter 10.
+
 ## Figures
 
 Pick the tool by what the figure *is*:
