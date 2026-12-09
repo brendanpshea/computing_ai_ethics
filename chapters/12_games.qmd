@@ -457,9 +457,7 @@ If salvation was predetermined and unknowable, anxious Calvinists sought reassur
 Do you feel guilty spending an afternoon playing a video game? Where does that feeling come from?
 :::
 
-## The Moral Panic Pattern {.build}
-
-![](../images/gen/12/comic-hearing.png){.illus .pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
+## The Moral Panic Pattern
 
 ::: {.box .concept}
 ### Moral Panic
@@ -475,13 +473,23 @@ A **moral panic** is a widespread social reaction to a perceived threat, usually
 | 1990s--2000s | Video game violence | Mass shootings |
 | 2010s | Social media | Depression, radicalization |
 
-::: {.steps .across}
+## How a Panic Unfolds {.build}
+
+:::: {.columns}
+::: {.column width="68%"}
+::: {.steps}
 1. **New medium**
 2. **Young people adopt it**
 3. **Moral authorities warn**
 4. **Calls for restriction**
 5. **Research finds effects smaller than feared**
 :::
+:::
+
+::: {.column width="28%"}
+![](../images/gen/12/comic-hearing.png){.pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
+:::
+::::
 
 ::: {.prose}
 "The last panic was overblown" is not by itself an argument that the current worry is.

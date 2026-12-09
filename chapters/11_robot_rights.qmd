@@ -924,7 +924,7 @@ Philosophical humility is not paralysis. It means: **hold the question open**, r
 **Chinese Room**
 :   Searle's thought experiment showing that syntax (formal symbol manipulation) is insufficient for semantics (genuine meaning). A person manipulating Chinese symbols by rule passes the behavioral test without understanding Chinese.
 
-## Key Concepts (3 of 3)
+## Key Concepts (3 of 3) {.smaller}
 
 **Stochastic parrot**
 :   Bender and Gebru's term for an LLM that produces statistically plausible text without comprehension. An LLM trained on human self-reports will produce plausible self-reports regardless of whether it has inner states to report.

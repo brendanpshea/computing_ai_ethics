@@ -142,7 +142,7 @@ British philosopher, economist, MP. Radical for his time: supported women's suff
 :::
 
 ::: {.column width="47%"}
-![](../images/john_stuart_mill.jpg){.photo width="52%" fig-alt="Black-and-white studio portrait photograph of an older John Stuart Mill: a balding man with curly grey hair at the sides, long side-whiskers, and a dark coat with a loosely tied silk cravat."}
+![](../images/john_stuart_mill.jpg){.photo width="64%" fig-alt="Black-and-white studio portrait photograph of an older John Stuart Mill: a balding man with curly grey hair at the sides, long side-whiskers, and a dark coat with a loosely tied silk cravat."}
 
 [John Stuart Mill, c. 1870. London Stereoscopic Company. Public domain.]{.credit}
 :::
@@ -314,8 +314,6 @@ Even if an opinion IS true, suppressing opposition **harms us**:
 Just as economic markets let goods compete so that the best tend, over time and imperfectly, to prevail, an open marketplace lets arguments compete so the strongest positions win out. Suppression is counterproductive: it keeps bad ideas from being publicly refuted, drives them underground, and makes martyrs of their advocates.
 :::
 
-:::: {.columns}
-::: {.column width="50%"}
 ![](../images/gen/03/market-stall.png){.illus .pending fig-alt="A market stall whose goods are three light bulbs; the middle one glows."}
 
 **The metaphor**: Ideas compete like goods in a market
@@ -323,12 +321,8 @@ Just as economic markets let goods compete so that the best tend, over time and 
 - Bad ideas are best defeated by **better ideas**, not suppression
 - Suppression drives ideas underground; open debate exposes weaknesses
 - Truth has a **natural advantage** in fair competition
-:::
 
-::: {.column width="48%"}
-![](diagrams/03/marketplace-of-ideas.svg){.diagram width="100%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Best Idea Wins."}
-:::
-::::
+![](diagrams/03/marketplace-of-ideas.svg){.diagram width="62%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Best Idea Wins."}
 
 ## The Deontological Argument for Free Speech {.build}
 
@@ -358,18 +352,12 @@ While government censorship represents the traditional threat to free expression
 
 ## Threats to Free Speech: An Overview
 
-:::: {.columns}
-::: {.column width="42%"}
 Mill recognized **multiple sources** of suppression:
 
 - Not just government—social and economic power matter too
 - The question: **Who can silence you, and how?**
-:::
 
-::: {.column width="55%"}
-![](diagrams/03/four-threats.svg){.diagram width="100%" fig-alt="Four boxes on the left, Government Censorship, Social Tyranny, Corporate Power and Economic Barriers, each with an arrow to Your Speech on the right. The arrows are labelled laws and prosecution, shaming and ostracism, deplatforming and demonetization, and no reach and no audience."}
-:::
-::::
+![](diagrams/03/four-threats.svg){.diagram width="62%" fig-alt="Four boxes on the left, Government Censorship, Social Tyranny, Corporate Power and Economic Barriers, each with an arrow to Your Speech on the right. The arrows are labelled laws and prosecution, shaming and ostracism, deplatforming and demonetization, and no reach and no audience."}
 
 ## Threat 1: Government Censorship {.smaller}
 
@@ -477,7 +465,7 @@ Even Mill recognized **limits** on permissible speech:
 - Different frameworks give different answers
 
 ::: {.spectrum .one-way}
-[No speech]{.pole} [Restricted]{.pole} [The Line?]{.mark} [Protected Speech]{.pole} [All speech]{.pole}
+[No speech]{.pole} [Restricted]{.pole} [**The Line?**]{.pole} [Protected Speech]{.pole} [All speech]{.pole}
 :::
 
 ## Mill's Own Limits: The Corn Dealer Example {.build}

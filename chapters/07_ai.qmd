@@ -3,7 +3,7 @@ title: "Introduction to Artificial Intelligence"
 subtitle: "Definitions, Debates, and Implications"
 lecture: 7
 title-slide-attributes:
-  data-background-image: ../images/fractal_07.png
+  data-background-image: theme/titles/07.svg
 format:
   html: default
   revealjs:

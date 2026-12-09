@@ -61,7 +61,7 @@ That sentence is almost always credited to Aristotle. It is not his. The words a
 
 # Introduction: Virtue Ethics and Technology
 
-## Connections to Previous Lectures {.build}
+## Connections to Previous Lectures
 
 ::: {.prose}
 Chapter 1 traced a recurring pattern: each technology reshapes not just what people can do but how they think and relate. Virtue ethics names what is at stake: our intellectual and moral character.
@@ -133,7 +133,7 @@ Our character is not fixed. We *become* virtuous through practice.
 
 ::::
 
-## Aristotle's Ethical Framework: The Big Picture {.build}
+## Aristotle's Ethical Framework: The Big Picture
 
 ::: {.prose}
 Aristotle begins the *Nicomachean Ethics* with a simple observation: every action aims at some good. But is there a highest good, pursued for its own sake alone? He argues that the answer is eudaimonia, usually translated "happiness" or "flourishing," but richer than either word conveys.
@@ -169,7 +169,7 @@ Eudaimonia is neither the pleasant emotional state of a good day nor the life sa
 | Source | Virtuous activity | Pleasant experiences | Meeting expectations |
 | Can be wrong? | No (constitutive) | Yes (can feel happy doing bad) | Yes (can be mistaken) |
 
-## The Nature of Virtue (*Arête*) {.build}
+## The Nature of Virtue (*Arête*)
 
 ::: {.prose}
 Virtues are not rules followed from outside but traits of character internalized through practice. The mean is not a mathematical midpoint but what suits the situation and the person: patience with a search engine differs from patience in a friendship.
@@ -181,12 +181,11 @@ Virtues are not rules followed from outside but traits of character internalized
 
 ::: {.spectrum}
 [Cowardice\
-*Vice (deficiency)*]{.pole} [**Courage**\
-*Virtue (mean)*]{.mark} [Recklessness\
+*Vice (deficiency)*]{.pole} <span class="mark">**Courage**<br>*Virtue (mean)*</span> [Recklessness\
 *Vice (excess)*]{.pole}
 :::
 
-## Intellectual vs. Moral Virtues {.build}
+## Intellectual vs. Moral Virtues
 
 ::: {.prose}
 Intellectual virtues are excellences of the reasoning mind; moral virtues are excellences of character. Phronesis is the "master virtue" because every other virtue depends on knowing how much, when, toward whom, and in what manner it should be exercised.
@@ -259,6 +258,8 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 
 ## Habituation and Moral Development {.build}
 
+:::: {.columns}
+::: {.column width="52%"}
 ![](../images/gen/02/habit-clay.png){.illus .pending fig-alt="Hands shaping clay on a potter's wheel into a vase."}
 
 ::: {.box .quote}
@@ -269,8 +270,12 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 
 - Virtue requires **practice**—we learn by doing
 - **Moral education** and environment matter enormously
+:::
 
-![](diagrams/02/habituation-loop.svg){.diagram width="50%" fig-alt="A feedback loop of three boxes in a circle: actions, repeated, become habits; habits harden into character; character shapes the next actions."}
+::: {.column width="45%"}
+![](diagrams/02/habituation-loop.svg){.diagram fig-alt="A feedback loop of three boxes in a circle: actions, repeated, become habits; habits harden into character; character shapes the next actions."}
+:::
+::::
 
 ## Plato and Aristotle: The School of Athens
 
@@ -325,7 +330,7 @@ MacIntyre argued that modern moral philosophy had collapsed into fragmented, inc
 Does social media help or hinder you in constructing a coherent life narrative?
 :::
 
-## Modern Revival: Rosalind Hursthouse {.build}
+## Modern Revival: Rosalind Hursthouse
 
 ::: {.prose}
 Hursthouse answered the objection that virtue ethics fails to guide action. The virtuous person is not following a checklist but seeing what honesty requires here and now.
@@ -344,7 +349,7 @@ Virtue ethics *is* action-guiding!
 | Guidance | External constraints | Internal compass |
 | Flexibility | Rigid application | Contextual wisdom |
 
-## Modern Revival: Martha Nussbaum {.build .smaller}
+## Modern Revival: Martha Nussbaum {.smaller}
 
 **Capabilities Approach**: What must humans be able to do/be to flourish?
 
@@ -369,7 +374,7 @@ Virtue ethics *is* action-guiding!
 Which of these capabilities might technology enhance? Which might it diminish?
 :::
 
-## Shannon Vallor: Technology and the Virtues {.build .smaller}
+## Shannon Vallor: Technology and the Virtues {.smaller}
 
 ::: {.prose}
 Vallor's *Technology and the Virtues* is the most systematic application of Aristotelian ethics to digital technologies. Character is still shaped by habituation, but our habituating environment now includes billions of hours with systems designed for profit rather than flourishing.
@@ -413,7 +418,7 @@ Vallor's *Technology and the Virtues* is the most systematic application of Aris
 
 # Intellectual Virtues Under Threat
 
-## Intellectual Virtues at Stake {.build}
+## Intellectual Virtues at Stake
 
 ::: {.prose}
 The intellectual virtues are not possessions but active dispositions. One becomes intellectually humble by repeatedly confronting the limits of one's knowledge; curious by following questions wherever they lead. Like physical fitness, intellectual virtue atrophies without practice.
@@ -525,7 +530,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 :::
 :::
 
-## Premise 2c: Epistemic Bubbles and Echo Chambers {.build}
+## Premise 2c: Epistemic Bubbles and Echo Chambers {.build .smaller}
 
 ![](../images/gen/02/echo-chamber.png){.illus .pending fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
 
@@ -564,7 +569,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 When is it appropriate to use AI for help vs. when does it become intellectual “cheating”?
 :::
 
-## Synthesis: Intellectual Virtue Undermined {.build}
+## Synthesis: Intellectual Virtue Undermined
 
 ![](diagrams/02/intellectual-synthesis.svg){.diagram width="85%" fig-alt="Four boxes (attention crisis, memory outsourcing, echo chambers, AI dependency) each with an arrow down to one highlighted conclusion: we practice intellectual laziness, not intellectual virtue."}
 
@@ -572,7 +577,7 @@ When is it appropriate to use AI for help vs. when does it become intellectual �
 
 # Moral Virtues Under Threat
 
-## Moral Virtues at Stake {.build}
+## Moral Virtues at Stake
 
 ::: {.prose}
 If intellectual virtues are developed through effortful cognitive practice, moral virtues are developed through the irreplaceable work of living alongside other people. Empathy develops through exposure to others' vulnerability; patience through waiting; honesty through repeatedly choosing truth over convenience. Consider what is lost when a difficult conversation that would once have been face-to-face is conducted by text: both people have been spared the discomfort that is, arguably, where moral learning happens.
@@ -656,7 +661,7 @@ The study pooled seventy-two samples of American college students who took the I
 - Teens spending less time in **face-to-face interaction**
 - Empathy requires **practice**—and we're practicing less
 
-![](diagrams/02/empathy-decline.svg){.diagram width="62%" fig-alt="Schematic line chart, with no numeric scale: self-reported empathy among college students slopes downward from 1979 to 2009, falling more steeply after 2000."}
+![](diagrams/02/empathy-decline.svg){.diagram width="50%" fig-alt="Schematic line chart, with no numeric scale: self-reported empathy among college students slopes downward from 1979 to 2009, falling more steeply after 2000."}
 
 [Illustrative sketch of the trend reported by Konrath et al.—not plotted from the actual data.]{.credit}
 
@@ -690,6 +695,8 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 
 ## Premise 2c: Outrage as Business Model {.build .smaller}
 
+:::: {.columns}
+::: {.column width="55%"}
 ![](../images/gen/02/outrage-megaphone.png){.illus .pending fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
 
 **Jonathan Haidt** on social media's transformation:
@@ -698,8 +705,12 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 - **Outrage generates engagement**—anger spreads faster than joy
 - **Moral grandstanding** rewarded over moral action
 - **Tribal epistemology**: Demonization of the “other side”
+:::
 
-![](diagrams/02/outrage-loop.svg){.diagram width="46%" fig-alt="A feedback loop of three red boxes in a circle: outrage generates engagement, engagement is rewarded by algorithmic boost, and the boost produces more outrage."}
+::: {.column width="42%"}
+![](diagrams/02/outrage-loop.svg){.diagram fig-alt="A feedback loop of three red boxes in a circle: outrage generates engagement, engagement is rewarded by algorithmic boost, and the boost produces more outrage."}
+:::
+::::
 
 ## Premise 2d: Dishonesty and Performative Identity {.build}
 
@@ -719,7 +730,7 @@ Technology enables and encourages **inauthenticity**:
 “The ideal subject of totalitarian rule is not the convinced Nazi or the convinced Communist, but people for whom the distinction between fact and fiction … no longer exists.”
 :::
 
-## Synthesis: Moral Virtue Undermined {.build}
+## Synthesis: Moral Virtue Undermined
 
 ::: {.prose}
 Each row is a substitution rather than a loss: text reaches people conversation cannot, and pseudonymity shelters harassers but also whistleblowers. The claim is not that every digital practice is worse, but that the replacements demand less of us, and virtue is built by what demands something of us.
@@ -741,7 +752,7 @@ We are practicing outrage instead of empathy, cruelty instead of kindness, perfo
 
 # Eudaimonia Under Threat
 
-## Eudaimonia Under Threat {.build}
+## Eudaimonia Under Threat
 
 ::: {.prose}
 Beyond specific virtues, the deepest Aristotelian concern is the shape of a complete life: the integrated exercise of our highest capacities across time, amid genuine relationships, purposeful activity, and honest self-knowledge.
@@ -782,7 +793,7 @@ Beyond individual virtues: the **whole flourishing life**
 - **Sleep deprivation**: Phones in bedrooms
 - Girls especially affected (social comparison + relational aggression)
 
-![](diagrams/02/depression-rise.svg){.diagram width="62%" fig-alt="Schematic line chart, with no numeric scale: teen depression stays low and nearly flat from 2004 to 2012, then rises steeply to 2020; a dashed line marks 2012, when smartphones became the majority."}
+![](diagrams/02/depression-rise.svg){.diagram width="50%" fig-alt="Schematic line chart, with no numeric scale: teen depression stays low and nearly flat from 2004 to 2012, then rises steeply to 2020; a dashed line marks 2012, when smartphones became the majority."}
 
 [Illustrative sketch of the pattern Haidt describes—not plotted from the actual data.]{.credit}
 
@@ -833,6 +844,8 @@ How many of your online “friends” would you call in a genuine crisis?
 
 ## Premise 2c: Distorted Self-Understanding {.build .smaller}
 
+:::: {.columns}
+::: {.column width="55%"}
 ![](../images/gen/02/funhouse-mirror.png){.illus .pending fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
 
 **Algorithmic identity**: You are what the algorithm thinks you are
@@ -840,8 +853,12 @@ How many of your online “friends” would you call in a genuine crisis?
 - **Filter bubbles** as distorting mirrors
 - The algorithm shows “more of what you'll predictably attend to”—but is that *you*?
 - It **shapes your behavior** to maximize engagement—which may not align with your flourishing
+:::
 
-![](diagrams/02/algorithm-loop.svg){.diagram width="40%" fig-alt="A feedback loop of three gray boxes in a circle: your behavior is modeled by the algorithm, the algorithm selects content, and the content shapes your behavior."}
+::: {.column width="42%"}
+![](diagrams/02/algorithm-loop.svg){.diagram fig-alt="A feedback loop of three gray boxes in a circle: your behavior is modeled by the algorithm, the algorithm selects content, and the content shapes your behavior."}
+:::
+::::
 
 ::: {.box .discussion}
 ### Discussion
@@ -851,7 +868,7 @@ Does your “For You” page reflect who you really are—or who the algorithm w
 
 # Policy Responses
 
-## From Diagnosis to Policy {.build}
+## From Diagnosis to Policy
 
 ::: {.prose}
 Virtue ethicists see both individual and structural responses as necessary, since willpower is limited and environmental design shapes what habits are even possible. Individual responses are limited because willpower runs out and the platforms do not; structural responses must survive political objection and the problem of enforcement.
@@ -875,7 +892,7 @@ If the virtue ethics diagnosis is correct, what follows?
 Is changing individual behavior enough, or do we need systemic/policy changes?
 :::
 
-## Policy Proposals {.build}
+## Policy Proposals
 
 ::: {.prose}
 The justification is the same for all of these proposals: we are entitled to design our shared environment to be more conducive to flourishing.
@@ -901,7 +918,7 @@ Minimum age of **16** for social media accounts, in force **10 December 2025**. 
 Should governments regulate social media to protect flourishing, or is this overreach?
 :::
 
-## Did It Work? Australia as a Natural Experiment {.build .smaller}
+## Did It Work? Australia as a Natural Experiment {.build .dense}
 
 ![](../images/gen/02/border-fence.png){.illus .pending fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
 
@@ -966,7 +983,7 @@ You are on the product team shipping a phone aimed at **13–15 year olds**. The
 Not “which is worst” — Aristotle's question. Each feature trains a **habit**. Name the habit yours would have built, and say what habit you are leaving in place because you ran out of cuts.
 :::
 
-## Vallor's Vision: Cultivating Technomoral Wisdom {.build}
+## Vallor's Vision: Cultivating Technomoral Wisdom
 
 Technology as **pharmakon** (Greek: both poison and cure):
 
@@ -986,7 +1003,7 @@ Technology as **pharmakon** (Greek: both poison and cure):
 
 # Objections and Responses
 
-## Objection 1: The Positive Liberty Problem {.build}
+## Objection 1: The Positive Liberty Problem
 
 ::: {.prose}
 The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liberty] insisted that a competent adult's "own good, either physical or moral, is not a sufficient warrant" for coercion. Berlin's concern, sharpened by bitter twentieth-century experience, was that appeals to people's "true" interests have justified some of history's worst tyrannies.
@@ -1007,7 +1024,7 @@ The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liber
 “Positive liberty”—the freedom *to* flourish—has historically justified tyranny in the name of people's “true” interests.
 :::
 
-## Responses to the Liberty Objection {.build .smaller}
+## Responses to the Liberty Objection {.smaller}
 
 1. **Children vs. adults**: Age-based restrictions less controversial
 2. **Addiction and autonomy**: Can you freely choose what undermines your capacity to choose?
