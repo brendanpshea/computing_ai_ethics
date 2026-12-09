@@ -1,0 +1,1286 @@
+---
+title: "The History of Information Technology and Ethics"
+subtitle: "Five Revolutions from Writing to the Web"
+lecture: 1
+title-slide-attributes:
+  data-background-image: ../images/fractal_01.png
+format:
+  html: default
+  revealjs:
+    output-file: 01_history-slides.html
+---
+
+## Before We Begin: Who Is Complaining, and About What?
+
+<!-- TITLE SLIDE -->
+<!-- COLD OPEN -->
+<!-- Hook first, Central Questions second. Students commit to a guess before the -->
+<!-- reveal; almost everyone says phones or AI, and the answer is writing. -->
+
+::: {.box .quote}
+### Someone, somewhere, about some new technology
+
+“This invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory.
+
+You offer your pupils the **appearance of wisdom**, not true wisdom, for they will read many things without instruction and will therefore *seem* to know many things, when they are for the most part ignorant.”
+:::
+
+::: {.box .discussion}
+### Commit before we go on
+
+What technology is being attacked here? Who is speaking, and **what year**? Write down your guess — no consulting your phone.
+:::
+
+## The Answer: Socrates, About Writing, c. 370 BCE
+
+**Plato**, *Phaedrus* 275a--b. Socrates relays King Thamus's verdict on the god Theuth, who has just invented **writing** and is proud of it.
+
+::: {.box .alert}
+### Why start a course on AI ethics here
+
+Every charge we now level at phones, social media, and chatbots — that they rot memory, counterfeit understanding, and substitute the **appearance** of knowing for the real thing — was leveled first at the alphabet, and then at printing, the telegraph, radio, and television.
+:::
+
+That is not a reason to dismiss the charge. Sometimes the critics were right. The point is that we have **2{,}400 years of data** on how this argument goes, and we would be foolish not to look at it.
+
+## Central Questions
+
+<!-- INTRODUCTION (Slides 2-4) -->
+::: {.prose}
+This lecture examines the history of information technology ethics by tracing five major IT revolutions from ancient writing to the modern web. Each revolution promised liberation and democratization, yet also enabled new forms of control and manipulation. By understanding these historical patterns, we can better analyze contemporary ethical challenges in computing and artificial intelligence.
+:::
+
+- What are the five major IT revolutions, and what ethical patterns do they share?
+- Why does every revolutionary technology promise liberation yet enable new forms of control?
+- How have optimists and pessimists responded to each revolution—and who was right?
+- How do economic and political interests shape the impact of technology?
+- What historical lessons should we carry into our analysis of AI, IP, and surveillance?
+
+::: {.box .discussion}
+### Discussion
+
+Can you think of a recent technology that promised freedom but has been used for control?
+:::
+
+# Introduction: Information Technology and Ethics
+
+## Why Start with History?
+
+<!-- New slide: Connections to previous lectures -->
+This course moves from **history** → **ethical frameworks** → **contemporary issues**.
+
+Understanding IT history matters because:
+
+- **Patterns repeat**: The "concerns" about social media echo Orwell's and Arendt's warnings about TV
+- **Power matters**: Technology serves whoever controls it—this lesson runs through every revolution
+- **Speed of change**: Digital tech disrupted IP law, surveillance systems, and labor—understanding this helps us think critically about AI
+
+::: {.box .example}
+### Key Insight
+
+When debates about technology seem new, they're often ancient questions in modern dress.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Looking ahead to our study of virtues, free speech, IP, and AI—what historical lessons might apply?
+:::
+
+## What is Information Technology?
+
+**Definition:** Technologies for **creating**, **storing**, **transmitting**, and **processing** information.
+
+::: {.box .note}
+### Key Insight
+
+Information technology is **ancient**—not just computers!
+:::
+
+<!-- TODO diagram 1: TikZ picture at source line ~109 (8 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig01.svg){.diagram fig-alt="TODO"}
+
+## What is Normative Ethics?
+
+**Definition:** The branch of philosophy concerned with how we **ought** to act.
+
+::: {.box .note}
+### Three Branches of Ethics
+
+- **Descriptive Ethics:** What people *do* believe about right and wrong
+- **Normative Ethics:** What people *should* believe about right and wrong
+- **Metaethics:** The nature of morality itself (e.g., Are moral facts real?)
+
+:::
+
+::: {.box .alert}
+### Key Insight
+
+Ethics is also **ancient**—as old as philosophy itself!
+:::
+
+## The Five IT Revolutions
+
+::: {.box .note}
+### Roadmap for Today's Lecture
+
+We will examine five major information technology revolutions, each with its own debates, promises, and unforeseen consequences.
+:::
+
+| **#** | **Revolution** | **Approximate Date** | **Key Thinkers** |
+|------|---------------------|-------------------|---------------|
+| 1 | Writing |  3200 BCE | Socrates, Plato |
+| 2 | Printing Press |  1440 CE | Luther, Erasmus |
+| 3 | Distance Communication |  1840s | Mill, Marx |
+| 4 | Mass Media |  1920s | Orwell, Arendt |
+| 5 | The Web |  1990s | Current debates |
+
+::: {.box .example}
+### Central Theme
+
+Each revolution promised liberation—and each enabled new forms of control.
+:::
+
+# Revolution 1: Writing
+
+## Revolution 1: A Brief History of Writing
+
+<!-- REVOLUTION 1: WRITING (Slides 5-11) -->
+::: {.prose}
+The invention of writing around 3200 BCE represented humanity's first major information technology revolution. By externalizing memory and enabling information storage beyond the human mind, writing fundamentally transformed human society. However, this transformation was not universally celebrated. The philosopher Socrates, as recorded by @plato_phaedrus, articulated profound concerns about writing's impact on human cognition and wisdom—concerns that echo through subsequent debates about new technologies.
+:::
+
+:::: {.columns}
+::: {.column width="55%"}
+
+::: {.box .note}
+### Key Developments
+
+- **Cuneiform** in Mesopotamia ( 3200 BCE)
+- **Egyptian hieroglyphics** ( 3100 BCE)
+- **Phoenician alphabet** ( 1050 BCE)
+- **Greek alphabet** ( 800 BCE)
+
+:::
+
+::: {.box .alert}
+### Writing as Memory Technology
+
+Writing **externalizes** information—storing it outside the human mind for the first time.
+:::
+
+:::
+
+::: {.column width="42%"}
+<!-- TODO diagram 2: TikZ picture at source line ~194 (7 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig02.svg){.diagram fig-alt="TODO"}
+
+[Transition from oral to written culture]{.credit}
+:::
+
+::::
+
+## Cuneiform: The World's First Writing System
+
+<!-- IMAGE SLIDE: Cuneiform Tablet -->
+
+:::: {.columns}
+::: {.column width="50%"}
+
+::: {.box .note}
+### Key Facts
+
+- Developed in **Mesopotamia** (modern Iraq), c. 3200 BCE
+- Originally used for **bookkeeping**—tracking grain, cattle, and trade
+- Impressed into **wet clay tablets** using a reed stylus
+- Later adapted for laws, literature, and religion
+
+:::
+
+::: {.box .example}
+### Legacy
+
+The oldest surviving literary work—the *Epic of Gilgamesh*—was recorded on cuneiform tablets around 2100 BCE.
+:::
+
+:::
+
+::: {.column width="47%"}
+![](../images/cuneiform_tablet.jpg){.photo fig-alt="TODO"}
+
+[Cuneiform tablet, c. 2041–2040 BCE. Kirkor Minassian collection, Library of Congress. Public domain.]{.credit}
+:::
+
+::::
+
+## Who Were Socrates and Plato?
+
+<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+### Socrates (c. 470–399 BCE)
+
+- Athenian philosopher; wrote **nothing**
+- Taught through **dialogue** and questioning
+- The “**Socratic method**”: Learn by examining your own beliefs
+- Executed for “corrupting the youth”
+- We know him only through others' writings
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .example}
+### Plato (c. 428–348 BCE)
+
+- Socrates's most famous student
+- Founded the **Academy** in Athens
+- Wrote **dialogues** featuring Socrates
+- Key works: *Republic*, *Phaedrus*, *Apology*
+- Preserved Socrates's ideas *in writing*
+
+:::
+
+:::
+
+::::
+
+::: {.box .alert}
+### The Central Irony
+
+Socrates distrusted writing—but we only know this **because Plato wrote it down**. Would Socrates have approved of Plato's project?
+:::
+
+## Socrates and Plato's Worries About Writing
+
+<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+
+:::: {.columns}
+::: {.column width="60%"}
+
+::: {.box .note}
+### The Irony
+
+**Socrates** never wrote anything down—yet we know his views through **Plato's** written dialogues. The myth itself is almost certainly **Plato's own invention**, not an Egyptian tradition he inherited: he wrote a story against writing, and it survives because he wrote it.
+:::
+
+::: {.box .example}
+### Plato's *Phaedrus* (c. 370 BCE)
+
+Socrates tells the **myth of Theuth and Thamus**:
+
+- **Theuth**: Egyptian god who invents writing
+- **Thamus**: King who must judge the invention
+- Theuth claims writing will make people “wiser”
+- Thamus disagrees...
+
+:::
+
+:::
+
+::: {.column width="38%"}
+<!-- TODO diagram 3: TikZ picture at source line ~286 (9 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig03.svg){.diagram fig-alt="TODO"}
+
+[The myth of Theuth and Thamus]{.credit}
+:::
+
+::::
+
+## Quote: Plato's *Phaedrus* on Writing
+
+::: {.box .example}
+### , *Phaedrus*, 275a-b (Fowler trans.)
+
+**Context:** King Thamus responds to Theuth's claim that writing will improve memory and wisdom:
+
+*“For this invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory. Their trust in writing, produced by external characters which are no part of themselves, will discourage the use of their own memory within them.*
+
+*You have invented an elixir not of **memory**, but of **reminding**; and you offer your pupils the **appearance of wisdom**, not true wisdom, for they will read many things without instruction and will therefore seem to know many things, when they are for the most part ignorant and hard to get along with, since they are not wise, but only **appear** wise.”*
+:::
+
+::: {.box .note}
+### Distinctions
+
+**Memory** (internal) vs. **Reminding** (external) |**True wisdom** vs. **Appearance of wisdom**
+:::
+
+## Socrates's Argument Against Writing
+
+::: {.box .argument}
+### Argument in Standard Form
+
+1. True knowledge requires **active engagement**, dialogue, and the ability to respond to questions.
+2. Writing **cannot respond** to questions or adapt to its audience.
+3. Writing therefore creates the **appearance of wisdom** without its reality.
+- [**∴**]{.therefore} Writing is **inferior** to living discourse for producing genuine understanding.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Is this argument **sound**—what might Socrates be missing? (The paradox: we only know his case against writing *because Plato wrote it down*.)
+:::
+
+## Social Consequences of Writing
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+
+- **Law codes** (Hammurabi, Torah)
+- **Historical records** and memory
+- **Literature** and poetry
+- **Religious texts** preserved
+- **Scholarship** across generations
+- **Contracts** and commerce
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+
+- **Imperial administration** and control
+- **Social stratification**: literate elite vs. illiterate masses
+- **Loss of oral traditions**
+- **Bureaucratic power** over individuals
+- **Propaganda** becomes possible
+
+:::
+
+:::
+
+::::
+
+::: {.box .example}
+### Key Insight
+
+The same technology that enables law and literature also enables empire and control.
+:::
+
+## The Pattern Emerges
+
+<!-- TODO diagram 4: TikZ picture at source line ~367 (16 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig04.svg){.diagram fig-alt="TODO"}
+
+::: {.box .note}
+### Recurring Themes
+
+- New IT **promises liberation** and democratization
+- Critics warn of **unintended consequences**
+- **Both** turn out to be partially right
+- The technology **serves whoever controls it**
+
+:::
+
+# Revolution 2: The Printing Press
+
+## Revolution 2: A Brief History of Printing
+
+<!-- REVOLUTION 2: PRINTING PRESS (Slides 12-18) -->
+::: {.prose}
+Johannes Gutenberg's invention of movable type printing around 1440 marked the second great information technology revolution. By dramatically reducing the cost of book production, printing democratized access to knowledge and enabled rapid dissemination of ideas across Europe. Yet this same technology also facilitated the spread of propaganda, religious conflict, and witch-hunting manuals. The debate between Martin Luther and Erasmus exemplifies the tension between revolutionary and reformist visions of how new communication technologies should be deployed.
+:::
+
+::: {.box .note}
+### Key Developments
+
+- **Chinese woodblock printing** (9th century CE)
+- **Gutenberg's movable type** ( 1440, Mainz, Germany)
+- **Rapid spread** across Europe: Venice, Paris, London
+- **Economics**: Cost of a book drops dramatically
+
+:::
+
+::: {.box .example}
+### Scale of Change
+
+Before printing: A single book might cost as much as a **house**. 
+
+After printing: Books become affordable to the middle class.
+:::
+
+## Johannes Gutenberg and the Printing Press
+
+:::: {.columns}
+::: {.column width="52%"}
+
+::: {.box .note}
+### Johannes Gutenberg (c. 1400–1468)
+
+- German goldsmith and inventor
+- Developed **movable type** ( 1440)
+- Key innovations: metal alloy type, oil-based ink, wooden press adapted from wine presses
+- **Gutenberg Bible** (1455): First major book printed in Europe
+- Died in relative obscurity
+
+:::
+
+:::
+
+::: {.column width="45%"}
+<!-- TODO diagram 5: TikZ picture at source line ~438 (11 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig05.svg){.diagram fig-alt="TODO"}
+
+::: {.box .example}
+### The Impact
+
+By 1500:  20 million books printed in Europe (vs. a few thousand manuscripts before)
+:::
+
+:::
+
+::::
+
+## The Gutenberg Bible (1455)
+
+<!-- IMAGE SLIDE: Gutenberg Bible -->
+
+:::: {.columns}
+::: {.column width="50%"}
+
+::: {.box .note}
+### The First Major Printed Book
+
+- Approximately 180 copies printed; about 49 survive
+- Two folio volumes, 1,282 pages in total
+- Quality rivaled the finest hand-copied manuscripts
+- Each copy cost roughly **30 florins**—about 3 years' wages for a clerk
+
+:::
+
+::: {.box .alert}
+### Why It Matters
+
+The Bible was the era's ultimate test case: could machine printing match the quality and authority of hand-copying?
+:::
+
+:::
+
+::: {.column width="47%"}
+![](../images/gutenberg_bible.jpg){.photo fig-alt="TODO"}
+
+[Gutenberg Bible (Lenox Copy), New York Public Library. Photo: Kevin Eng. CC BY-SA 2.0.]{.credit}
+:::
+
+::::
+
+## Luther vs. Erasmus: Revolution vs. Reform
+
+:::: {.columns}
+::: {.column width="55%"}
+
+::: {.box .note}
+### Martin Luther (1483–1546)
+
+- Used the press to spread **radical reformation**
+- 95 Theses (1517) spread across Germany in **weeks**
+- German Bible becomes a **bestseller**
+- Saw printing as **providential**
+
+:::
+
+::: {.box .alert}
+### Erasmus of Rotterdam (1466–1536)
+
+- Advocated **gradual reform** through scholarship
+- Worried about **unlearned masses** reading complex texts
+
+:::
+
+:::
+
+::: {.column width="42%"}
+<!-- TODO diagram 6: TikZ picture at source line ~504 (13 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig06.svg){.diagram fig-alt="TODO"}
+
+::: {.box .example}
+### Key Question
+
+Same technology, different visions—who gets to decide how it's used?
+:::
+
+:::
+
+::::
+
+## Quote: Martin Luther on Printing
+
+::: {.box .example}
+### Luther on the Printing Press
+
+**Context:** Luther was among the first to grasp printing's power: his 95 Theses (1517) spread across Germany in weeks, and his German Bible became a bestseller. For Luther, this was providential.
+
+*“The art of book printing is the **last and greatest gift** because it is through this that the question of the true religion will become known to the **entire world**—to the very ends of the earth and in all languages—in accordance with God's will. It is the **inextinguishable flame** of the world.”*
+
+—attributed to Martin Luther, via Otto Clemen
+
+**A note on sources**: this famous quote circulates widely but cannot be traced to Luther's own writings—it reaches us secondhand. (Sound familiar? We only know Socrates through Plato, too.)
+:::
+
+::: {.box .note}
+### Tension
+
+Luther sees printing as **divinely ordained** for spreading truth. But the same press spreads what Luther would call **error**—and Luther's own late polemic “On the Jews and Their Lies” was later cited by Nazis to justify anti-Semitic policies.
+:::
+
+## The Erasmian Counterargument
+
+::: {.box .argument}
+### Argument in Standard Form
+
+1. Rapid, uncontrolled spread of ideas leads to **misunderstanding and conflict**.
+2. Complex theological and philosophical texts require **learned interpretation**.
+3. The printing press enables **unlearned masses** to access such texts without guidance.
+- [**∴**]{.therefore} Printing requires **responsible gatekeeping** and scholarly mediation.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Both Luther and Erasmus have a point. Who gets to be the **gatekeeper**, who decides—and is there a middle ground?
+:::
+
+## Social Consequences of Printing: The Good
+
+::: {.box .note}
+### of the Printing Revolution
+
+- **Scientific Revolution**: Sharing of data, replication of experiments, cumulative knowledge
+- **Mass literacy campaigns**: Reading becomes a widespread skill
+- **Vernacular literature**: National languages emerge (Dante, Shakespeare, Luther's German)
+- **Religious diversity**: Individual conscience, Protestant Reformation
+- **Philosophical treatises** widely available (Enlightenment becomes possible)
+- **Standardization**: Spelling, grammar, shared reference texts
+
+:::
+
+::: {.box .example}
+### The Promise Fulfilled
+
+Printing *did* democratize knowledge and enable new forms of intellectual community.
+:::
+
+## Social Consequences of Printing: The Bad
+
+::: {.box .alert}
+### Side of the Printing Revolution
+
+- ***Malleus Maleficarum*** (1487): The witch-hunting manual becomes a bestseller
+- **Anti-Semitic pamphlets**: Pogroms spread with printed propaganda (e.g., Luther's later writings)
+- **Religious wars**: Thirty Years' War (1618–1648) kills  8 million
+- **Propaganda and polarization**: Pamphleteering as political warfare
+- **State power consolidated**: Printed laws, surveillance records, bureaucracy
+
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Does the printing press bear **responsibility** for the witch trials—or is it just a tool? (The same press enabled the Scientific Revolution *and* mass propaganda.)
+:::
+
+## The Pattern Repeats
+
+|  | **Writing** | **Printing** |
+|--------------|-----------------------|-----------------------|
+| **Promise** | Preserve knowledge | Democratize knowledge |
+| **Optimist** | Theuth | Luther |
+| **Pessimist** | Thamus/Socrates | Erasmus |
+| **Benefits** | Law, literature, scholarship | Science, literacy, Enlightenment |
+| **Harms** | Empire, bureaucracy | Religious war, propaganda |
+| **Key Question** | Who controls access? | Who controls the press? |
+
+::: {.box .example}
+### Emerging Insight
+
+The technology **amplifies human intentions**—both good and bad. The question is always: **Who controls it, and for what ends?**
+:::
+
+# Revolution 3: Distance Communication
+
+## Revolution 3: The Technologies of the Long 19th Century
+
+<!-- REVOLUTION 3: DISTANCE COMMUNICATION (Slides 19-24) -->
+::: {.prose}
+The nineteenth century witnessed remarkable innovations in distance communication, particularly the telegraph and telephone. These technologies promised to unite humanity and even end war through better communication and understanding. However, they also enabled unprecedented imperial coordination and surveillance. The contrasting views of @mill1859liberty and Karl Marx on these technologies reflect fundamentally different understandings of technology's relationship to power: Mill saw technology as a neutral tool enabling individual liberty, while Marx argued that technology inevitably serves whoever controls it [@marx_capital].
+:::
+
+::: {.box .note}
+### Key Innovations
+
+- **Telegraph** (1840s)—“The Victorian Internet”
+- **Telephone** (1876)—Voice across distance
+- **Undersea cables**—Connecting continents
+- **Postal systems and railroads**—Physical distribution at scale
+- **Photography and recorded sound**—New forms of documentation
+
+:::
+
+::: {.box .example}
+### The Optimistic 19th Century
+
+Many believed these technologies would **unite humanity** and **end war** through better communication.
+:::
+
+## The Telegraph: “The Victorian Internet”
+
+:::: {.columns}
+::: {.column width="55%"}
+
+::: {.box .note}
+### How It Worked
+
+- **Morse code**: Letters as electrical pulses (dots and dashes)
+- Messages sent through **copper wires**
+- Required **trained operators** at each end
+
+:::
+
+::: {.box .example}
+### Key Milestones
+
+- **1858**: First transatlantic cable (failed after weeks)
+- **1866**: Permanent transatlantic connection
+- **1870s**: Global network connects continents
+
+:::
+
+:::
+
+::: {.column width="42%"}
+
+::: {.box .alert}
+### The Hype
+
+*“The telegraph will unite all nations... Wars will cease to exist... The reign of peace will begin.”*
+
+—Common 19th-century predictions
+:::
+
+::: {.box .note}
+### Sound Familiar?
+
+Compare to claims about the internet “democratizing” information and “connecting” the world.
+:::
+
+:::
+
+::::
+
+## Samuel F.B. Morse: Artist Turned Inventor
+
+<!-- IMAGE SLIDE: Samuel Morse -->
+
+:::: {.columns}
+::: {.column width="50%"}
+
+::: {.box .note}
+### Samuel Morse (1791–1872)
+
+- Began his career as a **portrait painter**—not an engineer
+- Inspired to build the telegraph after his wife died while he was away on commission
+- Developed **Morse code** in the 1830s: letters as electrical dots and dashes
+- First message (1844): “*What hath God wrought!*”
+- Became one of the wealthiest men in America
+
+:::
+
+:::
+
+::: {.column width="47%"}
+![](../images/samuel_morse.jpg){.photo fig-alt="TODO"}
+
+[Samuel F.B. Morse, 1840. Archives of American Art, Smithsonian Institution. Public domain.]{.credit}
+:::
+
+::::
+
+## Who Were Mill and Marx?
+
+<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+### John Stuart Mill (1806–1873)
+
+- British philosopher and economist
+- Child prodigy; educated by his father
+- Member of Parliament (1865–68)
+- Champion of **individual liberty**
+- Early advocate for **women's rights**
+- Key work: *On Liberty* (1859)
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+### Karl Marx (1818–1883)
+
+- German philosopher and economist
+- Exiled from Germany, France, Belgium
+- Lived in poverty in **London**
+- Studied in British Museum library
+- Founded **communist theory**
+- Key works: *Communist Manifesto*, *Das Kapital*
+
+:::
+
+:::
+
+::::
+
+::: {.box .example}
+### Why Their Debate Matters
+
+Mill and Marx offer fundamentally different analyses of **technology and power** that still shape debates today: Is technology neutral, or does it serve whoever owns it?
+:::
+
+**A caution about how we're using them**: Mill and Marx never staged a debate about the telegraph, and neither wrote a systematic philosophy of communications technology. However, their ideas provide useful lenses for analyzing the social and political implications of technology.
+
+## Karl Marx: Technology, Power, and Ownership
+
+<!-- IMAGE SLIDE: Karl Marx -->
+
+:::: {.columns}
+::: {.column width="50%"}
+
+::: {.box .note}
+### The Marxist Critique
+
+- Technology is **not neutral**: it reinforces existing power structures
+- Press and telegraph served **bourgeois** commercial interests
+- Whoever **owns** the means of communication controls discourse
+- “The ruling ideas of each age have been the ideas of its ruling class”
+
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Who owns today's media—and does that shape the message?
+:::
+
+:::
+
+::: {.column width="47%"}
+![](../images/karl_marx.jpg){.photo fig-alt="TODO"}
+
+[Karl Marx (1818–1883). Public domain.]{.credit}
+:::
+
+::::
+
+## Mill vs. Marx: Liberal vs. Radical Visions
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+### John Stuart Mill (1806–1873)
+
+- Technology enables **individual liberty**
+- “Marketplace of ideas”
+- Truth wins through **free competition**
+- Technology is a **neutral tool**
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+### Karl Marx (1818–1883)
+
+- Technology **serves owners**
+- “Ruling ideas = ideas of rulers”
+- Liberation requires **changing ownership**
+- Technology is **shaped by power**
+
+:::
+
+:::
+
+::::
+
+<!-- TODO diagram 7: TikZ picture at source line ~790 (5 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig07.svg){.diagram fig-alt="TODO"}
+
+## Quote: John Stuart Mill, *On Liberty* (1859)
+
+::: {.box .example}
+### Stuart Mill, *On Liberty*, Chapter 2 [@mill1859liberty]
+
+**Context:** Mill argues for absolute freedom of expression, claiming that silencing any opinion—even a false one—harms everyone.
+
+*“If all mankind minus one were of one opinion, and only one person were of the contrary opinion, mankind would be **no more justified in silencing that one person**, than he, if he had the power, would be justified in silencing mankind.*
+
+*But the **peculiar evil** of silencing the expression of an opinion is, that it is robbing the human race; posterity as well as the existing generation; those who dissent from the opinion, still more than those who hold it. If the opinion is right, they are deprived of the opportunity of exchanging error for truth: if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth, produced by its **collision with error**.”*
+:::
+
+::: {.box .note}
+### Assumption
+
+Mill assumes a “marketplace of ideas” where truth wins out. What conditions must hold for this to work?
+:::
+
+## Marx's Counterargument
+
+::: {.box .argument}
+### Argument in Standard Form
+
+1. Those who **control the means of communication** control the dominant ideas in society.
+2. Under capitalism, the **ruling class** controls the means of communication.
+3. Therefore, “free” communication under capitalism primarily **serves ruling-class interests**.
+- [**∴**]{.therefore} Genuine free communication requires **revolutionary change** in the ownership of communication technologies.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Is Marx right that whoever **owns the technology** controls the message—or can you think of counterexamples?
+:::
+
+## Social Consequences of Distance Communication
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+
+- Coordination of **reform and labor movements**
+- **Investigative journalism**
+- **Scientific collaboration** across borders
+- **Family connection** across vast distances
+- Commercial efficiency
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+
+- **Colonialism** and imperial coordination
+- **Surveillance networks**
+- Market manipulation and **speculation**
+- Sensationalist **“yellow journalism”**
+- **Cultural imperialism**
+
+:::
+
+:::
+
+::::
+
+::: {.box .example}
+### The Pattern Continues
+
+The telegraph and telephone that connected families also coordinated empires.
+:::
+
+# Revolution 4: Mass Media
+
+## Revolution 4: The Rise of Radio and Television
+
+<!-- REVOLUTION 4: MASS MEDIA (Slides 25-30) -->
+::: {.prose}
+The rise of radio and television in the twentieth century created a fundamentally new communication paradigm: passive, one-to-many broadcasting controlled by a limited number of gatekeepers. George Orwell and Hannah Arendt, both witnesses to totalitarianism's rise, recognized mass media's potential to shape reality itself. @orwell_1984 warned of state monopolies on information that could make truth malleable, while Arendt analyzed how mass media combined with social atomization creates conditions favorable to totalitarian movements [@arendt_origins]. These insights remain profoundly relevant in the digital age.
+:::
+
+:::: {.columns}
+::: {.column width="54%"}
+
+::: {.box .note}
+### Key Developments
+
+- **Radio broadcasting** emerges in 1920s
+- **Television** becomes dominant in 1950s
+- **Structural shift**: Passive consumption, one-to-many broadcast model
+- **Limited spectrum**: Corporate and state control
+
+:::
+
+:::
+
+::: {.column width="44%"}
+<!-- TODO diagram 8: TikZ picture at source line ~884 (8 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig08.svg){.diagram fig-alt="TODO"}
+:::
+
+::::
+
+## Who Were Orwell and Arendt?
+
+<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+### George Orwell (1903–1950)
+
+- Born Eric Arthur Blair in India
+- British novelist, essayist, journalist
+- Fought in **Spanish Civil War** (1936)
+- Witnessed **Stalinist purges** firsthand
+- Works: *Animal Farm*, *1984*
+- Died of tuberculosis at 46
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .example}
+### Hannah Arendt (1906–1975)
+
+- German-Jewish philosopher
+- **Fled Nazi Germany** (1933)
+- Stateless refugee for 18 years
+- Covered **Eichmann trial** (1961)
+- Works: *Origins of Totalitarianism*, *Eichmann in Jerusalem*
+- Coined “**banality of evil**”
+
+:::
+
+:::
+
+::::
+
+::: {.box .alert}
+### Why Their Perspective Matters
+
+Both Orwell and Arendt personally witnessed the rise of totalitarianism, and saw many of their (highly intelligent!) contemporaries fall under its sway. One key question for both concerned the *why* and *how* of this phenomenon. Mass media played a central role.
+:::
+
+## George Orwell's Warning
+
+::: {.box .note}
+### George Orwell (1903–1950)
+
+- ***1984*** (1949): Dystopian novel about totalitarian media control
+- The **telescreen**: Watches you while you watch it
+- **Propaganda slogans**: “War is Peace, Freedom is Slavery, Ignorance is Strength”
+- **Doublethink**: Holding two contradictory beliefs simultaneously
+
+:::
+
+::: {.box .alert}
+### Orwell's Central Concern
+
+A state **monopoly on information** makes **reality itself malleable**. If the Party controls all records, truth becomes whatever the Party says it is.
+:::
+
+::: {.box .example}
+### Historical Context
+
+Orwell wrote *1984* in 1948, having witnessed the rise of Nazi Germany and Stalinist Russia—both masters of propaganda.
+:::
+
+## Quote: George Orwell, *1984*
+
+::: {.box .example}
+### Orwell, *Nineteen Eighty-Four*, Book 1, Chapter 7 [@orwell_1984]
+
+**Context:** Winston Smith works at the Ministry of Truth, rewriting historical records. Here he reflects on the Party's ultimate demand—not just obedience, but the surrender of one's own perceptions.
+
+*“The Party told you to **reject the evidence of your eyes and ears**. It was their final, most essential command. His heart sank as he thought of the enormous power arrayed against him, the ease with which any Party intellectual would overthrow him in debate, the subtle arguments which he would not be able to understand, much less answer.*
+
+*And yet he was in the right! They were wrong and he was right. **The obvious, the silly, and the true had got to be defended. Truisms are true, hold on to that!**”*
+:::
+
+::: {.box .note}
+### Ultimate Goal
+
+Not just to make you believe lies, but to **destroy your capacity to distinguish truth from falsehood**.
+:::
+
+## Hannah Arendt on Mass Society
+
+::: {.box .note}
+### Hannah Arendt (1906–1975)
+
+- ***The Origins of Totalitarianism*** (1951)
+- The precondition wasn't **ideology** but **loneliness**
+- Breakdown of social bonds leaves individuals vulnerable
+
+:::
+
+::: {.box .example}
+### Arendt, *The Origins of Totalitarianism*, Ch. 13 [@arendt_origins]
+
+*“What prepares men for totalitarian domination is the fact that **loneliness**, once a borderline experience suffered in marginal conditions like old age, has become an **everyday experience** of the ever-growing masses of our century.”*
+:::
+
+::: {.box .alert}
+### Insight
+
+Mass media doesn't just spread propaganda—it creates the **atomized individuals** who crave belonging enough to join movements promising meaning.
+:::
+
+## Arendt's Analysis of Propaganda
+
+::: {.box .argument}
+### Argument in Standard Form
+
+1. Mass society produces **atomized individuals** who feel superfluous.
+2. The lonely **crave coherent explanations** that give life meaning.
+3. Mass media delivers such explanations **to millions at once**.
+4. Totalitarian movements **exploit this** with all-encompassing ideologies.
+- [**∴**]{.therefore} Mass media plus mass loneliness creates conditions **favorable to totalitarianism**.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Does social media make us **more or less lonely** than broadcast media did?
+:::
+
+## Social Consequences of Mass Media
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .note}
+
+- **Mass education**
+- **Shared cultural experiences**
+- Exposure to **diversity**
+- **Rapid news dissemination**
+- **Public health campaigns**
+- Civil rights coverage
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+
+- **Propaganda effectiveness**
+- “Manufacturing consent”
+- **Advertising and consumerism**
+- **Political manipulation**
+- Homogenization of culture
+- **Passivity**: “The Lonely Crowd”
+
+:::
+
+:::
+
+::::
+
+::: {.box .example}
+### The Paradox
+
+The same broadcast that showed the Civil Rights Movement to the nation also enabled unprecedented propaganda.
+:::
+
+# Revolution 5: The World Wide Web
+
+## Revolution 5: Web 1.0—The Read-Only Web (1990s)
+
+<!-- REVOLUTION 5: THE WEB (Slides 31-35) -->
+::: {.prose}
+The development of the World Wide Web in the 1990s and its evolution through Web 2.0 social media platforms represents our current information revolution. Initial utopian visions of democratization and disintermediation have given way to concerns about platform power, surveillance capitalism, and algorithmic manipulation. As with previous revolutions, we face the recurring question: who controls the technology, and for what ends? The debates surrounding artificial intelligence, content moderation, and digital privacy echo historical patterns while presenting genuinely novel challenges.
+:::
+
+::: {.box .note}
+### Key Developments
+
+- **Tim Berners-Lee** invents the World Wide Web (1989–1991)
+- **Static pages**, hyperlinks, information retrieval
+- Early **utopian visions**: Free information, democratization, disintermediation
+- “**Information wants to be free**”—Stewart Brand
+
+:::
+
+::: {.box .example}
+### The Promise
+
+The early web was hailed as the **great equalizer**—anyone could publish, anyone could access.
+:::
+
+## Web 2.0—The Participatory Web (2000s)
+
+::: {.box .note}
+### Key Developments
+
+- **Social media**, user-generated content
+- **Platforms**: Facebook, YouTube, Twitter/X, Wikipedia, TikTok
+- **Promise**: Everyone becomes a creator, not just a consumer
+- **Reality**: The attention economy and algorithmic curation
+
+:::
+
+<!-- TODO diagram 9: TikZ picture at source line ~1076 (10 lines). Rebuild per chapters/README.md. -->
+![](diagrams/01/fig09.svg){.diagram fig-alt="TODO"}
+
+::: {.box .alert}
+### New Intermediaries
+
+Platform companies become the new **gatekeepers**—and they're driven by advertising revenue.
+:::
+
+## Web 3.0?—Contested Futures
+
+::: {.box .note}
+### Competing Visions
+
+- **Semantic web / AI integration**: Machines understand meaning
+- **Blockchain and decentralization**: Removing intermediaries (?)
+- **Virtual and augmented reality**: Immersive digital worlds
+- **Artificial intelligence**: ChatGPT, image generation, and beyond
+
+:::
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.box .example}
+### Utopian Vision
+
+- Digital liberation
+- Democratized AI tools
+- Decentralized power
+
+:::
+
+:::
+
+::: {.column width="48%"}
+
+::: {.box .alert}
+### Dystopian Vision
+
+- Surveillance capitalism
+- Deepfakes and misinformation
+- Algorithmic control
+
+:::
+
+:::
+
+::::
+
+::: {.box .discussion}
+### Discussion
+
+What would a truly **decentralized** internet look like? Is it even possible?
+:::
+
+## Current Debates
+
+| **Debate** | **Position A** | **Position B** |
+|--------------------|--------------------|--------------------|
+| Free speech vs. moderation | Maximize expression | Prevent harm |
+| Privacy vs. convenience | Protect personal data | Enable services |
+| Platforms as publishers? | Yes, they curate | No, they're neutral |
+| Algorithmic amplification | Personalization helps | Manipulation harms |
+| AI benefits vs. risks | Productivity gains | Job loss, misuse |
+
+::: {.box .alert}
+### The Recurring Question
+
+Who decides? And on what basis?
+:::
+
+# Conclusion: Patterns and Lessons
+
+## Patterns Across the Revolutions
+
+<!-- CONCLUSION (Slides 35-36) -->
+::: {.prose}
+Across all five information technology revolutions, we observe recurring patterns. Each revolution promised liberation, democratization, and human progress. Each also enabled new forms of control, manipulation, and conflict. The optimists and pessimists were typically both partially correct. Most importantly, the ethical question is never simply about the technology itself, but about who controls it and toward what ends it is deployed. Understanding this history equips us to think more critically about contemporary technological change and our responsibilities as participants in ongoing digital transformation.
+:::
+
+| **Revolution** | **Technology** | **Optimist** | **Pessimist** | **Core Tension** |
+|----------|-------------|----------|----------|------------------|
+| Writing | Alphabet, scrolls | Theuth | Socrates | Memory vs. Reminding |
+| Printing | Movable type | Luther | Erasmus | Revolution vs. Reform |
+| Distance | Telegraph, phone | Mill | Marx | Free market vs. Ownership |
+| Mass Media | Radio, TV | — | Orwell, Arendt | Information vs. Control |
+| The Web | Internet, platforms | Early utopians | (Us?) | Liberation vs. Surveillance |
+
+::: {.box .note}
+### Recurring Themes
+
+- Each revolution promised **liberation and democratization**
+- Each enabled **new forms of control and manipulation**
+- The optimists and pessimists were **both partially right**
+- The question is always: **Who controls the technology, and for what ends?**
+
+:::
+
+## You Be the Judge: The Phone Ban
+
+<!-- YOU BE THE JUDGE -->
+
+::: {.box .case}
+### The vote
+
+Your school board is voting tonight on a **total ban on phones**, bell to bell, K--12. You are the deciding vote. Four consultants have filed briefs — and every one of them has been dead for at least fifty years.
+:::
+
+**Split into four groups.** Argue the ban from your thinker's actual position, in two minutes:
+
+- **Socrates**: the tool counterfeits the capacity it claims to extend
+- **Erasmus**: the problem is not the press but the flood of bad print — teach judgment, don't ban
+- **Marx**: ask who owns the device and who profits from the attention
+- **Arendt**: ask what happens to a public that shares no common world
+
+::: {.box .discussion}
+### Then decide
+
+Which brief would **change its own author's mind** if you showed them the last twenty years of evidence?
+:::
+
+## Key Concepts
+
+<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+
+**Information technology**
+:   is any technology for creating, storing, transmitting, or processing information—it is ancient, not uniquely modern.
+
+**Theuth**
+:   (Plato's *Phaedrus*) is the Egyptian god who invented writing and promised it would aid memory; **Socrates** argued it would weaken genuine understanding—the first recorded technology debate.
+
+**Luther**
+:   embraced the printing press as a tool for mass reform; **Erasmus** feared an unfiltered flood of bad ideas. Both turned out to be right.
+
+**Mill**
+:   saw telegraph-era communication as aligned with free markets and progress; **Marx** analyzed how communication infrastructure reflects and reinforces ownership and class power.
+
+**Orwell**
+:   (*Nineteen Eighty-Four*) and **Arendt** (*Origins of Totalitarianism*) warned that mass media could become instruments of propaganda and totalitarian control.
+
+**Disintermediation**
+:   is the removal of gatekeepers promised by every IT revolution; **reintermediation** is the new gatekeepers—platforms, telecoms, states—that reliably replace them.
+
+**Artificial scarcity**
+:   is scarcity created by legal or technical means (copyright, DRM) where the underlying resource is naturally non-rivalrous.
+
+::: {.box .discussion}
+### Discussion
+
+Which of these thinkers or concepts will matter most as we move into AI, privacy, and labor?
+:::

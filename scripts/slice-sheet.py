@@ -36,6 +36,11 @@ SIZE = 560                # px, output cell size
 def cells_for(sheet):
     """[(row, col, name)] from the table under `## Sheet <id>` in prompts.md."""
     text = open(PROMPTS, encoding="utf-8").read()
+    extra = os.path.join(os.path.dirname(PROMPTS), "prompts")   # sheets drafted one file each
+    if os.path.isdir(extra):
+        for f in sorted(os.listdir(extra)):
+            if f.endswith(".md"):
+                text += "\n" + open(os.path.join(extra, f), encoding="utf-8").read()
     m = re.search(r"^## Sheet " + re.escape(sheet) + r"\b.*?(?=^## |\Z)", text, re.S | re.M)
     if not m:
         sys.exit(f"no '## Sheet {sheet}' section in chapters/prompts.md")
