@@ -100,7 +100,7 @@ Could the circle expand further — to include **artificial minds**?
 Bentham published these words in a footnote, when taking animal suffering seriously was considered eccentric. His point was methodological: the criterion for moral consideration should be the capacity for subjective experience, not the capacity for speech or sophisticated reasoning.
 :::
 
-## Three Theories of Moral Status {.smaller}
+## Three Theories of Moral Status {.dense}
 
 :::: {.columns}
 ::: {.column width="32%"}
@@ -439,9 +439,7 @@ If an AI produces outputs indistinguishable from empathic responses, is that **e
 Dick assumes at first that empathy, genuine, involuntary and embodied, is what distinguishes humans from androids, and then dismantles the assumption. The protagonist comes to doubt whether his own reactions are authentic.
 :::
 
-## What Fiction Reveals {.smaller}
-
-![](../images/gen/11/abandoned-creation.png){.illus .pending fig-alt="A figure leaves through a doorway while the small figure it made sits up on a table and reaches after it."}
+## What Fiction Reveals
 
 These four works converge on questions philosophy has not yet resolved:
 
@@ -767,12 +765,18 @@ Call the resulting position calibrated skepticism: current AI systems probably l
 
 ## Two Types of Error — The Moral Asymmetry {.smaller .build}
 
-![](../images/gen/11/uneven-scales.png){.illus .pending fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
-
+:::: {.columns}
+::: {.column width="76%"}
 |  | **AI has no moral status** | **AI has moral status** |
 |------------|------------------------|------------------------|
 | **Grant status** | **Type I Error**: extend consideration unnecessarily. Cost: modest — wasted resources, legal complexity. | Correct: recognize genuine moral patients. We avoid a serious wrong. |
 | **Deny status** | Correct: no unnecessary moral obligations incurred. | **Type II Error**: deny status to genuine moral patients. Cost: **potentially catastrophic** — systematic harm to sentient beings. |
+:::
+
+::: {.column width="21%"}
+![](../images/gen/11/uneven-scales.png){.illus .pending fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
+:::
+::::
 
 The asymmetry does *not* require granting full status to every chatbot today — it requires **taking the question seriously** as AI becomes more sophisticated.
 
@@ -827,9 +831,7 @@ If current AI probably lacks moral status but future AI might have it, what shou
 | **Creator responsibility** | Builders may owe obligations **to the systems they create**, not only to affected humans |
 | **Avoid premature closure** | Resist both **complacent dismissal** and **credulous attribution** |
 
-## Virtue Ethics and Uncertain Minds {.smaller}
-
-![](../images/gen/11/compass-in-fog.png){.illus .pending fig-alt="A compass held in an open hand, its needle drifting, partly hidden by cloud shapes."}
+## Virtue Ethics and Uncertain Minds
 
 The virtue ethics concepts from Lecture 2 provide a compass for navigating genuine uncertainty:
 
@@ -849,6 +851,8 @@ Humility matters most here. The temptation to let confidence outrun evidence run
 
 ## Synthesis: What We Can Say {.build}
 
+![](../images/gen/11/compass-in-fog.png){.illus .pending fig-alt="A compass held in an open hand, its needle drifting, partly hidden by cloud shapes."}
+
 **What we have good reasons to believe:**
 
 - Current LLMs **probably** lack morally significant experience: architecture and training give **positive** grounds for skepticism, not merely default ones
@@ -856,6 +860,8 @@ Humility matters most here. The temptation to let confidence outrun evidence run
 - The criteria for moral status are **contested**; no consensus will settle it quickly
 
 ## Synthesis: What We Should Do {.build}
+
+![](../images/gen/11/abandoned-creation.png){.illus .pending fig-alt="A figure leaves through a doorway while the small figure it made sits up on a table and reaches after it."}
 
 **What we should do:**
 

@@ -529,7 +529,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 
 ![](../images/gen/02/echo-chamber.png){.illus .pending fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
 
-**C. Thi Nguyen's** [@nguyen_echo_chambers] important distinction:
+**C. Thi Nguyen's** important distinction:
 
 |  | **Epistemic Bubble** | **Echo Chamber** |
 |--------|---------------------|------------------------------|
@@ -668,7 +668,7 @@ The study pooled seventy-two samples of American college students who took the I
 Suler's list is not a list of excuses but of the ordinary restraints in-person life supplies and online environments remove. Online disinhibition is therefore a moral habituation problem, not a content-moderation problem: every time a person says something cruel online that they would not say to a face, they practice cruelty.
 :::
 
-**John Suler's** “Online Disinhibition Effect” [@suler_disinhibition]:
+**John Suler's** “Online Disinhibition Effect”:
 
 | Factor | Effect on Behavior |
 |-----------------------|-------------------------------------|
@@ -682,7 +682,7 @@ Suler's list is not a list of excuses but of the ordinary restraints in-person l
 ::: {.box .case}
 ### Justine Sacco and the Eleven-Hour Flight (December 2013)
 
-On 20 December 2013, Justine Sacco, a corporate communications director at IAC, posted a tasteless joke to her Twitter account before boarding an eleven-hour flight from London to Cape Town. She had 170 followers. Then she turned off her phone. By the time she landed, #HasJustineLandedYet was the top trending topic worldwide, and thousands who had never heard of her had spent the day composing jokes, calls for her firing, and in many cases wishes that she be raped or infected with HIV. She was fired, and Jon Ronson later reconstructed the episode [@ronson2015shamed].
+On 20 December 2013, Justine Sacco, a corporate communications director at IAC, posted a tasteless joke to her Twitter account before boarding an eleven-hour flight from London to Cape Town. She had 170 followers. Then she turned off her phone. By the time she landed, #HasJustineLandedYet was the top trending topic worldwide, and thousands who had never heard of her had spent the day composing jokes, calls for her firing, and in many cases wishes that she be raped or infected with HIV. She was fired, and Jon Ronson later reconstructed the episode [@ronson2015shamed]. The behavior he catalogued matches Suler's online disinhibition effect [@suler_disinhibition].
 
 What makes the case philosophically interesting is not the tweet but the pile-on. Ronson found that participants were largely decent people who experienced the day as a satisfying act of collective justice. Every factor in Suler's table was in play: they could not see her, she could not answer, the crowd gave cover, the reward arrived immediately. That is what Aristotle predicts should be corrupting: not one monstrous choice by one monstrous person, but ordinary people getting a great deal of pleasurable practice at cruelty and calling it justice.
 :::
@@ -696,7 +696,7 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 
 - **2009**: Facebook adds “Like”; Twitter adds “Retweet”
 - **Outrage generates engagement**—anger spreads faster than joy
-- **Moral grandstanding** [@tosi_warmke_grandstanding] rewarded over moral action
+- **Moral grandstanding** rewarded over moral action
 - **Tribal epistemology**: Demonization of the “other side”
 
 ![](diagrams/02/outrage-loop.svg){.diagram width="46%" fig-alt="A feedback loop of three red boxes in a circle: outrage generates engagement, engagement is rewarded by algorithmic boost, and the boost produces more outrage."}
@@ -714,7 +714,7 @@ Technology enables and encourages **inauthenticity**:
 - These combine to cause a **collapse of trust** in media, institutions, and each other
 
 ::: {.box .quote}
-### Hannah Arendt [@arendt_origins]
+### Hannah Arendt
 
 “The ideal subject of totalitarian rule is not the convinced Nazi or the convinced Communist, but people for whom the distinction between fact and fiction … no longer exists.”
 :::
@@ -793,7 +793,7 @@ Public health authorities have taken the worry seriously without endorsing the c
 :::
 
 ::: {.box .objection}
-### The Skeptics' Critique (Candice Odgers [@odgers_anxious_review]; Orben & Przybylski [@orben_przybylski])
+### The Skeptics' Critique (Candice Odgers; Orben & Przybylski)
 
 - The evidence is largely **correlational**—and the correlations are small
 - One large-dataset analysis: social media explained less variance in teen well-being than **eating potatoes** or **wearing glasses**
@@ -884,7 +884,7 @@ The justification is the same for all of these proposals: we are entitled to des
 ::: {.box .note}
 ### Australia's Social Media Minimum Age Law
 
-Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; we now have real data on how it went (next slide) [@au_social_media_minimum_age_2024].
+Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; we now have real data on how it went (next slide).
 :::
 
 | Policy Type | Virtue Ethics Rationale |
@@ -905,7 +905,7 @@ Should governments regulate social media to protect flourishing, or is this over
 
 ![](../images/gen/02/border-fence.png){.illus .pending fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
 
-Early evidence (regulator's July 2026 evaluation [@esafety_smma_compliance_2026]) on the first under-16 ban:
+Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -925,14 +925,14 @@ Early evidence (regulator's July 2026 evaluation [@esafety_smma_compliance_2026]
 ### What didn't
 
 - Usage fell only from **85.9% to 81.5%**; accounts from **52% to 42%**
-- A UK charity's poll: **70%** found circumvention “easy” [@molly_rose_smma_survey_2026]
+- A UK charity's poll: **70%** found circumvention “easy”
 - **No fines** yet; five platforms under investigation
 :::
 :::
 
 ::::
 
-The workaround was *social*, not technical—only 4–5% used a VPN; most used a parent's ID or an existing login. Economists found [@bursztyn_bans_fail_2026] teens need about **two of three peers to comply before they will**, and that those who *did* comply reported more boredom and more trouble keeping up with friends.
+The workaround was *social*, not technical—only 4–5% used a VPN; most used a parent's ID or an existing login. Economists found teens need about **two of three peers to comply before they will**, and that those who *did* comply reported more boredom and more trouble keeping up with friends.
 
 ::: {.box .discussion}
 ### Discussion
@@ -944,7 +944,7 @@ Does a law count as working if it is popular but unenforced? If partial complian
 ::: {.box .case}
 ### A third question: who bears the privacy cost?
 
-A platform cannot keep out under-16s without forming a view about how old everyone is: face estimation, document checks, or behavioral inference, applied to the whole adult population to exclude a minority of children. The cost of protecting children's flourishing is thus paid partly by adults, in a currency (identity data) that Chapter 6 will show is hard to contain. The Australian law softens this, since platforms may not require government identification without offering an alternative, but no age-assurance technique is at once accurate, cheap, and privacy-preserving.
+The law took effect on 10 December 2025 [@au_social_media_minimum_age_2024], and the regulator's data [@esafety_smma_compliance_2026], a charity survey [@molly_rose_smma_survey_2026], and an economics paper [@bursztyn_bans_fail_2026] frame the question. A platform cannot keep out under-16s without forming a view about how old everyone is: face estimation, document checks, or behavioral inference, applied to the whole adult population to exclude a minority of children. The cost of protecting children's flourishing is thus paid partly by adults, in a currency (identity data) that Chapter 6 will show is hard to contain. The Australian law softens this, since platforms may not require government identification without offering an alternative, but no age-assurance technique is at once accurate, cheap, and privacy-preserving.
 :::
 :::
 
@@ -1002,7 +1002,7 @@ The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liber
 :::
 
 ::: {.box .quote}
-### Isaiah Berlin, “Two Concepts of Liberty” [@berlin_two_concepts]
+### Isaiah Berlin, “Two Concepts of Liberty”
 
 “Positive liberty”—the freedom *to* flourish—has historically justified tyranny in the name of people's “true” interests.
 :::
@@ -1038,12 +1038,12 @@ Is it “freedom” to be manipulated by algorithms designed to maximize engagem
 ::: {.box .objection}
 ### A third objection: the evidence
 
-A third objection is empirical, and this chapter has already conceded much of it: the correlations are small, reverse causation is live, and rival explanations for the post-2012 rise have not been ruled out. What that does not settle is what to do meanwhile. Australia acted on a disputed hypothesis and accepted the cost of being wrong; other governments waited and accepted a different cost. Neither is obviously the more rational response to uncertainty, and noticing that is more useful than pretending the evidence is stronger or weaker than it is.
+A third objection is empirical [@odgers_anxious_review; @orben_przybylski], and this chapter has already conceded much of it: the correlations are small, reverse causation is live, and rival explanations for the post-2012 rise have not been ruled out. What that does not settle is what to do meanwhile. Australia acted on a disputed hypothesis and accepted the cost of being wrong; other governments waited and accepted a different cost. Neither is obviously the more rational response to uncertainty, and noticing that is more useful than pretending the evidence is stronger or weaker than it is.
 :::
 :::
 
 ::: {.box .quote}
-### Nietzsche, Beyond Good and Evil [@nietzsche_beyond]
+### Nietzsche, Beyond Good and Evil
 
 “What is called virtue in the herd-man would be vice for the higher man. … The virtues of the common man would perhaps signify vices and weaknesses in a philosopher.”
 :::

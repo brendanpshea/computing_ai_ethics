@@ -129,7 +129,7 @@ def motif_01(c, rng):
                 amber = length == 1 and rng.random() < 0.012
                 c.fill(rect_d(px + 1, py + 1, length * cs - 2, cs - 2), px, py,
                        AMBER if amber else TINT[0 if (r // 4) % 2 else 1],
-                       0.6 if amber else 0.4)
+                       0.6 if amber else 0.33)
                 x = x2
             else:
                 x += 1
@@ -339,9 +339,9 @@ def motif_09(c, rng):
             deg[v] += 1
             targets += [u, v]
     pos = [[rng.uniform(0, W), rng.uniform(0, H)] for _ in range(N)]
-    k = 110.0
-    for it in range(250):
-        temp = 30 * (1 - it / 250) + 1
+    k = 80.0
+    for it in range(300):
+        temp = 30 * (1 - it / 300) + 1
         fx, fy = [0.0] * N, [0.0] * N
         for i in range(N):
             for j in range(i + 1, N):
@@ -360,13 +360,14 @@ def motif_09(c, rng):
             x, y = pos[i]
             dx, dy = x - W / 2, y - H / 2        # push nodes out of the card area
             e = math.sqrt((dx / (W * 0.46)) ** 2 + (dy / (H * 0.34)) ** 2) + 0.01
-            if e < 1.0:
-                fx[i] += dx / e * 40 * (1 - e)
-                fy[i] += dy / e * 40 * (1 - e)
+            g = 1500 * (1.1 - e) if e < 1.1 else 150 * (1.1 - e)   # settle on a ring round the card
+            dist = math.sqrt(dx * dx + dy * dy) + 0.01
+            fx[i] += dx / dist * g
+            fy[i] += dy / dist * g
             d = math.sqrt(fx[i] ** 2 + fy[i] ** 2) + 0.01
             s = min(d, temp) / d
-            pos[i][0] = min(W - 30, max(30, x + fx[i] * s))
-            pos[i][1] = min(H - 30, max(30, y + fy[i] * s))
+            pos[i][0] = min(W - 20, max(20, x + fx[i] * s))
+            pos[i][1] = min(H - 20, max(20, y + fy[i] * s))
     hubs = sorted(range(N), key=lambda i: -deg[i])[:4]
     for a, b in edges:
         (x1, y1), (x2, y2) = pos[a], pos[b]
@@ -389,7 +390,7 @@ def motif_10(c, rng):
                 frac = (x + 10) / (W + 20)
                 x2 = x + step
                 # fan away from the centre line so branches reach the top/bottom edges
-                drift = (y - 540) * 0.05 + rng.uniform(-70, 70)
+                drift = (y - 540) * 0.10 + rng.uniform(-110, 110)
                 y2 = min(1060, max(20, y + drift))
                 segs.append((x, y, x2, y2))
                 if x2 >= W:
@@ -411,13 +412,13 @@ def motif_10(c, rng):
     for s in segs:
         if s[0] == "end":
             _, x, y = s
-            c.stroke(line_d(x, y - 7, x, y + 7), x, y, TINT[2], 0.7)
+            c.stroke(line_d(x, y - 8, x, y + 8), x, y, TINT[2], 0.85, 1.6)
             continue
         x, y, x2, y2 = s
         mx = (x + x2) / 2
         d = "M%s %sC%s %s %s %s %s %s" % (n(x), n(y), n(mx), n(y), n(mx), n(y2), n(x2), n(y2))
-        c.stroke(d, mx, (y + y2) / 2, TINT[1], 0.6)
-        c.fill(circle_d(x, y, 2.6), x, y, TINT[2], 0.6)
+        c.stroke(d, mx, (y + y2) / 2, TINT[2], 0.75, 1.6)
+        c.fill(circle_d(x, y, 3), x, y, TINT[2], 0.8)
     for (x, y) in survivors:
         c.fill(circle_d(x, y, 4), x, y, AMBER if (x, y) == best else TINT[2], 0.85)
 
@@ -440,7 +441,7 @@ def motif_11(c, rng):
     cs = 20
     gx, gy = W // cs + 1, H // cs + 1
     levels = [-1.4 + 0.14 * i for i in range(21)]
-    for fi, (fn, color, op, w) in enumerate(((f1, TINT[1], 0.55, SW), (f2, TINT[2], 0.55, 1.0))):
+    for fi, (fn, color, op, w) in enumerate(((f1, TINT[1], 0.7, SW), (f2, TINT[2], 0.65, 1.0))):
         grid = [[fn(i * cs, j * cs) for i in range(gx)] for j in range(gy)]
         for li, lv in enumerate(levels):
             col = AMBER if (fi == 1 and li == 12) else color

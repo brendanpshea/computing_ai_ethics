@@ -541,6 +541,10 @@ Automation of **physical craft** then, of **cognitive work** now—the ethical q
 
 ## Scenario 2: Deskilling (Work → Labor) {.smaller .build}
 
+::: {.prose}
+The second scenario is subtler and perhaps more pervasive. AI does not replace workers but transforms their work into Arendt's "labor." The job title remains; the meaning has been extracted. What disappears is the skill the job demanded, even when the job survives and pays the same.
+:::
+
 ![](../images/gen/08/human-in-the-loop.png){.illus fig-alt="A figure holding one finger over a button beside a machine that has already decided."}
 
 More insidious than replacement: AI doesn't eliminate jobs but **strips them of meaning**.
@@ -681,6 +685,10 @@ You just chose one of **replacement, deskilling, or augmentation** without namin
 :::
 
 ## Policy Implications {.build}
+
+::: {.prose}
+The choice between these scenarios is political and ethical, not merely technological. The same capabilities can replace, deskill, or augment, and unions and works councils that give workers a say in how technology is deployed have historically pushed toward augmentation.
+:::
 
 If we want augmentation rather than replacement or deskilling, we need deliberate intervention:
 
@@ -840,6 +848,10 @@ A prior question lurks in all of this: can AI do genuine work at all, or is it a
 
 ## The Question of AI Creativity {.build}
 
+::: {.prose}
+The question is not whether these systems produce impressive outputs, because they clearly do, but whether that suffices for the activity to count as genuine work in Arendt's sense: making something durable that expresses a maker.
+:::
+
 AI can now generate:
 
 - **Images**: DALL-E, Midjourney, Stable Diffusion
@@ -883,6 +895,10 @@ Artist uses AI to create large-scale data sculptures and immersive installations
 :::
 
 ## Lovelace's Objection Revisited {.build}
+
+::: {.prose}
+Lovelace's point is not that such machines cannot produce impressive outputs, but that they cannot originate: they only recombine, however sophisticatedly, what has been put into them. The objection was aimed at Babbage's engine, but it maps almost exactly onto debates about large language models.
+:::
 
 ::: {.box .quote}
 ### Ada Lovelace (1843)

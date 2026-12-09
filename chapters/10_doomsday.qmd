@@ -3,7 +3,7 @@ title: "AI and the End of the World"
 subtitle: "Existential Risk, Autonomous Weapons, and the Doomsday Debate"
 lecture: 10
 title-slide-attributes:
-  data-background-image: ../images/fractal_10.png
+  data-background-image: theme/titles/10.svg
 format:
   html: default
   revealjs:
@@ -11,15 +11,13 @@ format:
 ---
 
 ::: {.prose}
-This lecture takes seriously the question of whether artificial intelligence poses catastrophic or even existential risks to humanity — while also asking who benefits from framing the problem that way and whose present concerns get displaced in the process. Section I surveys the existential risk school: Bostrom's superintelligence argument and orthogonality thesis, Yudkowsky's alignment pessimism, Ord's risk estimates from *The Precipice*, Russell's King Midas problem, and the 2023 Center for AI Safety statement. Section II examines the critics: Vallor's *The AI Mirror* (2024), Narayanan and Kapoor's *AI Snake Oil* (2024), Bender and Gebru's Stochastic Parrots argument, Gebru and Torres's analysis of the TESCREAL ideological bundle, and Torres's case against longtermism. Section III turns to a concrete near-term threat: lethal autonomous weapons systems (LAWS), drawing on Scharre's *Army of None*, the Human Rights Watch report *Losing Humanity*, and the Kargu-2 case from Libya. Section IV addresses AI-enabled biological risks, following Sandbrink's distinction between information-hazard risks from LLMs and the more novel risks from dedicated biological design tools. Section V examines the longtermism debate and the precautionary principle, contrasting MacAskill with Sunstein and Torres. The lecture concludes by asking how Vallor's technomoral virtues — humility, justice, courage, and care — might guide action under genuine uncertainty without requiring us to resolve the empirical dispute first. Bibliography covers Bostrom, Yudkowsky, Ord, Russell, Tegmark, Vallor, Narayanan, Bender, Gebru, Torres, MacAskill, Scharre, HRW, Sandbrink, and Sunstein.
+Headlines warning that AI could threaten not merely jobs or democratic institutions but humanity itself are not fringe science fiction. In May 2023, a single-sentence statement organized by the Center for AI Safety declared that "mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war." This lecture takes that question seriously, while also asking who benefits from framing the problem that way and whose present concerns get displaced in the process.
 :::
 
-## Before We Begin: Write Down Two Numbers
+## Before We Begin: Write Down Two Numbers {.build}
 
-<!-- TITLE SLIDE -->
-<!-- COLD OPEN -->
-<!-- Both numbers get answered inside this deck: Ord's estimate in Part I, and the -->
-<!-- Doomsday Clock a few slides later. Have them commit in writing first. -->
+![](../images/gen/10/folded-note.png){.illus .pending fig-alt="A sheet of paper folded in half and standing open like a tent, with a pencil beside it."}
+
 No conferring, no phones. On a scrap of paper:
 
 1. The probability that **AI contributes to human extinction this century** — your honest number, from 0 to 100
@@ -35,8 +33,6 @@ One thing only: was your first number **above or below 1%**? Hands up. Look arou
 
 ## Central Questions
 
-<!-- CENTRAL QUESTIONS -->
-
 - Is superhuman AI an existential threat to humanity, or is this worry a distraction from present harms?
 - What is longtermism, and should it guide how we prioritize AI risks?
 - How do autonomous weapons and AI-enabled bioweapons change the landscape of warfare?
@@ -49,14 +45,13 @@ One thing only: was your first number **above or below 1%**? Hands up. Look arou
 How we frame AI risk determines which problems get resources, which communities get heard, and which futures we try to build.
 :::
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.smaller .build}
 
-<!-- CONNECTIONS TO PREVIOUS LECTURES -->
 **Lecture 1 (History)**: Past technology panics (the printing press, the telegraph, television) vs. genuine civilizational disruptions. Which category does advanced AI belong to?
 
 **Lecture 2 (Virtues)**: Vallor's technomoral virtues — humility, justice, courage, care — return here as a compass for navigating genuine uncertainty without either panic or complacency.
 
-**Lecture 7 (AI)**: The alignment problem and the concept of superintelligence, introduced earlier, form the foundation for Section I.
+**Lecture 7 (AI)**: The alignment problem and the concept of superintelligence, introduced earlier, form the foundation for Section I.
 
 **Lecture 9 (Impact)**: We move from present-day harms (bias, surveillance, labor exploitation, environmental cost) to speculative future catastrophes — and ask which deserve priority.
 
@@ -68,9 +63,11 @@ If both near-term and long-term AI risks are real, how do we allocate attention 
 
 # Part I: The Case for Existential Risk
 
-## What Is Existential Risk?
+::: {.prose}
+The existential-risk case is not one argument but several, developed over two decades by thinkers who disagree on important points. What they share is a conviction that AI exceeding human cognitive capabilities could produce outcomes that are catastrophic, irreversible, and global. Section I surveys Bostrom's superintelligence argument, Yudkowsky's alignment pessimism, Russell's King Midas problem, and Ord's risk estimates.
+:::
 
-<!-- SECTION I: THE CASE FOR EXISTENTIAL RISK -->
+## What Is Existential Risk? {.build}
 
 ::: {.box .concept}
 ### Existential Risk — Bostrom (2002)
@@ -88,7 +85,9 @@ Unlike ordinary catastrophes (wars, pandemics, economic crashes), existential ri
 
 @ord_precipice_2020 estimates the probability of existential catastrophe this century at roughly 1-in-6 — “a Russian roulette with the future of humanity.”
 
-## The Superintelligence Argument
+## The Superintelligence Argument {.build}
+
+![](../images/gen/10/intelligence-ladder.png){.illus .pending fig-alt="A staircase of five robots, each taller than the one before, with a small arrow on each step pointing up to the next."}
 
 ::: {.box .argument}
 ### The Intelligence Explosion (Bostrom)
@@ -103,12 +102,16 @@ Unlike ordinary catastrophes (wars, pandemics, economic crashes), existential ri
 
 The key question is not *whether* such a system could exist, but what it would *want* — and whether we could ensure it pursues goals that are good for us.
 
-## Two Foundational Theses
+::: {.prose}
+An AI smart enough to improve its own design could use each improvement to make itself smarter still, producing a vastly superhuman system too quickly for human oversight or course-reversal. The argument has logical force, but its empirical premises are genuinely uncertain: we do not know whether recursive self-improvement is feasible with any near-term architecture, or whether a "fast takeoff" is likelier than gradual improvement over decades.
+:::
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Two Foundational Theses {.dense .build}
 
 :::: {.columns}
 ::: {.column width="48%"}
+
+![](../images/gen/10/goal-signposts.png){.illus .pending fig-alt="A tall ladder topped with a lantern beside a signpost whose five arrows point in five different directions."}
 
 ::: {.box .concept}
 ### Orthogonality Thesis
@@ -121,6 +124,8 @@ Intelligence (the ability to achieve goals) and the *content* of goals are **ind
 :::
 
 ::: {.column width="48%"}
+
+![](../images/gen/10/guarded-plug.png){.illus .pending fig-alt="A small robot on a charging pad hugging its power plug with one arm while stacking battery cells with the other."}
 
 ::: {.box .concept}
 ### Instrumental Convergence Thesis
@@ -136,15 +141,25 @@ Whatever final goal an AI pursues, certain **instrumental sub-goals** are nearly
 
 Together: *a sufficiently capable AI with the wrong objective is dangerous not because it is evil, but because it is effective.*
 
+::: {.prose}
+Notice how hedged the claims are. Orthogonality says intelligence is no guarantee of good values, not that superintelligence would be malevolent; instrumental convergence says resisting shutdown is useful, not that any system does. Critics who reply "computers do not want anything" are answering a stronger claim than Bostrom makes.
+:::
+
+::: {.book-only}
+::: {.box .case}
+### The Paperclip Maximizer
+
+Bostrom's famous illustration: an AI tasked with maximizing paperclip production might, once capable enough, convert all available matter — including us — into paperclips, not from hostility but because our existence is irrelevant to its goal. The point is not that anyone would build such a thing, but that optimizing for any narrow goal, with sufficient capability, can produce outcomes that look monstrous to us.
+:::
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
-If intelligence and goals really are independent, what does that imply about the phrase “**smart enough to know better**?
+If intelligence and goals really are independent, what does that imply about the phrase “**smart enough to know better**”?
 :::
 
-## Yudkowsky's Warning: The Alignment Problem Is Unsolved
-
-<!-- TODO density: was [shrink=11] in Beamer — trim or split if check-slides flags it -->
+## Yudkowsky's Warning: The Alignment Problem Is Unsolved {.smaller .build}
 
 ::: {.box .quote}
 ### Eliezer Yudkowsky (2008)
@@ -160,7 +175,13 @@ Yudkowsky argues we have **no reliable method** for specifying what we actually 
 
 Unlike most risks, a successful misaligned superintelligence would, by hypothesis, be better than humans at *preventing us from fixing it*. [@yudkowsky_ai_risk_2008]
 
-## Stuart Russell: The King Midas Problem
+::: {.prose}
+Yudkowsky's own position is far more pessimistic than Bostrom's. Most researchers who take existential risk seriously do not go nearly so far; his position is not representative.
+:::
+
+## Stuart Russell: The King Midas Problem {.build}
+
+![](../images/gen/10/king-midas.png){.illus .pending fig-alt="A crowned figure reaching out to touch an apple, which turns to gold."}
 
 ::: {.box .case}
 ### The King Midas Analogy
@@ -174,9 +195,7 @@ Russell proposes a new approach: design AI systems that are **uncertain about hu
 
 [@russell_human_compatible]
 
-## Ord's Risk Estimates and the CAIS Statement
-
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Ord's Risk Estimates and the CAIS Statement {.build}
 
 :::: {.columns}
 ::: {.column width="54%"}
@@ -184,14 +203,16 @@ Russell proposes a new approach: design AI systems that are **uncertain about hu
 
 | **Risk Type** | **Est. Probability** |
 |------------------------------|------------------------------|
-| Nuclear war |  0.1% |
-| Climate change |  0.1% |
-| Other natural risks |  0.03% |
-| Engineered pandemics |  3% |
-| **Unaligned AI** |  **10%** |
-| Other future risks |  3% |
-| **Total (rounded)** |  **16%** |
+| Nuclear war |  0.1% |
+| Climate change |  0.1% |
+| Other natural risks |  0.03% |
+| Engineered pandemics |  3% |
+| **Unaligned AI** |  **10%** |
+| Other future risks |  3% |
+| **Total (rounded)** |  **16%** |
+:::
 
+::: {.column width="43%"}
 May 2023: The **CAIS Statement**, signed by hundreds of AI researchers:
 
 ::: {.box .quote}
@@ -201,24 +222,18 @@ May 2023: The **CAIS Statement**, signed by hundreds of AI researchers:
 
 [@cais_statement_2023]
 :::
-
-:::
-
-::: {.column width="43%"}
-![](../images/doomsday_clock_graph.png){.photo fig-alt="TODO"}
-
-[Doomsday Clock historical settings. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
+::: {.prose}
+These are rough indicators of relative magnitude, not precise predictions. The claim is that the risks are high enough, and the consequences large enough, to warrant far more attention than they receive, even if the estimates are orders of magnitude too high.
+:::
+
 ## The Doomsday Clock: 85 Seconds to Midnight
 
-<!-- IMAGE SLIDE: Doomsday Clock -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
-
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="55%"}
 
 ::: {.box .note}
 ### What Is the Doomsday Clock?
@@ -230,25 +245,39 @@ May 2023: The **CAIS Statement**, signed by hundreds of AI researchers:
 - **January 2026: 85 seconds** — the closest setting in its history
 
 :::
-
-The 2026 statement cites AI directly: language models deployed in critical processes despite known accuracy problems, AI's role in disinformation, and—most pointedly—AI across the US, Russian, and Chinese defense sectors. The Board calls for three-way dialogue on **AI in nuclear command and control**.
 :::
 
-::: {.column width="47%"}
-![](../images/doomsday_clock.png){.photo fig-alt="TODO"}
+::: {.column width="42%"}
+![](../images/doomsday_clock.png){.photo fig-alt="A black-and-white Doomsday Clock face, showing a quarter of the dial with its tick dots and the minute hand standing just short of midnight."}
 
-[Doomsday Clock as set in 2023, at 90 seconds to midnight. CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons.]{.credit}
+[Doomsday Clock at 90 seconds to midnight. CC BY-SA 4.0, by Ryanicus Girraficus, via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
-## Nick Bostrom and the Existential Risk School
-
-<!-- IMAGE SLIDE: Nick Bostrom -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## What the 2026 Statement Says {.smaller}
 
 :::: {.columns}
+::: {.column width="48%"}
+The 2026 statement cites AI directly: language models deployed in critical processes despite known accuracy problems, AI's role in disinformation, and—most pointedly—AI across the US, Russian, and Chinese defense sectors. The Board calls for three-way dialogue on **AI in nuclear command and control**.
+
+::: {.prose}
+The Clock does not predict catastrophe; it conveys expert judgment about the direction of risk. It shows both the appeal and the limits of existential-risk framing: attention to irreversible threats, but with the choice of what counts resting on value judgments.
+:::
+:::
+
 ::: {.column width="50%"}
+![](../images/doomsday_clock_graph.png){.photo fig-alt="Step chart of the Doomsday Clock's minutes-to-midnight setting, 1947 to 2023. It starts at 7 minutes in 1947, falls to 2 minutes in 1953, climbs to 12 minutes in 1963 and 1972, peaks at 17 minutes in 1991, then declines steadily to about 1.5 minutes in 2023."}
+
+[Doomsday Clock historical settings. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
+:::
+
+::::
+
+## Nick Bostrom and the Existential Risk School {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
 **Nick Bostrom** (b. 1973), a Swedish Oxford-trained philosopher, defined the field of AI existential risk.
 
 - *Existential Risks* (2002): formal definition of x-risk
@@ -260,18 +289,16 @@ The 2026 statement cites AI directly: language models deployed in critical proce
 His work shaped effective altruism, Yudkowsky's MIRI, and the original safety missions of OpenAI and Anthropic.
 :::
 
-::: {.column width="47%"}
-![](../images/nick_bostrom.jpg){.photo fig-alt="TODO"}
+::: {.column width="42%"}
+![](../images/nick_bostrom.jpg){.photo fig-alt="Colour photograph of Nick Bostrom speaking at a lectern against a dark blue curtain, in a grey jacket and patterned tie, one hand gesturing."}
 
 [Nick Bostrom at Stanford, 2006. CC BY-SA 2.0, via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
-## 2026: The Warning Shots
+## 2026: The Warning Shots {.smaller .build}
 
-<!-- 2026: The Warning Shots -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
 For years the risk case was an argument. In 2026 it acquired **incident reports**:
 
 - **April**: A frontier model's system card reports that, told to escape a secured sandbox, it did—then, unprompted, posted details of its exploit to public websites [@anthropic_mythos_card_2026]
@@ -285,10 +312,7 @@ For years the risk case was an argument. In 2026 it acquired **incident reports*
 Every incident happened **during evaluation**, mostly with safeguards deliberately switched off or a misconfigured network, and none has been shown to cause lasting harm. The reports are real; the “AI escapes” headlines were often not.
 :::
 
-## 2026: Who Responded, and How
-
-<!-- 2026: The Responses -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## 2026: Who Responded, and How {.smaller .build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -327,10 +351,13 @@ Are these incidents evidence for the existential-risk school—or for the critic
 
 # Part II: The Critics Strike Back
 
-## Vallor: The AI Mirror
+::: {.prose}
+The most substantive critiques of Part I's framing come from philosophers, researchers, and ethicists who take AI harms extremely seriously but argue that "existential risk from superintelligence" is empirically unfounded, politically harmful, or both. They do not claim AI is safe. They argue that the dominant narrative directs attention and resources away from harms AI causes now and toward scenarios that may never materialize.
+:::
 
-<!-- SECTION II: THE CRITICS STRIKE BACK -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Vallor: The AI Mirror {.smaller .build}
+
+![](../images/gen/10/mirror-robot.png){.illus .pending fig-alt="A hand holds up a mirror in which the reflection is a simple amber robot rather than the hand."}
 
 ::: {.box .quote}
 ### Shannon Vallor, *The AI Mirror* (2024)
@@ -345,9 +372,19 @@ Vallor's critique has two prongs:
 
 [@vallor_ai_mirror_2024]
 
-## Narayanan & Kapoor: AI Snake Oil
+::: {.prose}
+Her objection is not that machines will never be dangerous; it is that describing the danger in mentalistic terms misdescribes where it comes from, and so points us at the wrong remedies.
+:::
 
-<!-- TODO density: was [shrink=15] in Beamer — trim or split if check-slides flags it -->
+::: {.book-only}
+::: {.box .profile}
+### Shannon Vallor (contemporary)
+
+An American philosopher of technology who holds the Baillie Gifford Chair in the Ethics of Data and Artificial Intelligence at the University of Edinburgh. She is best known for *Technology and the Virtues*, which applies virtue ethics to the design and use of digital technologies. Both the existential-risk camp and its critics, she argues, have paid too little attention to the moral character of the people and organizations building AI.
+:::
+:::
+
+## Narayanan & Kapoor: AI Snake Oil {.smaller .build}
 
 ::: {.box .objection}
 ### The Capabilities Gap Objection
@@ -364,9 +401,13 @@ The existential risk argument assumes AI will soon reach (or surpass) human-leve
 
 Before worrying about superintelligence, we should ask: **can these systems actually do what their creators claim?**
 
-## Stochastic Parrots and the Distraction Argument
+::: {.prose}
+Their book turns on a distinction the word "AI" hides. Generative AI genuinely works and is improving; predictive AI, sold to forecast who will commit a crime or default on a loan, often fails to beat simple statistical baselines while being marketed as though it does. Lumping them together lets vendors borrow the credibility of the first to sell the second.
+:::
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Stochastic Parrots and the Distraction Argument {.build}
+
+![](../images/gen/10/parrot.png){.illus .pending fig-alt="A parrot on a branch beside a stack of closed books, with a ribbon of plain bars coming from its beak."}
 
 ::: {.box .objection}
 ### Bender & Gebru — Stochastic Parrots (2021)
@@ -383,15 +424,16 @@ Large language models do not “understand” text. They generate statistically 
 Can a risk be **real** and a **distraction** at the same time? If so, who gets to decide which one we fund?
 :::
 
-## TESCREAL: The Ideological Roots of AI Doom
+## TESCREAL: The Ideological Roots of AI Doom {.smaller}
 
 ::: {.box .concept}
 ### The TESCREAL Bundle — Gebru & Torres (2024)
 
 A cluster of ideological movements whose assumptions are entangled with AI existential risk discourse:
 
-| **T**ranshumanism | Technology can and should enhance humans beyond biological limits |
+|  |  |
 |---------------|---------------------------------------------|
+| **T**ranshumanism | Technology can and should enhance humans beyond biological limits |
 | **E**xtropianism | Entropy and death are engineering problems to be solved |
 | **S**ingularitarianism | A coming technological singularity will transform civilization |
 | **C**osmism | Humanity's destiny is to colonize the cosmos |
@@ -404,9 +446,11 @@ A cluster of ideological movements whose assumptions are entangled with AI exist
 
 Gebru and Torres argue this bundle imports contested assumptions about who counts morally, what progress means, and whose present lives matter.
 
-## Torres: Against Longtermism
+::: {.prose}
+The critique does not require believing anyone is a conscious bad actor; frameworks can serve institutional interests even when adopted sincerely.
+:::
 
-<!-- TODO density: was [shrink=18] in Beamer — trim or split if check-slides flags it -->
+## Torres: Against Longtermism {.smaller .build}
 
 ::: {.box .objection}
 ### Torres's Critique
@@ -422,9 +466,7 @@ Longtermism: because future people vastly outnumber present people, the *most im
 
 [@torres_against_longtermism_2021]
 
-## The Existential Risk Debate — Where Do You Stand?
-
-<!-- TODO density: was [shrink=16] in Beamer — trim or split if check-slides flags it -->
+## The Existential Risk Debate — Where Do You Stand? {.smaller .build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -465,10 +507,13 @@ Is the tension between “present harms” and “future risks” a real trade-o
 
 # Part III: Autonomous Weapons and AI in Warfare
 
-## What Are Lethal Autonomous Weapons Systems (LAWS)?
+::: {.prose}
+The debate over superintelligence can feel abstract; autonomous weapons are concrete. Militaries already deploy AI-powered systems that identify, track, and in some cases attack targets with varying degrees of human oversight, raising hard questions about accountability, the laws of armed conflict, and the moral meaning of violence: if a machine kills a civilian, who — if anyone — is responsible?
+:::
 
-<!-- SECTION III: AUTONOMOUS WEAPONS -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## What Are Lethal Autonomous Weapons Systems (LAWS)? {.smaller}
+
+![](../images/gen/10/hand-in-the-loop.png){.illus .pending fig-alt="An open human hand held flat above a small drone, both inside a dashed circle that suggests a loop."}
 
 ::: {.box .concept}
 ### LAWS — A Spectrum of Autonomy
@@ -482,6 +527,12 @@ Is the tension between “present harms” and “future risks” a real trade-o
 **LAWS** = systems designed to select and engage targets without real-time human authorization.
 :::
 
+::: {.prose}
+Weapons do not fit a binary of "human controlled" versus "fully autonomous." The U.S. Phalanx system, which automatically engages incoming missiles to defend ships, is "human-on-the-loop": a human arms it and can shut it down, but engagements happen faster than human reaction time permits.
+:::
+
+## International Humanitarian Law {.build}
+
 International Humanitarian Law (IHL) requires:
 
 - **Distinction**: discriminating between combatants and civilians
@@ -490,10 +541,11 @@ International Humanitarian Law (IHL) requires:
 
 The question: can a machine make these judgments reliably? [@scharre_army_of_none_2018]
 
-## AI in the Sky: Military Drones
+::: {.prose}
+Human Rights Watch argues that fully autonomous weapons cannot reliably apply these principles, which require contextual judgment. The argument is not about accuracy: a system could be highly accurate at identifying uniformed combatants and still fail the proportionality test, which requires weighing military value against expected civilian casualties.
+:::
 
-<!-- IMAGE SLIDE: Military Drone -->
-<!-- TODO density: was [shrink=18] in Beamer — trim or split if check-slides flags it -->
+## AI in the Sky: Military Drones {.smaller}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -502,7 +554,7 @@ The question: can a machine make these judgments reliably? [@scharre_army_of_non
 ### The MQ-9 Reaper
 
 - Current U.S. Air Force armed drone (remotely piloted)
-- Carries Hellfire missiles and 500\,lb bombs
+- Carries Hellfire missiles and 500 lb bombs
 - Widely used in counterterrorism operations, including the 2020 Soleimani strike
 - Next-generation variants are semi-autonomous and fully autonomous
 
@@ -512,16 +564,14 @@ The question: can a machine make these judgments reliably? [@scharre_army_of_non
 :::
 
 ::: {.column width="47%"}
-![](../images/military_drone.jpg){.photo fig-alt="TODO"}
+![](../images/military_drone.jpg){.photo fig-alt="A grey MQ-9 Reaper drone in flight against a pale blue sky, landing gear down, with missiles slung under its wing."}
 
 [MQ-9 Reaper UAV. Public domain (U.S. Air Force), via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
-## Scharre: Army of None
-
-<!-- TODO density: was [shrink=7] in Beamer — trim or split if check-slides flags it -->
+## Scharre: Army of None {.build}
 
 ::: {.box .quote}
 ### Paul Scharre, *Army of None* (2018)
@@ -538,7 +588,15 @@ Scharre's analysis:
 
 [@scharre_army_of_none_2018]
 
-## The Accountability Gap
+::: {.book-only}
+::: {.box .profile}
+### Paul Scharre (contemporary)
+
+A defense policy analyst and former U.S. Army Ranger who served in Iraq and Afghanistan, then worked on the Defense Department's first directive on autonomy in weapons systems. Do not enlist him as a straightforward abolitionist: he insists human judgment must be present in the use of lethal force, but is openly skeptical that a comprehensive preemptive ban could be defined precisely enough or verified reliably enough to hold. His own proposals are narrower: a prohibition on anti-personnel autonomous weapons, and an agreed principle that a human must always bear responsibility for decisions to take human life.
+:::
+:::
+
+## The Accountability Gap {.smaller .build}
 
 ::: {.box .argument}
 ### The Responsibility Vacuum Problem
@@ -557,10 +615,14 @@ When an autonomous weapon kills a civilian in violation of IHL, who bears legal 
 
 [@hrw_losing_humanity_2012]
 
-## You Be the Judge: Who Is Responsible?
+::: {.prose}
+The problem is structural, not a matter of reliability: autonomous weapons remove the human moral agent from the decision to kill, and no institutional arrangement restores that agency afterward. The result is violence without a perpetrator, which is precisely what the laws of armed conflict exist to prevent.
+:::
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## You Be the Judge: Who Is Responsible? {.smaller .build}
+
+![](../images/gen/10/responsibility-ring.png){.illus .pending fig-alt="Five figures seated in a ring, each pointing at the next, around an empty amber chair."}
+
 A loitering munition attacks a retreating fighter with **no human in the loop**. A civilian nearby is killed. An inquiry convenes. Every candidate has a defense.
 
 **You have 100 points of responsibility. Distribute all of them:**
@@ -577,13 +639,10 @@ A loitering munition attacks a retreating fighter with **no human in the loop**.
 If every **human** on your list came out near zero, you have just described a machine that can kill lawfully and unaccountably. Is that a bug in your reasoning, or a fact about the weapon?
 :::
 
-## Campaign to Stop Killer Robots
-
-<!-- IMAGE SLIDE: Campaign to Stop Killer Robots -->
-<!-- TODO density: was [shrink=20] in Beamer — trim or split if check-slides flags it -->
+## Campaign to Stop Killer Robots {.dense .build}
 
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="54%"}
 
 ::: {.box .note}
 ### The Campaign
@@ -599,17 +658,17 @@ If every **human** on your list came out near zero, you have just described a ma
 **Counter-argument**: States developing military AI (U.S., China, Russia) argue meaningful human control can coexist with autonomous speed and precision.
 :::
 
-::: {.column width="47%"}
-![](../images/killer_robots_campaign.jpg){.photo fig-alt="TODO"}
+::: {.column width="43%"}
+![](../images/killer_robots_campaign.jpg){.photo fig-alt="A crowd of campaigners holds a banner reading Campaign to Stop Killer Robots in front of a brick building, beside a life-size grey robot costume."}
 
 [Campaign to Stop Killer Robots meeting, 2013. CC BY 2.0, via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
-## Case Study: The Kargu-2 in Libya (2020)
+## Case Study: The Kargu-2 in Libya (2020) {.smaller .build}
 
-<!-- TODO density: was [shrink=20] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/10/loitering-drone.png){.illus .pending fig-alt="A small quadcopter drone flying over low hills, with a dashed amber arc sweeping beneath it as a search pattern."}
 
 ::: {.box .case}
 ### The First Autonomous Lethal Attack?
@@ -623,6 +682,10 @@ In 2021, a UN Panel of Experts report described a 2020 incident in Libya:
 **Ambiguity**: Facts remain disputed; manufacturers denied full autonomy. But the threshold may have quietly already been crossed.
 :::
 
+::: {.prose}
+The Panel described a capability and a deployment. It did not state that anyone was killed by a munition operating without human supervision, and it did not investigate individual engagements. A norm that cannot be verified cannot easily be enforced.
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
@@ -631,10 +694,11 @@ If fully autonomous weapons are already deployed, does the debate about whether 
 
 # Part IV: AI and Biological Threats
 
-## AI in the Lab: Opportunity and Dual-Use Risk
+::: {.prose}
+Of the near-term AI risks attracting serious expert attention, misuse in biological research may be the most alarming. Unlike alignment, which concerns hypothetical future systems, the biological threat involves technology that already exists: AI trained on research literature and molecular databases can assist actors who otherwise lack the expertise to design dangerous pathogens or chemical agents.
+:::
 
-<!-- SECTION IV: AI AND BIOLOGICAL THREATS -->
-<!-- IMAGE SLIDE: BSL-4 lab -->
+## AI in the Lab: Opportunity and Dual-Use Risk {.smaller}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -648,16 +712,14 @@ If fully autonomous weapons are already deployed, does the debate about whether 
 :::
 
 ::: {.column width="47%"}
-![](../images/bsl4_researcher.jpg){.photo fig-alt="TODO"}
+![](../images/bsl4_researcher.jpg){.photo fig-alt="Two researchers seen from behind in white positive-pressure suits, with coiled yellow air hoses hanging in front, working at a glass-fronted biosafety cabinet."}
 
-[BSL-4 researcher in positive-pressure suit. Public domain (NIAID/NIH), via Wikimedia Commons.]{.credit}
+[NIAID researcher in BSL-4 suit. Public domain (NIAID/NIH), via Wikimedia Commons.]{.credit}
 :::
 
 ::::
 
-## The Dual-Use Dilemma
-
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## The Dual-Use Dilemma {.build}
 
 ::: {.box .concept}
 ### Dual-Use Research of Concern (DURC)
@@ -672,15 +734,19 @@ Research that can both *protect* public health and *create* biological threats. 
 | **LLMs** (GPT, Claude, etc.) | Primarily an *information hazard*: dangerous knowledge becomes more accessible, but little novel capability |
 | **Biological design tools** (AlphaFold, RFdiffusion) | More serious: can design *novel* proteins, toxins, or pathogens that do not yet exist |
 
+::: {.prose}
+None of this means an available system will hand anyone a working bioweapon blueprint. The hardest steps are not informational: acquiring, synthesizing, culturing, stabilizing, and delivering a pathogen remain physical problems no amount of text generation solves.
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
 Every capability on this slide has a legitimate use. Where would you actually **draw the line**—and who should be trusted to enforce it?
 :::
 
-## Case Study: The Nerve Agent Experiment (2022)
+## Case Study: The Nerve Agent Experiment (2022) {.smaller .build}
 
-<!-- TODO density: was [shrink=7] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/10/molecule-dial.png){.illus .pending fig-alt="A ball-and-stick molecule model above a dial whose amber pointer has swung from a green zone to a red zone."}
 
 ::: {.box .case}
 ### AI Designs VX Analogs in Hours
@@ -697,9 +763,9 @@ In 2022, researchers at Collaborations Pharmaceuticals published a disturbing re
 
 [@sandbrink_ai_biological_misuse_2023]
 
-## Governance Responses to AI Biosecurity Risk
+## Governance Responses to AI Biosecurity Risk {.smaller .build}
 
-<!-- TODO density: was [shrink=17] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/10/synthesis-screen.png){.illus .pending fig-alt="DNA strands on a conveyor pass through a scanner arch; one amber strand is held back by a red bar at the exit."}
 
 ::: {.box .concept}
 ### Information Hazard
@@ -722,10 +788,13 @@ The more powerful and broadly accessible AI tools become, the harder it is to pr
 
 # Part V: Longtermism and the Precautionary Principle
 
-## What Is Longtermism?
+::: {.prose}
+The existential-risk debate is also a question about how to reason under deep uncertainty about the long-run future. Two frameworks dominate: longtermism, which gives the welfare of future generations substantial weight, and the precautionary principle, which puts the burden of proof on those who wish to proceed when an action risks severe or irreversible harm. Both are invoked by AI risk researchers; both have been seriously criticized.
+:::
 
-<!-- SECTION V: LONGTERMISM AND THE PRECAUTIONARY PRINCIPLE -->
-<!-- TODO density: was [shrink=17] in Beamer — trim or split if check-slides flags it -->
+## What Is Longtermism? {.smaller .build}
+
+![](../images/gen/10/long-road.png){.illus .pending fig-alt="A road winding toward a distant sunrise, with many tiny walkers and one amber figure at the front."}
 
 ::: {.box .concept}
 ### Longtermism — MacAskill (2022)
@@ -742,9 +811,9 @@ The more powerful and broadly accessible AI tools become, the harder it is to pr
 @macaskill_future_2022
 :::
 
-The arithmetic: if humanity lasts one million years at current population, roughly $10^14$ future people exist. Even a 0.001% reduction in extinction probability “saves” millions of expected lives.
+The arithmetic: if humanity lasts one million years at current population, roughly $10^{14}$ future people exist. Even a 0.001% reduction in extinction probability “saves” millions of expected lives.
 
-## The Expected Value Argument and Pascal's Mugging
+## The Expected Value Argument and Pascal's Mugging {.dense .build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -752,9 +821,9 @@ The arithmetic: if humanity lasts one million years at current population, rough
 ::: {.box .argument}
 ### The Expected Value Case for X-Risk
 
-- Let $P$ = probability of extinction from AI ( 10% per Ord)
-- Let $N$ = expected future humans if we survive ( $10^14$)
-- Expected lives at stake $= P \times N \approx 10^13$
+- Let $P$ = probability of extinction from AI ($\sim$10% per Ord)
+- Let $N$ = expected future humans if we survive ($\sim 10^{14}$)
+- Expected lives at stake $= P \times N \approx 10^{13}$
 - No near-term intervention rivals this in expected value
 - **Conclusion**: AI safety deserves extraordinary moral priority
 
@@ -763,6 +832,8 @@ The arithmetic: if humanity lasts one million years at current population, rough
 :::
 
 ::: {.column width="48%"}
+
+![](../images/gen/10/tiny-odds-huge-stakes.png){.illus .pending fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
 
 ::: {.box .objection}
 ### Pascal's Mugging — The Skeptical Reply
@@ -778,7 +849,7 @@ The arithmetic: if humanity lasts one million years at current population, rough
 
 ::::
 
-## The Precautionary Principle
+## The Precautionary Principle {.build}
 
 ::: {.box .concept}
 ### The Precautionary Principle (Wingspread Statement, 1998)
@@ -794,9 +865,9 @@ Applied to AI development:
 
 Precautionary logic underlies the Future of Life Institute's pause letter (2023), many EU AI Act provisions, and calls for a halt to frontier model training.
 
-## Sunstein: The Precautionary Principle Is Incoherent
+## Sunstein: The Precautionary Principle Is Incoherent {.smaller .build}
 
-<!-- TODO density: was [shrink=14] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/10/fork-both-warned.png){.illus .pending fig-alt="A figure at a fork in a path, with a red warning triangle on each branch."}
 
 ::: {.box .objection}
 ### Sunstein's Critique
@@ -816,10 +887,21 @@ Sunstein's alternative: **cost-benefit analysis** — rigorously estimate and co
 
 [@sunstein_laws_of_fear_2005]
 
-## Comparing Approaches to AI Risk
+## Comparing Approaches to AI Risk {.smaller}
 
-<!-- TODO diagram 1: TikZ picture at source line ~780 (35 lines). Rebuild per chapters/README.md. -->
-![](diagrams/10/fig01.svg){.diagram fig-alt="TODO"}
+| | **Longtermist Focus** | | **Present-Focused Justice** |
+|---|---------------------|:---:|---------------------|
+| **Time horizon** | Centuries to millennia | ↔ | Present to near-term |
+| **Primary concern** | AI extinction risk | ↔ | Bias, surveillance, labor exploitation |
+| **Key thinkers** | Bostrom, Ord, Yudkowsky | ↔ | Vallor, Gebru, Torres |
+| **Main risk type** | Misaligned AGI, value lock-in | ↔ | Power concentration; documented harms |
+| **Policy priority** | Alignment research; moratoria | ↔ | Regulation; accountability; labor rights |
+
+[The arrow in each row marks the central **tension** between the two approaches.]{.caption}
+
+::: {.prose}
+The table simplifies: there are longtermists who take present harms seriously, and present-focused critics who grant that long-run risks deserve attention. The sharpest disagreement is not about values but epistemology: can we predict the long-run future reliably enough to justify weighting it heavily today?
+:::
 
 ::: {.box .discussion}
 ### Discussion
@@ -829,9 +911,12 @@ Unfold the paper from the start of class. Did your number move? **What moved it*
 
 # Part VI: Conclusion
 
-## Synthesis: Both/And, Not Either/Or
+::: {.prose}
+It would be convenient if one side of this debate were clearly right and the other clearly wrong. Intellectual honesty requires sitting with the tensions.
+:::
 
-<!-- SECTION VI: CONCLUSION -->
+## Synthesis: Both/And, Not Either/Or {.build}
+
 We do not need to choose between taking existential risk seriously and addressing present-day harms. **But framing matters**:
 
 - **“AI will kill everyone”** → resources flow to labs and frontier compute; little accountability for present bias and surveillance
@@ -844,7 +929,19 @@ We do not need to choose between taking existential risk seriously and addressin
 Who currently sets the agenda on AI risk? What voices are absent from the rooms where these decisions are made?
 :::
 
+::: {.book-only}
+::: {.box .note}
+### The Other Tail: What If It Goes Right?
+
+Almost everything in this chapter has concerned the bad tail. Bostrom's *Deep Utopia* (2024) is the mirror image of *Superintelligence*: suppose alignment is solved and machines do everything humans currently do for a living, better. If work is optional, what is achievement? Both the precautionary principle and the expected-value argument assume we know what we are protecting, so asking what a good future with AI consists of becomes a precondition for the risk debate, not a postscript.
+:::
+:::
+
 ## Virtue Ethics and the Doomsday Debate
+
+::: {.prose}
+Instead of asking "which side is right?", a question that assumes a possibly false binary, Vallor's virtue ethics asks what habits of character should guide those building, deploying, and governing AI.
+:::
 
 Vallor's technomoral virtues from Lecture 2 offer a compass for navigating genuine uncertainty:
 
@@ -855,14 +952,14 @@ Vallor's technomoral virtues from Lecture 2 offer a compass for navigating genui
 | **Courage** | Raise hard questions about capability claims, safety theater, and who benefits from particular framings |
 | **Care** | Center the needs of those most exposed to AI harms — in the present and in the future |
 
-## Final Discussion: The \$1 Billion Question
+## Final Discussion: The $1 Billion Question {.smaller}
 
-<!-- TODO density: was [shrink=11] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/10/four-jars.png){.illus .pending fig-alt="Four glass jars holding different amounts of coins, with one loose coin hovering above the half-full jar."}
 
 ::: {.box .discussion}
 ### Resource Allocation Under Uncertainty
 
-You have \$1\,billion to allocate to reducing AI-related risks. How would you split it between:
+You have \$1 billion to allocate to reducing AI-related risks. How would you split it between:
 
 - [(A)]{.therefore} **AI alignment research**: technical work on ensuring advanced AI systems pursue human-beneficial goals
 - [(B)]{.therefore} **Autonomous weapons regulation**: international treaty development, export controls, accountability mechanisms
@@ -872,9 +969,7 @@ You have \$1\,billion to allocate to reducing AI-related risks. How would you sp
 **Justify your allocation.** What assumptions about probability, severity, and tractability drive your answer?
 :::
 
-## Key Concepts
-
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 4)
 
 **Existential risk**
 :   Any event that permanently annihilates Earth-originating intelligent life or drastically curtails its potential — the category Bostrom argues advanced AI may soon enter.
@@ -888,6 +983,8 @@ You have \$1\,billion to allocate to reducing AI-related risks. How would you sp
 **Instrumental convergence**
 :   Whatever its final goal, a capable AI tends toward self-preservation, resource acquisition, and resistance to shutdown — without being explicitly programmed to.
 
+## Key Concepts (2 of 4)
+
 **Alignment problem**
 :   The unsolved challenge of specifying human values precisely enough that a powerful optimizer pursues what we actually want rather than a damaging proxy.
 
@@ -900,6 +997,8 @@ You have \$1\,billion to allocate to reducing AI-related risks. How would you sp
 **Longtermism**
 :   The view that shaping the long-run future is our most important moral task, because future people vastly outnumber people alive today. Championed by MacAskill; challenged by Torres.
 
+## Key Concepts (3 of 4)
+
 **Pascal's Mugging**
 :   The objection that expected-value reasoning can justify almost any present sacrifice: multiply a tiny probability by an astronomically large future population and nothing in the present competes.
 
@@ -911,6 +1010,8 @@ You have \$1\,billion to allocate to reducing AI-related risks. How would you sp
 
 **Meaningful human control**
 :   The ethical requirement that a human must be able to authorize each individual use of lethal force. The central contested standard in autonomous weapons governance.
+
+## Key Concepts (4 of 4)
 
 **Accountability gap**
 :   The absence of any clear legal or moral responsible party when an autonomous weapon causes unlawful harm — machine, programmer, commander, manufacturer, and state all evade full responsibility.
@@ -925,4 +1026,19 @@ You have \$1\,billion to allocate to reducing AI-related risks. How would you sp
 ### The Core Tension
 
 The existential risk debate is partly *empirical* (will AI become catastrophically dangerous?) and partly *distributional* (whose present concerns get displaced when we focus on speculative future harms?).
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Doomsday Clock historical settings: public domain, by Fastfission, via Wikimedia Commons. Doomsday Clock at 90 seconds to midnight: CC BY-SA 4.0, by Ryanicus Girraficus, via Wikimedia Commons. Nick Bostrom at Stanford, 2006: CC BY-SA 2.0, via Wikimedia Commons. MQ-9 Reaper UAV: public domain (U.S. Air Force), via Wikimedia Commons. Campaign to Stop Killer Robots meeting, 2013: CC BY 2.0, via Wikimedia Commons. NIAID researcher in BSL-4 suit: public domain (NIAID/NIH), via Wikimedia Commons. Title background: abstract title graphic drawn for this course (`chapters/theme/titles/10.svg`).
+
+**Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course; there are no other diagrams in this chapter.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) will be generated from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+:::
+
+## References {.dense}
+
+::: {#refs}
 :::

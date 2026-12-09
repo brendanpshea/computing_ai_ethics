@@ -3,7 +3,7 @@ title: "Freedom of Speech in the Digital Age"
 subtitle: "Mill, Social Media, and the Limits of Expression"
 lecture: 3
 title-slide-attributes:
-  data-background-image: ../images/fractal_03.png
+  data-background-image: theme/titles/03.svg
 format:
   html: default
   revealjs:
@@ -11,20 +11,22 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines the philosophical foundations of free speech protections and their application to digital technologies. We begin with John Stuart Mill's classical liberal defense of free expression in *On Liberty* [@mill1859liberty], exploring both utilitarian arguments from truth-seeking and deontological arguments from human autonomy. We then consider how Mill's framework applies to contemporary challenges posed by social media platforms, algorithmic amplification, and artificial intelligence. The central question is whether Mill's nineteenth-century principles remain adequate for twenty-first-century speech contexts characterized by unprecedented scale, speed, and private control over public discourse.
+Few topics sit closer to the center of democratic life than freedom of speech. Every year brings fresh controversies: should platforms remove misinformation about elections or vaccines, should universities ban speakers some students find hateful, should an AI system refuse to answer certain questions? We examine them through the philosopher who gave the most influential liberal defense of free expression, John Stuart Mill [@mill1859liberty]. Our task is to understand his framework on its own terms, appreciate its strengths, and then ask whether it is adequate to algorithmic platforms and AI-generated content.
 :::
 
 ## Before We Begin: Which of These Is Illegal?
 
-<!-- COLD OPEN -->
-<!-- Item 4 is the trap: it is the most-quoted line in American free-speech law -->
-<!-- and has not been the legal test since 1969. -->
 Hands up for each one. **Commit** — no hedging, no phones.
 
-1. Burning an American flag at a political protest
-2. Telling one specific person you are going to kill them, and meaning it
-3. Falsely claiming, out loud and in public, that you won the Medal of Honor
-4. Falsely shouting “fire!” in a crowded theater
+::: {.tiles}
+![Burning an American flag at a political protest](../images/gen/03/flag-burning.png)
+
+![Telling one specific person you are going to kill them, and meaning it](../images/gen/03/threatening-note.png)
+
+![Falsely claiming, out loud and in public, that you won the Medal of Honor](../images/gen/03/medal-claim.png)
+
+![Falsely shouting “fire!” in a crowded theater](../images/gen/03/crowded-theater.png)
+:::
 
 ::: {.box .discussion}
 ### Before the reveal
@@ -32,7 +34,7 @@ Hands up for each one. **Commit** — no hedging, no phones.
 How many of the four did you mark illegal? Keep your number — we will see who was closest.
 :::
 
-## The Answer: One of Four, and Not the One You Think
+## The Answer: One of Four, and Not the One You Think {.build}
 
 | **Speech** | **Status in U.S. law** |
 |----------------------------|--------------------------------|
@@ -63,7 +65,7 @@ It comes from Justice Holmes in *Schenck* (1919) — as an aside, in a case upho
 
 # Introduction: Freedom of Speech in the Digital Age
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Every IT revolution triggers new speech controversies. Luther used the printing press for reform; authorities responded with censorship laws. The pattern repeats: liberation promised, then control.
 
@@ -71,7 +73,11 @@ It comes from Justice Holmes in *Schenck* (1919) — as an aside, in a case upho
 
 **Looking ahead**: IP law (Lecture 4) restricts quotation and remix; privacy law (Lecture 6) restricts disclosure; AI (Lecture 7) raises the question of whether machines can be “speakers” at all.
 
-## What is Liberalism? (Broad Definition)
+## What is Liberalism? (Broad Definition) {.smaller}
+
+::: {.prose}
+Liberalism here is a broad family of philosophies, not an American partisan label. It runs from the libertarian right, which sees government overreach as the primary threat to freedom, to the social-liberal left, which treats corporate power and economic inequality as equally real constraints; both share the view that freedom is the default and any restriction requires justification.
+:::
 
 **Political liberalism**: a tradition emphasizing individual liberty
 
@@ -119,8 +125,6 @@ British philosopher, economist, MP. Radical for his time: supported women's suff
 
 ## John Stuart Mill: Champion of Liberty
 
-<!-- IMAGE SLIDE: John Stuart Mill -->
-
 :::: {.columns}
 ::: {.column width="50%"}
 
@@ -138,14 +142,18 @@ British philosopher, economist, MP. Radical for his time: supported women's suff
 :::
 
 ::: {.column width="47%"}
-![](../images/john_stuart_mill.jpg){.photo fig-alt="TODO"}
+![](../images/john_stuart_mill.jpg){.photo width="52%" fig-alt="Black-and-white studio portrait photograph of an older John Stuart Mill: a balding man with curly grey hair at the sides, long side-whiskers, and a dark coat with a loosely tied silk cravat."}
 
 [John Stuart Mill, c. 1870. London Stereoscopic Company. Public domain.]{.credit}
 :::
 
 ::::
 
-## The Harm Principle
+## The Harm Principle {.build}
+
+::: {.prose}
+Applied to speech, the harm principle creates a strong presumption in favor of expression. Offense, disgust, and moral disapproval do not by themselves count as harms — a deliberately demanding standard, in which the burden of proof lies with whoever would restrict speech.
+:::
 
 ::: {.box .quote}
 ### Mill's Foundational Principle
@@ -171,8 +179,27 @@ What counts as “harm”? Is being offended the same as being harmed?
 - **Direct vs. indirect harm**: Only direct harms clearly justify restriction
 - **Self-regarding vs. other-regarding**: Only other-regarding actions can be restricted
 
-<!-- TODO diagram 1: TikZ picture at source line ~203 (14 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig01.svg){.diagram fig-alt="TODO"}
+::: {.cards}
+::: {.card .green}
+**Self-regarding**
+
+Actions affecting only yourself
+
+**Protected**
+:::
+
+::: {.card .gray}
+**Gray zone**
+:::
+
+::: {.card .red}
+**Other-regarding**
+
+Actions harming others
+
+**May be restricted**
+:::
+:::
 
 ## Why Protect Free Speech? Two Justifications
 
@@ -219,7 +246,7 @@ Free speech is **intrinsically valuable**:
 These justifications can lead to **different conclusions** about hard cases. Both are present in liberal thought.
 :::
 
-## Mill's Utilitarian Argument for Free Speech
+## Mill's Utilitarian Argument for Free Speech {.build}
 
 ::: {.box .argument}
 ### Argument 1: The Argument from Truth
@@ -234,9 +261,11 @@ These justifications can lead to **different conclusions** about hard cases. Bot
 
 **Our task**: Examine the evidence for each premise.
 
-## Premise 2: The Fallibility Argument
+## Premise 2: The Fallibility Argument {.build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+The premise that we might be wrong — even about cherished beliefs — is Mill's most powerful move. Because our collective track record is poor, we should be humble about our ability to identify which views deserve silencing today.
+:::
 
 ::: {.box .quote}
 ### Mill
@@ -261,7 +290,9 @@ These justifications can lead to **different conclusions** about hard cases. Bot
 Can you think of ideas once considered dangerous that are now mainstream?
 :::
 
-## Premise 3: The Problem of “Dead Dogma”
+## Premise 3: The Problem of “Dead Dogma” {.build}
+
+![](../images/gen/03/dead-dogma-book.png){.illus .pending fig-alt="A closed book gathering dust and cobwebs on a shelf, with a bookmark hanging out."}
 
 Even if an opinion IS true, suppressing opposition **harms us**:
 
@@ -277,18 +308,33 @@ Even if an opinion IS true, suppressing opposition **harms us**:
 
 **The value of the devil's advocate**: Even wrong arguments sharpen our thinking.
 
-## Premise 4: The Marketplace of Ideas
+## Premise 4: The Marketplace of Ideas {.build}
+
+::: {.prose}
+Just as economic markets let goods compete so that the best tend, over time and imperfectly, to prevail, an open marketplace lets arguments compete so the strongest positions win out. Suppression is counterproductive: it keeps bad ideas from being publicly refuted, drives them underground, and makes martyrs of their advocates.
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+![](../images/gen/03/market-stall.png){.illus .pending fig-alt="A market stall whose goods are three light bulbs; the middle one glows."}
 
 **The metaphor**: Ideas compete like goods in a market
 
 - Bad ideas are best defeated by **better ideas**, not suppression
 - Suppression drives ideas underground; open debate exposes weaknesses
 - Truth has a **natural advantage** in fair competition
+:::
 
-<!-- TODO diagram 2: TikZ picture at source line ~336 (16 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig02.svg){.diagram fig-alt="TODO"}
+::: {.column width="48%"}
+![](diagrams/03/marketplace-of-ideas.svg){.diagram width="100%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Best Idea Wins."}
+:::
+::::
 
-## The Deontological Argument for Free Speech
+## The Deontological Argument for Free Speech {.build}
+
+::: {.prose}
+The second argument shifts from consequences to rights. Even if censoring a view had no bad epistemic effects, it would still be wrong, because it treats adults as children who cannot be trusted to evaluate ideas for themselves. That conflicts with the Kantian idea, which Mill endorses in modified form, that persons have a dignity demanding they be treated as ends in themselves.
+:::
 
 ::: {.box .argument}
 ### Argument 2: The Argument from Autonomy
@@ -306,22 +352,30 @@ Even if an opinion IS true, suppressing opposition **harms us**:
 
 # Threats to Free Speech
 
-## Threats to Free Speech: An Overview
-
-<!-- PART II HEADER -->
 ::: {.prose}
-While government censorship represents the traditional threat to free expression, Mill recognized that social pressure can constitute an equally powerful form of tyranny. Contemporary digital contexts introduce additional threats through corporate platform power and economic barriers to being heard. Private companies now control the primary forums for public discourse, creating tensions between First Amendment protections against government censorship and the practical reality of corporate control over speech. Understanding these multiple threats is essential for developing adequate protections for meaningful free expression.
+While government censorship represents the traditional threat to free expression, Mill recognized that social pressure can constitute an equally powerful form of tyranny. Contemporary digital contexts add corporate platform power and economic barriers to being heard. Private companies now control the primary forums for public discourse, creating tension between First Amendment protections against government censorship and corporate control over speech.
 :::
 
+## Threats to Free Speech: An Overview
+
+:::: {.columns}
+::: {.column width="42%"}
 Mill recognized **multiple sources** of suppression:
 
 - Not just government—social and economic power matter too
 - The question: **Who can silence you, and how?**
+:::
 
-<!-- TODO diagram 3: TikZ picture at source line ~393 (15 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig03.svg){.diagram fig-alt="TODO"}
+::: {.column width="55%"}
+![](diagrams/03/four-threats.svg){.diagram width="100%" fig-alt="Four boxes on the left, Government Censorship, Social Tyranny, Corporate Power and Economic Barriers, each with an arrow to Your Speech on the right. The arrows are labelled laws and prosecution, shaming and ostracism, deplatforming and demonetization, and no reach and no audience."}
+:::
+::::
 
-## Threat 1: Government Censorship
+## Threat 1: Government Censorship {.smaller}
+
+::: {.prose}
+The First Amendment provides unusually strong protection against government censorship, but it constrains only government actors, not private companies. That background matters throughout what follows.
+:::
 
 **The traditional concern**: State power to suppress dissent
 
@@ -337,7 +391,11 @@ Mill recognized **multiple sources** of suppression:
 
 **First Amendment (U.S.)**: “Congress shall make no law... abridging the freedom of speech”
 
-## Threat 2: Social Tyranny
+## Threat 2: Social Tyranny {.build}
+
+::: {.prose}
+You can leave a censorious country; it is harder to escape the disapproval of everyone around you. Social disapproval is itself expression, yet when it crushes dissent it undermines the conditions for free thought without any law being broken.
+:::
 
 ::: {.box .quote}
 ### Mill on Social Pressure
@@ -360,7 +418,11 @@ Mill recognized **multiple sources** of suppression:
 Is social disapproval a legitimate response to speech, or a form of silencing?
 :::
 
-## Threat 3: Corporate and Platform Power
+## Threat 3: Corporate and Platform Power {.smaller}
+
+::: {.prose}
+The constitutional problem is that the First Amendment protects against government censorship, not private censorship. A platform banning your account is no more a violation than a newspaper refusing your letter, yet these platforms have taken on a public significance newspapers never had.
+:::
 
 **What Mill didn't anticipate**: Private corporations controlling public discourse
 
@@ -371,11 +433,11 @@ Is social disapproval a legitimate response to speech, or a form of silencing?
 
 | **Platform** | **Users** | **Moderation Power** |
 |-----------|---------------------|----------------------------|
-| Facebook |  3 billion monthly | Content removal, account bans |
+| Facebook |  3 billion monthly | Content removal, account bans |
 | Instagram | 3+ billion monthly | Content removal, account bans |
-| YouTube |  2.5 billion monthly | Demonetization, video removal |
-| TikTok |  2 billion monthly | Content suppression, bans |
-| X/Twitter |  550–650 million (est.) | Suspensions, visibility limits |
+| YouTube |  2.5 billion monthly | Demonetization, video removal |
+| TikTok |  2 billion monthly | Content suppression, bans |
+| X/Twitter |  550–650 million (est.) | Suspensions, visibility limits |
 
 **Read these numbers skeptically**: platforms report different things, and several stopped reporting entirely. X has published no audited figures since 2022, so every number for it is an outside estimate.
 
@@ -402,12 +464,11 @@ Does free speech mean anything if no one can hear you?
 
 # The Limits of Free Speech
 
-## The Limits of Free Speech
-
-<!-- PART III HEADER -->
 ::: {.prose}
-Even strong defenders of free expression like Mill recognize that speech rights are not absolute. The challenge lies in determining where to draw the line between protected and unprotected speech. Mill's harm principle suggests that speech directly inciting imminent harm may be restricted, but contemporary debates over hate speech, silencing speech, and online harassment push this framework to its limits. We must consider whether categories of unprotected speech should be expanded to address harms Mill did not anticipate, while remaining mindful of the risks of government overreach and definitional manipulation.
+Even strong defenders of free expression like Mill recognize that speech rights are not absolute. The challenge lies in determining where to draw the line between protected and unprotected speech. We must consider whether categories of unprotected speech should be expanded to address harms Mill did not anticipate, while remaining mindful of the risks of government overreach and definitional manipulation.
 :::
+
+## The Limits of Free Speech
 
 Even Mill recognized **limits** on permissible speech:
 
@@ -415,10 +476,13 @@ Even Mill recognized **limits** on permissible speech:
 - The question: **Where exactly is the line?**
 - Different frameworks give different answers
 
-<!-- TODO diagram 4: TikZ picture at source line ~535 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig04.svg){.diagram fig-alt="TODO"}
+::: {.spectrum .one-way}
+[No speech]{.pole} [Restricted]{.pole} [The Line?]{.mark} [Protected Speech]{.pole} [All speech]{.pole}
+:::
 
-## Mill's Own Limits: The Corn Dealer Example
+## Mill's Own Limits: The Corn Dealer Example {.build}
+
+![](../images/gen/03/corn-dealer-mob.png){.illus .pending fig-alt="A crowd of figures gathers outside a small house with a sack of grain by the door; one figure faces them with an open mouth."}
 
 ::: {.box .case}
 ### Mill's Famous Example
@@ -438,6 +502,10 @@ Even Mill recognized **limits** on permissible speech:
 - **Directness matters**: Incitement vs. mere advocacy
 
 ## Categories of Unprotected Speech (U.S. Law)
+
+::: {.prose}
+Each of these categories identifies a concrete harm — a person attacked, a reputation destroyed, money taken by deception — rather than an idea that offends. That is Mill's harm principle doing legal work: American doctrine restricts speech for what it does to identifiable people, not for what it says.
+:::
 
 | Category | Definition | Example |
 |----------|------------------------------|--------------------|
@@ -491,7 +559,13 @@ Even Mill recognized **limits** on permissible speech:
 Should the U.S. adopt hate speech laws like most other democracies?
 :::
 
-## Extending Mill: The Silencing Argument
+## Extending Mill: The Silencing Argument {.build}
+
+::: {.prose}
+The point of free speech protections, these theorists argue, is not speech itself but the goods it produces: truth-seeking, self-government, human flourishing. If some speech systematically prevents vulnerable groups from participating, a consistent commitment to those values may require restricting it.
+:::
+
+![](../images/gen/03/drowned-out.png){.illus .pending fig-alt="A small speech bubble almost covered by a huge one looming over it."}
 
 ::: {.box .argument}
 ### Argument 3: The Argument from Equal Speech
@@ -507,7 +581,33 @@ Should the U.S. adopt hate speech laws like most other democracies?
 
 **The irony**: Protecting free speech may require restricting some speech.
 
-## Critiques of the Silencing Argument
+::: {.book-only}
+::: {.box .profile}
+### Catharine MacKinnon (b. 1946)
+
+American feminist legal scholar and activist, the most influential feminist critic of the Millian framework [@mackinnon1993only]. She challenges the assumption that the marketplace of ideas is neutral between speakers: when speech systematically subordinates a group and strips it of credibility and voice, protecting that speech in the name of free expression protects the powerful at the expense of the marginalized.
+:::
+
+::: {.box .profile}
+### Mari Matsuda (b. 1956)
+
+American legal scholar and a founder of Critical Race Theory [@matsuda_words_wound]. She analyzes hate speech from the standpoint of those targeted by it and argues for restrictions carefully targeted at the most virulent racist speech, while preserving broad protection for political and artistic expression.
+:::
+
+::: {.box .profile}
+### Jeremy Waldron (b. 1953)
+
+New Zealand-born legal and political philosopher, who offers perhaps the most rigorous liberal defense of hate speech laws [@waldron2012harm]. What hate speech attacks, he argues, is not feelings but the social standing of its targets as equal members of society; protecting them from this dignitary harm is required by the liberal commitment to equal citizenship.
+:::
+
+::: {.box .case}
+### Evidence: Online Harassment
+
+Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,000 tweets sent to 778 women journalists and politicians in the UK and US, then extrapolated by machine learning to all 14.5 million tweets mentioning them: an estimated 7.1% were abusive or otherwise problematic. Black women in the sample were 84% more likely than white women to be mentioned in such tweets [@amnesty_troll_patrol_2018]. These examples do not settle the debate, but they give it urgency.
+:::
+:::
+
+## Critiques of the Silencing Argument {.build}
 
 - **Premise 2 challenge**: Does speech really “silence”? Empirical question.
 
@@ -521,14 +621,23 @@ Should the U.S. adopt hate speech laws like most other democracies?
 
 **Mill's likely response**: Better to err on the side of more speech.
 
+::: {.book-only}
+::: {.box .quote}
+### Justice Brandeis, *Whitney v. California* (1927) [@whitney_1927]
+
+“If there be time to expose through discussion the falsehood and fallacies, to avert the evil by the processes of education, the remedy to be applied is more speech, not enforced silence.”
+:::
+:::
+
 # Historical Applications
 
-## Millian Principles Meet Technology
-
-<!-- PART IV HEADER -->
 ::: {.prose}
-Examining how free speech principles have been applied to previous communication technologies provides essential context for current debates. The broadcast era's scarcity rationale justified content regulations like the Fairness Doctrine that would be unconstitutional if applied to print media. The elimination of the Fairness Doctrine in 1987 reflected changing technological conditions but may have contributed to contemporary media polarization. These historical examples demonstrate that technological change repeatedly forces reconsideration of how abstract principles translate into concrete policy.
+The broadcast era's scarcity rationale justified content regulations like the Fairness Doctrine that would be unconstitutional if applied to print media. The elimination of the doctrine in 1987 reflected changing technological conditions but may have contributed to contemporary media polarization. Technological change repeatedly forces reconsideration of how abstract principles translate into concrete policy.
 :::
+
+## Millian Principles Meet Technology {.build}
+
+![](../images/gen/03/printing-press.png){.illus .pending fig-alt="A hand printing press lifting a freshly printed sheet."}
 
 Each new communication technology raises free speech questions:
 
@@ -543,7 +652,13 @@ Each new communication technology raises free speech questions:
 How have Mill's principles been applied before? What lessons for today?
 :::
 
-## The Broadcast Era: Scarcity and Regulation
+## The Broadcast Era: Scarcity and Regulation {.build}
+
+::: {.prose}
+Unlike a printing press, which anyone could own, a broadcast license was a scarce government grant, and whoever held one reached an audience competitors could not. This scarcity rationale became the constitutional foundation for broadcast content regulation that would be clearly unconstitutional if applied to print.
+:::
+
+![](../images/gen/03/broadcast-mast.png){.illus .pending fig-alt="A radio mast broadcasting to a row of five radio sets, only two of them lit."}
 
 **The problem**: Limited electromagnetic spectrum = limited speakers
 
@@ -562,7 +677,7 @@ How have Mill's principles been applied before? What lessons for today?
 **Justification**: Scarcity means we can't rely on the marketplace of ideas alone.
 :::
 
-## Case Study: *Red Lion v. FCC* (1969)
+## Case Study: *Red Lion v. FCC* (1969) {.build}
 
 ::: {.box .case}
 ### Red Lion Broadcasting Co. v. FCC
@@ -580,7 +695,13 @@ How have Mill's principles been applied before? What lessons for today?
 - The **listener's interest** in diverse viewpoints matters
 - Broadcasters have obligations because they use a public resource
 
-## The End of the Fairness Doctrine (1987)
+## The End of the Fairness Doctrine (1987) {.build}
+
+::: {.prose}
+Whether the repeal caused the rise of partisan media, or merely removed one obstacle to a fragmentation that cable and the internet were driving anyway, is much harder to establish than the fact that the shift happened.
+:::
+
+![](../images/gen/03/two-microphones.png){.illus .pending fig-alt="Two identical microphones with a level pair of scales between them."}
 
 **FCC eliminated** the Fairness Doctrine under Reagan administration
 
@@ -625,12 +746,13 @@ Was ending the Fairness Doctrine a Millian triumph or a mistake?
 
 # Social Media Regulation
 
-## Free Speech in the Platform Age
-
-<!-- PART V HEADER -->
 ::: {.prose}
-Social media platforms occupy an ambiguous position: they are private entities with First Amendment rights, yet they exercise public power over democratic discourse. Section 230 of the Communications Decency Act provides platforms immunity from liability for user content while allowing content moderation. This legal framework enabled platform growth but faces increasing criticism as platforms have become essential infrastructure for public communication. The debate over platform regulation reflects fundamental tensions between private property rights, corporate power, and the public interest in open discourse.
+Social media platforms occupy an ambiguous position: they are private entities with First Amendment rights, yet they exercise public power over democratic discourse. Section 230 of the Communications Decency Act provides platforms immunity from liability for user content while allowing content moderation. That framework enabled platform growth but faces increasing criticism now that platforms have become essential infrastructure for public communication.
 :::
+
+## Free Speech in the Platform Age {.build}
+
+![](../images/gen/03/private-square.png){.illus .pending fig-alt="A town square with a fountain, enclosed by a fence whose gate is padlocked, with people waiting outside."}
 
 Social media as the new **public square**—but owned by **private corporations**
 
@@ -648,16 +770,44 @@ Social media as the new **public square**—but owned by **private corporations*
 How do we reconcile private ownership with public importance?
 :::
 
-## The Platform Dilemma
+## The Platform Dilemma {.build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
-<!-- TODO diagram 5: TikZ picture at source line ~800 (15 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig05.svg){.diagram fig-alt="TODO"}
+::: {.cards .two}
+::: {.card}
+**Regulate Platforms**
+
+Government sets speech rules
+:::
+
+::: {.card}
+**Don't Regulate**
+
+Platforms set own rules
+:::
+
+::: {.card .red}
+**Government controls speech**
+:::
+
+::: {.card .red}
+**Corporations control speech**
+:::
+:::
+
+::: {.box .concept}
+### Conclusion
+
+**Neither option is clearly Millian**
+:::
 
 - First Amendment limits **government**, not private companies
 - But private companies now have **government-like power** over speech
 
-## Section 230: The Law That Built the Internet
+## Section 230: The Law That Built the Internet {.build}
+
+::: {.prose}
+Critics on the left say Section 230 gives platforms too much immunity, letting them profit from harmful content; critics on the right say platforms use their moderation discretion to suppress conservative voices. Both agree it needs reconsideration; they disagree about the direction.
+:::
 
 ::: {.box .case}
 ### Section 230, Communications Decency Act (1996)
@@ -678,7 +828,7 @@ How do we reconcile private ownership with public importance?
 Should platforms be more like newspapers (liable) or phone companies (neutral)?
 :::
 
-## Arguments for Platform Regulation
+## Arguments for Platform Regulation {.build}
 
 ::: {.box .argument}
 ### Argument 4: The Public Square Argument
@@ -697,7 +847,17 @@ Should platforms be more like newspapers (liable) or phone companies (neutral)?
 - **Due process**: Must provide appeals for removals
 - **Interoperability**: Must allow users to move data/connections
 
-## Arguments Against Platform Regulation
+::: {.book-only}
+::: {.box .case}
+### Two Supreme Court Cases on the Public Square
+
+In *Packingham v. North Carolina* (2017) [@packingham_2017], the Court struck down a state law barring registered sex offenders from social media; Justice Kennedy wrote that it "bars access to what for many are the principal sources for knowing current events, checking ads for employment, speaking and listening in the modern public square." But it struck down a government restriction; it did not bind platforms to the First Amendment.
+
+In *Moody v. NetChoice* (2024) [@moody_netchoice_2024], on Florida and Texas laws limiting how large platforms may moderate user content, nothing was finally settled; the Court sent both cases back on procedural grounds. But Justice Kagan's majority opinion was clear about the principle: when a platform curates a feed, that is expressive activity of the same kind as a newspaper's editorial judgment. Any attempt to build the Public Square Argument into policy must get past that point.
+:::
+:::
+
+## Arguments Against Platform Regulation {.smaller .build}
 
 - **First Amendment**: Forcing platforms to host speech = *compelled speech*
 
@@ -717,9 +877,11 @@ Should platforms be more like newspapers (liable) or phone companies (neutral)?
 Regulation will lead to government-mandated speech codes—the very thing the First Amendment prohibits.
 :::
 
-## Case Study: Trump Social Media Bans (2021)
+## Case Study: Trump Social Media Bans (2021) {.build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+The harm principle tells us when speech may be restricted, but says little about who should decide, especially when the decider is a private corporation with billions in advertising revenue at stake and rules it can rewrite overnight [@klonick2018governors].
+:::
 
 ::: {.box .case}
 ### The Trump Deplatforming
@@ -762,7 +924,7 @@ Regulation will lead to government-mandated speech codes—the very thing the Fi
 Necessary safety measure or dangerous precedent? Does the 2023 reinstatement change your answer?
 :::
 
-## Case Study: Australia's News Media Bargaining Code (2021)
+## Case Study: Australia's News Media Bargaining Code (2021) {.build}
 
 ::: {.box .case}
 ### Australia vs. Facebook
@@ -785,17 +947,37 @@ Necessary safety measure or dangerous precedent? Does the 2023 reinstatement cha
 Should governments be able to force platforms to carry (and pay for) news?
 :::
 
-## The Algorithmic Amplification Problem
+## The Algorithmic Amplification Problem {.build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+A platform that algorithmically pushes vaccine misinformation to maximize engagement is doing something qualitatively different from failing to remove it: it is editorially endorsing it with a massive amplification budget. Whether amplification should face the same legal scrutiny as moderation is a live question in platform regulation.
+:::
+
+![](../images/gen/03/megaphone-feed.png){.illus .pending fig-alt="A megaphone lifting one speech bubble high above a crowd of many small ones."}
+
 It's not just about what's **allowed**—it's about what's **promoted**
 
 - Algorithms optimize for **engagement**, not truth or civic health
 - Misinformation and outrage are often *more engaging*
 - Content can be technically “allowed” but algorithmically buried
 
-<!-- TODO diagram 6: TikZ picture at source line ~957 (9 lines). Rebuild per chapters/README.md. -->
-![](diagrams/03/fig06.svg){.diagram fig-alt="TODO"}
+::: {.cards .two}
+::: {.card .gray}
+**Content Moderation**
+
+What's allowed?
+
+Binary: Yes/No
+:::
+
+::: {.card .gold}
+**Algorithmic Curation**
+
+What's promoted?
+
+Spectrum: How much?
+:::
+:::
 
 **Proposals**: Algorithmic transparency, “amplification liability”
 
@@ -807,15 +989,14 @@ Is there a meaningful difference between allowing speech and actively promoting 
 
 # AI and Chatbots
 
-## You Be the Judge: The Trust and Safety Queue
-
-<!-- PART VI HEADER -->
-<!-- YOU BE THE JUDGE -->
 ::: {.prose}
-Artificial intelligence introduces novel challenges to free speech frameworks. AI-generated speech blurs traditional categories: it is neither fully autonomous expression nor simple tool use. Questions arise about whether AI speech deserves protection, who bears responsibility for AI-generated harms, and how to handle AI impersonation and scaled misinformation. Mill's arguments for protecting speech rest on assumptions about human autonomy and truth-seeking that may not apply straightforwardly to artificial systems. These issues require extending traditional frameworks in ways Mill could not have anticipated.
+AI-generated speech blurs traditional categories: it is neither fully autonomous expression nor simple tool use. Questions arise about whether AI speech deserves protection, who bears responsibility for AI-generated harms, and how to handle AI impersonation and scaled misinformation. Mill's arguments for protecting speech rest on assumptions about human autonomy and truth-seeking that may not apply straightforwardly to artificial systems.
 :::
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## You Be the Judge: The Trust and Safety Queue
+
+![](../images/gen/03/moderation-queue.png){.illus .pending fig-alt="A conveyor belt of cards ending at a desk, with three bins in front of it."}
+
 You are the moderation team. **Ninety seconds each**: leave it up, label it, remove it, or ban the account.
 
 1. A false claim about a vaccine, stated calmly, with no call to do anything
@@ -830,7 +1011,13 @@ You are the moderation team. **Ninety seconds each**: leave it up, label it, rem
 Which of your five calls would you be **least comfortable defending in public** — and is that because you got it wrong, or because the rule you applied does not survive being said out loud?
 :::
 
-## New Frontiers: AI-Generated Speech
+## New Frontiers: AI-Generated Speech {.build}
+
+::: {.prose}
+Neither of Mill's arguments maps cleanly onto AI. An AI system is not a person with dignity who deserves to express itself, and it has no epistemic stake in truth-seeking; yet a model that confidently produces plausible misinformation at scale degrades the environment the marketplace of ideas depends on.
+:::
+
+![](../images/gen/03/empty-lectern.png){.illus .pending fig-alt="A lectern with a microphone and a speech bubble floating above it, with no speaker behind it."}
 
 Chatbots, AI assistants, deepfakes: **Who is “speaking”?**
 
@@ -870,7 +1057,9 @@ Do these apply to AI systems?
 Should AI have “free speech” rights? What would that even mean?
 :::
 
-## Case Study: Chatbot “Jailbreaking” and Alignment
+## Case Study: Chatbot “Jailbreaking” and Alignment {.build}
+
+![](../images/gen/03/open-padlock-robot.png){.illus .pending fig-alt="A robot with an open padlock on its chest and a small key hovering beside it."}
 
 ::: {.box .case}
 ### The Jailbreaking Phenomenon
@@ -883,26 +1072,37 @@ Users attempt to bypass AI safety restrictions through clever prompting:
 
 :::
 
+:::: {.columns}
+::: {.column width="48%"}
 **The tension**:
 
 - **Developer restrictions**: Paternalistic? Limiting user autonomy?
 - **Unrestricted AI**: Enabling harm? Corporate liability risk?
+:::
 
+::: {.column width="48%"}
 **Parallel to Mill**: Who should decide what's “safe” to say?
 
 - The user (autonomy)?
 - The developer (responsibility)?
 - The government (public safety)?
+:::
+::::
 
 # Synthesis and Conclusion
 
-## Objections to the Millian Framework
-
-<!-- PART VII HEADER -->
 ::: {.prose}
-Mill's framework for free speech remains valuable but requires updating for digital contexts. The marketplace of ideas metaphor assumes conditions—including rough equality of access and audience rationality—that may not hold in algorithmic environments optimized for engagement over truth. Platform power represents a form of control Mill did not fully anticipate. Nevertheless, Mill's core insights about fallibility, the value of intellectual conflict, and the dangers of concentrated control over expression remain highly relevant. The challenge is adapting these principles to contexts where both excessive regulation and insufficient regulation can undermine meaningful discourse.
+Mill's framework for free speech remains valuable but requires updating for digital contexts. The marketplace of ideas metaphor assumes conditions — including rough equality of access and audience rationality — that may not hold in algorithmic environments optimized for engagement over truth. Nevertheless, Mill's core insights about fallibility, the value of intellectual conflict, and the dangers of concentrated control over expression remain highly relevant.
 :::
 
+## Objections to the Millian Framework
+
+::: {.prose}
+A large study of Twitter cascades found that false news reached more people, and faster, than true news, and that human users, not bots, did most of the spreading [@vosoughi_misinformation].
+:::
+
+:::: {.columns}
+::: {.column width="48%"}
 ::: {.box .objection}
 ### Objection 1: The Marketplace Fails
 
@@ -912,7 +1112,9 @@ Mill's framework for free speech remains valuable but requires updating for digi
 - “More speech” can drown out truth rather than reveal it
 
 :::
+:::
 
+::: {.column width="48%"}
 ::: {.box .objection}
 ### Objection 2: Power Imbalances
 
@@ -921,10 +1123,20 @@ Mill's framework for free speech remains valuable but requires updating for digi
 - Equal formal rights ≠ equal real ability to speak and be heard
 
 :::
+:::
+::::
 
-## Key Concepts
+::: {.book-only}
+::: {.box .pro}
+### Mill's Likely Responses
 
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+Mill had no naive faith in any market, economic or epistemic, and would grant that they fail. But the alternative, letting some authority decide which ideas are too dangerous to compete, is worse, because that authority is itself fallible and corruptible. Fix the conditions of the marketplace: reduce algorithmic distortion, improve media literacy, strengthen civic institutions.
+
+On power imbalances, he would likely argue that they justify structural reforms (antitrust enforcement against media consolidation, transparency for political advertising, platform design mandates) rather than content-based restrictions on particular speakers.
+:::
+:::
+
+## Key Concepts (1 of 2)
 
 **John Stuart Mill**
 :   (*On Liberty*, 1859) gives the classic liberal defense: suppressing even false speech is wrong because (a) the suppressed view might be true, (b) even false views sharpen our grasp of the truth by collision, and (c) unchallenged truths become dead dogma.
@@ -937,6 +1149,8 @@ Mill's framework for free speech remains valuable but requires updating for digi
 
 **Silencing speech**
 :   Paradoxically, some speech (harassment, flooding the zone) can suppress other speech—a challenge Mill's framework did not fully address.
+
+## Key Concepts (2 of 2)
 
 **Section 230**
 :   (US, 1996) gives platforms immunity from liability for user content, enabling growth but insulating platforms from accountability for harms they amplify.
@@ -951,4 +1165,14 @@ Mill's framework for free speech remains valuable but requires updating for digi
 ### Discussion
 
 Where would Mill come down on social media regulation if he were alive today?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** John Stuart Mill, c. 1870: London Stereoscopic Company; public domain. Title background: generated for this course (`chapters/theme/titles/03.svg`).
+
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/03/`; the other figures (the harm-principle cards, the speech scale, the platform dilemma and the moderation-versus-curation comparison) are built from the deck's own components.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the four cold-open tiles, the corn dealer's mob, the market stall, the dusty book, the printing press, the radio mast, the two microphones, the fenced square, the megaphone, the drowned-out voice, the moderation queue, the empty lectern, and the robot with an open padlock) will be generated from the prompts in `chapters/prompts.md`, sheet 03-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

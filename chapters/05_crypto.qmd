@@ -3,7 +3,7 @@ title: "The Political Philosophy of Cryptocurrency"
 subtitle: "Digital Money, Decentralization, and the Future of Finance"
 lecture: 5
 title-slide-attributes:
-  data-background-image: ../images/fractal_05.png
+  data-background-image: theme/titles/05.svg
 format:
   html: default
   revealjs:
@@ -11,15 +11,15 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines the political philosophy underlying cryptocurrency technologies. We begin by analyzing money as a social technology and exploring how different monetary systems embody different power relationships. Bitcoin [@nakamoto_bitcoin] and subsequent cryptocurrencies represent an attempt to create money independent of state control through cryptographic proof and decentralized consensus, drawing on ideas from Friedrich Hayek's *Denationalization of Money* [@hayek_denationalization] and the cypherpunk movement [@hughes_cypherpunk]. We evaluate arguments both for and against cryptocurrency from perspectives including financial inclusion, individual liberty, environmental impact, and the appropriate role of state power in monetary systems. The debate over cryptocurrency regulation crystallizes fundamental questions about the relationship between technology, markets, and political authority.
+This lecture examines the political philosophy underlying cryptocurrency technologies. We begin by analyzing money as a social technology and exploring how different monetary systems embody different power relationships. Bitcoin [@nakamoto_bitcoin] and subsequent cryptocurrencies represent an attempt to create money independent of state control through cryptographic proof and decentralized consensus, drawing on ideas from Friedrich Hayek's *Denationalization of Money* [@hayek_denationalization] and the cypherpunk movement [@hughes_cypherpunk]. We evaluate arguments both for and against cryptocurrency from perspectives including financial inclusion, individual liberty, environmental impact, and the appropriate role of state power in monetary systems.
 :::
 
-## Before We Begin: Is This Money?
+## Before We Begin: Is This Money? {.build}
 
-<!-- Title slide -->
-<!-- COLD OPEN -->
-<!-- Deliberately not named here — the reveal is the Yap stone money slide later -->
-<!-- in Part I, and the thread pays off better if they have been sitting with it. -->
+<!-- Cold open. Deliberately not named here: the reveal is the Yap stone money slide later in Part I. -->
+
+![](../images/gen/05/sunken-stone.png){.illus .pending fig-alt="A large round stone disc with a hole in its centre lying on the sea floor, with a small boat on the surface far above it."}
+
 A community uses the following currency:
 
 - The coins are **stone discs**, some four meters across and weighing four tonnes
@@ -39,7 +39,7 @@ Is that money — or is it a group of people agreeing to *pretend* it is money? 
 - Should individuals have financial privacy from governments?
 - Is cryptocurrency a revolutionary innovation or a speculative bubble—or both?
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Every IT revolution disrupts existing economic intermediaries before new ones emerge. Is crypto's promise of disintermediation likely to follow the same reintermediation pattern?
 
@@ -49,11 +49,14 @@ Is that money — or is it a group of people agreeing to *pretend* it is money? 
 
 # Part I: Understanding Money and Cryptocurrency
 
-## What Is Money? A Brief History
-
-<!-- PART I: UNDERSTANDING MONEY AND CRYPTOCURRENCY %% -->
 ::: {.prose}
-Money is a social technology whose form and control reflect underlying political arrangements. Throughout history, monetary systems have evolved from commodity money through representative currency backed by gold reserves to pure fiat currency based on government decree. Cryptocurrency represents a fourth paradigm: money based on cryptographic proof and algorithmic consensus rather than governmental or institutional authority. Understanding how money functions—as medium of exchange, store of value, and unit of account—is essential for evaluating cryptocurrency's promises and limitations. The history of banking crises helps explain why decentralized alternatives to traditional financial institutions appeal to many advocates.
+Money is a social technology whose form and control reflect underlying political arrangements. Throughout history, monetary systems have evolved from commodity money through representative currency backed by gold reserves to pure fiat currency based on government decree. Cryptocurrency represents a fourth paradigm: money based on cryptographic proof and algorithmic consensus rather than governmental or institutional authority. The history of banking crises helps explain why decentralized alternatives to traditional financial institutions appeal to many advocates.
+:::
+
+## What Is Money? A Brief History {.build}
+
+::: {.prose}
+A key turning point was the Nixon Shock of 1971, when President Nixon ended the convertibility of the U.S. dollar into gold. After 1971 the dollar became pure fiat money, backed only by collective confidence in the U.S. government and economy. A central complaint among crypto advocates is that fiat gives governments unchecked power to expand the money supply and erode savings through inflation.
 :::
 
 Money is a **social technology**—not a natural phenomenon. It works because people *believe* it works.
@@ -61,9 +64,9 @@ Money is a **social technology**—not a natural phenomenon. It works because pe
 | **Era** | **Form** | **Backing** | **Controller** |
 |-----------|---------------------|---------------|------------|
 | Ancient | Commodity (gold, shells) | Intrinsic value | Markets |
-| 19th--20th C | Representative | Gold reserves | Central banks |
+| 19th–20th C | Representative | Gold reserves | Central banks |
 | Post-1971 | Fiat | Government decree | Central banks |
-| 2009--present | Cryptocurrency | Cryptography/code | Algorithms |
+| 2009–present | Cryptocurrency | Cryptography/code | Algorithms |
 
 Key transition: Nixon ended gold convertibility in 1971, ushering in the pure fiat era.
 
@@ -75,7 +78,9 @@ What gives money its value if it's not backed by gold?
 
 ## Ancient Money: The Lydian Electrum Coin
 
-<!-- IMAGE SLIDE: Lydian Coin -->
+::: {.prose}
+The most fundamental problem money solves is the double coincidence of wants. In a barter economy, if you have fish and want bread, you must find someone who has bread and wants fish at the same moment. Money removes that constraint: you sell fish for money and buy bread from someone else entirely.
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -87,7 +92,6 @@ What gives money its value if it's not backed by gold?
 - Made from **electrum**, a natural gold-silver alloy
 - State-stamped to **certify weight and purity**—early trusted authority
 - Enabled commerce between **strangers**
-
 :::
 
 ::: {.box .example}
@@ -99,7 +103,7 @@ Coins solved the **double coincidence of wants**: no need to find someone who wa
 :::
 
 ::: {.column width="47%"}
-![](../images/lydian_coin.jpg){.photo fig-alt="TODO"}
+![](../images/lydian_coin.jpg){.photo fig-alt="Two small oval lumps of pale gold, the electrum coins, side by side on brown cloth. The left coin is stamped with a lion's head; the right one carries only rough punch marks."}
 
 [Lydian electrum coin (*trite*), c. 620–600 BCE. Public domain.]{.credit}
 :::
@@ -108,12 +112,21 @@ Coins solved the **double coincidence of wants**: no need to find someone who wa
 
 ## The Three Functions of Money
 
-<!-- TODO diagram 1: TikZ picture at source line ~126 (29 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig01.svg){.diagram fig-alt="TODO"}
+::: {.prose}
+Economists identify three core functions anything must perform to count as money: a medium of exchange (people accept it in trade), a store of value (it holds worth, so you can save today and spend tomorrow), and a unit of account (a standard measure for prices and debts). They pull against each other: a currency rising rapidly in value is a good store of value but a poor medium of exchange, since people hoard it.
+:::
+
+![](diagrams/05/functions-of-money.svg){.diagram width="72%" fig-alt="A triangle with the three functions of money at its corners: medium of exchange at the top, store of value at the bottom left, unit of account at the bottom right. Each side is a trade-off. Between exchange and store: inflation helps exchange but hurts savings. Between exchange and account: stability aids accounting but limits flexibility. Between store and account: volatility undermines both."}
 
 **Key tension**: These functions can conflict with each other. A currency optimized for one function may fail at others.
 
-## How Traditional Banking Works
+## How Traditional Banking Works {.build}
+
+::: {.prose}
+Banks lend out most of what they receive, keeping only a fraction in reserve; your account balance is a database entry, a promise to pay on demand. The 2008 financial crisis, with its complex instruments and concentrated risk inside regulated institutions, revealed how fragile that trust could be.
+:::
+
+![](../images/gen/05/bank-run.png){.illus .pending fig-alt="A line of faceless figures waiting outside the closed door of a bank building."}
 
 Banks serve as **trusted third parties** (intermediaries) in financial transactions.
 
@@ -132,7 +145,7 @@ Banks serve as **trusted third parties** (intermediaries) in financial transacti
 2008 financial crisis: What happens when trust breaks down?
 :::
 
-## What Is Cryptocurrency?
+## What Is Cryptocurrency? {.build}
 
 ::: {.box .argument}
 ### Definition
@@ -151,10 +164,32 @@ Banks serve as **trusted third parties** (intermediaries) in financial transacti
 
 First and most famous: **Bitcoin** (2009)
 
-## How Blockchain Works (Simplified)
+## How Blockchain Works (Simplified) {.build}
 
-<!-- TODO diagram 2: TikZ picture at source line ~206 (27 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig02.svg){.diagram fig-alt="TODO"}
+::: {.prose}
+The central problem Nakamoto solved was double-spending: digital files copy perfectly, so how do you stop someone spending the same coin twice? The traditional answer is a trusted third party, a bank, keeping the authoritative record. Nakamoto's answer was a distributed, public ledger of every transaction ever made, maintained by thousands of computers at once.
+:::
+
+![](../images/gen/05/shared-ledgers.png){.illus .pending fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
+
+::: {.steps .across}
+1. **Block 1**\
+   Transactions\
+   Hash: 0a3f…\
+   Prev: 0000
+2. **Block 2**\
+   Transactions\
+   Hash: 7b2c…\
+   Prev: 0a3f
+3. **Block 3**\
+   Transactions\
+   Hash: 9d4e…\
+   Prev: 7b2c
+4. **Block 4**\
+   Transactions\
+   Hash: 2f8a…\
+   Prev: 9d4e
+:::
 
 Each block contains transactions, timestamp, and a cryptographic hash of the previous block. Changing any block would break all subsequent hashes. Copies are stored on thousands of computers worldwide.
 
@@ -166,12 +201,18 @@ A shared Google Doc everyone can read and some can write to, but no one can dele
 
 ## Proof of Work vs. Proof of Stake
 
+::: {.prose}
+Bitcoin uses Proof of Work: computers compete to solve difficult puzzles, and the winner adds the next block and collects newly created Bitcoin. The competition is intentionally expensive, since attacking the network requires more computational power than all legitimate participants combined. Ethereum switched in 2022 to Proof of Stake, in which participants lock up existing cryptocurrency as collateral to validate transactions.
+:::
+
+![](../images/gen/05/mining-rig.png){.illus .pending fig-alt="A rack of boxy computer units with a lightning bolt above it, glowing in the middle."}
+
 How do we trust a system with no central authority? Different **consensus mechanisms**:
 
 | **Feature** | **Proof of Work (Bitcoin)** | **Proof of Stake (Ethereum)** |
 |-------------|-----------------------|-----------------------|
 | Security method | Computational puzzles | Economic collateral |
-| Energy use |  150–175 TWh/year |  0.02 TWh/year |
+| Energy use | ≈150–175 TWh/year | ≈0.02 TWh/year |
 | Hardware | Specialized ASICs | Standard computers |
 | Entry barrier | Equipment costs | Token ownership |
 | Criticism | Wasteful energy | “Rich get richer” |
@@ -182,7 +223,11 @@ How do we trust a system with no central authority? Different **consensus mechan
 Both mechanisms solve the same problem: How to agree on valid transactions without a central authority.
 :::
 
-## Key Features of Cryptocurrency
+## Key Features of Cryptocurrency {.build}
+
+::: {.prose}
+Be precise about what this machinery guarantees. A blockchain guarantees that the ledger is internally consistent and extremely expensive to rewrite. It does not guarantee that what the ledger records is true or fair: trick someone into sending Bitcoin to a scammer, and the blockchain faithfully records the theft with no way to reverse it. Immutability is economic, not mathematical.
+:::
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -192,7 +237,6 @@ Both mechanisms solve the same problem: How to agree on valid transactions witho
 - **Pseudonymous**: Addresses, not names
 - **Transparent**: Public ledger
 - **Immutable**: Can't reverse transactions
-
 :::
 
 ::: {.column width="48%"}
@@ -202,7 +246,6 @@ Both mechanisms solve the same problem: How to agree on valid transactions witho
 - **Limited supply**: Bitcoin caps at 21 million
 - **Borderless**: Works globally
 - **Permissionless**: Anyone can participate
-
 :::
 
 ::::
@@ -213,9 +256,18 @@ Both mechanisms solve the same problem: How to agree on valid transactions witho
 Pseudonymity ≠ anonymity. Blockchain analysis can often identify users.
 :::
 
-## Bitcoin—The Original Cryptocurrency
+::: {.book-only}
+::: {.box .concept}
+### Pseudonymity
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+Acting under a persistent false name rather than under no name at all. A pseudonymous system hides your identity only for as long as no one succeeds in linking the pseudonym back to you, and every action taken under it remains permanently connected to every other. Once a transaction is tied to a real person, through an exchange that collected identification, a delivery address, an IP record, or an old forum post, the entire history attached to that address becomes visible in retrospect.
+:::
+:::
+
+## Bitcoin—The Original Cryptocurrency {.smaller .build}
+
+![](../images/gen/05/genesis-newspaper.png){.illus .pending fig-alt="A folded newspaper made of horizontal bars, with a single amber coin resting on top of it."}
+
 Created **January 3, 2009** by “Satoshi Nakamoto” [@nakamoto_bitcoin] (pseudonymous, identity unknown).
 
 ::: {.box .quote}
@@ -224,7 +276,7 @@ Created **January 3, 2009** by “Satoshi Nakamoto” [@nakamoto_bitcoin] (pseud
 Genesis block message: “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”
 :::
 
-- Maximum supply: 21 million BTC ever; “halving” every  4 years slows new supply
+- Maximum supply: 21 million BTC ever; “halving” every ≈4 years slows new supply
 - Emerged during the 2008 financial crisis—not coincidental
 - Market cap: peaked above \$2 trillion (Oct. 2025), fell to about \$1.2 trillion (June 2026), back near \$1.7 trillion by September
 
@@ -233,13 +285,14 @@ Treat that last figure as a snapshot: the asset shed about a third of its value 
 ::: {.box .alert}
 ### The Mystery
 
-Satoshi disappeared in 2011. Estimated holdings:  1.1 million BTC—roughly **5% of all Bitcoin that will ever exist**, unmoved since 2010. (Inferred from early-block patterns, not proof of ownership.)
+Satoshi disappeared in 2011. Estimated holdings: ≈1.1 million BTC—roughly **5% of all Bitcoin that will ever exist**, unmoved since 2010. (Inferred from early-block patterns, not proof of ownership.)
 :::
 
 ## Yap Stone Money: Trust Without Technology
 
-<!-- IMAGE SLIDE: Yap Stone Money -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+The Yapese stones illustrate a principle at the heart of all monetary systems: money is ultimately a social ledger, a shared record of who owes what to whom. Gold coins made that ledger tangible; bank computers made it digital and centralized. Blockchain makes it digital, distributed, and mathematically enforced, with no central authority.
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -251,7 +304,6 @@ Satoshi disappeared in 2011. Estimated holdings:  1.1 million BTC—roughly **5
 - **Too heavy to move**: ownership transferred verbally, kept in community memory
 - One stone **sank at sea**—its owner still “owned” it, and everyone agreed
 - Value rests entirely on **social consensus**, not possession
-
 :::
 
 ::: {.box .alert}
@@ -263,7 +315,7 @@ Bitcoin's blockchain is a **digital ledger of consensus**—like the Yapese oral
 :::
 
 ::: {.column width="47%"}
-![](../images/yap_stone_money.jpg){.photo fig-alt="TODO"}
+![](../images/yap_stone_money.jpg){.photo fig-alt="A huge circular limestone disc with a round hole near its centre, standing upright on its edge among palm fronds and ferns on the ground."}
 
 [Rai (stone money), Yap, Federated States of Micronesia. Public domain.]{.credit}
 :::
@@ -283,7 +335,13 @@ Bitcoin's blockchain is a **digital ledger of consensus**—like the Yapese oral
 
 **Other categories**: DeFi (decentralized finance), NFTs (non-fungible tokens), DAOs (decentralized autonomous organizations), thousands of “altcoins.”
 
-## Case Study: Satoshi Nakamoto and the Cypherpunk Vision
+## Case Study: Satoshi Nakamoto and the Cypherpunk Vision {.build}
+
+::: {.prose}
+Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a loose community of cryptographers, libertarians, and privacy advocates active from the late 1980s onward. Its informal motto, "Don't trust, verify," carries the deeper claim that code can be more reliable than institutional promises.
+:::
+
+![](../images/gen/05/hooded-figure.png){.illus .pending fig-alt="A faceless figure in a hooded cloak with an empty outlined circle where the head should be."}
 
 ::: {.box .case}
 ### The Cypherpunk Movement (1990s)
@@ -295,7 +353,7 @@ Privacy advocates, cryptographers, and libertarians who believed: “Privacy is 
 
 **Satoshi's breakthrough**: Solved the “double-spending problem” without a trusted third party using blockchain and proof of work.
 
-**The mystery**: Satoshi communicated only via email/forums, disappeared in 2011, holds  \$100+ billion in BTC that has never moved.
+**The mystery**: Satoshi communicated only via email/forums, disappeared in 2011, holds ≈\$100+ billion in BTC that has never moved.
 
 ::: {.box .discussion}
 ### Discussion
@@ -303,11 +361,22 @@ Privacy advocates, cryptographers, and libertarians who believed: “Privacy is 
 Does it matter that we don't know who created Bitcoin?
 :::
 
+::: {.book-only}
+::: {.box .profile}
+### Eric Hughes: The Cypherpunk Manifesto
+
+Eric Hughes is an American mathematician and programmer who, with Timothy May and John Gilmore, founded the cypherpunk movement and its mailing list. In March 1993 he published "A Cypherpunk's Manifesto" [@hughes_cypherpunk], arguing that electronic privacy, achievable through cryptography, is necessary for an open society. He distinguished privacy (the power to selectively reveal oneself) from secrecy (hiding information from everyone), and declared that cypherpunks write code: rather than lobbying for privacy rights, they build privacy tools.
+:::
+:::
+
 # Part II: The Case FOR Cryptocurrency
 
-## The Political Philosophy Behind Cryptocurrency
+::: {.prose}
+Cryptocurrency advocates make arguments spanning economics, political philosophy, and human rights. Understanding their strongest versions is essential, even if you ultimately find them unconvincing.
+:::
 
-<!-- PART II: THE CASE FOR CRYPTOCURRENCY %% -->
+## The Political Philosophy Behind Cryptocurrency {.build}
+
 Cryptocurrency is **not politically neutral**—it embodies specific values.
 
 **Primary influences**: Libertarianism, Austrian economics, cypherpunk ideology.
@@ -317,16 +386,24 @@ Cryptocurrency is **not politically neutral**—it embodies specific values.
 ::: {.box .quote}
 ### Quote
 
-“I don't believe we shall ever have a good money again before we take the thing out of the hands of government... all we can do is by some sly roundabout way introduce something that they can't stop.” 
+“I don't believe we shall ever have a good money again before we take the thing out of the hands of government... all we can do is by some sly roundabout way introduce something that they can't stop.”
 
 —Friedrich Hayek (1984)
 :::
 
 **Core claim**: Government monopoly on money is harmful; competition would be better.
 
-## Argument 1: Sound Money and Inflation Protection
+::: {.book-only}
+::: {.box .profile}
+### Friedrich Hayek (1899–1992)
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+An Austrian-British economist and philosopher who won the 1974 Nobel Prize in Economics, best known for defending free markets and criticizing central planning (*The Road to Serfdom*, 1944). His later *Denationalization of Money* (1976) argued that government monopolies over currency creation inevitably produce inflation and instability, and proposed competing private currencies from which markets would select the most trustworthy. Many Bitcoin advocates see cryptocurrency as the fulfillment of that vision, though he died before digital currencies existed.
+:::
+:::
+
+## Argument 1: Sound Money and Inflation Protection {.smaller .build}
+
+![](../images/gen/05/wheelbarrow-of-cash.png){.illus .pending fig-alt="A wheelbarrow piled high with banknotes beside a single small loaf of bread."}
 
 ::: {.box .pro}
 ### The Sound Money Argument
@@ -336,7 +413,6 @@ Cryptocurrency is **not politically neutral**—it embodies specific values.
 3. Those closest to money creation benefit; ordinary savers lose
 4. Fixed-supply cryptocurrency cannot be inflated by political decisions
 5. **Therefore**: Cryptocurrency protects wealth from government debasement
-
 :::
 
 **Historical examples**: Weimar Germany (1923), Zimbabwe (2008), Venezuela (2018), Argentina (ongoing).
@@ -351,12 +427,13 @@ Is inflation always bad? What are its purposes?
 
 ## Bitcoin's Fixed Supply Schedule
 
-<!-- TODO diagram 3: TikZ picture at source line ~432 (35 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig03.svg){.diagram fig-alt="TODO"}
+![](diagrams/05/bitcoin-supply.svg){.diagram width="80%" fig-alt="Line chart of the number of bitcoin in existence, in millions, from 2009 to about 2048. The curve climbs to 10.5 million at the first halving in 2012, 15.75 million at the second in 2016, about 18.4 million at the third in 2020 and about 19.7 million at the fourth in 2024, flattening toward a dashed horizontal line at the 21 million cap."}
 
-Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central bank can “print” more. Block rewards halve every  4 years until all 21 million are mined ( 2140).
+Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central bank can “print” more. Block rewards halve every ≈4 years until all 21 million are mined (≈2140).
 
-## Argument 2: Financial Freedom and Privacy
+## Argument 2: Financial Freedom and Privacy {.build}
+
+![](../images/gen/05/frozen-card.png){.illus .pending fig-alt="A bank card encased in a block of ice and fastened with a padlock."}
 
 ::: {.box .pro}
 ### The Financial Privacy Argument
@@ -366,7 +443,6 @@ Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central 
 3. Privacy is necessary for freedom (self-censorship under surveillance)
 4. Cash provided anonymity; digital payments eliminate it
 5. **Therefore**: Cryptocurrency restores financial privacy in the digital age
-
 :::
 
 **Examples**: Bank account freezes for political dissidents, “debanking” of controversial figures, Canadian trucker convoy (2022).
@@ -379,16 +455,17 @@ Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central 
 Where should the line between privacy and accountability be?
 :::
 
-## Argument 3: Financial Inclusion (Banking the Unbanked)
+## Argument 3: Financial Inclusion (Banking the Unbanked) {.smaller .build}
+
+![](../images/gen/05/distant-bank.png){.illus .pending fig-alt="A bank building on a far hill at the end of a long winding road, with a figure in the foreground holding a smartphone."}
 
 ::: {.box .pro}
 ### The Inclusion Argument
 
-1.  1.3 billion adults globally lack access to banking (World Bank 2025)
+1. ≈1.3 billion adults globally lack access to banking (World Bank 2025)
 2. Traditional banking has high barriers: ID, minimums, physical access
 3. Cryptocurrency requires only internet access—no bank, ID, or credit history
 4. **Therefore**: Cryptocurrency can provide financial services to the excluded
-
 :::
 
 | **Region** | **Account Ownership** | **Change since 2011** |
@@ -397,9 +474,9 @@ Where should the line between privacy and accountability be?
 | Sub-Saharan Africa | 58% | +35% |
 | **Global** | **79%** | **+28%** |
 
-[Source: World Bank Global Findex 2025]{.credit}
+[Source: World Bank Global Findex 2025 [@worldbank_findex_2025]]{.credit}
 
-## Argument 4: Protection from Government Overreach
+## Argument 4: Protection from Government Overreach {.build}
 
 ::: {.box .pro}
 ### The Anti-Tyranny Argument
@@ -408,7 +485,6 @@ Where should the line between privacy and accountability be?
 2. Bank accounts can be frozen, assets seized, transactions blocked
 3. Cryptocurrency is “censorship-resistant”—no government can stop transactions
 4. **Therefore**: Cryptocurrency protects human rights and individual liberty
-
 :::
 
 **Examples**: Hong Kong protesters (2019–2020), Russian dissidents, Venezuelan refugees.
@@ -421,33 +497,41 @@ Where should the line between privacy and accountability be?
 Can a technology be both a tool for freedom fighters and criminals?
 :::
 
-## Argument 5: Decentralization as a Democratic Value
+## Argument 5: Decentralization as a Democratic Value {.build}
 
-:::: {.columns}
-::: {.column width="45%"}
-**Centralized System**
-<!-- TODO diagram 4: TikZ picture at source line ~551 (8 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig04.svg){.diagram fig-alt="TODO"}
+::: {.prose}
+On this view cryptocurrency is a kind of constitutional design in code: just as democratic constitutions distribute power across institutions, blockchain distributes the financial ledger across thousands of participants. Bitcoin's distributed architecture means there is no headquarters to raid, no CEO to jail, no single server to shut down.
 :::
 
-::: {.column width="45%"}
+:::: {.columns}
+::: {.column width="46%"}
+**Centralized System**
+
+![](diagrams/05/star-network.svg){.diagram width="80%" fig-alt="A star-shaped network. One large red hub sits in the middle, joined by a line to each of eight small blue nodes arranged in a ring around it. The nodes are not linked to one another."}
+
+[Single point of failure]{.caption}
+:::
+
+::: {.column width="46%"}
 **Decentralized System**
-<!-- TODO diagram 5: TikZ picture at source line ~564 (14 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig05.svg){.diagram fig-alt="TODO"}
+
+![](diagrams/05/mesh-network.svg){.diagram width="80%" fig-alt="A fully meshed network of eight green nodes arranged in a ring, with a line between every pair of nodes, twenty-eight lines in all. There is no central node."}
+
+[No single point of failure]{.caption}
 :::
 
 ::::
 
 **The argument**: Centralized institutions accumulate power and become corrupt. “Too big to fail” creates moral hazard. Decentralized systems distribute power and increase resilience.
 
-## Case Study: El Salvador's Bitcoin Experiment
+## Case Study: El Salvador's Bitcoin Experiment {.build}
 
 ::: {.box .case}
 ### Timeline
 
-**September 2021**: First country to adopt Bitcoin as legal tender. 
+**September 2021**: First country to adopt Bitcoin as legal tender.
 
-**2021–2024**: Chivo wallet launched; \$30 bonus for sign-ups; mixed results. 
+**2021–2024**: Chivo wallet launched; \$30 bonus for sign-ups; mixed results.
 
 **January 2025**: Bitcoin legal tender status **revoked** as condition for \$1.4B IMF loan.
 :::
@@ -467,9 +551,13 @@ Top-down adoption failed. Trust must be earned, not mandated.
 
 # Part III: Criticisms of Pro-Crypto Arguments
 
-## Critique: The Deflation Problem
+::: {.prose}
+Each of these arguments has attracted serious responses. Evaluating them fairly means holding the strongest versions of both sides in mind at once.
+:::
 
-<!-- PART III: CRITICISMS OF PRO-CRYPTO ARGUMENTS %% -->
+## Critique: The Deflation Problem {.build}
+
+![](../images/gen/05/roller-coaster.png){.illus .pending fig-alt="A roller-coaster track with a single amber coin riding the cars at the top of a steep drop."}
 
 ::: {.box .objection}
 ### Response to Sound Money Argument
@@ -479,18 +567,17 @@ Top-down adoption failed. Trust must be earned, not mandated.
 - Fixed supply creates deflationary pressure as economy grows
 - Hoarding incentive: Why spend if it will be worth more tomorrow?
 - Result: Poor medium of exchange—too volatile to price goods
-
 :::
 
 **The volatility problem**: Bitcoin has lost 50%+ of value multiple times:
 
-- 2014: $-$85% from peak
-- 2018: $-$84% from peak
-- 2022: $-$77% from peak
+- 2014: −85% from peak
+- 2018: −84% from peak
+- 2022: −77% from peak
 
 Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 
-## Critique: The Dark Side of Privacy
+## Critique: The Dark Side of Privacy {.build}
 
 ::: {.box .objection}
 ### Response to Privacy Argument
@@ -499,19 +586,16 @@ Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 - Cryptocurrency enables: money laundering, ransomware, sanctions evasion, terrorism financing
 - Pseudonymity ≠ anonymity—blockchain analysis can identify users
 - Privacy vs. accountability: Should anyone have untraceable wealth?
-
 :::
 
 **North Korea's Lazarus Group** (2025 data):
 
 - Stole \$2.02 billion in cryptocurrency in 2025 alone
 - Cumulative theft: \$6.75 billion since 2017
-- Largest single heist:  \$1.4–1.5 billion from Bybit (February 2025)
+- Largest single heist: ≈\$1.4–1.5 billion from Bybit (February 2025)
 - Funds weapons and missile programs
 
-## Critique: Who Actually Benefits from Crypto?
-
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Critique: Who Actually Benefits from Crypto? {.smaller .build}
 
 ::: {.box .objection}
 ### Response to Financial Inclusion Argument
@@ -521,7 +605,6 @@ Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 - Complexity creates barriers; scams target unsophisticated users
 - Transaction fees can be high during network congestion
 - In practice, crypto adoption highest among already-banked, tech-savvy users
-
 :::
 
 **Alternative**: Mobile banking (M-Pesa), fintech apps, and traditional financial inclusion efforts may be more effective and less risky.
@@ -534,45 +617,61 @@ Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 Does cryptocurrency help the unbanked, or mainly benefit speculators?
 :::
 
-## Critique: Is Cryptocurrency Actually Decentralized?
+::: {.book-only}
+::: {.box .case}
+### Case: M-Pesa without a blockchain
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+Kenya's M-Pesa, launched in 2007, reaches roughly 96% of Kenyan households and processed more than \$300 billion in its 2023–24 financial year, over ordinary text messaging rather than a blockchain. GCash in the Philippines and bKash in Bangladesh achieved similar penetration because they were built for feature phones, local merchants, and people without internet. Bitcoin requires a smartphone, reliable internet, private key management, and tolerance for 50% price swings.
+:::
+:::
+
+## Critique: Is Cryptocurrency Actually Decentralized? {.build}
+
+::: {.prose}
+Such figures overstate how concentrated *ownership* is, though the underlying point, that Bitcoin wealth is highly unequal, survives careful measurement. Critics call this "decentralization theater": crypto is marketed as a radical departure from centralized control, but economic forces reconcentrate power. The block size debate of 2015–2017, in which a small group of developers and miners effectively decided for the entire network, showed that "governance by code" does not eliminate governance; it merely obscures it.
+:::
 
 ::: {.box .objection}
 ### The “Decentralization Theater” Problem
 
-- **Mining concentration**:  4 mining pools control $>$50% of Bitcoin hashrate
-- **Wealth concentration**:  2% of addresses hold  95% of Bitcoin (caveat: addresses ≠ people—exchange addresses pool millions of users' funds)
+- **Mining concentration**: ≈4 mining pools control >50% of Bitcoin hashrate
+- **Wealth concentration**: ≈2% of addresses hold ≈95% of Bitcoin (caveat: addresses ≠ people—exchange addresses pool millions of users' funds)
 - **Development centralized**: Small number of core developers make key decisions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
-
 :::
 
-<!-- TODO diagram 6: TikZ picture at source line ~691 (9 lines). Rebuild per chapters/README.md. -->
-![](diagrams/05/fig06.svg){.diagram fig-alt="TODO"}
+![](diagrams/05/bitcoin-concentration.svg){.diagram width="78%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given, and that addresses are not people."}
+
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 
-## The Environmental Critique
+## The Environmental Critique {.smaller .build}
+
+::: {.prose}
+Treat per-transaction figures with care: they divide total mining energy by transaction count, and mining energy does not scale with transaction volume. Miners burn essentially the same electricity whether a block carries three thousand transactions or three. The honest claim is about total network consumption, not any individual payment.
+:::
+
+![](../images/gen/05/cooling-tower.png){.illus .pending fig-alt="A tall power-station cooling tower with an amber coin rising out of its steam."}
 
 ::: {.box .objection}
 ### Bitcoin's Energy Consumption (2025)
 
-- Annual electricity:  150–175 TWh (comparable to Poland or Argentina)
-- “Per-transaction” figures ( 1,400 kWh) are a **contested metric**: mining energy doesn't scale with transaction count, so dividing one by the other can mislead
-- E-waste:  20,000+ tonnes annually from mining hardware
-
+- Annual electricity: ≈150–175 TWh (comparable to Poland or Argentina)
+- “Per-transaction” figures (≈1,400 kWh) are a **contested metric**: mining energy doesn't scale with transaction count, so dividing one by the other can mislead
+- E-waste: ≈20,000+ tonnes annually from mining hardware
 :::
 
 | **Entity** | **Annual TWh** |
 |------------------------------------|------------------------|
-| Bitcoin network |  150–175 |
-| Poland (country) |  170 |
-| Google (global) |  33 |
-| Ethereum (post-merge) |  0.02 |
+| Bitcoin network | ≈150–175 |
+| Poland (country) | ≈170 |
+| Google (global) | ≈33 |
+| Ethereum (post-merge) | ≈0.02 |
 
 **Counterargument**: Proof of Stake (Ethereum) uses 99.9% less energy; some mining uses renewable/stranded energy.
 
-## Case Study: Silk Road and Ross Ulbricht
+## Case Study: Silk Road and Ross Ulbricht {.build}
+
+![](../images/gen/05/onion-layers.png){.illus .pending fig-alt="A cut-open onion with many layers and a small amber coin at its core."}
 
 ::: {.box .case}
 ### The Dark Web Marketplace
@@ -596,11 +695,15 @@ Does enabling criminal activity invalidate the technology, or is it a feature (l
 
 # Part IV: The Case FOR Regulation
 
-## You Be the Judge: Ulbricht's Sentence
+::: {.prose}
+Mainstream economists, central bankers, and financial regulators have generally been skeptical of cryptocurrency. Understanding why sophisticated observers hold these views requires examining the strongest arguments for regulation.
+:::
 
-<!-- PART IV: THE CASE FOR REGULATION %% -->
+## You Be the Judge: Ulbricht's Sentence {.smaller .build}
+
 <!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+
+![](../images/gen/05/three-benches.png){.illus .pending fig-alt="Three identical podiums in a row, the middle one raised higher and holding an amber gavel."}
 
 ::: {.box .case}
 ### The record
@@ -629,7 +732,7 @@ Cryptocurrency skeptics include most academic economists, central bankers, secur
 ::: {.box .quote}
 ### Quote
 
-“Whether it goes up or down... I'm pretty sure of is that it doesn't produce anything.” 
+“Whether it goes up or down... I'm pretty sure of is that it doesn't produce anything.”
 
 —Warren Buffett
 :::
@@ -637,14 +740,14 @@ Cryptocurrency skeptics include most academic economists, central bankers, secur
 ::: {.box .quote}
 ### Quote
 
-“In my life, I try to avoid things that are stupid and evil and make me look bad... and bitcoin does all three.” 
+“In my life, I try to avoid things that are stupid and evil and make me look bad... and bitcoin does all three.”
 
 —Charlie Munger (2022)
 :::
 
 Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shiller.
 
-## Argument 1: Consumer Protection
+## Argument 1: Consumer Protection {.build}
 
 ::: {.box .argument}
 ### The Consumer Protection Argument
@@ -654,7 +757,6 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 3. “Pump and dump” schemes, rug pulls, fake projects are endemic
 4. Volatility causes devastating losses for unsophisticated investors
 5. **Therefore**: Regulation is necessary to protect ordinary people
-
 :::
 
 **Examples of fraud**:
@@ -665,7 +767,7 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 
 **FOMO psychology**: Social media hype drives irrational investment.
 
-## Argument 2: Financial Stability
+## Argument 2: Financial Stability {.build}
 
 ::: {.box .argument}
 ### The Systemic Risk Argument
@@ -675,7 +777,6 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 3. Stablecoins create “shadow banking” risks without regulation
 4. Leverage and derivatives amplify risks
 5. **Therefore**: Crypto threatens broader financial stability
-
 :::
 
 **Example**: Terra/Luna collapse (May 2022)—\$40–60 billion evaporated in days.
@@ -684,7 +785,7 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 
 **Historical parallel**: 2008 financial crisis began with unregulated financial instruments (CDOs, CDS).
 
-## Argument 3: Enabling Crime
+## Argument 3: Enabling Crime {.smaller .build}
 
 ::: {.box .argument}
 ### The Criminal Enablement Argument
@@ -697,13 +798,16 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 | 2022 | \$1.7 billion | Ronin Bridge (\$620M) |
 | 2023 | \$660 million | Multiple exchanges |
 | 2024 | \$1.3 billion | DMM Bitcoin (\$308M) |
-| 2025 | \$2.02 billion | Bybit ( \$1.4–1.5B) |
+| 2025 | \$2.02 billion | Bybit (≈\$1.4–1.5B) |
 | **Total** | **\$6.75 billion** | Funds weapons programs |
 
 [Source: Chainalysis year-end data, Dec. 2025]{.credit}
+
 **Key Point**: State-sponsored hackers funding nuclear weapons development.
 
-## Argument 4: The “Greater Fool” Theory
+## Argument 4: The “Greater Fool” Theory {.build}
+
+![](../images/gen/05/tulip-bubble.png){.illus .pending fig-alt="An amber tulip floating inside a large soap bubble that is just about to burst."}
 
 ::: {.box .argument}
 ### The Speculative Bubble Argument
@@ -712,22 +816,19 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 2. Value depends entirely on finding someone to pay more later
 3. Eventually, greater fools run out—bubble bursts
 4. **Therefore**: Cryptocurrency is not a legitimate asset class
-
 :::
 
 ::: {.box .quote}
 ### Quote
 
-“If you told me you own all of the bitcoin in the world and you offered it to me for \$25, I wouldn't take it because what would I do with it?” 
+“If you told me you own all of the bitcoin in the world and you offered it to me for \$25, I wouldn't take it because what would I do with it?”
 
 —Warren Buffett (2022)
 :::
 
 **The tulip analogy**: Speculative manias are nothing new (Dutch tulip mania, 1637).
 
-## Argument 5: Regulatory Arbitrage and Tax Evasion
-
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Argument 5: Regulatory Arbitrage and Tax Evasion {.smaller .build}
 
 ::: {.box .argument}
 ### The Democratic Governance Argument
@@ -737,7 +838,6 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 3. Regulatory arbitrage undermines labor, environmental, consumer protections
 4. “If you can't beat them, join them”—regulatory race to the bottom
 5. **Therefore**: Cryptocurrency undermines democratic governance
-
 :::
 
 **Philosophical point**: Oliver Wendell Holmes Jr.: “Taxes are the price we pay for a civilized society.”
@@ -750,12 +850,12 @@ Tax evasion = free-riding on public goods others pay for.
 Is avoiding taxes through crypto different from using offshore accounts or other tax havens?
 :::
 
-## Case Study: The FTX Collapse and Sam Bankman-Fried
+## Case Study: The FTX Collapse and Sam Bankman-Fried {.build}
 
 ::: {.box .case}
 ### The Rise and Fall
 
-**Sam Bankman-Fried**: MIT physics graduate, “effective altruist,” crypto wunderkind. 
+**Sam Bankman-Fried**: MIT physics graduate, “effective altruist,” crypto wunderkind.
 
 **FTX**: Founded 2019, grew to \$32 billion valuation, celebrity endorsements (Tom Brady, Larry David).
 :::
@@ -770,17 +870,19 @@ Is avoiding taxes through crypto different from using offshore accounts or other
 
 Judge Kaplan: “There was a risk that this man will be in a position to do something very bad in the future, and it's not a trivial risk.”
 
-## Case Study: Terra/Luna and Do Kwon
+## Case Study: Terra/Luna and Do Kwon {.build}
+
+![](../images/gen/05/death-spiral.png){.illus .pending fig-alt="A coin spiralling downward inside a funnel, with a second coin tumbling after it."}
 
 ::: {.box .case}
 ### Algorithmic Stablecoin Failure
 
-**Terra/Luna**: UST “stablecoin” maintained \$1 peg through algorithmic arbitrage with LUNA token—no actual reserves. 
+**Terra/Luna**: UST “stablecoin” maintained \$1 peg through algorithmic arbitrage with LUNA token—no actual reserves.
 
 **Do Kwon**: Founder, known for dismissing critics as “poor.”
 :::
 
-{**The collapse** (May 2022): UST lost its peg, triggering “death spiral.” \$40–60 billion destroyed in days. Triggered cascade affecting Celsius, Three Arrows Capital, FTX.}
+**The collapse** (May 2022): UST lost its peg, triggering “death spiral.” \$40–60 billion destroyed in days. Triggered cascade affecting Celsius, Three Arrows Capital, FTX.
 
 **Aftermath**:
 
@@ -795,10 +897,15 @@ Judge Kaplan: “There was a risk that this man will be in a position to do some
 
 # Part V: Criticisms of Regulation Arguments
 
-## Critique: Traditional Finance Also Has Problems
+::: {.prose}
+Advocates respond with several counter-arguments. Some are *tu quoque* arguments ("you too": traditional finance has similar problems); others raise genuine concerns about regulatory competence, capture, and the practicalities of regulating a global decentralized system.
+:::
 
-<!-- PART V: CRITICISMS OF REGULATION ARGUMENTS %% -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Critique: Traditional Finance Also Has Problems {.build}
+
+::: {.prose}
+The response is not that the comparison is wrong, but that it is a *tu quoque*. The question is whether regulation would make crypto better, not whether traditional finance is good.
+:::
 
 ::: {.box .objection}
 ### Response to Regulation Arguments
@@ -806,8 +913,7 @@ Judge Kaplan: “There was a risk that this man will be in a position to do some
 - 2008 crisis was caused by *regulated* banks, not crypto
 - HSBC, Deutsche Bank laundered billions for cartels—small fines, no executives jailed
 - Fraud exists everywhere; crypto is just newer
-- “Illicit use” is small percentage of crypto transactions ( 0.5–1%)
-
+- “Illicit use” is small percentage of crypto transactions (≈0.5–1%)
 :::
 
 **The double standard**: Why hold crypto to higher standard than traditional finance?
@@ -820,7 +926,7 @@ Judge Kaplan: “There was a risk that this man will be in a position to do some
 Should we compare crypto to an ideal financial system, or to the actual one we have?
 :::
 
-## Critique: Innovation Requires Permissionless Experimentation
+## Critique: Innovation Requires Permissionless Experimentation {.build}
 
 ::: {.box .objection}
 ### Response to Precautionary Regulation
@@ -830,7 +936,6 @@ Should we compare crypto to an ideal financial system, or to the actual one we h
 - Regulators often don't understand the technology they're regulating
 - Innovation happens at the margins; regulation protects incumbents
 - Some beneficial uses only emerge through experimentation
-
 :::
 
 **Historical examples**: SEC was initially hostile to money market funds, ATMs, online trading—all now mainstream.
@@ -843,7 +948,7 @@ Should we compare crypto to an ideal financial system, or to the actual one we h
 How long should we wait before regulating a potentially harmful technology?
 :::
 
-## Critique: Regulatory Capture and Incumbent Protection
+## Critique: Regulatory Capture and Incumbent Protection {.build}
 
 ::: {.box .objection}
 ### Response to “Expert Consensus”
@@ -853,7 +958,6 @@ How long should we wait before regulating a potentially harmful technology?
 - “Experts” failed to predict 2008 crisis—why trust them on crypto?
 - Regulatory capture: Industries often control their regulators
 - CBDCs may be the real agenda—total financial surveillance
-
 :::
 
 **Public choice theory**: Regulators act in their own interest, not public interest.
@@ -866,9 +970,11 @@ How long should we wait before regulating a potentially harmful technology?
 How do we distinguish legitimate expertise from self-interested gatekeeping?
 :::
 
-## Critique: The International Coordination Problem
+## Critique: The International Coordination Problem {.smaller .build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+When China banned Bitcoin mining in 2021, miners did not stop; they moved. Prohibiting a borderless technology has rarely worked: alcohol prohibition, drug prohibition, and attempts to regulate the internet all show the difficulty of using national law against globally accessible activity. This does not make regulation futile, since institutional investment and exchange operations are anchored in specific jurisdictions.
+:::
 
 ::: {.box .objection}
 ### Response to National Regulation
@@ -878,7 +984,6 @@ How do we distinguish legitimate expertise from self-interested gatekeeping?
 - Regulatory arbitrage: Projects relocate to friendly jurisdictions
 - Prohibition doesn't work (alcohol, drugs, etc.)
 - Better to regulate and engage than ban and lose oversight
-
 :::
 
 **Example**: China banned crypto mining in 2021; miners moved to US, Kazakhstan, Russia. Adoption continued globally.
@@ -893,30 +998,34 @@ Is crypto more like the internet (hard to regulate) or like banking (heavily reg
 
 # Part VI: The Future and Conclusion
 
-## Central Bank Digital Currencies (CBDCs)—A Middle Path?
+::: {.prose}
+Cryptocurrency has prompted governments to consider issuing their own digital currencies. Central Bank Digital Currencies use some of the same blockchain-derived technology, but are issued and controlled by central banks under full government authority [@atlanticcouncil_cbdc_tracker].
+:::
 
-<!-- PART VI: THE FUTURE AND CONCLUSION %% -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+## Central Bank Digital Currencies (CBDCs)—A Middle Path? {.smaller .build}
+
+::: {.prose}
+The same technology that could democratize finance could enable total financial surveillance: a CBDC could be programmed with expiration dates, or restrictions that make money unusable for disfavored purchases. The U.S. position rests on an executive order [@eo_14178_cbdc_2025], which binds only the executive branch and can be revoked by a later president.
+:::
+
 **CBDCs**: Digital currency issued by central banks. Adopts crypto's technology while rejecting its philosophy.
 
 | **Country** | **Status** | **Notes** |
 |----------|--------------|------------------------------------|
 | Bahamas | Launched (2020) | Sand Dollar—first CBDC; under 1% of currency in circulation |
 | Jamaica | Launched (2022) | JAM-DEX; stalled on merchant terminals |
-| Nigeria | Launched (2021) | eNaira:  13M wallets, **98.5% never used** |
+| Nigeria | Launched (2021) | eNaira: ≈13M wallets, **98.5% never used** |
 | China | Pilot | e-CNY: 230M personal wallets |
 | EU | In negotiation | Digital Euro: pilot 2027, issuance 2029 at the earliest |
 | **USA** | **Prohibited** | By executive order (2025); statutory ban still pending |
 
-[Atlantic Council CBDC Tracker ( 146 jurisdictions exploring, mid-2026)]{.credit}
+[Atlantic Council CBDC Tracker (≈146 jurisdictions exploring, mid-2026)]{.credit}
 
-{**Benefits**: financial inclusion, payment efficiency, monetary policy tools. **Concerns**: **total financial surveillance**, programmable restrictions.
+**Benefits**: financial inclusion, payment efficiency, monetary policy tools. **Concerns**: **total financial surveillance**, programmable restrictions.
 
-**Note the pattern**: every country that launched a retail CBDC struggles with adoption. Nigeria repositioned the eNaira as back-end infrastructure in 2026, while a *privately* issued naira stablecoin gained traction voluntarily. Can adoption be mandated?}
+**Note the pattern**: every country that launched a retail CBDC struggles with adoption. Nigeria repositioned the eNaira as back-end infrastructure in 2026, while a *privately* issued naira stablecoin gained traction voluntarily. Can adoption be mandated?
 
-## Key Concepts
-
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 2)
 
 **Satoshi Nakamoto**
 :   (pseudonym) published the Bitcoin whitepaper in 2008, proposing a peer-to-peer electronic cash system that eliminates the need for trusted third parties through cryptographic proof.
@@ -925,10 +1034,12 @@ Is crypto more like the internet (hard to regulate) or like banking (heavily reg
 :   (*Denationalization of Money*, 1976) argued that government monopolies on currency cause inflation and instability; competing private currencies would serve citizens better—a key intellectual ancestor of crypto ideology.
 
 **The cypherpunk movement**
-:   (1980s--90s) argued that privacy is necessary for an open society and that cryptography is the tool to achieve it. Bitcoin emerged from this tradition.
+:   (1980s–90s) argued that privacy is necessary for an open society and that cryptography is the tool to achieve it. Bitcoin emerged from this tradition.
 
 **Fiat currency**
 :   is money backed by government authority alone (not gold or commodities). The 1971 Nixon Shock ended dollar-gold convertibility, inaugurating the current purely fiat era.
+
+## Key Concepts (2 of 2)
 
 **Blockchain**
 :   is the distributed ledger technology underlying most cryptocurrencies: a chain of cryptographically linked blocks, replicated across nodes, making records tamper-evident without a central authority.
@@ -943,4 +1054,14 @@ Is crypto more like the internet (hard to regulate) or like banking (heavily reg
 ### Discussion
 
 After considering all arguments, what's your view? Should crypto be banned, regulated, or left alone?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Lydian electrum coin (*trite*), c. 620–600 BCE: public domain. Rai (stone money), Yap, Federated States of Micronesia: public domain.
+
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/05/`. The Bitcoin supply chart is computed from the protocol's halving schedule (50 BTC per block, halving every 210,000 blocks, 21 million cap).
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the bank run, the shared ledgers, the mining rig, the genesis newspaper, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

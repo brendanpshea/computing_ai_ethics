@@ -114,10 +114,6 @@ Non-rivalrous, Hard to exclude
 
 ## The Four Types of Intellectual Property
 
-::: {.prose}
-The differences matter because debates conflate them: arguments that work for patents may not apply to copyright.
-:::
-
 | Type | Protects | Duration | Example |
 |--------|------------------------|----------------|------------|
 | **Copyright** | Creative expression (books, music, code) | Life + 70 years (US) | Harry Potter novels |
@@ -189,10 +185,6 @@ Patents differ from copyright in requiring public disclosure. The theory is a fa
 **Key tension**: Encourages innovation vs. blocks follow-on innovation
 
 ## Thomas Edison: The Patent Machine
-
-::: {.prose}
-Edison's laboratory output was remarkable. But his aggressive patent strategies, especially in the "War of Currents" against Nikola Tesla and George Westinghouse, are widely seen as having retarded adoption of the superior AC system. He used IP as a competitive weapon, not merely a reward for invention.
-:::
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -405,8 +397,6 @@ In 1975 ABC broadcast *Monty Python's Flying Circus* with roughly a quarter of t
 The bargain is explicit in patent law, which requires disclosure for the monopoly, and implicit in copyright, which expires. Working properly it balances incentive against access: neither so weak that creators cannot recoup their investment, nor so strong as to be a permanent monopoly on knowledge.
 :::
 
-![](../images/gen/04/enclosure.png){.illus .pending fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
-
 **The bargain**: Society grants **temporary monopoly**; creator gets **compensation**; public eventually gets access.
 
 ::: {.steps .across}
@@ -415,6 +405,8 @@ The bargain is explicit in patent law, which requires disclosure for the monopol
 3. **Public Domain** Free for all
 :::
 [Time]{.caption}
+
+![](../images/gen/04/enclosure.png){.illus .pending fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
 
 **Is this bargain still working?** Terms keep **extending**; enforcement **expanding**; IP concentrating in **fewer hands**.
 
@@ -678,10 +670,6 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 
 ## Case Study: Patent Trolls and Strategic Litigation
 
-::: {.prose}
-A patent suit costs two to five million dollars to defend through trial, so settling for $100,000–$500,000 is rational even for a defendant certain to win. Trolls acquire vaguely worded patents covering broad concepts and threaten companies that do make things.
-:::
-
 ![](../images/gen/04/patent-troll.png){.illus .pending fig-alt="A hunched figure under a stone bridge holds out a sack while a small cart waits."}
 
 ::: {.box .case}
@@ -755,10 +743,6 @@ One pattern is "mutually assured IP destruction": any giant that sued another co
 
 ## Terms of Service as IP Instruments
 
-::: {.prose}
-A typical ToS offers IP-like control without copyright's limitations: no fair use, no term limit, no public domain, in a contract of adhesion signed by users with no alternative.
-:::
-
 **The hidden contract**: Every platform has ToS; users must agree to access service; terms grant platforms **extensive rights** over user content.
 
 **Typical ToS provisions**:
@@ -796,10 +780,6 @@ Have you ever read a Terms of Service agreement? Should they be regulated?
 **The stakes**: Foundational question for software industry competition.
 
 ## Case Study: Right to Repair Movement
-
-::: {.prose}
-If you cannot repair, modify, or resell a product, in what sense do you own it? A farmer locked out of a tractor's diagnostics may wait days for a technician rather than fix it in hours.
-:::
 
 ![](../images/gen/04/locked-tractor.png){.illus .pending fig-alt="A tractor with a padlock clamped over its hood and a wrench leaning against the wheel."}
 

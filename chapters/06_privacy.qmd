@@ -138,7 +138,7 @@ Which type of privacy do you value most?
 Snowden's quip highlights a structural error in the "nothing to hide" argument. Rights protect categories of action, not just the uses we happen to have for them now: you need not be planning to speak dangerously to value free speech, or be hiding anything shameful to value privacy.
 :::
 
-## Why Privacy Matters—Intrinsic Arguments
+## Why Privacy Matters—Intrinsic Arguments {.smaller}
 
 ::: {.prose}
 On this view, being observed without consent is intrinsically degrading: it treats you as an object of scrutiny rather than a subject with your own perspective. And who we are is partly defined by the boundaries we maintain between ourselves and the world.
@@ -306,7 +306,7 @@ In a Carnegie Mellon experiment, shoppers received either a \$10 gift card that 
 :::
 :::
 
-## The Panopticon: Architecture of Surveillance
+## The Panopticon: Architecture of Surveillance {.smaller}
 
 ::: {.prose}
 Bentham's genius was not physical constraint but the psychological kind: the prisoner who cannot tell whether he is watched must behave as if he always is. The external gaze becomes internal self-regulation — the chilling effect, behavior modified not by coercion but by the mere possibility of observation.
@@ -517,8 +517,6 @@ Within a decade, most Americans carried a device that tracked their location con
 
 ## The Current Landscape (2020s)
 
-![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
-
 **New technologies**:
 
 - AI and machine learning power facial recognition and predictive systems.
@@ -527,6 +525,10 @@ Within a decade, most Americans carried a device that tracked their location con
 - Generative AI systems train on vast troves of personal data.
 
 **COVID-19 impact**: Contact tracing, health passports, remote work surveillance
+
+## The Data Broker Economy {.smaller .build}
+
+![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
 
 | **Data Broker Stats** |  |
 |-----------------------------------------------|-------------|
@@ -810,7 +812,7 @@ Proponents argue surveillance is necessary for security, justice, and public saf
 
 Let's examine one of these arguments more carefully...
 
-## The Deterrence Argument (Standard Form) {.build}
+## The Deterrence Argument (Standard Form) {.smaller .build}
 
 ::: {.box .pro}
 ### Argument for Surveillance
@@ -844,7 +846,7 @@ Critics argue surveillance threatens liberty, equality, and democracy:
 
 Let's examine one of these arguments more carefully...
 
-## The Chilling Effects Argument (Standard Form) {.build}
+## The Chilling Effects Argument (Standard Form) {.smaller .build}
 
 ![](../images/gen/06/chilling-speech.png){.illus .pending fig-alt="A speech bubble made of horizontal bars with a frosted lower edge hung with small icicles, and an amber snowflake-like star above it."}
 
@@ -885,6 +887,8 @@ In a November 2013 survey of more than 520 American writers, PEN America found t
 3. Therefore, law-abiding citizens are not harmed by surveillance.
 4. Therefore, law-abiding citizens should not oppose surveillance.
 :::
+
+## The “Nothing to Hide” Argument: Six Problems {.build}
 
 ::: {.box .objection}
 ### Multiple Problems
