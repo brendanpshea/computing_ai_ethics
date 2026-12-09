@@ -1,0 +1,56 @@
+# One source per chapter, rendered in place to two views:
+#   NN_name.html          the textbook page: linear, reflowable, accessible
+#   NN_name-slides.html   the reveal.js lecture deck
+# Built files are gitignored; see chapters/README.md.
+project:
+  type: default
+  render:
+    - "[0-9][0-9]_*.qmd"
+
+author: "Brendan Shea, PhD"
+institute: "Rochester Community and Technical College · PHIL 1150: Computing and AI Ethics"
+lang: en
+bibliography: ../refs.bib
+csl: ../apa.csl
+link-citations: true
+reference-section-title: References
+
+include-in-header: theme/fonts.html
+
+filters:
+  - filters/views.lua
+
+format:
+  revealjs:
+    theme: [default, theme/ethics.scss, theme/components.scss]
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 2.0
+    center: false
+    slide-number: c/t
+    hash: true
+    history: true
+    progress: true
+    controls: auto
+    transition: none
+    navigation-mode: linear
+    slide-level: 2
+    auto-stretch: false
+    fig-align: center
+    menu: true
+    overview: true
+    pdf-separate-fragments: false
+    citations-hover: true
+    html-math-method: mathjax
+    template-partials:
+      - theme/title-slide.html
+  html:
+    theme: [cosmo, theme/book.scss, theme/components.scss]
+    toc: true
+    toc-depth: 2
+    toc-title: "In this chapter"
+    number-sections: false
+    citations-hover: true
+    embed-resources: false

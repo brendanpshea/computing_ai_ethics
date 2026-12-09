@@ -40,3 +40,13 @@ Thumbs.db
 
 # Machine-specific Puppeteer config for the docx build (see .example)
 scripts/puppeteer-config.json
+
+# Quarto chapters: sources live in chapters/*.qmd; both rendered views (the
+# textbook page and the reveal.js deck) and their support files are build
+# output, published by the deploy script, never committed.
+chapters/[0-9][0-9]_*.html
+chapters/*_files/
+chapters/.quarto/
+chapters/site_libs/
+# TTF copies of the bundled woff2 fonts, unpacked on demand by build-diagrams.py
+chapters/theme/fonts/.ttf/

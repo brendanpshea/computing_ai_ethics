@@ -1,0 +1,10 @@
+// Why Definition Matters: one definition, three downstream questions.
+digraph {
+  ranksep=0.6; nodesep=0.5;
+  def [label=<<b>How we define “AI”</b>>, color="@navy", fillcolor="@navy", fontcolor="white", fontsize=17];
+  node [margin="0.25,0.14"];
+  cap   [label=<<b>Capabilities</b><br/><font point-size="13.5">What can it do?<br/>Is this “real” AI?</font>>, color="@green", fillcolor="@green-tint"];
+  risk  [label=<<b>Risks</b><br/><font point-size="13.5">How dangerous is it?<br/>What gets regulated?</font>>, color="@gold", fillcolor="@gold-tint"];
+  moral [label=<<b>Moral status</b><br/><font point-size="13.5">Does it deserve rights?<br/>Can it suffer?</font>>, color="@purple", fillcolor="@purple-tint"];
+  def -> cap; def -> risk; def -> moral;
+}

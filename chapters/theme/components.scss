@@ -1,0 +1,260 @@
+/*-- scss:defaults --*/
+// Shared by the reveal.js deck (ethics.scss) and the linear handout
+// (handout.scss). Colours mirror html/styles.css and the old LaTeX preamble,
+// so a red box means "objection" in every format the course ships.
+$navy:   #1E3A5F;
+$amber:  #D4880A;
+$blue:   #1A4A7A;
+$green:  #2E7D32;
+$red:    #B93226;
+$gold:   #9A6408;   // darker than the LaTeX gold: 4.5:1 on its own tint
+$gray:   #4F5967;
+$purple: #6A3093;
+$ink:    #1B2430;
+$paper:  #FBFAF7;
+$rule:   #D9DDE3;
+$sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+
+// ---- Boxes -----------------------------------------------------------------
+//   ::: {.box .concept}
+//   ### Title        (becomes .box-title; see filters/views.lua)
+//   body
+//   :::
+// Kinds: argument concept note (blue) · pro example (green) · objection alert
+// (red) · case discussion (gold) · quote (gray) · profile (purple)
+$box-kinds: (
+  "argument": $blue, "concept": $blue, "note": $blue,
+  "pro": $green, "example": $green,
+  "objection": $red, "alert": $red,
+  "case": $gold, "discussion": $gold,
+  "quote": $gray, "profile": $purple
+);
+
+.box {
+  --c: #{$blue};
+  border-left: 0.22em solid var(--c);
+  background: color-mix(in srgb, var(--c) 7%, white);
+  border-radius: 0 0.3em 0.3em 0;
+  padding: 0.45em 0.8em 0.5em;
+  margin: 0.55em 0;
+  text-align: left;
+  display: flow-root;   // sit beside a floated illustration, not under it
+
+  > .box-title {
+    font-family: $sans;
+    font-size: 0.72em;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--c);
+    margin: 0 0 0.3em;
+    line-height: 1.25;
+    a { color: inherit; }
+  }
+  > :last-child { margin-bottom: 0; }
+  > .box-title + * { margin-top: 0; }
+}
+@each $name, $c in $box-kinds {
+  .box.#{$name} { --c: #{$c}; }
+}
+.box.quote { font-style: italic; em { font-style: normal; } > .box-title { font-style: normal; } }
+.box.profile {
+  background: white;
+  border: 1px solid $rule;
+  border-left: 0.22em solid var(--c);
+  > .box-title { text-transform: none; letter-spacing: 0; font-size: 0.9em; }
+}
+// Discussion prompts are the audience's turn, not content: outline, not fill.
+.box.discussion {
+  background: transparent;
+  border: 1.5px solid color-mix(in srgb, var(--c) 55%, white);
+  border-left: 0.22em solid var(--c);
+}
+.therefore { font-weight: 700; color: $blue; }
+
+// ---- Tables ----------------------------------------------------------------
+table, .reveal table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.5em 0 0.8em;
+  font-size: 0.8em;
+  line-height: 1.3;
+  th {
+    text-align: left;
+    color: $navy;
+    font-weight: 700;
+    border-bottom: 2px solid $navy;
+    padding: 0.3em 0.6em;
+  }
+  td {
+    border-bottom: 1px solid $rule;
+    padding: 0.32em 0.6em;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: 2px solid $navy; }
+  td:first-child { font-weight: 600; }
+}
+
+// ---- Steps: a linear process ------------------------------------------------
+//   ::: {.steps}            (add .across for a horizontal row)
+//   1. **Sense** Cameras, lidar
+//   :::
+.steps ol, .reveal .steps ol {
+  list-style: none;
+  margin: 0.4em 0;
+  width: 100%;
+  padding: 0;
+  counter-reset: step;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.steps li, .reveal .steps li {
+  list-style: none;
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+  padding: 0.3em 0.7em 0.3em 2.5em;
+  background: color-mix(in srgb, $blue 8%, white);
+  border-radius: 0.3em;
+  font-size: 0.85em;
+  line-height: 1.25;
+  strong { color: $navy; display: block; }
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0.55em;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  background: $blue;
+  color: white;
+  font-weight: 700;
+  font-size: 0.85em;
+  display: grid;
+  place-items: center;
+}
+.steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 1.15em;
+  top: 100%;
+  height: 0.5em;
+  border-left: 2px solid $blue;
+}
+.steps.across ol { flex-direction: row; }
+.steps.across li { flex: 1; }
+.steps.across li:not(:last-child)::after {
+  left: 100%; top: 50%; height: 0; width: 0.5em;
+  border-left: 0; border-top: 2px solid $blue;
+}
+
+// ---- Tape: a strip of cells with a read/write head --------------------------
+//   ::: {.tape}
+//   [0]{.cell} [1]{.cell .head} [1]{.cell}
+//   :::
+.tape { margin-bottom: 1.7em; }
+.tape p {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin: 0.3em 0 0;
+  font-family: ui-monospace, "IBM Plex Mono", Consolas, monospace;
+}
+.tape .cell {
+  width: 1.7em;
+  height: 1.7em;
+  display: grid;
+  place-items: center;
+  border: 2px solid $navy;
+  margin-left: -2px;
+  background: white;
+  font-weight: 600;
+  position: relative;
+}
+.tape .cell.blank { color: transparent; border-style: dashed; border-color: $rule; }
+.tape .cell.head { background: color-mix(in srgb, $amber 25%, white); }
+.tape .cell.head::after {
+  content: "▲ head";
+  position: absolute;
+  top: 115%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: $sans;
+  font-size: 0.6em;
+  font-weight: 600;
+  color: $navy;
+  text-align: center;
+  line-height: 1.1;
+}
+
+// ---- Tiles: a numbered grid of small picture cards --------------------------
+//   ::: {.tiles}
+//   ![Caption text](../images/gen/07/x.png)
+//
+//   ![Caption text](../images/gen/07/y.png)
+//   :::
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.3em 0.7em;
+  margin: 0.3em 0;
+  counter-reset: tile;
+  .quarto-figure, > figure, > p { margin: 0; min-width: 0; }
+  figure {
+    counter-increment: tile;
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    margin: 0;
+    padding: 0.22em 0.6em 0.22em 0.3em;
+    background: white;
+    border: 1px solid $rule;
+    border-radius: 0.4em;
+    height: 100%;
+    > p { margin: 0; flex: 0 0 auto; line-height: 0; }
+  }
+  img {
+    width: 3.8em;
+    height: 3.8em;
+    max-height: none;
+    object-fit: cover;
+    border-radius: 0.3em;
+    margin: 0;
+  }
+  figcaption {
+    font-size: 0.78em;
+    line-height: 1.25;
+    text-align: left;
+    color: $ink;
+    margin: 0;
+  }
+  figcaption::before {
+    content: counter(tile) ". ";
+    font-weight: 700;
+    color: $amber;
+  }
+}
+
+// ---- Images ----------------------------------------------------------------
+.diagram { display: block; margin: 0.4em auto; text-align: center; }
+.diagram svg { max-width: 100%; height: auto; }
+.diagram svg text { font-family: $sans; }
+.credit { display: block; font-size: 0.55em; color: $gray; line-height: 1.3; margin-top: 0.3em; }
+// Spot illustration set into the corner of a slide; text wraps around it.
+img.illus { float: right; width: 22%; margin: 0 0 0.4em 0.9em; border-radius: 0.4em; }
+img.photo { border-radius: 0.3em; }
+.pending { outline: 2px dashed $amber; outline-offset: -2px; }   // image slot awaiting generation
+
+.center { text-align: center; }
+.lead { font-size: 1.15em; line-height: 1.35; }
+.muted { color: $gray; }
+.caption { display: block; font-size: 0.72em; color: $gray; line-height: 1.3; text-align: center; margin-top: 0.3em; }

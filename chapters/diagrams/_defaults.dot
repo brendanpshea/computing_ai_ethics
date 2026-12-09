@@ -1,0 +1,7 @@
+  // House style, injected into every diagram by scripts/build-diagrams.py.
+  graph [bgcolor="transparent", fontname="IBM Plex Sans", fontsize=15, fontcolor="@ink",
+         nodesep=0.45, ranksep=0.55, pad=0.08, color="@rule", penwidth=1.2, labeljust="l"];
+  node  [shape=box, style="rounded,filled", fontname="IBM Plex Sans", fontsize=16, fontcolor="@ink",
+         color="@blue", fillcolor="@blue-tint", penwidth=1.4, margin="0.22,0.12"];
+  edge  [fontname="IBM Plex Sans", fontsize=13.5, fontcolor="@gray", color="@gray",
+         penwidth=1.6, arrowsize=0.85];

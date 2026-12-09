@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+// Linear "handout" rendering of a deck: one scrolling, reflowable page with
+// real headings. This is the accessible / printable / phone-friendly form.
+$font-family-sans-serif: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+$body-bg: #FBFAF7;
+$body-color: #1B2430;
+$link-color: #1A4A7A;
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+main.content { max-width: 46rem; }
+h1.title { color: $navy; }
+h1 { color: $navy; border-top: 5px solid $amber; padding-top: 0.5em; margin-top: 2.5em; font-size: 1.7rem; }
+h2 { color: $navy; font-size: 1.3rem; margin-top: 2.2em; padding-bottom: 0.2em; border-bottom: 1px solid $rule; }
+.columns { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.columns > .column { flex: 1 1 16rem; width: auto !important; min-width: 0; }
+img { max-width: 100%; height: auto; }
+img.photo { max-height: 22rem; }
+.tiles { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+dt { color: $navy; margin-top: 0.8em; }
+.credit { font-size: 0.8rem; }
+@media print {
+  #quarto-margin-sidebar, #TOC { display: none; }
+  h2 { break-after: avoid; }
+  .box, figure, table { break-inside: avoid; }
+}

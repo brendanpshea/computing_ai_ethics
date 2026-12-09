@@ -1,0 +1,8 @@
+// Russell & Norvig: the agent-environment loop.
+digraph {
+  ranksep=0.9;
+  agent [label=<<b>Agent</b><br/><font point-size="13.5">sensors → reasoning → actuators</font>>, color="@blue", fillcolor="@blue-tint"];
+  env   [label=<<b>Environment</b>>, color="@green", fillcolor="@green-tint"];
+  agent:sw -> env:nw [label="actions  "];
+  env:ne -> agent:se [label="  percepts"];
+}

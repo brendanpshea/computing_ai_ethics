@@ -1,0 +1,12 @@
+// Turing's imitation game: the interrogator sees only text from behind a screen.
+digraph {
+  ranksep=0.75; nodesep=0.7;
+  int [label=<<b>Interrogator</b><br/><font point-size="13.5">Which one is the machine?</font>>, color="@gold", fillcolor="@gold-tint"];
+  subgraph cluster_hidden {
+    label="Hidden behind a screen: text only"; labelloc=b; labeljust=c; style="dashed,rounded"; color="@gray"; fontcolor="@gray"; fontsize=12.5; margin=14;
+    human   [label=<<b>Human</b>>, color="@green", fillcolor="@green-tint"];
+    machine [label=<<b>Machine</b>>, color="@blue", fillcolor="@blue-tint"];
+  }
+  int -> human   [dir=both, label="  typed questions\l  and answers\l"];
+  int -> machine [dir=both];
+}

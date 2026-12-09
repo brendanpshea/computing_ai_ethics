@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="621pt" height="190.152pt" viewBox="0 0 621 190.152" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 190.152 
+L 621 190.152 
+L 621 0 
+L 0 0 
+L 0 190.152 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 61.099655 103.579403 
+L 185.976207 103.579403 
+L 185.976207 62.350783 
+L 61.099655 62.350783 
+z
+" clip-path="url(#pf19a58ef1f)" style="fill: #e2ede2; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 188.092759 150.992315 
+L 228.307241 150.992315 
+L 228.307241 109.763696 
+L 188.092759 109.763696 
+z
+" clip-path="url(#pf19a58ef1f)" style="fill: #f5e2e1; stroke: #b93226; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 230.423793 103.579403 
+L 277.693448 103.579403 
+L 277.693448 62.350783 
+L 230.423793 62.350783 
+z
+" clip-path="url(#pf19a58ef1f)" style="fill: #e2ede2; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 279.81 150.992315 
+L 320.024483 150.992315 
+L 320.024483 109.763696 
+L 279.81 109.763696 
+z
+" clip-path="url(#pf19a58ef1f)" style="fill: #f5e2e1; stroke: #b93226; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 322.141034 103.579403 
+L 552.845172 103.579403 
+L 552.845172 62.350783 
+L 322.141034 62.350783 
+z
+" clip-path="url(#pf19a58ef1f)" style="fill: #e2ede2; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 60.041379 106.671549 
+L 60.041379 23.183594 
+" clip-path="url(#pf19a58ef1f)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #1e3a5f; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 349.303448 106.671549 
+L 349.303448 23.183594 
+" clip-path="url(#pf19a58ef1f)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #1e3a5f; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 455.131034 106.671549 
+L 455.131034 6.176789 
+" clip-path="url(#pf19a58ef1f)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #1e3a5f; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 525.682759 106.671549 
+L 525.682759 23.183594 
+" clip-path="url(#pf19a58ef1f)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #1e3a5f; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 3.6 106.671549 
+L 617.4 106.671549 
+" clip-path="url(#pf19a58ef1f)" style="fill: none; stroke: #1b2430; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #2e7d32" x="68.507586" y="81.657659" transform="rotate(-0 68.507586 81.657659)">Early optimism</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #4f5967" x="68.507586" y="96.352248" transform="rotate(-0 68.507586 96.352248)">1956–1974</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #b93226" transform="translate(176.817578 165.450249)">First winter</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #b93226" transform="translate(177.21918 178.45064)">1974–1980</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #2e7d32" transform="translate(212.548113 41.769099)">Expert systems</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #2e7d32" transform="translate(223.0778 56.144099)">1980–1987</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #b93226" transform="translate(260.99064 165.450249)">Second winter</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #b93226" transform="translate(268.936421 178.45064)">1987–1993</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #2e7d32" x="329.548966" y="81.657659" transform="rotate(-0 329.548966 81.657659)">Machine learning era</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #4f5967" x="329.548966" y="96.352248" transform="rotate(-0 329.548966 96.352248)">1993–</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="63.568966" y="31.763594" transform="rotate(-0 63.568966 31.763594)">Dartmouth 1956</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="352.831034" y="31.763594" transform="rotate(-0 352.831034 31.763594)">Deep Blue 1997</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="458.658621" y="14.756789" transform="rotate(-0 458.658621 14.756789)">AlexNet 2012</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="529.210345" y="31.763594" transform="rotate(-0 529.210345 31.763594)">ChatGPT 2022</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #2e7d32" x="50.164138" y="86.325093" transform="rotate(-0 50.164138 86.325093)">boom</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #b93226" x="50.164138" y="133.738006" transform="rotate(-0 50.164138 133.738006)">winter</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf19a58ef1f">
+   <rect x="3.6" y="3.6" width="613.8" height="182.952"/>
+  </clipPath>
+ </defs>
+</svg>
