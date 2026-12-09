@@ -21,17 +21,17 @@ format:
 Hands up, yes or no, for each. **Commit** — no “it depends” yet.
 
 ::: {.tiles}
-![A chess engine that beats every human alive](../images/gen/07/chess-engine.png){.pending}
+![A chess engine that beats every human alive](../images/gen/07/chess-engine.png)
 
-![The spam filter that cleaned out your inbox this morning](../images/gen/07/spam-filter.png){.pending}
+![The spam filter that cleaned out your inbox this morning](../images/gen/07/spam-filter.png)
 
-![A thermostat that learns your schedule](../images/gen/07/thermostat.png){.pending}
+![A thermostat that learns your schedule](../images/gen/07/thermostat.png)
 
-![The autocomplete finishing your sentences as you text](../images/gen/07/autocomplete.png){.pending}
+![The autocomplete finishing your sentences as you text](../images/gen/07/autocomplete.png)
 
-![ChatGPT](../images/gen/07/chatbot.png){.pending}
+![ChatGPT](../images/gen/07/chatbot.png)
 
-![The system choosing which video you see next](../images/gen/07/video-feed.png){.pending}
+![The system choosing which video you see next](../images/gen/07/video-feed.png)
 :::
 
 ::: {.box .discussion}
@@ -40,9 +40,9 @@ Hands up, yes or no, for each. **Commit** — no “it depends” yet.
 Count your yes votes. Then say what **rule** you were applying — there is one, even if you have not put it into words.
 :::
 
-## The Answer: All of Them, and Then None of Them
+## The Answer: All of Them, and Then None of Them {.build}
 
-![](../images/gen/07/moving-goalposts.png){.illus .pending fig-alt="A goal on wheels rolling away from a ball left behind."}
+![](../images/gen/07/moving-goalposts.png){.illus fig-alt="A goal on wheels rolling away from a ball left behind."}
 
 Every item on that list was called **artificial intelligence** by serious researchers when it was new. Most stopped being called AI at the moment they started working reliably.
 
@@ -76,7 +76,7 @@ The difficulty is not merely semantic. How we define AI shapes what we build, wh
 :::
 
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: AI is the newest in our series of IT revolutions. It promises liberation (tool for productivity, creativity) and raises concerns about control (surveillance, job loss, autonomous weapons).
 
@@ -92,7 +92,7 @@ The difficulty is not merely semantic. How we define AI shapes what we build, wh
 Which previous lecture's concerns appear most urgent in the context of AI?
 :::
 
-## Why Definition Matters
+## Why Definition Matters {.build}
 
 ![](diagrams/07/definition-matters.svg){.diagram width="72%" fig-alt="A tree. At the top: how we define AI. It branches to three consequences. Capabilities: what can it do, and is this real AI? Risks: how dangerous is it, and what gets regulated? Moral status: does it deserve rights, and can it suffer?"}
 
@@ -104,7 +104,7 @@ The “AI” label carries weight: it influences funding decisions, public fear 
 If a law regulates “artificial intelligence,” who benefits from the definition being **vague**? Who benefits from it being **narrow**?
 :::
 
-## The Moving Goalposts Problem
+## The Moving Goalposts Problem {.build}
 
 ::: {.prose}
 Tesler's Theorem is named for the computer scientist Larry Tesler. His own wording was "Intelligence is whatever machines haven't done yet"; the snappier version, popularized by Douglas Hofstadter, is the one that stuck. Whenever an AI system succeeds at a task once thought to require genuine intelligence, that task tends to get reclassified as "mere computation."
@@ -226,14 +226,14 @@ Artificial intelligence did not arrive suddenly with ChatGPT. It has a rich and 
 :::
 
 
-## Prehistory—Dreams of Artificial Minds
+## Prehistory—Dreams of Artificial Minds {.build}
 
 ::: {.prose}
 What these visions share is the intuition that intelligence might be separable from biology. Babbage's Analytical Engine was a mechanical general-purpose computer never built in his lifetime, and it was in Lovelace's notes on this machine that the first serious philosophical argument about machine intelligence appeared.
 :::
 
 
-![](../images/gen/07/automaton.png){.illus .pending fig-alt="A statue-like mechanical figure with gears at its joints."}
+![](../images/gen/07/automaton.png){.illus fig-alt="A statue-like mechanical figure with gears at its joints."}
 
 **Ancient and medieval automata**: Hephaestus's golden robots in Greek myth; medieval clockwork figures; Descartes's speculation that animals are automata.
 
@@ -297,7 +297,7 @@ This objection—that machines merely follow instructions—remains central to d
 
 ::::
 
-## The Dartmouth Conference and Early AI (1956–1970s)
+## The Dartmouth Conference and Early AI (1956–1970s) {.build}
 
 ::: {.prose}
 The confidence is remarkable: a two-month effort was expected to make serious progress on machine learning, natural language processing, and artificial neural networks. The timelines proved wildly optimistic; the research agenda proved remarkably durable. The early symbolic approach was later nicknamed "Good Old-Fashioned AI" by the philosopher John Haugeland [@haugeland_ai_very_idea].
@@ -320,7 +320,7 @@ McCarthy, Minsky, Shannon, and Rochester coin “artificial intelligence” and 
 
 **Core idea**: Intelligence = manipulating symbols according to rules. This approach became known as “Good Old-Fashioned AI” (GOFAI) or Symbolic AI.
 
-## The AI Winters and Expert Systems {.smaller}
+## The AI Winters and Expert Systems {.smaller .build}
 
 ::: {.prose}
 Both "AI winters" — periods of funding collapse and disillusionment — followed the same pattern: narrow successes generated overconfident predictions about general capability; the predictions failed; funders withdrew. Every expert-system rule had to be hand-coded by extracting expertise from domain specialists, and the result was brittle — a rule base assembled from adult cases had no way of knowing it should not be applied to a six-year-old. The deeper problem is that human expertise is largely *tacit*: experts cannot fully articulate what they know.
@@ -346,7 +346,7 @@ Watson for Oncology was not an expert system in the 1980s sense — it used mode
 :::
 
 
-## Machine Learning—A Different Approach
+## Machine Learning—A Different Approach {.build}
 
 ::: {.prose}
 What the three paradigms have in common is that the human contribution moves upstream. Nobody writes the rules; people choose the data, the labels, or the reward. That is why questions about training data, labeling labor, and reward design became *ethical* questions rather than merely technical ones.
@@ -464,9 +464,9 @@ AI systems increasingly make consequential decisions about people's lives.
 
 **Common concerns**: Bias (reflecting historical discrimination), opacity (“black box” decisions), feedback loops (predictions become self-fulfilling), due process (how do you appeal an algorithm?).
 
-## Recommendation Systems and Algorithmic Curation
+## Recommendation Systems and Algorithmic Curation {.build}
 
-![](../images/gen/07/rabbit-hole.png){.illus .pending fig-alt="A figure at the mouth of a tunnel of video thumbnails spiralling away."}
+![](../images/gen/07/rabbit-hole.png){.illus fig-alt="A figure at the mouth of a tunnel of video thumbnails spiralling away."}
 
 Systems that predict what you'll want to see, buy, or do.
 
@@ -511,7 +511,7 @@ The 2017 transformer architecture made training language models at previously im
 You have used one of these systems. Describe one moment it seemed to **understand** you—and then say what else could explain that moment.
 :::
 
-## Two Changes Worth Naming {.smaller}
+## Two Changes Worth Naming {.smaller .build}
 
 ::: {.prose}
 Toby Ord pointed out in 2025 that charts showcasing inference scaling almost always put compute on a *logarithmic* x-axis [@ord_inference_scaling_2025]. A line that looks reassuringly straight on such a chart is not linear growth: compute — and therefore cost, and therefore electricity — must rise *exponentially* to buy each constant increment of capability.
@@ -560,7 +560,7 @@ We have surveyed what AI systems *do*. Now a deeper question: what would it *mea
 :::
 
 
-## Transition: From History to Philosophy
+## Transition: From History to Philosophy {.build}
 
 We've surveyed what AI systems *do*—from chess to self-driving cars to chatbots.
 
@@ -600,7 +600,7 @@ Rather than ask “Can machines think?” (too vague), Turing proposes an *opera
 
 ::::
 
-## The Turing Test Argument (Standard Form)
+## The Turing Test Argument (Standard Form) {.build}
 
 ::: {.prose}
 Turing's key philosophical move is *pragmatism* about mental concepts: he proposes an operational criterion grounded in the evidence we already use for other people. We cannot peer inside anyone else's mind; we infer intelligence from behavior.
@@ -625,7 +625,7 @@ Turing's key philosophical move is *pragmatism* about mental concepts: he propos
 Is behavioral equivalence sufficient for attributing thought?
 :::
 
-## Lady Lovelace's Objection
+## Lady Lovelace's Objection {.build}
 
 ::: {.box .case}
 ### Ada Lovelace on the Analytical Engine (1843)
@@ -666,7 +666,7 @@ Is behavioral equivalence sufficient for attributing thought?
 
 ::::
 
-## Lovelace vs. Turing (Argument and Response)
+## Lovelace vs. Turing (Argument and Response) {.build}
 
 :::: {.columns}
 ::: {.column width="46%"}
@@ -740,14 +740,14 @@ A thought experiment against “Strong AI”—the claim that a computer running
 :::
 
 ::: {.column width="45%"}
-![](../images/gen/07/chinese-room.png){.pending width="78%" fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
+![](../images/gen/07/chinese-room.png){width="78%" fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
 
 [**Chinese in → rule book → Chinese out.** Perfect answers, by following rules, without understanding a word.]{.caption}
 :::
 
 ::::
 
-## The Chinese Room Argument (Standard Form)
+## The Chinese Room Argument (Standard Form) {.build}
 
 ::: {.box .objection}
 ### Searle's Argument Against Strong AI
@@ -764,7 +764,7 @@ A thought experiment against “Strong AI”—the claim that a computer running
 
 **Implication**: Even if a system passes the Turing Test, this proves nothing about whether it understands anything.
 
-## Searle's Distinction: Weak vs. Strong AI
+## Searle's Distinction: Weak vs. Strong AI {.build}
 
 ::: {.box .concept}
 ### Two Versions of AI
@@ -778,7 +778,7 @@ A thought experiment against “Strong AI”—the claim that a computer running
 
 **Modern application**: ChatGPT exhibits remarkably intelligent behavior. But does it *understand* anything? Searle would say no—it's manipulating symbols without grasping their meaning.
 
-## The Systems Reply (Dennett and Others)
+## The Systems Reply (Dennett and Others) {.build}
 
 ::: {.box .pro}
 ### The Systems Reply
@@ -800,7 +800,7 @@ A thought experiment against “Strong AI”—the claim that a computer running
 Where does understanding reside? In parts, or in systems? Can it “emerge”?
 :::
 
-## Dennett's Functionalism
+## Dennett's Functionalism {.build}
 
 ::: {.box .pro}
 ### The Functionalist Argument
@@ -832,9 +832,9 @@ Read across the rows of the table and the disagreement turns out to be one disag
 
 **Unresolved question**: What *is* the relationship between syntax, semantics, and understanding? Neither side has conclusively established their position.
 
-## David Chalmers and Consciousness
+## David Chalmers and Consciousness {.build}
 
-![](../images/gen/07/zombie-twins.png){.illus .pending fig-alt="Two identical figures; one has a light glowing in its head, the other does not."}
+![](../images/gen/07/zombie-twins.png){.illus fig-alt="Two identical figures; one has a light glowing in its head, the other does not."}
 
 ::: {.box .concept}
 ### The Easy and Hard Problems
@@ -848,7 +848,7 @@ Even a complete neuroscience of information processing wouldn't explain why ther
 
 **The zombie thought experiment**: We can conceive of a being physically and functionally identical to us—but with no inner experience. If this is conceivable, consciousness isn't reducible to function.
 
-## The Hard Problem and AI
+## The Hard Problem and AI {.build}
 
 ::: {.box .objection}
 ### The Zombie Argument (Simplified)
@@ -875,7 +875,7 @@ The classical debates remain unresolved, but AI researchers and ethicists still 
 :::
 
 
-## Transition: From Philosophy to Practice
+## Transition: From Philosophy to Practice {.build}
 
 The classical debates remain unresolved. Philosophers still disagree about:
 
@@ -917,9 +917,9 @@ This definition covers chess engines, self-driving cars, recommendation systems,
 
 ::::
 
-## Russell's Critique: The Standard Model Problem
+## Russell's Critique: The Standard Model Problem {.build}
 
-![](../images/gen/07/king-midas.png){.illus .pending fig-alt="A crowned figure touches an apple, which turns to gold."}
+![](../images/gen/07/king-midas.png){.illus fig-alt="A crowned figure touches an apple, which turns to gold."}
 
 ::: {.box .objection}
 ### The Problem with Optimization
@@ -938,9 +938,9 @@ The “standard model” builds machines that optimize fixed objectives. @russel
 You get exactly what you ask for, not what you want. “Maximize happiness” → stimulate pleasure centers. “Cure cancer” → eliminate humans.
 :::
 
-## Russell's Solution: Human Compatible AI {.smaller}
+## Russell's Solution: Human Compatible AI {.smaller .build}
 
-![](../images/gen/07/off-switch.png){.illus .pending fig-alt="A robot calmly hands a person its own power switch."}
+![](../images/gen/07/off-switch.png){.illus fig-alt="A robot calmly hands a person its own power switch."}
 
 ::: {.box .pro}
 ### Three Principles for Beneficial Machines [@russell_human_compatible]
@@ -959,7 +959,7 @@ You get exactly what you ask for, not what you want. “Maximize happiness” �
 
 **Contrast**: A machine *certain* of its objective will resist shutdown—that would prevent goal achievement!
 
-## The Value Alignment Problem
+## The Value Alignment Problem {.build}
 
 ::: {.box .concept}
 ### The Core Challenge
@@ -982,9 +982,9 @@ How do we build AI systems whose goals remain aligned with human values as they 
 Can we ever fully specify human values? If not, what follows for AI development?
 :::
 
-## Floridi: AI as “Agency Without Intelligence”
+## Floridi: AI as “Agency Without Intelligence” {.build}
 
-![](../images/gen/07/dishwasher.png){.illus .pending fig-alt="A dishwasher with a pocket calculator leaning against it."}
+![](../images/gen/07/dishwasher.png){.illus fig-alt="A dishwasher with a pocket calculator leaning against it."}
 
 ::: {.box .concept}
 ### A Provocative Reframing [@floridi_ethics_ai]
@@ -1001,9 +1001,9 @@ AI systems aren't *intelligent* in the human sense—they are *successful agents
 
 **Implication**: Stop asking whether AI is “intelligent.” Ask what it can *do* and what that means for us.
 
-## Floridi: Enveloping—Adapting the World to AI {.smaller}
+## Floridi: Enveloping—Adapting the World to AI {.smaller .build}
 
-![](../images/gen/07/warehouse-robot.png){.illus .pending fig-alt="A wheeled robot follows a painted line between warehouse shelves."}
+![](../images/gen/07/warehouse-robot.png){.illus fig-alt="A wheeled robot follows a painted line between warehouse shelves."}
 
 ::: {.box .concept}
 ### The Enveloping Strategy
@@ -1022,7 +1022,7 @@ Rather than making AI smarter, we often make the environment simpler and more pr
 
 **Implication**: “AI can do X” sometimes means “AI can do X in environments we've carefully prepared.”
 
-## Floridi: How AI Succeeds Differently Than Humans
+## Floridi: How AI Succeeds Differently Than Humans {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1061,7 +1061,7 @@ Rather than making AI smarter, we often make the environment simpler and more pr
 
 **Neither better nor worse**—just *different*. Understanding this difference is crucial for knowing when to trust AI and when not to.
 
-## Floridi: Ethical Implications of Agency Without Intelligence
+## Floridi: Ethical Implications of Agency Without Intelligence {.build}
 
 ::: {.box .objection}
 ### Two Risks of Misunderstanding AI
@@ -1093,11 +1093,11 @@ Rather than making AI smarter, we often make the environment simpler and more pr
 No consensus exists, but there's a movement away from human-likeness as the primary criterion toward capability-focused definitions.
 
 
-## You Be the Judge: Does It Understand?
+## You Be the Judge: Does It Understand? {.build}
 
 A system holds a forty-minute conversation about a novel it was never explicitly taught. It picks up a joke, corrects itself, and asks a question nobody asked it to ask.
 
-![](../images/gen/07/four-benches.png){.illus .pending fig-alt="A judges' bench with four chairs and a gavel."}
+![](../images/gen/07/four-benches.png){.illus fig-alt="A judges' bench with four chairs and a gavel."}
 
 **Four benches. Each must rule, and each must state its test:**
 
@@ -1112,7 +1112,7 @@ A system holds a forty-minute conversation about a novel it was never explicitly
 Which bench's test could you **actually run** on a system in front of you tomorrow? A criterion nobody can apply is not doing the work you think it is.
 :::
 
-## Comparing Definitions—What Counts as AI?
+## Comparing Definitions—What Counts as AI? {.build}
 
 | **System** | **Turing Test** | **Searle (Strong)** | **Russell (Agent)** | **Floridi (Agency)** |
 |--------------|----------|----------|-------------|-------------|
@@ -1135,7 +1135,7 @@ We began by asking why it is hard to define artificial intelligence. The answer 
 :::
 
 
-## Implications for AI Research
+## Implications for AI Research {.build}
 
 How we define AI shapes what researchers try to build:
 
@@ -1152,7 +1152,7 @@ How we define AI shapes what researchers try to build:
 What *should* the goal of AI research be? Human-like intelligence? Useful capabilities? Something else entirely?
 :::
 
-## Implications for AI Ethics and Safety {.smaller}
+## Implications for AI Ethics and Safety {.smaller .build}
 
 | **If AI is...** | **Then key ethical concerns are...** |
 |------------------|------------------------------------------|
@@ -1216,5 +1216,5 @@ How would *you* define artificial intelligence—and does your definition commit
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/07/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were produced with an image-generation model from the prompts published in `chapters/prompts.md`, sheet 07-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were generated (Google Gemini, December 2026) from the prompts published in `chapters/prompts.md`, sheet 07-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

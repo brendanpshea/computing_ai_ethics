@@ -11,6 +11,7 @@
 --     title (announced as a level-3 heading) rather than a real heading.
 --  4. Part dividers (# headings) get their navy slide background.
 --       {.slide-only}     (div or span) dropped from the book view.
+--       ## Title {.build} the slide is revealed one step per click (see below).
 --       {.book-only}      (div or span) dropped from the slide view, without
 --                         becoming notes (figures, long tables, asides).
 
@@ -97,12 +98,63 @@ end
 
 -- Prose placed before the first heading is the chapter's opening paragraph in
 -- the book. A deck has no slide to hang it on as notes, so it is dropped there.
+--
+-- `## Title {.build}` reveals a slide one step at a time (deck only):
+--   * the first block is visible from the start
+--   * every later block appears on its own click: a paragraph, a box, a table,
+--     a diagram; a top-level list appears item by item; in a .columns layout
+--     the columns after the first appear one at a time
+--   * corner illustrations (.illus) and speaker notes never count as steps
+-- A box always arrives whole: its contents are one thought.
+local function is_illus(b)
+  if b.t ~= "Para" or #b.content ~= 1 or b.content[1].t ~= "Image" then return false end
+  return b.content[1].classes:includes("illus")
+end
+
+local function skip(b)   -- blocks that are not slide content
+  return b.t == "RawBlock" or is_illus(b)
+    or (b.t == "Div" and (b.classes:includes("prose") or b.classes:includes("book-only")))
+end
+
+local function step(b, first)
+  if b.t == "Div" and b.classes:includes("columns") then
+    local seen = first
+    for _, col in ipairs(b.content) do
+      if col.t == "Div" and col.classes:includes("column") then
+        if not seen then seen = true else col.classes:insert("fragment") end
+      end
+    end
+    return b
+  end
+  if first then return b end
+  if b.t == "BulletList" or b.t == "OrderedList" then
+    return pandoc.Div({ b }, pandoc.Attr("", { "incremental" }))
+  end
+  if b.t == "Div" then
+    b.classes:insert("fragment")
+    return b
+  end
+  return pandoc.Div({ b }, pandoc.Attr("", { "fragment" }))
+end
+
 local function lead_in(doc)
   if not is_slides then return nil end
-  local out, seen = pandoc.List(), false
+  local out, seen, building, first = pandoc.List(), false, false, true
   for _, b in ipairs(doc.blocks) do
-    if b.t == "Header" then seen = true end
-    if seen or not (b.t == "Div" and b.classes:includes("prose")) then out:insert(b) end
+    if b.t == "Header" then
+      seen = true
+      if b.level <= 2 then
+        building, first = b.classes:includes("build"), true
+      end
+      out:insert(b)
+    elseif not seen and b.t == "Div" and b.classes:includes("prose") then
+      -- dropped
+    elseif building and not skip(b) then
+      out:insert(step(b, first))
+      first = false
+    else
+      out:insert(b)
+    end
   end
   doc.blocks = out
   return doc

@@ -47,6 +47,8 @@ const W = 1280, H = 720, SAFE_BOTTOM = 28, SAFE_RIGHT = 40, TIGHT = 12;
     await page.goto('file://' + path.join(DIR, deck));
     await page.waitForFunction(() => window.Reveal && Reveal.isReady());
     await page.evaluate(() => document.fonts.ready);
+    // measure and photograph each slide fully built: hidden steps still need room
+    await page.addStyleTag({ content: '.reveal .fragment { opacity: 1 !important; visibility: visible !important; }' });
     const n = await page.evaluate(() => Reveal.getSlides().length);
     const rows = [];
     for (let i = 0; i < n; i++) {
@@ -84,13 +86,13 @@ const W = 1280, H = 720, SAFE_BOTTOM = 28, SAFE_RIGHT = 40, TIGHT = 12;
       if (r.broken.length) flag += ` IMG ${r.broken.join(', ')}`;
       if (r.pending) flag += ` PENDING x${r.pending}`;
       if (over > 0 || r.broken.length) bad++;
-      rows.push({ i: i + 1, title: r.title, flag: flag.trim(), density: /\bdense\b/.test(r.cls) ? 'dense' : /\bsmaller\b/.test(r.cls) ? 'smaller' : '' });
+      rows.push({ i: i + 1, title: r.title, flag: flag.trim(), build: /\bbuild\b/.test(r.cls), density: /\bdense\b/.test(r.cls) ? 'dense' : /\bsmaller\b/.test(r.cls) ? 'smaller' : '' });
     }
     await page.close();
     const flagged = rows.filter(r => r.flag);
     const tiers = rows.reduce((a, r) => (r.density && (a[r.density] = (a[r.density] || 0) + 1), a), {});
     console.log(`\n${deck}: ${n} slides, ${rows.filter(r => /OVERFLOW/.test(r.flag)).length} overflowing` +
-      `, density classes: ${JSON.stringify(tiers)}`);
+      `, density classes: ${JSON.stringify(tiers)}, stepped (.build): ${rows.filter(r => r.build).length}`);
     for (const r of flagged) console.log(`  ${String(r.i).padStart(3)}  ${r.title.slice(0, 52).padEnd(52)}  ${r.density.padEnd(7)} ${r.flag}`);
   }
   await browser.close();

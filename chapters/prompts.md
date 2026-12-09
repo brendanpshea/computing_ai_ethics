@@ -57,7 +57,7 @@ the slicer writes one `.svg` per cell.
 ## Sheet 07-A
 
 Lecture 7, *Introduction to Artificial Intelligence*.
-**Generated with:** _not yet generated_
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small

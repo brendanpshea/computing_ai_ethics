@@ -30,7 +30,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROMPTS = os.path.join(ROOT, "chapters", "prompts.md")
 PAPER = (251, 250, 247)   # $paper in the slide theme
-SIZE = 640                # px, output cell size
+SIZE = 560                # px, output cell size
 
 
 def cells_for(sheet):
@@ -90,7 +90,9 @@ def slice_raster(path, cells, outdir, preview):
         side = int(max(rt - l, b - t) * 1.08)
         tile = Image.new("RGB", (side, side), tuple(int(v) for v in bg))
         tile.paste(im.crop((l, t, rt, b)), ((side - (rt - l)) // 2, (side - (b - t)) // 2))
-        tile.resize((SIZE, SIZE), Image.LANCZOS).save(os.path.join(outdir, name + ".png"), optimize=True)
+        # flat art: an adaptive 256-colour palette is visually lossless and ~4x smaller
+        tile = tile.resize((SIZE, SIZE), Image.LANCZOS).quantize(256, method=Image.MEDIANCUT, dither=Image.NONE)
+        tile.save(os.path.join(outdir, name + ".png"), optimize=True)
         print("  wrote", name + ".png")
     if preview:
         p = im.copy()

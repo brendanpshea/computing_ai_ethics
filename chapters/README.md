@@ -96,6 +96,26 @@ every format this course ships:
 
 All of these are defined in `theme/components.scss`, which both views load.
 
+### Revealing a slide step by step
+
+Add `.build` to a slide heading and the deck reveals it one click at a time:
+
+```markdown
+## The Chinese Room Argument (Standard Form) {.build}
+```
+
+The first block shows at once. Each later block (paragraph, box, table,
+diagram) arrives on its own click; a top-level list arrives item by item; side
+by side columns arrive one at a time. A box always arrives whole, and a
+discussion box at the bottom therefore comes last, after the material it asks
+about. The book view ignores `.build`, and a printed or PDF deck shows every
+slide fully built.
+
+Use it where the order of ideas matters: an argument, then the reply; a claim,
+then the question about it. Leave it off reference slides (tables of terms,
+profiles, Key Concepts) that students should see whole. For finer control,
+Quarto's own `::: {.incremental}` and `. . .` pauses still work.
+
 ### Density
 
 reveal.js has a fixed canvas: an overfull slide runs off the bottom. In order
