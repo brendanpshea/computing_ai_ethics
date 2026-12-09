@@ -3,7 +3,7 @@ title: "Games and the Meaning of Life"
 subtitle: "Play, Virtue, and Human Flourishing in the Age of AI"
 lecture: 12
 title-slide-attributes:
-  data-background-image: ../images/fractal_12.png
+  data-background-image: theme/titles/12.svg
 format:
   html: default
   revealjs:
@@ -11,14 +11,13 @@ format:
 ---
 
 ::: {.prose}
-This lecture explores games — from ancient philosophy to modern video games — as a lens for thinking about virtue, meaning, and human flourishing. Section I introduces the philosophy of play through Johan Huizinga's *Homo Ludens* and the concept of the “magic circle.” Section II develops Bernard Suits' precise definition of a game in terms of **prelusory goals**, **constitutive rules**, and the **lusory attitude** (the voluntary acceptance of unnecessary obstacles), alongside Roger Caillois' four-part taxonomy and C. Thi Nguyen's argument that games are an art form for sculpting agency. Section III surveys the recurring **moral panic** pattern around new entertainment media — from Plato's suspicion of poetry through the 1950s comic-book hearings to the video game violence debates — and introduces Max Weber's Protestant work ethic as one source of cultural anxiety about play. Section IV examines the modern debate about video games: Craig Anderson's meta-analyses on aggression, Christopher Ferguson's methodological critique, the WHO's Gaming Disorder classification (ICD-11), Ryan and Deci's self-determination theory applied to problematic gaming, predatory loot-box design, Jane McGonigal's *Reality Is Broken*, and Ian Bogost's procedural rhetoric. Section V applies Aristotle's habituation account and Shannon Vallor's technomoral virtue framework. Section VI turns to Suits' deeper argument: in a world where all needs are automatically met, the only rational activity is *playing games*. Section VII connects Suits' utopia to AI, automation, and post-work society. Bibliography covers Suits, Huizinga, Caillois, Nguyen, McGonigal, Bogost, Keynes, Weber, Anderson, Ferguson, Przybylski, and the WHO.
+This lecture explores games, from ancient philosophy to modern video games, as a lens for thinking about virtue, meaning, and human flourishing. It begins with Huizinga's philosophy of play and Bernard Suits' precise definition of a game, turns to the recurring moral panics around new entertainment media and the modern debate about video games, applies Aristotle's habituation account and Shannon Vallor's technomoral virtues, and ends with Suits' deeper argument: in a world where all needs are automatically met, the only rational activity is *playing games*. That argument has acquired new urgency in an age of AI and automation.
 :::
 
-## Before We Begin: The Button
+## Before We Begin: The Button {.build}
 
-<!-- TITLE SLIDE -->
-<!-- COLD OPEN -->
-<!-- This is Suits' Grasshopper problem in disguise; the payoff is Part IV. -->
+![](../images/gen/12/the-button.png){.illus .pending fig-alt="A single round button on a pedestal, waiting to be pressed."}
+
 There is a button. Press it and you get, instantly and permanently, **everything you would otherwise have had to work for**:
 
 - Every skill you wanted, at the level you wanted it
@@ -35,8 +34,6 @@ Hands up for press. Hands up for don't. Then, to anyone who did not press: **wha
 
 ## Central Questions
 
-<!-- CENTRAL QUESTIONS -->
-
 - What *is* a game — and what separates play from work?
 - Do video games **build** or **erode** our moral character?
 - Why does every generation fear the **latest entertainment medium**?
@@ -49,9 +46,8 @@ Hands up for press. Hands up for don't. Then, to anyone who did not press: **wha
 Games are not a retreat from the serious business of life — they may be its deepest expression.
 :::
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
-<!-- CONNECTIONS -->
 **Lecture 2 (Virtue Ethics)**: Aristotle: character is formed by **habituation** — we become what we repeatedly do. Games are what millions repeatedly do.
 
 **Lecture 7 (AI)**: Complex goal-directed behavior in games raises the same questions as AI: does it constitute genuine **agency**?
@@ -68,12 +64,17 @@ Is play the *opposite* of work, or its **complement** — or could it someday be
 
 # Part I: What Is Play?
 
-## Play as a Human Universal
+::: {.prose}
+Games and play appear in every human culture. The Royal Game of Ur, excavated in southern Iraq, dates to roughly 2600 BCE, and there are board games from Egypt, athletic competitions from ancient Greece, and ritual ball games from the pre-Columbian Americas. Animals play too, but no other species elaborates play into structured games with rules, stakes, and stories.
+:::
 
-<!-- SECTION I: WHAT IS PLAY? -->
+## Play as a Human Universal {.build}
+
+![](../images/gen/12/dice-and-board.png){.illus .pending fig-alt="A pair of dice beside a stone board with rows of shallow hollows."}
+
 Games and play appear in **every human culture**:
 
-- Dice in ancient Mesopotamia (c. 3000 BCE); board games in Egypt and China
+- Dice in ancient Mesopotamia (c. 3000 BCE); board games in Egypt and China
 - The Greek **Olympics** (776 BCE) — athletic competition as civic ritual
 - Children's play in every society — a near-universal feature of mammalian development
 
@@ -83,6 +84,10 @@ Yet philosophers have long been **ambivalent**:
 - This makes it look **trivial** — or dangerously attractive
 - Aristotle distinguished **leisure** (*schole*) from mere amusement
 
+::: {.prose}
+Philosophy has often been suspicious of play. Plato worried that poetry and performance corrupted the soul by feeding its lower parts; the Protestant tradition tied virtue to productive labor and cast recreation as dangerous idleness. Even today, when someone says they "just play video games," the phrase carries a slight air of apology. This chapter argues that such suspicion is philosophically unjustified, and that games may be among the most important things human beings do.
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
@@ -91,11 +96,9 @@ Can something be both *unserious* and *deeply important*?
 
 ## Johan Huizinga and *Homo Ludens* (1938)
 
-<!-- IMAGE SLIDE: Huizinga -->
-
 :::: {.columns}
 ::: {.column width="35%"}
-![](../images/huizinga_portrait.jpg){.photo fig-alt="TODO"}
+![](../images/huizinga_portrait.jpg){.photo fig-alt="Pencil portrait of Johan Huizinga in profile, an older man in a tweed jacket holding up a printed sheet to read."}
 
 [Johan Huizinga (1872–1945). Portrait, public domain, via Wikimedia Commons.]{.credit}
 :::
@@ -114,7 +117,23 @@ Play occurs in a **magic circle**: a special, bounded space entered voluntarily,
 
 ::::
 
-## Features of Play
+::: {.prose}
+When two people sit down to play chess they enter a space governed by rules that have no force outside it: a pawn cannot be promoted in real life, and no one must move only on diagonals while crossing a street. A caution about attribution: Huizinga uses "magic circle" only in passing, in a list of the marked-off places where play happens. It became a technical term in game studies mainly through Salen and Zimmerman's *Rules of Play* [@salen_zimmerman_rules_of_play].
+:::
+
+::: {.book-only}
+::: {.box .profile}
+### Key Thinker: Johan Huizinga (1872–1945)
+
+Johan Huizinga was a Dutch cultural historian and rector of Leiden University. His 1938 masterwork *Homo Ludens* argued that play is not a byproduct of culture but its very foundation [@huizinga_homo_ludens]. Before humans built temples or wrote law codes, Huizinga contended, they played, and the ritual, contest, and performance embedded in play were the seedbed from which law, religion, art, and science grew.
+
+Huizinga lived through the Nazi occupation. In 1942 he was interned in the German hostage camp at Sint-Michielsgestel; released after some months, he was confined under watch to the village of De Steeg, where he died on 1 February 1945, weeks before the liberation of the Netherlands. That experience deepened his conviction that genuine play, voluntary and rule-governed and separate from the machinery of power, was not a luxury but a form of human dignity.
+:::
+:::
+
+## Features of Play {.build}
+
+![](../images/gen/12/magic-circle.png){.illus .pending fig-alt="A circle drawn on the ground with a figure holding a ball inside it and an ordinary street outside."}
 
 Huizinga identifies defining features of **genuine play** [@huizinga_homo_ludens]:
 
@@ -150,11 +169,18 @@ This is the tension Suits will try to resolve.
 
 ::::
 
+::: {.prose}
+Huizinga sketched several marks of play in *Homo Ludens*; the French sociologist Roger Caillois later tightened them into a six-part list: voluntary, separate, uncertain, unproductive, rule-governed, and make-believe [@caillois_man_play]. Many activities we do not call "games," such as courtroom procedure, diplomatic protocol, and religious ritual, fit the description. Huizinga's point is not that they are trivial but that the playful spirit animating them is what gives them their power.
+:::
+
 # Part II: Defining Games
+
+::: {.prose}
+Huizinga described play richly but left a question unanswered: what precisely makes something a game rather than just any rule-governed activity? The Canadian philosopher Bernard Suits spent decades on exactly this question, and his answer remains the most precise definition of games ever proposed.
+:::
 
 ## The Problem of Defining “Game”
 
-<!-- SECTION II: DEFINING GAMES -->
 What do these have in common?
 
 | Chess | Poker | Tennis | *Minecraft* |
@@ -173,6 +199,16 @@ Wittgenstein: there is **no single essence** — only “family resemblances.”
 ### Why It Matters
 
 If we can say precisely *what* a game is, we can ask what games *do* — to our character, our sense of meaning, and our understanding of life.
+:::
+
+::: {.book-only}
+::: {.box .profile}
+### Key Thinker: Bernard Suits (1925–2007)
+
+Bernard Suits was a Canadian philosopher at the University of Waterloo who devoted much of his career to a single, apparently simple question: what is a game? His 1978 book *The Grasshopper: Games, Life and Utopia*, a Socratic dialogue between the Grasshopper of Aesop's fable and his disciples, Skepticus and Prudence, is one of the most original works of analytic philosophy of the twentieth century [@suits_grasshopper].
+
+He extended the analysis into a philosophy of human life: in a utopia where all material needs were automatically satisfied, the only rational activities left would be games, an argument that has acquired new urgency in an era of AI-driven automation.
+:::
 :::
 
 ## Suits' Definition: The Three Elements
@@ -216,7 +252,9 @@ Rules that **define** the game by **prohibiting efficient means**: you must use 
 
 ::::
 
-## The Golf Example
+## The Golf Example {.build}
+
+![](../images/gen/12/golf-shortcut.png){.illus .pending fig-alt="A ball on a tee, a club, and a hole with a flag; a short straight line runs from ball to hole."}
 
 ::: {.box .case}
 ### The Simplest Example: Golf
@@ -279,18 +317,20 @@ Roger Caillois classified games into four types [@caillois_man_play]:
 
 ::::
 
+![](../images/gen/12/four-kinds-of-play.png){.illus .pending fig-alt="A game controller surrounded by a trophy, dice, a theatre mask and a spiral."}
+
 ::: {.box .alert}
 ### Video Games as Hybrid
 
 *Fortnite* combines all four: competition (*agôn*), random loot (*alea*), character skins (*mimicry*), and kinesthetic excitement (*ilinx*).
 :::
 
-## Nguyen: Games as an Art Form for Agency
+## Nguyen: Games as an Art Form for Agency {.build}
 
 ::: {.box .concept}
 ### Games as Agency as Art — @nguyen_games_agency
 
-C. Thi Nguyen argues that what makes games **unique as an art form** is not what they represent, but what they *do to the player's agency*. A game designer crafts a **form of striving** — a temporary set of motivations and values.
+C. Thi Nguyen argues that what makes games **unique as an art form** is not what they represent, but what they *do to the player's agency*. A game designer crafts a **form of striving** — a temporary set of motivations and values.
 
 When you play, you **adopt temporary goals**: to capture the king, to survive the next wave. This *borrowed agency* is the art.
 :::
@@ -320,7 +360,23 @@ Games can **hijack values**. Leaderboards replace genuine goals with **gamified 
 
 ::::
 
-## Discussion: Is This a Game?
+::: {.prose}
+Nguyen calls this process *value capture*: gamification takes the rich, complex values of some activity and replaces them with a simplified, measurable score, and the simplicity of the score crowds out the complexity of what the activity was originally for. A company that gamifies customer service with points and badges invites employees to maximize the score in place of the richer values the job was meant to serve.
+:::
+
+::: {.book-only}
+::: {.box .profile}
+### Key Thinker: C. Thi Nguyen (b. c. 1977)
+
+C. Thi Nguyen is a philosopher at the University of Utah whose work focuses on games, trust, and the epistemology of testimony. *Games: Agency as Art* (2020), which won the American Philosophical Association's book prize, argues that games are a distinctive art form, not for their stories or their visuals, but for their mechanics [@nguyen_games_agency].
+
+Recognizing when our values have been captured by a simplified scoring system, Nguyen argues, is one of the most important critical skills of the twenty-first century.
+:::
+:::
+
+## Discussion: Is This a Game? {.build}
+
+![](../images/gen/12/idle-game.png){.illus .pending fig-alt="A phone on a bedside table showing a growing stack of coins while its owner sleeps."}
 
 ::: {.box .discussion}
 ### Testing Suits' Definition
@@ -336,9 +392,11 @@ Apply the three-part test to each. Does it have a prelusory goal, constitutive r
 
 # Part III: Games, Moral Panic, and the Work Ethic
 
-## Plato and Aristotle on Play
+::: {.prose}
+Before asking whether video games actually harm players, ask a prior question: why do new entertainment media so reliably produce moral panics? Each new medium triggers the same fears, that it will corrupt the young, undermine productivity, and erode character, and each time those fears turn out to be substantially overstated, even as genuine concerns are eventually identified.
+:::
 
-<!-- SECTION III: HISTORY OF MORAL PANIC -->
+## Plato and Aristotle on Play {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -373,7 +431,7 @@ Aristotle distinguished **amusement** (mere relaxation) from **leisure** (*schol
 Is today's video game debate closer to Plato (wrong content corrupts) or Aristotle (is this the right use of leisure)?
 :::
 
-## The Protestant Work Ethic
+## The Protestant Work Ethic {.build}
 
 ::: {.box .concept}
 ### Work as a Calling — @weber_protestant_ethic
@@ -388,6 +446,10 @@ Consequences for attitudes toward games:
 - Play became **morally suspect** for adults
 - Work became **intrinsically virtuous**, independent of what it produced
 - The Suits/Keynes vision of a leisure society felt **threatening**, not liberating
+
+::: {.prose}
+If salvation was predetermined and unknowable, anxious Calvinists sought reassurance in worldly success as a sign of divine favor. The mentality was then secularized: even in a secular age it persists in the guilt many people feel about "wasting time" and in the suspicion that people who play are not contributing their share. Play is the paradigmatic socially unproductive activity, so in cultures shaped by the work ethic it carries a persistent taint of irresponsibility.
+:::
 
 ::: {.box .discussion}
 ### Discussion
@@ -411,19 +473,37 @@ A **moral panic** is a widespread social reaction to a perceived threat, usually
 | 1990s--2000s | Video game violence | Mass shootings |
 | 2010s | Social media | Depression, radicalization |
 
-::: {.box .alert}
-### The Pattern
+## How a Panic Unfolds {.build}
 
-New medium → young people adopt it → moral authorities warn → calls for restriction → research finds effects smaller than feared.
+![](../images/gen/12/comic-hearing.png){.illus .pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
+
+::: {.steps .across}
+1. **New medium**
+2. **Young people adopt it**
+3. **Moral authorities warn**
+4. **Calls for restriction**
+5. **Research finds effects smaller than feared**
+:::
+
+::: {.prose}
+"The last panic was overblown" is not by itself an argument that the current worry is.
+:::
+
+::: {.book-only}
+::: {.box .case}
+### Case Study: The 1954 Senate Hearings on Comic Books
+
+In 1954, the United States Senate held hearings on comic books and juvenile delinquency, inspired by the psychiatrist Fredric Wertham's *Seduction of the Innocent*. Wertham claimed comics glorified violence and caused criminal behavior in young readers. The panic led the industry to impose the Comics Code Authority on itself, which effectively censored American comics for decades.
+
+Subsequent scholarship found Wertham's research deeply flawed: he cherry-picked cases, overstated and misreported his methods, and never established any causal link. The moral panic was real; the danger was largely invented. The episode is a useful caution against similar claims about video games or social media, though notice that "the last panic was overblown" is not by itself an argument that the current worry is.
+:::
 :::
 
 ## Video Games Enter the Scene
 
-<!-- IMAGE SLIDE: Vintage Arcade -->
-
 :::: {.columns}
 ::: {.column width="40%"}
-![](../images/vintage_arcade.jpg){.photo fig-alt="TODO"}
+![](../images/vintage_arcade.jpg){.photo fig-alt="An Atari 2600 console with a wood-grain front panel and a single joystick controller beside it, on a white background."}
 
 [The Atari 2600 (1977). Photo by Evan-Amos. Public domain, via Wikimedia Commons.]{.credit}
 :::
@@ -437,17 +517,19 @@ A brief history:
 - **1993–94**: Mortal Kombat triggers Senate hearings; ESRB ratings created
 - **2004**: *World of Warcraft*; MMO era
 - **2008**: iPhone App Store; mobile explosion
-- **2026**:  3.7 billion players;  \$214B/year revenue
+- **2026**: ~3.7 billion players; ~\$214B/year revenue
 
 :::
 
 ::::
 
+::: {.prose}
+Video games are now among the largest entertainment industries in the world. The revenue and player figures are commercial market research rather than official statistics, so they are good estimates rather than exact counts [@newzoo_games_market_2025]. Questions about games' effects on attention, aggression, social skills, and moral character therefore matter for policy, for parenting, and for understanding what much of humanity is doing with much of its time.
+:::
+
 # Part IV: Video Games — Harm or Benefit?
 
-## The Violence Debate: The Concern
-
-<!-- SECTION IV: THE MORAL DEBATE ABOUT VIDEO GAMES -->
+## The Violence Debate: The Concern {.build}
 
 ::: {.box .concept}
 ### Anderson's Meta-Analyses
@@ -464,7 +546,7 @@ Anderson et al. found that exposure to **violent video games** correlates with i
 
 :::
 
-## The Violence Debate: The Critique
+## The Violence Debate: The Critique {.build}
 
 ::: {.box .objection}
 ### Ferguson's Methodological Critique — @ferguson_video_game_debate
@@ -482,12 +564,16 @@ Anderson et al. found that exposure to **violent video games** correlates with i
 Youth violence **declined** while gaming **rose sharply**. High-gaming nations (Japan, South Korea) have very low rates of violent crime. Effects are real but likely overstated.
 :::
 
+::: {.prose}
+Three developments since roughly 2015 have shifted expert opinion toward Ferguson's side without settling the question. Preregistered studies have generally failed to reproduce the earlier effects [@przybylski_weinstein_2019]; Ferguson's own meta-analytic work finds the influence on children's aggression close to trivial once methodological quality is accounted for; and the American Psychological Association revised its resolution in 2020 to say the research cannot support a causal link to violent criminal behavior [@apa_violent_video_games_2020]. This is a place where researchers of good faith still disagree, and the interesting question is not "who won?" but "how much confidence does the evidence license?"
+:::
+
 ## Gaming Disorder: When Gaming Becomes a Problem
 
 ::: {.box .concept}
 ### WHO Gaming Disorder — @who_gaming_disorder_2019
 
-WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over gaming, increasing priority over other activities, continuation despite negative consequences, and symptoms present for **12+ months**. Estimated prevalence:  3–4% of gamers.
+WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over gaming, increasing priority over other activities, continuation despite negative consequences, and symptoms present for **12+ months**. Estimated prevalence: ~3–4% of gamers.
 :::
 
 ::: {.box .concept}
@@ -496,7 +582,13 @@ WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over 
 **Problematic gaming is often a symptom, not a cause.** People whose needs for **autonomy, competence, and relatedness** are unmet in real life may use games as a substitute — but the game cannot solve the underlying deficit.
 :::
 
-## Predatory Design: Loot Boxes
+::: {.prose}
+The diagnosis remains contested, and prevalence estimates vary widely with the criteria used [@przybylski_gaming_disorder]. Problematic gaming is real, it is a minority phenomenon, and we do not yet measure it well.
+:::
+
+## Predatory Design: Loot Boxes {.build}
+
+![](../images/gen/12/loot-crate.png){.illus .pending fig-alt="A closed crate with sparkles above its lid and three coins on the ground in front."}
 
 ::: {.box .case}
 ### Loot Boxes and Gambling Mechanics
@@ -516,10 +608,13 @@ Belgium banned loot boxes as gambling (2018); a similar Dutch ruling was overtur
 Predatory design uses game mechanics not to scaffold genuine agency, but to **exploit psychological vulnerabilities** for profit.
 :::
 
+::: {.prose}
+It is a common error to say that both countries banned loot boxes: only Belgium's ban survived [@xiao_loot_box_state_of_play]. The Dutch Council of State held that opening packs is a chance element inside a wider game of skill, not a separate game of chance. Every jurisdiction is asking the same question, whether this is gambling, and getting different answers, because the answer turns on statutes written long before anyone imagined buying a randomized item for a few dollars.
+:::
+
 ## You Be the Judge: Is a Loot Box a Slot Machine?
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/12/slot-machine.png){.illus .pending fig-alt="A slot machine with three reels and a side lever."}
 
 ::: {.box .case}
 ### The split decision
@@ -532,6 +627,12 @@ Belgium banned loot boxes as gambling in **2018**. A Dutch ruling went the same 
 - **Studio**: nobody loses money — you always get *something*, and it is entertainment
 - **Parents**: variable-ratio rewards bought with real money, sold to children
 - **Commission**: you must produce one enforceable sentence
+
+## You Be the Judge: The Three Benches
+
+![](../images/gen/12/three-lecterns.png){.illus .pending fig-alt="Three lecterns in a row, holding a gamepad, two small figures, and a scroll."}
+
+**Three benches**: the studio, a parents' group, and the gaming commission that has to write the rule.
 
 ::: {.box .discussion}
 ### Write the rule, then break it
@@ -547,7 +648,7 @@ Draft your one sentence. Now find the ordinary, harmless game your rule **accide
 ::: {.box .concept}
 ### Key Thinker
 
-**Jane McGonigal** (b. 1977), game designer and researcher. *Reality Is Broken* (2011): games deliver meaning more reliably than ordinary life [@mcgonigal_reality_broken].
+**Jane McGonigal** (b. 1977), game designer and researcher. *Reality Is Broken* (2011): games deliver meaning more reliably than ordinary life [@mcgonigal_reality_broken].
 :::
 
 :::
@@ -571,7 +672,17 @@ Games are “**unnecessary obstacles we volunteer to tackle**” — in tackling
 
 ::::
 
-## Games as Persuasion: Ian Bogost
+::: {.book-only}
+::: {.box .case}
+### Case Study: Foldit, When Games Solve Real Problems
+
+In 2008, biochemists and game designers at the University of Washington launched *Foldit*, which asked players to fold proteins into their optimal three-dimensional configurations. Protein folding matters for understanding disease and designing drugs, but it is computationally intractable: the number of possible configurations is astronomical.
+
+Within three years, *Foldit* players cracked a structure that had resisted crystallographers for roughly fifteen years, the monomeric protease of the Mason–Pfizer monkey virus. Teams of players generated models good enough to solve it in about ten days. The result appeared in *Nature Structural & Molecular Biology* in 2011, with the players credited as authors [@khatib_foldit_2011]. McGonigal cites it as evidence that persistence, spatial reasoning, and collaboration can be directed at real science.
+:::
+:::
+
+## Games as Persuasion: Ian Bogost {.build}
 
 ::: {.box .concept}
 ### Procedural Rhetoric — @bogost_persuasive_games
@@ -595,10 +706,15 @@ Can a game change your mind about an ethical issue in ways an essay cannot?
 
 # Part V: Virtue Ethics and Video Games
 
-## Aristotle's Habituation and the Magic Circle
+::: {.prose}
+Chapter 2 introduced Aristotle's account of virtue: character is formed by habituation, by what we repeatedly do. We become brave by doing brave things and just by doing just things. That raises an obvious question about games: if we spend thousands of hours practicing the attitudes and responses games reward, what kind of character are we forming?
+:::
 
-<!-- SECTION V: VIRTUE ETHICS AND VIDEO GAMES -->
+## Aristotle's Habituation and the Magic Circle {.build}
+
 Does practice **inside** the magic circle shape character **outside** it?
+
+![](../images/gen/12/worn-path.png){.illus .pending fig-alt="A lawn seen from above with one path worn into it by footsteps in the same places."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -644,7 +760,17 @@ Does gaming **cultivate or erode** the virtues we need to flourish? [@vallor_tec
 | **Self-regulation** | Managing resources, deferred rewards | Addictive loops undermine control |
 | **Humility** | Accepting loss, learning from failure | Rage-quitting; “gamer” toxicity |
 
-## Cooperative Games as Virtue Laboratories
+::: {.book-only}
+::: {.box .profile}
+### Key Thinker: Shannon Vallor
+
+Shannon Vallor is a philosopher and AI ethicist who holds the Baillie Gifford Chair in the Ethics of Data and Artificial Intelligence at the University of Edinburgh. Her 2016 book *Technology and the Virtues* develops a technomoral virtue framework for the digital age [@vallor_technology_virtues]. Drawing on Aristotle, Confucius, and Buddhist ethics, she argues that our character is continuously shaped by our technological practices, and that in an era of rapid technological change, deliberate attention to virtue cultivation matters more than ever.
+:::
+:::
+
+## Cooperative Games as Virtue Laboratories {.build}
+
+![](../images/gen/12/coop-kitchen.png){.illus .pending fig-alt="Two figures at a counter divided by a partition, one passing a steaming pot to the other."}
 
 ::: {.box .pro}
 ### The Positive Case
@@ -664,6 +790,10 @@ These games **require others to succeed** — they are not practice for solipsis
 Professional gaming is a \$1.8B industry. Esports athletes train 10–14 hours/day but face **burnout, injury, and short careers**. Genuine sport, or exploitation?
 :::
 
+::: {.prose}
+The case also raises a question about Suits' definition. When the lusory attitude, the voluntary acceptance of obstacles for the sake of playing, is replaced by economic necessity, does the activity retain its character as play?
+:::
+
 ## Discussion: Character and the Screen
 
 ::: {.box .discussion}
@@ -678,9 +808,13 @@ Professional gaming is a \$1.8B industry. Esports athletes train 10–14 hours/d
 
 # Part VI: Life as a Game — Suits' Grasshopper
 
-## The Grasshopper's Story
+::: {.prose}
+Suits' most profound contribution is not the definition of a game but the argument he builds on top of it. In *The Grasshopper*, he uses Aesop's fable to raise the deepest question in the philosophy of leisure: if the Ants work to survive, what is the point of surviving?
+:::
 
-<!-- SECTION VI: SUITS' DEEPER ARGUMENT -->
+## The Grasshopper's Story {.build}
+
+![](../images/gen/12/grasshopper-and-ants.png){.illus .pending fig-alt="A grasshopper with a small stringed instrument resting in the sun beside a line of ants carrying seeds."}
 
 ::: {.box .case}
 ### The Grasshopper and the Ants — @suits_grasshopper
@@ -698,7 +832,9 @@ His answer: the end of work is **leisure**, and the highest form of leisure is *
 *“The Grasshopper lives as if the Utopia were already here.”*
 :::
 
-## The Utopian Paradox
+## The Utopian Paradox {.build}
+
+![](../images/gen/12/utopia-hammock.png){.illus .pending fig-alt="A figure in a hammock while a small robot sets out food beside a chessboard."}
 
 ::: {.box .concept}
 ### Suits' Utopia
@@ -718,7 +854,9 @@ Suits: they **play games**, because games are the **only rational activity remai
 
 :::
 
-## Life *Is* a Game
+## Life *Is* a Game {.build}
+
+![](../images/gen/12/extra-hurdle.png){.illus .pending fig-alt="A runner about to jump a hurdle while a large hand places another hurdle on the track."}
 
 ::: {.box .quote}
 ### Suits ([-@suits_grasshopper])
@@ -752,13 +890,15 @@ Can you sustain the **lusory attitude** — genuinely caring about the outcome �
 
 ::::
 
-## Games as the Human Constant
+::: {.prose}
+Suits' response is that the lusory attitude is itself a form of genuine commitment: when a chess player cares about the game, the caring is real even if the stakes are artificial. Within the magic circle the board becomes a space of genuine meaning, not borrowed from external stakes but generated by the activity itself.
+:::
 
-<!-- IMAGE SLIDE: Chess -->
+## Games as the Human Constant
 
 :::: {.columns}
 ::: {.column width="40%"}
-![](../images/games_chess.jpg){.photo fig-alt="TODO"}
+![](../images/games_chess.jpg){.photo fig-alt="Painting of two men in a tiled courtyard playing chess on a low board, with a coffee pot and water pipe at their feet and a third man watching from an alcove."}
 
 [Ludwig Deutsch, *The Chess Players* (1904). Public domain, via Wikimedia Commons.]{.credit}
 :::
@@ -771,12 +911,12 @@ The persistence of games across history suggests they do not distract from life'
 
 ::::
 
-## Keynes' Prediction: The Leisure Problem
+## Keynes' Prediction: The Leisure Problem {.build}
 
 ::: {.box .concept}
 ### Economic Possibilities for Our Grandchildren — @keynes_economic_possibilities
 
-In 1930, Keynes predicted that by  2030, productivity would allow **15-hour work weeks**. The real challenge, he thought, would be the **problem of leisure**: how to “live wisely and agreeably and well.”
+In 1930, Keynes predicted that by ~2030, productivity would allow **15-hour work weeks**. The real challenge, he thought, would be the **problem of leisure**: how to “live wisely and agreeably and well.”
 :::
 
 We are more productive than Keynes imagined — yet most people **work more, not less**. Why?
@@ -787,10 +927,9 @@ We are more productive than Keynes imagined — yet most people **work more, not
 
 # Part VII: AI, Post-Work, and the Meaning of Life
 
-## The AI Leisure Question
+## The AI Leisure Question {.build}
 
-<!-- SECTION VII: THE AI FUTURE -->
-Chapter 8 examined how AI transforms labor. The question here is philosophical:
+Chapter 8 examined how AI transforms labor. The question here is philosophical:
 
 ::: {.box .concept}
 ### The Central Question
@@ -800,11 +939,29 @@ If AI handles most productive work, **what gives human life meaning**? This is n
 
 Three responses:
 
-1. **The Suits/McGonigal view**: We will play games — and this is genuinely wonderful.
-2. **The skeptical view**: Manufactured obstacles feel hollow without genuine stakes.
-3. **The augmentation view**: Human-AI collaboration is itself a new kind of meaningful game.
+:::: {.cards}
+::: {.card .green}
+**1. The Suits/McGonigal view**
 
-## Position 1: The Grasshopper Was Right
+We will play games — and this is genuinely wonderful.
+:::
+
+::: {.card .red}
+**2. The skeptical view**
+
+Manufactured obstacles feel hollow without genuine stakes.
+:::
+
+::: {.card}
+**3. The augmentation view**
+
+Human-AI collaboration is itself a new kind of meaningful game.
+:::
+::::
+
+## Position 1: The Grasshopper Was Right {.build}
+
+![](../images/gen/12/folding-ribbon.png){.illus .pending fig-alt="A tangled ribbon beside the same ribbon folded into a compact helix."}
 
 ::: {.box .pro}
 ### McGonigal's Optimism
@@ -823,7 +980,7 @@ The equation **work = virtue** is a historical accident (Weber), not a metaphysi
 The Athenian ideal: a free citizen liberated from labor to engage in politics, philosophy, and art. Aristotle endorsed this — the question is whether it can be generalized democratically.
 :::
 
-## Position 2: The Skeptical View
+## Position 2: The Skeptical View {.build}
 
 ::: {.box .objection}
 ### Can Manufactured Obstacles Satisfy?
@@ -843,7 +1000,7 @@ Two concerns:
 Graeber argued many existing jobs are already “bullshit” — socially useless by workers' own admission [@graeber_bullshit_jobs]. The transition to a games-based life may be less radical than it sounds.
 :::
 
-## Position 3: Human-AI Collaboration as a New Game
+## Position 3: Human-AI Collaboration as a New Game {.build}
 
 ::: {.box .pro}
 ### The Augmentation View
@@ -874,10 +1031,11 @@ Not just **“what will we do?”** but **“what kind of people will we become?
 **What would a genuinely *good* post-work society look like?**
 :::
 
-## Key Concepts
+::: {.prose}
+This is the last chapter, and its questions are the ones the whole book has been circling. Almost all of the earlier chapters turned on ends rather than means: not "can we build this?" but "what is it for, and what kind of people does living with it make us?" Suits' Grasshopper puts that question in its sharpest form. Once the machines can do the work, the only question left is what was worth doing in the first place.
+:::
 
-<!-- KEY POINTS -->
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 2)
 
 **Huizinga**
 :   play is culture's foundation; the **magic circle** is a voluntary, rule-bound space separate from ordinary life.
@@ -891,6 +1049,8 @@ Not just **“what will we do?”** but **“what kind of people will we become?
 **Nguyen**
 :   games sculpt **agency itself** — but can hijack values via gamification.
 
+## Key Concepts (2 of 2)
+
 **Moral panic pattern**
 :   each new medium triggers the same fears; effects are usually overstated.
 
@@ -902,3 +1062,13 @@ Not just **“what will we do?”** but **“what kind of people will we become?
 
 **Vallor**
 :   virtues cultivated through games shape **who we become** in an AI-transformed world.
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Johan Huizinga (1872–1945), portrait: public domain, via Wikimedia Commons. The Atari 2600 (1977): photo by Evan-Amos, public domain, via Wikimedia Commons. Ludwig Deutsch, *The Chess Players* (1904): public domain, via Wikimedia Commons. Title background: generated pattern drawn for this course (`chapters/theme/titles/12.svg`).
+
+**Diagrams.** The process strip and the three response cards are built from slide components; no separate diagram files are used in this chapter.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) will be generated from the prompts in `chapters/prompts.md`, sheet 12-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
+:::

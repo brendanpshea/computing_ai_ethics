@@ -3,7 +3,7 @@ title: "Intellectual Property in the Digital Age"
 subtitle: "Creation, Control, and the Battle for Ideas"
 lecture: 4
 title-slide-attributes:
-  data-background-image: ../images/fractal_04.png
+  data-background-image: theme/titles/04.svg
 format:
   html: default
   revealjs:
@@ -11,12 +11,11 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines the philosophical foundations and practical challenges of intellectual property law in contexts of digital reproduction and distribution. Intellectual property differs fundamentally from physical property: ideas are non-rivalrous (my use need not prevent yours) and naturally non-excludable without legal intervention. We explore three competing justifications for IP rights—Locke's labor theory, utilitarian incentive arguments, and Hegelian personality theory—before considering how digital technology's capacity for perfect, costless copying has disrupted traditional IP business models and intensified debates about the appropriate balance between creator rights and public access to knowledge.
+This lecture examines the philosophical foundations and practical challenges of intellectual property law in contexts of digital reproduction and distribution. Intellectual property differs fundamentally from physical property: ideas are non-rivalrous (my use need not prevent yours) and naturally non-excludable without legal intervention. We explore three competing justifications for IP rights, then consider how digital technology's capacity for perfect, costless copying has disrupted traditional IP business models and intensified debates about the balance between creator rights and public access to knowledge.
 :::
 
 ## Before We Begin: When Did Mickey Mouse Stop Being Private Property?
 
-<!-- COLD OPEN -->
 Two questions. Write down a number for each — guesses only.
 
 1. Mickey Mouse first appeared in *Steamboat Willie* in **1928**. In what year did that film enter the public domain, so that anyone could copy it freely?
@@ -28,7 +27,9 @@ Two questions. Write down a number for each — guesses only.
 Say your two numbers out loud. Whoever guessed the **longest** term for question 2 — you are probably still too low.
 :::
 
-## The Answer: 2024, and Your Whole Life Plus Seventy Years
+## The Answer: 2024, and Your Whole Life Plus Seventy Years {.build}
+
+![](../images/gen/04/steamboat.png){.illus .pending fig-alt="A small paddle-wheel riverboat with a long ribbon unrolling from its funnel and a padlock hanging on the ribbon."}
 
 ::: {.box .case}
 ### Ninety-six years for a seven-minute cartoon
@@ -46,8 +47,6 @@ We will come back to this — along with the catch, which is that Disney still h
 
 ## Central Questions
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
-
 - Why should anyone “own” an idea, and what philosophical traditions justify intellectual property?
 - What are the four primary types of IP, and why do they differ in duration and purpose?
 - How did digital technology disrupt traditional IP business models and enforcement?
@@ -55,15 +54,24 @@ We will come back to this — along with the catch, which is that Disney still h
 - Do IP mechanisms primarily promote innovation, or primarily enable control by powerful interests?
 - How do we balance creators' rights with the public's access to knowledge?
 
-::: {.box .quote}
-### Thomas Jefferson, Letter to Isaac McPherson [@jefferson_mcpherson]
+## Jefferson's Taper
 
-“He who receives an idea from me, receives instruction himself without lessening mine; as he who lights his taper at mine, receives light without darkening me.”
+![](../images/gen/04/candle.png){.illus .pending fig-alt="A lit candle lights a second candle; the first flame is no smaller."}
+
+::: {.box .quote}
+### Thomas Jefferson, Letter to Isaac McPherson
+
+“He who receives an idea from me, receives instruction himself without lessening mine; as he who lights his taper at mine, receives light without darkening me.” [@jefferson_mcpherson]
 :::
+
 
 # Introduction: Intellectual Property in the Digital Age
 
-## Connections to Previous Lectures
+::: {.prose}
+Computers are at their core copy machines, and networks distribute those copies globally for nothing, so nearly everything a computer does collides with traditional IP law's assumptions. Whether IP systems serve their stated purpose, or have been captured by incumbents, is a central debate of this chapter.
+:::
+
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Each IT revolution promised liberation but enabled control. IP law is the legal mechanism attempting to thread this needle—protecting creators while managing public interest.
 
@@ -75,6 +83,12 @@ We will come back to this — along with the catch, which is that Disney still h
 
 ## What is Intellectual Property?
 
+::: {.prose}
+Unlike physical property rights, which protect what already exists, IP rights create legal scarcity where nature provides abundance. A book can be copied perfectly at near-zero cost; IP law manufactures the scarcity deliberately, on the argument that without it creators would have too little incentive to create.
+:::
+
+![](../images/gen/04/sandwich-and-idea.png){.illus .pending fig-alt="A sandwich cut in half beside two identical glowing light bulbs."}
+
 **Definition**: Legal rights that protect creations of the mind
 
 - **Intangible**: Unlike physical property, ideas can be copied without “taking” them
@@ -82,23 +96,42 @@ We will come back to this — along with the catch, which is that Disney still h
 - **Artificial scarcity**: IP law creates scarcity where none naturally exists
 - **Time-limited** (usually): Eventually enters the “public domain”
 
-<!-- TODO diagram 1: TikZ picture at source line ~100 (7 lines). Rebuild per chapters/README.md. -->
-![](diagrams/04/fig01.svg){.diagram fig-alt="TODO"}
+::: {.cards .two}
+::: {.card}
+**Physical Property**
+
+Rivalrous, Excludable
+:::
+
+::: {.card .green}
+**Intellectual Property**
+
+Non-rivalrous, Hard to exclude
+:::
+:::
 
 **The fundamental tension**: Creators want compensation; society wants access to knowledge.
 
 ## The Four Types of Intellectual Property
 
+::: {.prose}
+The differences matter because debates conflate them: arguments that work for patents may not apply to copyright.
+:::
+
 | Type | Protects | Duration | Example |
 |--------|------------------------|----------------|------------|
-| Copyright | Creative expression (books, music, code) | Life + 70 years (US) | Harry Potter novels |
-| Patents | Useful inventions and processes | 20 years | Pharmaceutical drugs |
-| Trademarks | Brand identifiers (names, logos) | Indefinite (if renewed) | Nike swoosh |
-| Trade Secrets | Confidential business info | Indefinite (if kept secret) | Coca-Cola formula |
+| **Copyright** | Creative expression (books, music, code) | Life + 70 years (US) | Harry Potter novels |
+| **Patents** | Useful inventions and processes | 20 years | Pharmaceutical drugs |
+| **Trademarks** | Brand identifiers (names, logos) | Indefinite (if renewed) | Nike swoosh |
+| **Trade Secrets** | Confidential business info | Indefinite (if kept secret) | Coca-Cola formula |
 
 **Key point**: Each type has **different justifications**, durations, and rules.
 
 ## Copyright in Depth
+
+::: {.prose}
+Copyright protects the way an author expresses an idea, not the idea. Anyone may write a novel about a young wizard at a magical school; J.K. Rowling's copyright covers the words, characters, and plot of Harry Potter, not magical education as a premise. Fair use is deliberately vague: no list of permitted uses, only four factors a judge weighs after the fact.
+:::
 
 **What it protects**: Original works of authorship fixed in tangible form
 
@@ -109,7 +142,6 @@ We will come back to this — along with the catch, which is that Disney still h
 - Right to **reproduce**, distribute, display
 - Right to create **derivative works**
 - Right to control who can do the above
-
 :::
 
 ::: {.column width="48%"}
@@ -118,9 +150,7 @@ We will come back to this — along with the catch, which is that Disney still h
 - **Ideas** themselves (only expression)
 - **Facts** and **functional elements**
 - Works in the **public domain**
-
 :::
-
 ::::
 
 **Key limitation**: **Fair use** doctrine (criticism, education, parody, transformative use)
@@ -132,6 +162,12 @@ If you write a song that sounds exactly like another song but you never heard th
 :::
 
 ## Patents in Depth
+
+::: {.prose}
+Patents differ from copyright in requiring public disclosure. The theory is a fair bargain: society gets the knowledge, the inventor a temporary exclusive right, and afterwards the invention is free for anyone.
+:::
+
+![](../images/gen/04/patent-bargain.png){.illus .pending fig-alt="One hand passes a blueprint scroll to another hand while receiving a key in return."}
 
 **What it protects**: Novel, useful, non-obvious inventions
 
@@ -146,7 +182,6 @@ If you write a song that sounds exactly like another song but you never heard th
 
 - Inventor **discloses** how the invention works (public learns)
 - In exchange: **20-year monopoly** on making, selling, and using
-
 :::
 
 **Types**: Utility patents, design patents, plant patents
@@ -155,12 +190,12 @@ If you write a song that sounds exactly like another song but you never heard th
 
 ## Thomas Edison: The Patent Machine
 
-<!-- IMAGE SLIDE: Thomas Edison -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+Edison's laboratory output was remarkable. But his aggressive patent strategies, especially in the "War of Currents" against Nikola Tesla and George Westinghouse, are widely seen as having retarded adoption of the superior AC system. He used IP as a competitive weapon, not merely a reward for invention.
+:::
 
 :::: {.columns}
-::: {.column width="50%"}
-
+::: {.column width="55%"}
 ::: {.box .note}
 ### Edison (1847–1931): Master of the Patent
 
@@ -168,7 +203,6 @@ If you write a song that sounds exactly like another song but you never heard th
 - Built the first **industrial research lab** at Menlo Park
 - Inventions: phonograph, incandescent bulb, motion picture camera
 - Fought the **“War of Currents”** against Tesla/Westinghouse
-
 :::
 
 ::: {.box .example}
@@ -176,48 +210,41 @@ If you write a song that sounds exactly like another song but you never heard th
 
 Did Edison's patents protect innovation—or lock down technology others could have improved?
 :::
-
 :::
 
-::: {.column width="47%"}
-![](../images/edison.jpg){.photo fig-alt="TODO"}
+::: {.column width="40%"}
+![](../images/edison.jpg){.photo fig-alt="Black-and-white studio portrait of Thomas Edison as an older man: white hair, dark three-piece suit and bow tie, seated in an armchair and looking at the camera."}
 
 [Thomas A. Edison, c. 1877–1880. Public domain.]{.credit}
 :::
-
 ::::
 
 ## Trademarks and Trade Secrets
 
+![](../images/gen/04/genericide.png){.illus .pending fig-alt="A pill tablet, a zipper and an escalator, with a brand tag lying detached beside them."}
+
 :::: {.columns}
 ::: {.column width="48%"}
-
 ::: {.box .note}
-### **Trademarks**
+### Trademarks
 
 - Protect **source identifiers**
 - Must be **distinctive** (not generic)
 - Can last **forever** if actively used
 - “**Genericide**”: When trademarks become generic (aspirin, escalator, zipper)
-
 :::
-
 :::
 
 ::: {.column width="48%"}
-
 ::: {.box .note}
-### **Trade Secrets**
+### Trade Secrets
 
 - Protected by **keeping them secret**
 - **No time limit**—but once revealed, protection lost
 - Examples: Algorithms, customer lists, recipes
 - Legal protection against **misappropriation**
-
 :::
-
 :::
-
 ::::
 
 ::: {.box .discussion}
@@ -227,6 +254,10 @@ Is it ethical to reverse-engineer a competitor's trade secret?
 :::
 
 ## A Brief History of Intellectual Property
+
+::: {.prose}
+The striking feature of IP history is the relentless expansion of rights. Each extension was justified as "encouraging creativity," which applies awkwardly to retroactive ones: extending copyright on an existing work cannot incentivize its creation.
+:::
 
 | **Year** | **Development** |
 |----------|--------------------------------------------------|
@@ -242,24 +273,20 @@ Is it ethical to reverse-engineer a competitor's trade secret?
 
 # Philosophical Foundations
 
-## A Philosophical Puzzle: Can You Own an Idea?
-
-<!-- PHILOSOPHICAL FOUNDATIONS -->
-<!-- IMAGE SLIDE: Plato on Ideas -->
 ::: {.prose}
-Intellectual property can be justified through three competing philosophical frameworks: the labor-desert theory (Locke) argues creators deserve to control their work; utilitarian theory argues IP incentivizes socially beneficial creation; personality theory (Hegel) argues ownership expresses the creator's personality. These justifications conflict in practice and lead to different policy conclusions. Understanding these frameworks helps evaluate whether current IP systems achieve their purported goals or instead serve incumbent interests.
+Three traditions offer competing answers to why IP rights should exist at all, each with different policy consequences. A Lockean thinks IP should track the labor invested; a utilitarian cares only whether the system produces more creation than the alternatives; a Hegelian thinks certain authorial rights are inalienable regardless of economics.
 :::
 
-:::: {.columns}
-::: {.column width="50%"}
+## A Philosophical Puzzle: Can You Own an Idea?
 
+:::: {.columns}
+::: {.column width="55%"}
 ::: {.box .note}
 ### Jefferson's Paradox
 
 - Take my **car** and I lose it; copy my **idea** and I still have it
 - Ideas are **non-rivalrous**—sharing doesn't diminish them
 - IP law creates **artificial scarcity** where none exists
-
 :::
 
 ::: {.box .quote}
@@ -267,18 +294,20 @@ Intellectual property can be justified through three competing philosophical fra
 
 “He who receives an idea from me, receives instruction himself without lessening mine; as he who lights his taper at mine, receives light without darkening me.”
 :::
-
 :::
 
-::: {.column width="47%"}
-![](../images/plato_bust.jpg){.photo fig-alt="TODO"}
+::: {.column width="40%"}
+![](../images/plato_bust.jpg){.photo fig-alt="Front view of a marble bust of Plato: a bearded man with wavy hair and a calm, serious expression, against a pale blue background."}
 
 [Plato (428–348 BCE), Roman marble copy. Musei Capitolini, Rome. Public domain.]{.credit}
 :::
-
 ::::
 
-## Justification 1: Locke's Labor Theory
+## Justification 1: Locke's Labor Theory {.build}
+
+::: {.prose}
+Locke added a proviso: appropriation is justified only so long as "enough and as good" is left for others. In the physical world that runs out; in the world of ideas it never does. So even if the labor theory justifies some IP rights, it justifies none of the strongest, which stop others building on existing ideas.
+:::
 
 ::: {.box .argument}
 ### The Labor Argument
@@ -286,7 +315,6 @@ Intellectual property can be justified through three competing philosophical fra
 1. People have a **natural right** to the fruits of their labor.
 2. Intellectual creations are the product of **mental labor**.
 3. Therefore, creators have a natural right to **control their creations**.
-
 :::
 
 **The Lockean proviso**: ...as long as “enough and as good” is left for others
@@ -297,9 +325,11 @@ Intellectual property can be justified through three competing philosophical fra
 - Does mixing labor with something give you the **whole thing**?
 - Digital copying requires **no labor** from the copier
 
-## Justification 2: Utilitarian / Incentive Theory
+## Justification 2: Utilitarian / Incentive Theory {.build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+The incentive argument is how IP is most commonly defended in courts, legislatures, and economics textbooks. It is also the most testable, and the evidence is messier than the theory: in pharmaceuticals, patents do appear necessary to sustain R&D, but elsewhere industries have thrived for centuries without meaningful IP.
+:::
 
 ::: {.box .argument}
 ### The Incentive Argument
@@ -309,7 +339,6 @@ Intellectual property can be justified through three competing philosophical fra
 3. Without protection, creators can't recoup their investment (others will copy).
 4. IP rights provide **incentives** for creation.
 - [**C.**]{.therefore} **Therefore, IP is justified because it maximizes social welfare.**
-
 :::
 
 **The dominant view**: This is how courts and legislatures usually justify IP.
@@ -320,9 +349,31 @@ Intellectual property can be justified through three competing philosophical fra
 - Does IP actually **incentivize**, or mostly enrich incumbents?
 - What about creation that happens **without** IP incentives (open source, fan fiction)?
 
-## Justification 3: Personality / Expression Theory
+::: {.book-only}
+::: {.box .case}
+### Creation Without IP: Four Fields
 
-**Associated with**: Hegel, continental European tradition **Core idea**: Works are **extensions of personality**
+**Fashion design.** Garment designs generally cannot be copyrighted in the United States, yet Paris houses have driven global trends for a century on prestige and lead time.
+
+**Restaurant cuisine.** Recipes cannot be copyrighted, yet fine dining innovates continuously. Ferran Adrià's techniques at El Bulli were freely copied worldwide, and his restaurant remained the most coveted reservation on earth.
+
+**Stand-up comedy.** Once a joke is told publicly anyone can repeat it, and lawsuits are unheard of. Comedians keep producing new material, policed by a norm against joke theft.
+
+**Sports strategy.** A coach who invents a new play cannot patent it; opponents adopt it the following week. Coaching innovation continues unabated.
+
+In none of these cases has the absence of IP stifled creation. It has forced them to compete on ongoing innovation rather than past monopoly.
+:::
+:::
+
+## Justification 3: Personality / Expression Theory {.build}
+
+::: {.prose}
+A French author who sells the copyright in a novel still keeps the right to be named as its author and to object to alterations damaging their reputation. Moral rights appear across Europe and in Article 6bis of the Berne Convention, but are far weaker in the United States, where copyright is predominantly commercial.
+:::
+
+**Associated with**: Hegel, continental European tradition
+
+**Core idea**: Works are **extensions of personality**
 
 ::: {.box .argument}
 ### The Personality Argument
@@ -330,7 +381,6 @@ Intellectual property can be justified through three competing philosophical fra
 1. Persons have **dignity** and deserve respect for their self-expression.
 2. Creative works **embody** the creator's personality and vision.
 - [**C.**]{.therefore} **Therefore, creators have moral rights beyond economic rights.**
-
 :::
 
 **Moral rights** (droit moral): Right of **attribution** (credit), right of **integrity** (no distortion). Stronger in Europe than US.
@@ -341,57 +391,73 @@ Intellectual property can be justified through three competing philosophical fra
 Does an AI have “personality” that could be expressed in creative works?
 :::
 
-## The Social Contract of IP
+::: {.book-only}
+::: {.box .case}
+### Monty Python and the Moral Right of Integrity
+
+In 1975 ABC broadcast *Monty Python's Flying Circus* with roughly a quarter of the running time cut for commercials and material thought offensive to Americans. The troupe sued and, in *Gilliam v. American Broadcasting Companies* (2d Cir. 1976), won a preliminary injunction, but through copyright, since the editing exceeded ABC's license, and through the Lanham Act's ban on false designation of origin, the court noting that American copyright does not recognize the droit moral. Their complaint (this is no longer our work, yet it bears our name) is what moral rights address, and US law had to reach it sideways. A French author would have had a direct claim.
+:::
+:::
+
+## The Social Contract of IP {.smaller}
+
+::: {.prose}
+The bargain is explicit in patent law, which requires disclosure for the monopoly, and implicit in copyright, which expires. Working properly it balances incentive against access: neither so weak that creators cannot recoup their investment, nor so strong as to be a permanent monopoly on knowledge.
+:::
+
+![](../images/gen/04/enclosure.png){.illus .pending fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
 
 **The bargain**: Society grants **temporary monopoly**; creator gets **compensation**; public eventually gets access.
 
-<!-- TODO diagram 2: TikZ picture at source line ~378 (7 lines). Rebuild per chapters/README.md. -->
-![](diagrams/04/fig02.svg){.diagram fig-alt="TODO"}
+::: {.steps .across}
+1. **Creator** Invests effort
+2. **Limited Monopoly** Exclusive rights
+3. **Public Domain** Free for all
+:::
+[Time]{.caption}
 
 **Is this bargain still working?** Terms keep **extending**; enforcement **expanding**; IP concentrating in **fewer hands**.
 
 ::: {.box .quote}
-### James Boyle, *The Public Domain* [@boyle_public_domain]
+### James Boyle, *The Public Domain*
 
-“We are in the middle of a second enclosure movement... `the enclosure of the intangible commons of the mind.'\,”
+“We are in the middle of a second enclosure movement... ‘the enclosure of the intangible commons of the mind.’” [@boyle_public_domain]
 :::
 
 # Digital Disruption and Adaptation
 
+::: {.prose}
+IP law was built on assumptions about the physical world: that copying is expensive and imperfect, that distribution requires infrastructure, and that enforcement is practical at the level of commercial reproduction. Digital technology invalidated all three at once, and one of the severest disruptions any industry has experienced followed.
+:::
+
 ## How Digital Technology Changed Everything
 
-<!-- DIGITAL DISRUPTION -->
 ::: {.prose}
-Digital technology fundamentally challenges intellectual property law's assumptions. Perfect, costless copying eliminates the natural scarcity that historically protected information goods. Global, instantaneous distribution makes enforcement difficult at individual level. The Napster case exemplifies the music industry's struggle to adapt, ultimately leading to new business models based on streaming rather than ownership. The DMCA's anti-circumvention provisions attempted to restore artificial scarcity through "digital locks" but created tensions with fair use, security research, and right to repair. The shift from ownership to access models represents a broader transformation in how IP functions in practice.
+Digital technology severed content from carrier. A music file is not an object but a pattern of numbers, copyable perfectly at negligible cost.
 :::
+
+![](../images/gen/04/copy-machine.png){.illus .pending fig-alt="One sheet of paper goes into a copying machine and a tall stack of identical sheets comes out."}
 
 :::: {.columns}
 ::: {.column width="48%"}
-
 ::: {.box .note}
-### **Pre-Digital Reality**
+### Pre-Digital Reality
 
 - Copying was **expensive** and imperfect
 - Distribution required **physical infrastructure**
 - Enforcement was relatively straightforward
-
 :::
-
 :::
 
 ::: {.column width="48%"}
-
 ::: {.box .note}
-### **Digital Reality**
+### Digital Reality
 
 - **Perfect copies** at zero marginal cost
 - **Global distribution** instantaneous
 - Anyone can be a publisher—or a pirate
-
 :::
-
 :::
-
 ::::
 
 **The economic shift**:
@@ -404,23 +470,35 @@ Digital technology fundamentally challenges intellectual property law's assumpti
 
 ## The Internet's Challenge to Copyright
 
+:::: {.columns}
+::: {.column width="48%"}
 **What the internet did**:
 
 - Made everyone a potential **publisher**
 - Made copying **trivially easy**
 - Made distribution **global and instant**
 - Made enforcement nearly impossible at individual level
+:::
 
+::: {.column width="48%"}
 **Industry responses**:
 
 - **Litigation** (sue individuals, platforms)
 - **Legislation** (DMCA, SOPA/PIPA attempts)
 - **Technology** (DRM, copy protection)
 - **New business models** (streaming, subscriptions)
+:::
+::::
 
 **The cultural shift**: A generation grew up treating digital content as essentially free.
 
-## Case Study: Napster and the P2P Revolution
+## Case Study: Napster and the P2P Revolution {.build}
+
+::: {.prose}
+Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, with the value in platforms rather than labels or artists.
+:::
+
+![](../images/gen/04/peer-to-peer.png){.illus .pending fig-alt="Six laptops linked in a ring, with a musical note travelling along one of the links."}
 
 ::: {.box .case}
 ### Napster (1999–2001)
@@ -440,7 +518,13 @@ Digital technology fundamentally challenges intellectual property law's assumpti
 Did Napster “kill” the music industry—or force it to innovate?
 :::
 
-## The DMCA and Digital Locks
+## The DMCA and Digital Locks {.smaller}
+
+::: {.prose}
+The EFF and others argue the law shifted power from content owners to manufacturers: you can own a DVD but not legally back it up. Copyright Office exemptions, renewed every three years, give limited relief.
+:::
+
+![](../images/gen/04/digital-lock.png){.illus .pending fig-alt="An optical disc fastened with a large padlock, an unused screwdriver beside it."}
 
 **The Digital Millennium Copyright Act (1998)**:
 
@@ -461,13 +545,17 @@ Did Napster “kill” the music industry—or force it to innovate?
 
 ## Streaming and the New Distribution Model
 
+::: {.prose}
+Streaming reveals a gap between formal IP rights and economic power. An independent musician owns the copyright to their recordings but, to reach listeners, must accept terms set by a near-monopolist. The right is present; the bargaining power to extract value from it is not.
+:::
+
 **The shift**: From **ownership** to **access**
 
 **How streaming changed IP**: Users don't “own” content—they **rent access**. Platforms can **remove content at will**. Artists earn fractions of a cent per play. Catalog value concentrated in **platforms**, not creators.
 
 | **Metric** | **Value** |
 |------------------------|------------------------------------|
-| Spotify pay per stream | \$0.003--\$0.005 (varies by country) |
+| Spotify pay per stream | \$0.003–\$0.005 (varies by country) |
 | Streams needed for \$1 | 200–330 streams |
 | Minimum threshold (2024) | 1,000 streams/year to earn anything |
 
@@ -481,11 +569,14 @@ Is “access to everything” better than “owning some things”?
 
 # Critiques and Abuses of IP
 
+::: {.prose}
+Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that contemporary IP law often serves concentrated corporate power rather than its stated goals of promoting innovation and creativity. Case studies including Disney's copyright extensions, pharmaceutical patent abuses, and patent trolls show how IP can become a tool for rent-seeking rather than innovation.
+:::
+
 ## Peter Drahos: Information Feudalism
 
-<!-- PART III HEADER -->
 ::: {.prose}
-Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that contemporary IP law often serves concentrated corporate power rather than its stated goals of promoting innovation and creativity. Drahos's “information feudalism” describes how IP has been globalized through trade agreements to benefit wealthy countries and large corporations at developing nations' expense [@drahos_information_feudalism]. Doctorow's “chokepoint capitalism” shows how platforms use IP to maintain bottleneck control over markets [@doctorow_chokepoint]. Case studies including Disney's copyright extensions, pharmaceutical patent abuses, and patent trolls demonstrate how IP can become a tool for rent-seeking rather than innovation.
+The mechanism was leverage: IP protection was bundled with access to wealthy-country markets, so countries that wanted trade had to accept terms written by their partners' corporate lobbies. Drahos calls the result "IP feudalism" because it creates hierarchies between owners (lords) and those who must pay for medicines, seeds, and software (serfs).
 :::
 
 **Key work**: *Information Feudalism* [@drahos_information_feudalism]
@@ -505,7 +596,9 @@ Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that con
 
 **Key insight**: IP expansion is about **market control**, not innovation.
 
-## Cory Doctorow: Chokepoint Capitalism
+## Cory Doctorow: Chokepoint Capitalism {.smaller}
+
+![](../images/gen/04/chokepoint.png){.illus .pending fig-alt="An hourglass whose narrow waist lets only a few boxes pass from the wide top to the bottom."}
 
 **Key work**: *Chokepoint Capitalism* [@doctorow_chokepoint]
 
@@ -544,7 +637,7 @@ Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that con
 
 **Application to Big Tech**: Platforms use IP (and IP-adjacent tools like ToS, APIs) to maintain dominance.
 
-## Case Study: Disney and Copyright Extension
+## Case Study: Disney and Copyright Extension {.build}
 
 ::: {.box .case}
 ### Mickey Mouse and Copyright
@@ -564,7 +657,9 @@ Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that con
 Should corporations be able to own characters indefinitely through trademark?
 :::
 
-## Case Study: Pharmaceutical Patents and Access to Medicine
+## Case Study: Pharmaceutical Patents and Access to Medicine {.build}
+
+![](../images/gen/04/pill-in-case.png){.illus .pending fig-alt="A pill capsule in a locked glass case, a hand reaching toward it through a gap."}
 
 ::: {.box .case}
 ### The Pharma IP Problem
@@ -572,7 +667,7 @@ Should corporations be able to own characters indefinitely through trademark?
 Drug development is expensive (\$1–2B per approved drug). Patents grant **20-year monopoly pricing**. Result: Life-saving drugs priced beyond reach of many.
 :::
 
-**Examples**: HIV/AIDS drugs initially \$10,000+/year, generics  \$100/year. Insulin prices in US often 10x higher than other countries. EpiPen price increases 600%+ over time.
+**Examples**: HIV/AIDS drugs initially \$10,000+/year, generics \$100/year. Insulin prices in US often 10x higher than other countries. EpiPen price increases 600%+ over time.
 
 **The tension**:
 
@@ -583,6 +678,12 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 
 ## Case Study: Patent Trolls and Strategic Litigation
 
+::: {.prose}
+A patent suit costs two to five million dollars to defend through trial, so settling for $100,000–$500,000 is rational even for a defendant certain to win. Trolls acquire vaguely worded patents covering broad concepts and threaten companies that do make things.
+:::
+
+![](../images/gen/04/patent-troll.png){.illus .pending fig-alt="A hunched figure under a stone bridge holds out a sack while a small cart waits."}
+
 ::: {.box .case}
 ### Patent Trolls (Non-Practicing Entities)
 
@@ -591,13 +692,12 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 - Companies that own patents but **don't make products**
 - Business model: Sue or threaten to sue actual producers
 - Target: Often **small companies** who can't afford litigation
-
 :::
 
 **The economics**:
 
 - Average patent lawsuit costs \$2–5 million to defend
-- Settling for \$100K--500K is “rational” even if you'd win
+- Settling for \$100K–500K is “rational” even if you'd win
 - Trolls acquire vague patents cheaply, extract settlements
 
 **Example**: Personal Audio LLC sued podcasters over “episodic content distribution” patents.
@@ -626,22 +726,25 @@ Have you experienced enshittification? Which platforms?
 
 # Market Power and Control
 
+::: {.prose}
+Large technology companies deploy intellectual property strategically, as competitive weapons and defensive shields. Patents accumulate in vast portfolios enabling cross-licensing among giants while creating barriers for smaller competitors.
+:::
+
 ## How Big Tech Uses IP
 
-<!-- SECTION III: BIG TECH AND IP -->
 ::: {.prose}
-Large technology companies deploy intellectual property strategically as competitive weapons and defensive shields. Patents accumulate in vast portfolios enabling cross-licensing among giants while creating barriers for smaller competitors. Terms of service agreements function as IP-like control mechanisms without traditional IP law's limitations. The Oracle v. Google case over API copyrightability illustrates how fundamental questions about interoperability and competition depend on IP boundaries. The right to repair movement challenges how manufacturers use IP to restrict product modifications and repairs, raising questions about the meaning of ownership in digital contexts.
+One pattern is "mutually assured IP destruction": any giant that sued another could expect an immediate counterclaim. The détente does not extend to smaller competitors, who lack the portfolio to retaliate.
 :::
 
 **The arsenal**:
 
 | Tool | How It's Used |
 |-----------------|-------------------------------------------|
-| Patents | Build defensive portfolios; sue competitors; cross-license with other giants |
-| Copyright | Control user content; DMCA takedowns; protect code |
-| Trade secrets | Algorithms, training data, business methods |
-| Trademarks | Brand protection; keyword advertising disputes |
-| Terms of Service | Create IP-like control without formal IP |
+| **Patents** | Build defensive portfolios; sue competitors; cross-license with other giants |
+| **Copyright** | Control user content; DMCA takedowns; protect code |
+| **Trade secrets** | Algorithms, training data, business methods |
+| **Trademarks** | Brand protection; keyword advertising disputes |
+| **Terms of Service** | Create IP-like control without formal IP |
 
 **The strategy**:
 
@@ -651,6 +754,10 @@ Large technology companies deploy intellectual property strategically as competi
 - Sue smaller competitors who **can't reciprocate**
 
 ## Terms of Service as IP Instruments
+
+::: {.prose}
+A typical ToS offers IP-like control without copyright's limitations: no fair use, no term limit, no public domain, in a contract of adhesion signed by users with no alternative.
+:::
 
 **The hidden contract**: Every platform has ToS; users must agree to access service; terms grant platforms **extensive rights** over user content.
 
@@ -668,7 +775,7 @@ Large technology companies deploy intellectual property strategically as competi
 Have you ever read a Terms of Service agreement? Should they be regulated?
 :::
 
-## Case Study: Oracle v. Google (API Copyright)
+## Case Study: Oracle v. Google (API Copyright) {.build}
 
 ::: {.box .case}
 ### Google LLC v. Oracle America, Inc. (2021)
@@ -690,6 +797,12 @@ Have you ever read a Terms of Service agreement? Should they be regulated?
 
 ## Case Study: Right to Repair Movement
 
+::: {.prose}
+If you cannot repair, modify, or resell a product, in what sense do you own it? A farmer locked out of a tractor's diagnostics may wait days for a technician rather than fix it in hours.
+:::
+
+![](../images/gen/04/locked-tractor.png){.illus .pending fig-alt="A tractor with a padlock clamped over its hood and a wrench leaning against the wheel."}
+
 ::: {.box .case}
 ### The Right to Repair Problem
 
@@ -708,12 +821,17 @@ Do you own a device if you can't repair it?
 
 # Beyond Traditional IP: Open Source and Creative Commons
 
+::: {.prose}
+The open source movement demonstrates that significant innovation and value creation can occur outside traditional IP incentive structures. Open source licenses use copyright law itself to ensure works remain open rather than enclosed, and Creative Commons provides similar frameworks for non-software content.
+:::
+
 ## The Open Source Movement
 
-<!-- BEYOND TRADITIONAL IP -->
 ::: {.prose}
-The open source movement demonstrates that significant innovation and value creation can occur outside traditional IP incentive structures. Open source software licenses use copyright law itself to ensure works remain open rather than enclosed. Creative Commons provides similar frameworks for non-software content. These alternative models challenge utilitarian IP justifications by showing that other motivations—including reputation, community participation, and ideological commitment—can drive creation. The success of projects like Linux, Wikipedia, and countless open source libraries suggests that the optimal IP system may look quite different from current arrangements, particularly in contexts where collaborative and cumulative innovation predominate.
+Researchers studying these communities find a mix of motives: professional reputation, community belonging, ideological commitment to open knowledge, and the benefit of improving tools one uses oneself. None require exclusivity.
 :::
+
+![](../images/gen/04/shared-workbench.png){.illus .pending fig-alt="Four figures around a workbench pass a single cog from hand to hand."}
 
 **Core idea**: Use copyright to keep things **open**, not closed
 
@@ -739,11 +857,11 @@ Why do people contribute to open source for free?
 
 | License | Allows |
 |-------------|-----------------------------------------------|
-| CC0 | Anything (public domain equivalent) |
-| CC BY | Any use with attribution |
-| CC BY-SA | Any use with attribution + share alike |
-| CC BY-NC | Non-commercial use with attribution |
-| CC BY-NC-ND | Non-commercial, no derivatives, attribution |
+| **CC0** | Anything (public domain equivalent) |
+| **CC BY** | Any use with attribution |
+| **CC BY-SA** | Any use with attribution + share alike |
+| **CC BY-NC** | Non-commercial use with attribution |
+| **CC BY-NC-ND** | Non-commercial, no derivatives, attribution |
 
 **Impact**: Wikipedia uses CC BY-SA; many educational resources (OER movement)
 
@@ -751,12 +869,11 @@ Why do people contribute to open source for free?
 
 # AI and Intellectual Property
 
-## AI Training Data and Copyright
-
-<!-- AI AND IP -->
 ::: {.prose}
-Artificial intelligence creates novel IP challenges that existing legal frameworks struggle to address. The training of large language models on copyrighted works raises questions about whether such use constitutes infringement or transformative fair use. Multiple lawsuits by publishers, authors, and artists against AI companies are currently working through courts. Additionally, the authorship status of AI-generated content remains contested, with U.S. authorities currently requiring human authorship for copyright protection. These issues will significantly shape both AI development and IP law's evolution, potentially determining whether AI capabilities remain concentrated among well-resourced actors or become more democratically accessible.
+Artificial intelligence creates two clusters of IP problems that existing law is ill-equipped to handle: whether training on copyrighted works infringes, and who, if anyone, owns the copyright in what an AI generates. Public discussion runs them together, but they are separate questions with separate answers.
 :::
+
+## AI Training Data and Copyright
 
 **The basic question**: Is training AI on copyrighted works infringement?
 
@@ -768,16 +885,16 @@ Artificial intelligence creates novel IP challenges that existing legal framewor
 
 | Position | Argument |
 |--------------|----------------------------------------------|
-| Infringement | Training is copying; derivative works created |
-| Fair use | Transformative purpose; doesn't substitute for originals |
-| New paradigm | Copyright not designed for this; need new rules |
+| **Infringement** | Training is copying; derivative works created |
+| **Fair use** | Transformative purpose; doesn't substitute for originals |
+| **New paradigm** | Copyright not designed for this; need new rules |
 
 **The stakes**: If training requires licensing, **only large companies** can afford it.
 
 ## Case Study: The AI Copyright Wars
 
 ::: {.box .case}
-### Major AI Copyright Lawsuits (2023--Present)
+### Major AI Copyright Lawsuits (2023–Present)
 
 **Key cases**: *NYT v. OpenAI/Microsoft*, *Getty v. Stability AI*, *Kadrey v. Meta*, *Bartz v. Anthropic*, *Thomson Reuters v. Ross*.
 :::
@@ -792,10 +909,9 @@ Artificial intelligence creates novel IP challenges that existing legal framewor
 
 Almost nothing here is binding precedent yet. Expect the ground to shift during this semester.
 
-## You Be the Judge: The Authors v. the Model
+## You Be the Judge: The Authors v. the Model {.build}
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/04/book-scanner.png){.illus .pending fig-alt="A scanner with an open book on the glass, a neat stack of books beside it and a sack of loose books apart."}
 
 ::: {.box .case}
 ### The facts, stipulated
@@ -815,7 +931,11 @@ An AI company trained a language model on books. It bought and scanned some of t
 Did your three answers come out the same? If they did not, name the **principle** that separates them — that principle is the whole case.
 :::
 
-## What the Courts Have Actually Held
+## What the Courts Have Actually Held {.build}
+
+::: {.prose}
+Judge William Alsup pulled the conduct apart into three distinct acts and evaluated each separately. Anthropic settled the third claim rather than take it to trial: not for training a model, already held fair use, but for downloading and keeping the books in the first place.
+:::
 
 It is often said that “courts ruled AI training is fair use.” That is too coarse. *Bartz v. Anthropic* (N.D. Cal. 2025) split the conduct apart:
 
@@ -833,7 +953,23 @@ Anthropic then paid \$1.5 billion—roughly \$3,000 per work across some 482,000
 The fight is turning less on *what models learn* than on **how the corpus was acquired**. A separate theory, **market dilution**, asks whether a flood of AI output can harm the market for human work even when no passage is copied.
 :::
 
-## AI-Generated Content: Who Owns It?
+::: {.book-only}
+::: {.box .case}
+### Two Other Rulings
+
+**Kadrey v. Meta (2025).** Judge Vince Chhabria granted Meta summary judgment on thirteen authors' training claim, and coverage read this as a second blessing for AI training. What he wrote was narrower: these plaintiffs lost on this record, having shown no evidence that Meta's models diluted the market for their books. He called market dilution a legitimate way of arguing the fourth fair-use factor, on which a better-prepared plaintiff could win.
+
+**Getty Images v. Stability AI (England and Wales High Court, 2025).** Getty largely lost: it abandoned the training and copyright claims mid-trial, because the training happened outside the UK, and its secondary-infringement claim failed because a model's weights are not an "infringing copy," since they do not store the images. The case settled nothing about training.
+:::
+:::
+
+## AI-Generated Content: Who Owns It? {.build .smaller}
+
+::: {.prose}
+Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough."
+:::
+
+![](../images/gen/04/robot-easel.png){.illus .pending fig-alt="A robot at an easel with an empty canvas, a human hand with a pencil at the edge, and an empty picture frame floating between them."}
 
 **The question**: If AI creates something, who owns the copyright?
 
@@ -854,16 +990,24 @@ The fight is turning less on *what models learn* than on **how the corpus was ac
 If you write a detailed prompt and AI generates an image, should you own it?
 :::
 
+::: {.book-only}
+::: {.box .note}
+### What the Copyright Office Has Said
+
+Part 2 of the Copyright Office's report on copyright and artificial intelligence (29 January 2025) says that where a human exercises genuine creative control, by selecting, arranging, or modifying, those contributions may be protected, case by case. A prompt describes a desired result but does not determine the expressive choices the system makes in reaching it. Part 3, on training, was released on 9 May 2025 as a "pre-publication" version and argues that fair use for AI training cannot simply be presumed. That is the Office's view, not a court's holding.
+:::
+:::
+
 ## Fair Use in the Age of AI
 
 **The fair use factors**: (1) Purpose and character, (2) Nature of original, (3) Amount used, (4) Effect on market
 
 | Factor | For Fair Use | Against Fair Use |
 |------|------------------------|------------------------------|
-| Purpose | Transformative (new tech) | Commercial (selling AI products) |
-| Nature | Published works | Creative expression |
-| Amount | Necessary for function | Entire works copied |
-| Market | Doesn't replace originals? | Competes with creators |
+| **Purpose** | Transformative (new tech) | Commercial (selling AI products) |
+| **Nature** | Published works | Creative expression |
+| **Amount** | Necessary for function | Entire works copied |
+| **Market** | Doesn't replace originals? | Competes with creators |
 
 **The key question**: Is statistical learning “transformative” enough?
 
@@ -871,9 +1015,7 @@ If you write a detailed prompt and AI generates an image, should you own it?
 
 # Conclusion: Intellectual Property in the Digital Age
 
-## Key Concepts
-
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 2)
 
 **Locke's labor theory**
 :   holds that creators deserve property rights over work that mixes their mental labor with the world—the most intuitive foundation for copyright and patent.
@@ -886,6 +1028,8 @@ If you write a detailed prompt and AI generates an image, should you own it?
 
 **Non-rivalrous goods**
 :   are resources whose use by one party does not prevent use by another—ideas are naturally non-rivalrous, making IP's “artificial scarcity” a deliberate policy choice.
+
+## Key Concepts (2 of 2)
 
 **Fair use**
 :   permits unauthorized use for criticism, commentary, education, and parody; the key test courts apply is *transformativeness*.
@@ -903,4 +1047,14 @@ If you write a detailed prompt and AI generates an image, should you own it?
 ### Discussion
 
 If you could redesign IP law from scratch, what would you prioritize: creator incentives, public access, or a healthy innovation ecosystem?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Thomas A. Edison, c. 1877–1880: public domain. Plato (428–348 BCE), Roman marble copy, Musei Capitolini, Rome: public domain. Title background: generated for this course.
+
+**Diagrams.** The two diagrams in this chapter (property types and the IP social contract) are built from page components in `chapters/04_intellectual_property.qmd`.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the riverboat, the two candles, the sandwich and light bulbs, the patent bargain, the genericide objects, the fenced meadow, the copying machine, the peer-to-peer ring, the padlocked disc, the locked tractor, the patent troll, the pill in its case, the hourglass chokepoint, the book scanner, the robot at the easel, and the shared workbench) will be generated from the prompts in `chapters/prompts.md`, sheet 04-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

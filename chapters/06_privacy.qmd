@@ -3,7 +3,7 @@ title: "Privacy in the Information Age"
 subtitle: "Surveillance, Data, and the Boundaries of the Self"
 lecture: 6
 title-slide-attributes:
-  data-background-image: ../images/fractal_06.png
+  data-background-image: theme/titles/06.svg
 format:
   html: default
   revealjs:
@@ -11,13 +11,13 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines privacy's philosophical foundations and practical challenges in the information age. We begin by defining privacy and explaining why it matters, both instrumentally (as means to other goods like autonomy and democracy) and intrinsically (as constitutive of personhood and dignity). Information technology has transformed privacy by enabling unprecedented surveillance, data collection, and processing. The history of privacy debates around successive technologies—from census-taking through telephone wiretaps to internet tracking—reveals recurring patterns and tensions. We consider how surveillance operates in authoritarian states versus liberal democracies, and whether these contexts present fundamentally different ethical questions. The lecture concludes by evaluating privacy protection strategies and considering privacy's status as a universal value versus culturally contingent preference.
+Privacy feels obvious until you try to define it. Ask anyone whether they value privacy and they will say yes — yet people constantly trade personal information for convenience and tolerate monitoring they would once have found intolerable. This chapter asks what privacy is, why it matters, how information technology has changed it, and when surveillance can be justified.
 :::
 
 ## Before We Begin: Open Your Settings
 
-<!-- COLD OPEN -->
-<!-- Again the data is on their own devices, so it cannot go stale. -->
+![](../images/gen/06/phone-permissions.png){.illus .pending fig-alt="A smartphone showing a list of five toggle switches, three switched on and highlighted in amber."}
+
 **Guess first.** How many apps on your phone are currently allowed to see your **location**? How many can use your **microphone**?
 
 Now count them:
@@ -51,7 +51,7 @@ Whose guess was furthest off? Was the class biased **high or low** — and what 
 What's the last thing you did to protect your privacy online?
 :::
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: The telegraph, telephone, and early internet each prompted new surveillance debates. Privacy conflicts trace the same liberation-then-control pattern as every other IT revolution.
 
@@ -69,11 +69,14 @@ Is privacy a universal human value, or is it culturally contingent? Could you ma
 
 # Part I: Understanding Privacy
 
-## What Is Privacy? Defining the Concept
-
-<!-- PART I: UNDERSTANDING PRIVACY %% -->
 ::: {.prose}
-Privacy proves surprisingly difficult to define precisely despite its intuitive importance. Early formulations like Warren and Brandeis's “right to be let alone” [@warren_brandeis_privacy] and information-control theories face challenges around boundary cases. Helen Nissenbaum's contextual integrity framework provides a more nuanced approach: privacy violations occur when information flows in ways inappropriate to social contexts [@nissenbaum_privacy_context]. Privacy encompasses multiple dimensions—informational, physical, decisional, communicational, associational, and intellectual—each potentially requiring different protections. Instrumental arguments for privacy emphasize its functional importance for autonomy, intimacy, democracy, security, and power balance. Intrinsic arguments contend privacy has value beyond consequences as a requirement of human dignity and respect for persons as ends in themselves.
+This part defines privacy, sorts it into types, and asks both what it is good for and where a right to it could come from. Early legal formulations were blunt but powerful: the 1890 essay that founded modern American privacy law was built around a right "to be let alone" — a phrase that captures an intuition most people share and then immediately runs into trouble. Does it mean no one can photograph you in public? That employers can't ask about your health? That the government can't monitor your calls?
+:::
+
+## What Is Privacy? Defining the Concept {.build}
+
+::: {.prose}
+Nissenbaum's account explains why the same information can feel private in one context and unremarkable in another. You might happily tell your doctor you take medication for anxiety — and feel deeply violated if that fact appeared in your personnel file. The information hasn't changed; the context has.
 :::
 
 ::: {.box .concept}
@@ -84,7 +87,6 @@ Privacy is surprisingly difficult to define precisely:
 - “The right to be let alone” [@warren_brandeis_privacy]
 - Control over information about oneself
 - **Contextual integrity** (Helen Nissenbaum) [@nissenbaum_privacy_context]: Information flows appropriate to context
-
 :::
 
 **Key distinctions**: Privacy ≠ Secrecy ≠ Anonymity (related but distinct)
@@ -92,6 +94,10 @@ Privacy is surprisingly difficult to define precisely:
 **Key insight**: Privacy is not about having something to hide—it's about maintaining boundaries between self and world.
 
 ## Types of Privacy (Taxonomy)
+
+::: {.prose}
+These categories are not watertight — a facial recognition camera in your neighborhood threatens physical, associational, and communicational privacy at once. But the taxonomy is useful because different violations call for different remedies.
+:::
 
 | **Type** | **Description** | **Example Violation** |
 |---------------|-----------------------|----------------------|
@@ -110,7 +116,7 @@ Different privacy types may require different protections.
 Which type of privacy do you value most?
 :::
 
-## Why Privacy Matters—Instrumental Arguments
+## Why Privacy Matters—Instrumental Arguments {.build}
 
 ::: {.box .pro}
 ### Privacy Serves Important Functions
@@ -120,7 +126,6 @@ Which type of privacy do you value most?
 3. **Democracy** depends on privacy: anonymous ballots, confidential sources, and dissent.
 4. Privacy offers **security** against identity theft, stalking, and discrimination.
 5. It maintains **power balance**—asymmetric surveillance enables abuse.
-
 :::
 
 ::: {.box .quote}
@@ -129,7 +134,15 @@ Which type of privacy do you value most?
 “Arguing that you don't care about privacy because you have nothing to hide is like arguing you don't care about free speech because you have nothing to say.” —Edward Snowden
 :::
 
+::: {.prose}
+Snowden's quip highlights a structural error in the "nothing to hide" argument. Rights protect categories of action, not just the uses we happen to have for them now: you need not be planning to speak dangerously to value free speech, or be hiding anything shameful to value privacy.
+:::
+
 ## Why Privacy Matters—Intrinsic Arguments
+
+::: {.prose}
+On this view, being observed without consent is intrinsically degrading: it treats you as an object of scrutiny rather than a subject with your own perspective. And who we are is partly defined by the boundaries we maintain between ourselves and the world.
+:::
 
 Privacy may have value *beyond* its consequences:
 
@@ -144,11 +157,20 @@ Privacy may have value *beyond* its consequences:
 :::
 
 ::: {.column width="40%"}
-<!-- TODO diagram 1: TikZ picture at source line ~168 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/06/fig01.svg){.diagram fig-alt="TODO"}
+![](diagrams/06/privacy-zones.svg){.diagram fig-alt="Four nested circles in shades of purple, labelled from the centre outward: Self, Intimate, Personal, Social. The innermost, white circle is the self; each ring outward is a wider circle of other people."}
+
+[Privacy zones]{.caption}
 :::
 
 ::::
+
+::: {.book-only}
+::: {.box .profile}
+### Key Thinker: James Rachels (1941–2003)
+
+An American philosopher at the University of Alabama at Birmingham, best known for his work on euthanasia and moral theory. His 1975 essay "Why Privacy Is Important" remains one of the clearest philosophical defenses of privacy as a moral value. Rachels argued that privacy lets us maintain different relationships with different people — and that this differentiation is not hypocrisy but the very structure of social life. You share things with a close friend that you don't share with your employer. His insight anticipates Nissenbaum's contextual integrity by two decades.
+:::
+:::
 
 ## Legal Foundations of Privacy—United States
 
@@ -159,7 +181,6 @@ Privacy may have value *beyond* its consequences:
 - **Griswold v. Connecticut** (1965): Privacy implied by “penumbras”
 - **Katz v. United States** (1967): “Reasonable expectation of privacy”
 - **Third-party doctrine**: Info shared with third parties loses protection
-
 :::
 
 **Sectoral approach**: HIPAA (health), GLBA (finance), COPPA (children), FERPA (education)
@@ -196,12 +217,13 @@ Should the US adopt GDPR-style comprehensive protections?
 4. **Property rights**: Personal data as property (Lockean)
 5. **Relational**: Privacy constitutes relationships [@rachels_privacy; @nissenbaum_privacy_context]
 6. **Feminist critique**: “Personal is political”—privacy can hide abuse
-
 :::
 
 **Key tension**: Privacy as *protection* vs. privacy as *concealment*
 
-## Skeptical Views: Is Privacy a Distinct Right?
+## Skeptical Views: Is Privacy a Distinct Right? {.build}
+
+![](../images/gen/06/telephoto-window.png){.illus .pending fig-alt="A camera on a tripod with a long lens, standing on a pavement and aimed across the street at a lit apartment window where a figure is silhouetted."}
 
 ::: {.box .concept}
 ### Judith Jarvis Thomson's Reductionist Challenge [@thomson_privacy]
@@ -217,7 +239,7 @@ Thomson argued that “privacy” is not a distinct right at all—it can be ful
 
 **Response**: Critics argue Thomson misses cases where no property or bodily right is violated—such as watching you through a telephoto lens from public property, or aggregating your public data into a profile.
 
-## Skeptical Views: The Economic Critique
+## Skeptical Views: The Economic Critique {.build}
 
 ::: {.box .objection}
 ### Richard Posner's Economic Argument [@posner_privacy]
@@ -234,7 +256,9 @@ Posner argued that privacy is often economically inefficient because it enables 
 
 **Response**: This view treats people as mere economic actors and ignores power imbalances—the employer learns everything about you; you learn little about them. Privacy can *correct* market failures by preventing irrelevant discrimination.
 
-## The “Nothing to Hide” Argument
+## The “Nothing to Hide” Argument {.build}
+
+![](../images/gen/06/glass-house.png){.illus .pending fig-alt="A small house whose walls are clear glass outlines, with a faceless figure seated at a table inside in plain view and an amber lamp on the table."}
 
 **The most common objection to privacy**: “If you have nothing to hide, you have nothing to fear.”
 
@@ -245,7 +269,9 @@ Two quick problems, to sit with for now:
 
 This argument is important enough to deserve a careful treatment. We will put it in standard form and examine each premise in Part IV, once we have the surveillance cases on the table.
 
-## The Privacy Paradox
+## The Privacy Paradox {.build}
+
+![](../images/gen/06/candy-vs-lock.png){.illus .pending fig-alt="Balance scales with a tiny wrapped sweet on one pan and a large padlock on the other; the sweet side hangs lower."}
 
 ::: {.box .concept}
 ### The Paradox
@@ -262,19 +288,32 @@ People say they value privacy but act as if they don't.
 - Many feel resigned: “Privacy is dead anyway”
 - Often there's no real alternative—take it or leave it
 
+::: {.prose}
+When "consent" is the price of participation in digital life, calling it genuine consent stretches the word past recognition. The paradox is less a paradox than a description of what happens when real alternatives are absent.
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
 Do your privacy behaviors match your stated privacy preferences?
 :::
 
+::: {.book-only}
+::: {.box .case}
+### Evidence: Small Rewards, Large Effects
+
+In a Carnegie Mellon experiment, shoppers received either a \$10 gift card that kept their purchases anonymous or a \$12 card that tracked them. More than half of those handed the anonymous card refused \$2 to give it up; fewer than one in ten of those handed the trackable card paid \$2 to buy privacy back [@acquisti_privacy_worth]. The same privacy was worth six times more to people who already had it. And the paperwork is unreadable: McDonald and Cranor estimated that the average American internet user meets roughly 1,500 privacy policies a year, and that reading them would take about 244 hours [@mcdonald_cranor_cost].
+:::
+:::
+
 ## The Panopticon: Architecture of Surveillance
 
-<!-- IMAGE SLIDE: Panopticon -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+Bentham's genius was not physical constraint but the psychological kind: the prisoner who cannot tell whether he is watched must behave as if he always is. The external gaze becomes internal self-regulation — the chilling effect, behavior modified not by coercion but by the mere possibility of observation.
+:::
 
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="52%"}
 
 ::: {.box .note}
 ### Jeremy Bentham's Design (1791)
@@ -283,7 +322,6 @@ Do your privacy behaviors match your stated privacy preferences?
 - Prisoners **cannot tell** when they're being watched
 - So they **internalize** the gaze—self-regulating even when unobserved
 - Foucault used it to analyze **modern power** in *Discipline and Punish* (1975)
-
 :::
 
 ::: {.box .discussion}
@@ -294,20 +332,22 @@ Is **social media** a kind of panopticon—where the audience is both the watche
 
 :::
 
-::: {.column width="47%"}
-![](../images/panopticon.jpg){.photo fig-alt="TODO"}
+::: {.column width="45%"}
+![](../images/panopticon.jpg){.photo fig-alt="Black-and-white architectural engraving of Bentham's Panopticon prison: an elevation of the building on the left, a cutaway section through its central tower and tiers of cells on the right, and below them a half floor plan of concentric rings of cells around a central circle. Parts are marked with letters."}
 
 [Panopticon floor plan, from Jeremy Bentham, *Works* (1843). Public domain.]{.credit}
 :::
 
 ::::
 
-## Case Study: The “Right to Be Forgotten”
+## Case Study: The “Right to Be Forgotten” {.build}
+
+![](../images/gen/06/erasure-trail.png){.illus .pending fig-alt="A trail of footprints crossing the picture, the right half already rubbed away by a large amber pencil eraser lying at the end of the trail."}
 
 ::: {.box .case}
 ### Google Spain v. AEPD (2014)
 
-**Mario Costeja Gonz\'alez**: Wanted old newspaper links about debt removed from Google search results. 
+**Mario Costeja González**: Wanted old newspaper links about debt removed from Google search results.
 
 **EU Court ruling**: Individuals can request removal of “inadequate, irrelevant, or excessive” information.
 :::
@@ -326,9 +366,18 @@ Should people be able to erase their digital past?
 
 # Part II: A History of IT and Privacy
 
+::: {.prose}
+Privacy debates did not begin with the internet. Each information technology revolution has triggered its own version of the same argument — between those who see surveillance as a necessary tool of order and those who see it as a threat to freedom. The patterns are still playing out today.
+:::
+
 ## Pre-Digital Privacy Concerns
 
-<!-- PART II: HISTORY OF IT AND PRIVACY %% -->
+![](../images/gen/06/old-telephone-tap.png){.illus .pending fig-alt="A candlestick-style desk telephone with an extra amber wire clipped to its cord, leading to a separate earphone."}
+
+::: {.prose}
+Brandeis, by then on the Supreme Court, dissented in *Olmstead* (1928), arguing that wiretapping violated the Fourth Amendment even without physical trespass. His view lost then but won in *Katz* (1967).
+:::
+
 Privacy concerns predate computers:
 
 - **1890**: Warren & Brandeis “The Right to Privacy” [@warren_brandeis_privacy]—response to photography and tabloid journalism
@@ -342,8 +391,11 @@ Privacy concerns predate computers:
 
 ## The Computer Revolution (1970s--1980s)
 
-<!-- TODO diagram 2: TikZ picture at source line ~391 (15 lines). Rebuild per chapters/README.md. -->
-![](diagrams/06/fig02.svg){.diagram fig-alt="TODO"}
+::: {.prose}
+The most influential product of this era was not a law but a framework. The FIPPs became the foundation for privacy regulation worldwide; the GDPR is essentially FIPPs with real enforcement.
+:::
+
+![](diagrams/06/privacy-law-timeline.svg){.diagram fig-alt="A timeline on a true year axis from 1970 to 1986 with six marked US privacy laws: FCRA in 1970, FIPPs in 1973, the Privacy Act and FERPA both in 1974, FISA in 1978, and ECPA in 1986."}
 
 **1973 HEW Report**: Established **Fair Information Practice Principles** (FIPPs):
 
@@ -351,9 +403,13 @@ Privacy concerns predate computers:
 
 **1978 FISA**: Created secret court for surveillance warrants
 
-**1986 ECPA problem**: Stored communications $>$180 days get less protection (outdated assumption)
+**1986 ECPA problem**: Stored communications >180 days get less protection (outdated assumption)
 
 ## The Internet Age (1990s--2000s)
+
+::: {.prose}
+The September 11 attacks produced the most dramatic peacetime expansion of US surveillance in history. The FISA court, created in 1978 to authorize targeted surveillance, was now routinely approving programs that were anything but targeted.
+:::
 
 - **1991**: World Wide Web transforms information sharing
 - **1995**: EU Data Protection Directive—comprehensive approach
@@ -366,6 +422,10 @@ Privacy concerns predate computers:
 **New technologies emerge**: Cookies, web tracking, behavioral advertising
 
 ## The Social Media Era (2004–2012)
+
+::: {.prose}
+Within a decade, most Americans carried a device that tracked their location continuously. The dominant business model — free services funded by targeted advertising — created powerful incentives to collect as much as possible and to keep users as engaged, and therefore as traceable, as possible.
+:::
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -392,7 +452,7 @@ Privacy concerns predate computers:
 
 ::::
 
-## Case Study: The Snowden Revelations (2013)
+## Case Study: The Snowden Revelations (2013) {.build}
 
 ::: {.box .case}
 ### Edward Snowden: NSA Contractor Turned Whistleblower
@@ -403,7 +463,6 @@ Privacy concerns predate computers:
 - **Upstream collection**: Tapping fiber optic cables
 - **Bulk phone metadata**: Section 215 collection
 - **XKeyscore**: “Nearly everything a user does on the Internet”
-
 :::
 
 **Impact**: Global debate, USA FREEDOM Act (2015), encryption push
@@ -413,8 +472,6 @@ Privacy concerns predate computers:
 **Ongoing debate**: Hero or traitor?
 
 ## The NSA: Inside the Surveillance State
-
-<!-- IMAGE SLIDE: NSA Headquarters -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -427,25 +484,24 @@ Privacy concerns predate computers:
 - Post-9/11: authority dramatically expanded under the **PATRIOT Act**
 - Snowden revealed it collected **bulk phone metadata** on millions of Americans with FISA court approval
 - Annual budget: \$10–15 billion (classified)
-
 :::
 
 :::
 
 ::: {.column width="47%"}
-![](../images/nsa_headquarters.jpg){.photo fig-alt="TODO"}
+![](../images/nsa_headquarters.jpg){.photo fig-alt="Aerial colour photograph of the NSA headquarters complex: two large black glass office towers, one with a white rooftop structure, beside lower tan buildings, surrounded by vast car parks filled with rows of parked cars and, beyond them, a belt of dense green forest under a hazy sky."}
 
 [NSA Headquarters, Fort Meade, Maryland. US Government photo. Public domain.]{.credit}
 :::
 
 ::::
 
-## Case Study: Cambridge Analytica (2018)
+## Case Study: Cambridge Analytica (2018) {.build}
 
 ::: {.box .case}
 ### The Data Harvesting Scandal
 
-**What happened**: Political consulting firm harvested **87 million** Facebook profiles via personality quiz app “This Is Your Digital Life”—collected data from users AND their friends. 
+**What happened**: Political consulting firm harvested **87 million** Facebook profiles via personality quiz app “This Is Your Digital Life”—collected data from users AND their friends.
 
 **Use**: Psychographic profiling for targeted political ads (Brexit, 2016 US election)
 :::
@@ -461,8 +517,8 @@ Privacy concerns predate computers:
 
 ## The Current Landscape (2020s)
 
-:::: {.columns}
-::: {.column width="55%"}
+![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
+
 **New technologies**:
 
 - AI and machine learning power facial recognition and predictive systems.
@@ -471,23 +527,27 @@ Privacy concerns predate computers:
 - Generative AI systems train on vast troves of personal data.
 
 **COVID-19 impact**: Contact tracing, health passports, remote work surveillance
-:::
-
-::: {.column width="42%"}
 
 | **Data Broker Stats** |  |
 |-----------------------------------------------|-------------|
 | Market size (est., 2026) | \$300B+ |
 | Registered in California | 581 |
-| Identified across 5 states |  750 |
+| Identified across 5 states |  750 |
 | Attributes per US consumer | 1,500+ |
 
 Treat the market-size figure carefully: it comes from commercial research reports that disagree with each other by about 20% and define “data broker” loosely. That an industry this large cannot be measured to better than a fifth is itself part of the problem.
+
+::: {.book-only}
+::: {.box .concept}
+### Data Broker
+
+A company that collects personal information about individuals it has no direct relationship with — from public records, transactions, apps, and other brokers — and then sells or licenses it to third parties. Because you are not the customer, the ordinary consumer-protection instincts (read the terms, switch providers, complain) have nothing to attach to. Almost nothing a broker holds is secret: your address is public, your purchases were shared willingly with a store. The violation is in the flow, not the fact.
+:::
 :::
 
-::::
+## The Attention Economy and Surveillance Capitalism {.build}
 
-## The Attention Economy and Surveillance Capitalism
+![](../images/gen/06/puppet-strings.png){.illus .pending fig-alt="A small faceless figure whose head, shoulders and hands are lifted by thin amber strings running up to a large open navy hand above."}
 
 ::: {.box .concept}
 ### Shoshana Zuboff's Framework [@zuboff_surveillance_capitalism]
@@ -497,7 +557,6 @@ Treat the market-size figure carefully: it comes from commercial research report
 3. **Prediction products** sold to business customers (advertisers)
 4. **Behavioral modification**: Nudging users toward desired outcomes
 5. **Instrumentarian power**: Shaping behavior at scale
-
 :::
 
 ::: {.box .quote}
@@ -508,11 +567,15 @@ Treat the market-size figure carefully: it comes from commercial research report
 
 # Part III: IT Surveillance in Authoritarian States
 
+::: {.prose}
+In authoritarian states, surveillance is an instrument of social control — identifying and suppressing political opposition, enforcing ideological conformity, and punishing dissent before it can organize. Understanding these systems, and the new capabilities information technology gives them, is essential context for evaluating surveillance in democracies.
+:::
+
 ## Surveillance and Regime Type
 
-<!-- PART III: SURVEILLANCE IN AUTHORITARIAN STATES %% -->
-<!-- TODO diagram 3: TikZ picture at source line ~597 (18 lines). Rebuild per chapters/README.md. -->
-![](diagrams/06/fig03.svg){.diagram fig-alt="TODO"}
+::: {.spectrum}
+[**Totalitarian**<br>Total control]{.pole} [**Authoritarian**<br>Targeted]{.pole} [Hybrid]{.pole} [**Liberal democracy**<br>Constrained]{.mark}
+:::
 
 **Key insight**: Technology has made comprehensive surveillance far cheaper and more effective than ever before.
 
@@ -532,13 +595,16 @@ Can liberal democracies use these technologies without becoming authoritarian?
 - **600–700 million CCTV cameras** nationwide (estimates vary widely)
 - **Great Firewall**: Blocks Google, Facebook, Twitter, foreign news
 - **Real-name registration**: Required for internet, phone, transit
-
 :::
 
 **Social Credit in practice** (Daum; MERICS):
 
 - Court **judgment-defaulter blacklists** do bar named individuals from flights, high-speed rail, and some jobs—but by court order, not an algorithmic score.
 - Local point-scoring pilots existed; most were scaled back. **The surveillance is real; the unified “score” mostly isn't.**
+
+::: {.prose}
+The corrective is not reassurance: the frightening part is the cameras, the databases, the real-name registration, and the discretionary power to blacklist — not a sci-fi scoreboard. The state's actual theory of governance is more mundane and more portable: visible, permanent, cross-linked records of past conduct will make people behave.
+:::
 
 ## China—Facial Recognition and AI
 
@@ -562,9 +628,9 @@ Can liberal democracies use these technologies without becoming authoritarian?
 ::: {.box .case}
 ### Surveillance-Enabled Persecution
 
-**Xinjiang Uyghur Autonomous Region**:  12 million Uyghur Muslims 
+**Xinjiang Uyghur Autonomous Region**: 12 million Uyghur Muslims
 
-**Mass detention**: 1+ million detained in “re-education camps” (2017--present);  500,000 currently in prisons/detention (2025 estimate)
+**Mass detention**: 1+ million detained in “re-education camps” (2017--present); 500,000 currently in prisons/detention (2025 estimate)
 :::
 
 **Surveillance intensity**:
@@ -585,7 +651,6 @@ Can liberal democracies use these technologies without becoming authoritarian?
 - Requires ISPs to install FSB monitoring equipment
 - Real-time access **without judicial warrant**
 - SORM-1 (phones), SORM-2 (internet), SORM-3 (all communications)
-
 :::
 
 Russia's system is less comprehensive than China's but highly targeted:
@@ -601,7 +666,7 @@ Russia's system is less comprehensive than China's but highly targeted:
 | **Country** | **Key Systems** | **Primary Targets** |
 |-------------|---------------------|--------------------------|
 | **Iran** | Internet shutdowns, SIAM | Protesters, women, minorities |
-| **Turkey** | ByLock prosecutions | G\"ulenists, Kurds, journalists |
+| **Turkey** | ByLock prosecutions | Gülenists, Kurds, journalists |
 | **Hungary** | Pegasus spyware | Journalists, opposition |
 | **Saudi Arabia** | Pegasus, social media | Dissidents, women activists |
 | **UAE** | Pegasus, ToTok app | Dissidents, foreign residents |
@@ -611,12 +676,14 @@ Russia's system is less comprehensive than China's but highly targeted:
 
 ## Case Study: The Pegasus Spyware Scandal
 
+![](../images/gen/06/spyware-phone.png){.illus .pending fig-alt="A smartphone lying untouched with a small amber beetle-shaped bug on its screen and thin lines running from the bug into the phone."}
+
 ::: {.box .case}
 ### NSO Group's “Lawful Intercept” Tool
 
-**Pegasus**: Spyware sold to governments for “terrorism and crime” 
+**Pegasus**: Spyware sold to governments for “terrorism and crime”
 
-**Capabilities**: Full smartphone access—messages, calls, camera, mic, location 
+**Capabilities**: Full smartphone access—messages, calls, camera, mic, location
 
 **Zero-click exploits**: No user action required for infection
 :::
@@ -625,7 +692,7 @@ Russia's system is less comprehensive than China's but highly targeted:
 
 - **50,000+ phone numbers** on leaked target list
 - 180+ journalists in 20+ countries targeted
-- Jamal Khashoggi's fianc\'ee's phone infected *after* his murder
+- Jamal Khashoggi's fiancée's phone infected *after* his murder
 - 14+ heads of state targeted (including Macron)
 
 **Customers**: Mexico, Saudi Arabia, UAE, Hungary, India, Morocco, others
@@ -640,7 +707,6 @@ Russia's system is less comprehensive than China's but highly targeted:
 - **Safe City projects**: Huawei systems in 100+ countries
 - **Training**: China trains foreign officials in “internet management”
 - **Recipients**: Zimbabwe, Venezuela, Ecuador, Pakistan, Philippines, many African nations
-
 :::
 
 **Concerns**:
@@ -660,7 +726,6 @@ Russia's system is less comprehensive than China's but highly targeted:
 3. AI enables surveillance at a scale impossible with human monitors.
 4. Gradual expansion normalizes what would once have been unthinkable.
 5. Self-censorship occurs even without direct enforcement—the **chilling effect**.
-
 :::
 
 **The authoritarian toolkit**: Internet shutdowns, content filtering, real-name registration, facial recognition, location tracking, spyware, social credit
@@ -682,7 +747,6 @@ At what point does surveillance cross from “security” to “control”?
 - Free press that can investigate
 - Civil society and advocacy groups
 - Constitutional protections
-
 :::
 
 ::: {.column width="48%"}
@@ -693,7 +757,6 @@ At what point does surveillance cross from “security” to “control”?
 - Limited oversight has been documented
 - Mission creep is common
 - Democratic norms can erode
-
 :::
 
 ::::
@@ -706,11 +769,25 @@ The question is not whether democracies *would* build authoritarian surveillance
 
 # Part IV: Surveillance Debates in Liberal Democracies
 
+::: {.prose}
+If the question is not whether surveillance is ever legitimate — most people accept that it is, under appropriate conditions — but when and under what constraints, what principles should govern it? This part sets out the case for and against, tests the arguments in standard form, and ends with frameworks for democratic oversight.
+:::
+
 ## The Core Tension
 
-<!-- PART IV: DEBATES IN LIBERAL DEMOCRACIES %% -->
-<!-- TODO diagram 4: TikZ picture at source line ~843 (16 lines). Rebuild per chapters/README.md. -->
-![](diagrams/06/fig04.svg){.diagram fig-alt="TODO"}
+![](../images/gen/06/balance-scales.png){.illus .pending fig-alt="Old-fashioned beam scales held exactly level, one pan filled green and the other mid blue, with an amber pivot at the centre."}
+
+::: {.cards .two}
+::: {.card .green}
+**Security**
+:::
+
+::: {.card .blue}
+**Liberty**
+:::
+:::
+
+[The “balance” framing is itself contested]{.caption}
 
 **Traditional framing**: Security vs. Liberty tradeoff
 
@@ -729,12 +806,11 @@ Proponents argue surveillance is necessary for security, justice, and public saf
 - Surveillance helps solve crimes by providing evidence for prosecution.
 - Surveillance can prevent terrorism by identifying threats before attacks.
 - Public spaces carry no reasonable expectation of privacy anyway.
-
 :::
 
 Let's examine one of these arguments more carefully...
 
-## The Deterrence Argument (Standard Form)
+## The Deterrence Argument (Standard Form) {.build}
 
 ::: {.box .pro}
 ### Argument for Surveillance
@@ -743,7 +819,6 @@ Let's examine one of these arguments more carefully...
 2. Surveillance deters crime: people behave better when they know they're watched.
 3. If surveillance deters crime and deterring crime is legitimate, then surveillance is justified.
 4. Therefore, surveillance is justified.
-
 :::
 
 ::: {.box .objection}
@@ -765,12 +840,13 @@ Critics argue surveillance threatens liberty, equality, and democracy:
 - Surveillance creates dangerous power asymmetries between state and citizen.
 - Surveillance systems inevitably expand beyond their original purpose.
 - Surveillance technologies encode and amplify existing biases.
-
 :::
 
 Let's examine one of these arguments more carefully...
 
-## The Chilling Effects Argument (Standard Form)
+## The Chilling Effects Argument (Standard Form) {.build}
+
+![](../images/gen/06/chilling-speech.png){.illus .pending fig-alt="A speech bubble made of horizontal bars with a frosted lower edge hung with small icicles, and an amber snowflake-like star above it."}
 
 ::: {.box .objection}
 ### Argument Against Surveillance
@@ -779,7 +855,6 @@ Let's examine one of these arguments more carefully...
 2. When people know they're watched, they self-censor—avoiding controversial speech, associations, and searches, even legal ones.
 3. Mass surveillance means people are (or believe they are) always watched.
 4. Therefore, mass surveillance undermines the conditions necessary for a free society.
-
 :::
 
 ::: {.box .pro}
@@ -790,9 +865,17 @@ Let's examine one of these arguments more carefully...
 **Targeting response**: Supporters argue *targeted* surveillance (with warrants) avoids mass chilling effects while preserving security benefits.
 :::
 
-## The “Nothing to Hide” Argument (Standard Form)
+::: {.book-only}
+::: {.box .case}
+### Evidence: The Chilling Effect, Measured
 
-<!-- TODO density: was [shrink=10] in Beamer — trim or split if check-slides flags it -->
+In a November 2013 survey of more than 520 American writers, PEN America found that 28% had curtailed or avoided social media because of surveillance concerns, 24% had avoided certain topics in phone or email conversations, and 16% had avoided writing or speaking about a particular subject altogether [@pen_chilling_effects_2013]. The legal scholar Jon Penney, studying Wikipedia traffic, found a lasting drop in views of terrorism-related articles after the Snowden revelations [@penney_chilling_wikipedia].
+:::
+:::
+
+## The “Nothing to Hide” Argument (Standard Form) {.build}
+
+![](../images/gen/06/aggregation-puzzle.png){.illus .pending fig-alt="A jigsaw puzzle almost complete in the outline of a standing human silhouette, with three loose pieces nearby, one of them amber."}
 
 ::: {.box .pro}
 ### The Argument
@@ -801,7 +884,6 @@ Let's examine one of these arguments more carefully...
 2. Law-abiding citizens have nothing to hide.
 3. Therefore, law-abiding citizens are not harmed by surveillance.
 4. Therefore, law-abiding citizens should not oppose surveillance.
-
 :::
 
 ::: {.box .objection}
@@ -813,10 +895,13 @@ Let's examine one of these arguments more carefully...
 - **Ignores context**: what is appropriate in one setting is a violation in another—**contextual integrity**.
 - **Assumes static law**: today's legal behavior may be tomorrow's crime—and who decides what is “wrong”?
 - **Ignores distribution**: surveillance falls hardest on marginalized groups.
-
 :::
 
 **Schneier** [@schneier_data_goliath]: “The real choice is liberty versus control.”
+
+::: {.prose}
+The objections are independent: someone unmoved by chilling effects still has to answer aggregation, and someone untroubled by aggregation still has to answer the static-law assumption. "Nothing to hide" is an argument about the speaker, not about surveillance.
+:::
 
 ## Facial Recognition—The Debate
 
@@ -829,7 +914,6 @@ Let's examine one of these arguments more carefully...
 - Identifies suspects, missing persons
 - Faster than manual review
 - Real-time response capability
-
 :::
 
 :::
@@ -843,7 +927,6 @@ Let's examine one of these arguments more carefully...
 - Face is public—permanent ID
 - Chilling effect on protest
 - No consent mechanism
-
 :::
 
 :::
@@ -854,16 +937,16 @@ Let's examine one of these arguments more carefully...
 
 **Status**: Bans in San Francisco (2019, first US city), Boston, Oakland, 16+ municipalities
 
-## Case Study: Clearview AI
+## Case Study: Clearview AI {.smaller}
 
-<!-- TODO density: was [shrink=10] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/06/face-scrape.png){.illus .pending fig-alt="Small blank round head-and-shoulder outlines drifting from the left into a wide funnel-shaped net with an amber mouth, which holds a growing heap of the same outlines."}
 
 ::: {.box .case}
 ### The Controversial Facial Recognition Company
 
-**Database**: Roughly **50 billion** scraped facial images—up from 3 billion when the company was first exposed in 2020 
+**Database**: Roughly **50 billion** scraped facial images—up from 3 billion when the company was first exposed in 2020
 
-**Product**: App for police to identify anyone from a photo 
+**Product**: App for police to identify anyone from a photo
 
 **Customers**: 2,400+ law enforcement agencies; federal contracts with ICE, CBP and the Army run through 2026
 :::
@@ -882,10 +965,10 @@ Let's examine one of these arguments more carefully...
 Should police be able to identify anyone, anywhere, anytime?
 :::
 
-## You Be the Judge: The Attorney General's Options
+## You Be the Judge: The Attorney General's Options {.build}
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/06/four-doors.png){.illus .pending fig-alt="A faceless figure seated at a desk facing four tall closed doors in a row, the second door amber and the others navy."}
+
 You are your state's **attorney general**. Clearview has scraped tens of billions of images, your residents' faces among them, and sells identification to police. Four options on your desk:
 
 1. **Sue** under state biometric-privacy law and seek to bar the company entirely
@@ -899,12 +982,18 @@ You are your state's **attorney general**. Clearview has scraped tens of billion
 Fines across several countries have already gone largely **unpaid**. Given that, which option does the most good — and which sets the **worst precedent** for the next company that does this?
 :::
 
-## Predictive Policing
+## Predictive Policing {.build}
+
+![](../images/gen/06/hotspot-loop.png){.illus .pending fig-alt="A street grid seen from above with one block circled in amber, a small patrol car beside it and a curved arrow looping from the car back to the circle."}
+
+::: {.prose}
+Both face a fundamental problem: sending more police to predicted hotspots produces more arrests there, which feeds the model, which predicts still more crime there — a feedback loop that amplifies existing enforcement patterns, including any bias in the historical data.
+:::
 
 ::: {.box .concept}
 ### Using Data to Predict Crime
 
-**Place-based**: Predict crime hotspots (PredPol, HunchLab) 
+**Place-based**: Predict crime hotspots (PredPol, HunchLab)
 
 **Person-based**: Predict who will commit/be victim of crime (Chicago “heat list”)
 :::
@@ -920,6 +1009,8 @@ Fines across several countries have already gone largely **unpaid**. Given that,
 **Case**: Los Angeles ended PredPol (2020) after bias concerns
 
 ## Workplace and Consumer Surveillance
+
+![](../images/gen/06/desk-webcam.png){.illus .pending fig-alt="An office desk with an open laptop, a round webcam with an amber lens on top of it, and a large stopwatch beside it."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -941,7 +1032,6 @@ Fines across several countries have already gone largely **unpaid**. Given that,
 - Connected cars (location, driving)
 - Insurance apps (health tracking)
 - Retail facial recognition
-
 :::
 
 ::::
@@ -961,30 +1051,36 @@ Fines across several countries have already gone largely **unpaid**. Given that,
 6. Record who accesses what data—**audit trails**.
 7. There must be real consequences for misuse—**accountability**.
 8. Programs should expire without reauthorization—**sunset clauses**.
-
 :::
 
 ## Privacy in the Balance—Key Tensions
 
-<!-- TODO diagram 5: TikZ picture at source line ~1115 (18 lines). Rebuild per chapters/README.md. -->
-![](diagrams/06/fig05.svg){.diagram fig-alt="TODO"}
+| **Pole** |  | **Pole** |
+|:---------------|:--:|:---------------|
+| **Individual** | ⇄ | **Collective** |
+| **Present** | ⇄ | **Future** |
+| **Transparency** | ⇄ | **Privacy** |
+| **Innovation** | ⇄ | **Protection** |
 
 These tensions cannot be fully “resolved”—they must be navigated case by case.
 
-## Key Concepts
-
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 3)
 
 **Warren & Brandeis**
 :   (“The Right to Privacy,” 1890) coined the phrase “the right to be let alone”—the first systematic legal argument for privacy as an individual right, prompted by invasive newspaper photography.
 
-:   [**Helen Nissenbaum**]'s **contextual integrity** framework: privacy is not about secrecy but about appropriate information flows. A violation occurs when information moves to a context where it doesn't belong (e.g., medical data shared with employers).
+**Helen Nissenbaum**
+:   and her **contextual integrity** framework: privacy is not about secrecy but about appropriate information flows. A violation occurs when information moves to a context where it doesn't belong (e.g., medical data shared with employers).
+
+## Key Concepts (2 of 3)
 
 **The chilling effect**
 :   surveillance changes behavior even when no one is being watched. The mere possibility of observation inhibits speech, association, and political dissent.
 
 **The third-party doctrine**
 :   (US law): information voluntarily shared with a third party (bank, phone company) loses Fourth Amendment protection. Digital life makes this doctrine cover almost everything.
+
+## Key Concepts (3 of 3)
 
 **GDPR**
 :   (EU General Data Protection Regulation, 2018): the most comprehensive privacy law to date. Key principles: data minimization, purpose limitation, right of access, right to erasure (“right to be forgotten”).
@@ -996,4 +1092,14 @@ These tensions cannot be fully “resolved”—they must be navigated case by c
 ### Discussion
 
 Where do you draw the line? What surveillance, if any, is acceptable in a free society?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Panopticon floor plan, from Jeremy Bentham, *Works* (1843): public domain. NSA Headquarters, Fort Meade, Maryland: US Government photo; public domain. Title background: generated fractal (`scripts/generate_fractals.py`).
+
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/06/`.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the phone permissions list, the glass house, the jigsaw figure, the telephoto lens, the sweet and the padlock, the telephone tap, the erased footprints, the data broker's folder, the puppet strings, the spyware bug, the balance scales, the frosted speech bubble, the face-scraping net, the four doors, the hotspot loop, and the desk webcam) will be generated from the prompts in `chapters/prompts.md`, sheet 06-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

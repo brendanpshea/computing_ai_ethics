@@ -3,7 +3,7 @@ title: "AI and the Future of Human Labor"
 subtitle: "Work, Art, and Human Flourishing in the Age of Automation"
 lecture: 8
 title-slide-attributes:
-  data-background-image: ../images/fractal_08.png
+  data-background-image: theme/titles/08.svg
 format:
   html: default
   revealjs:
@@ -11,13 +11,13 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines artificial intelligence's impact on human work and creativity through Hannah Arendt's philosophical framework distinguishing labor, work, and action [@arendt_human_condition]. We explore why meaningful work matters ethically, drawing on Marxist, capabilities, and virtue ethics perspectives. The lecture considers multiple ways AI might transform work: through automation displacing workers, deskilling creative crafts, or alternatively augmenting human capabilities. The question extends beyond economic impacts to concern work's role in human flourishing, identity formation, and social meaning. Recent debates over AI-generated art exemplify broader anxieties about whether activities central to human meaning can be authentically performed by machines. We conclude by considering whether meaningful work represents an absolute value or one good among many that might be traded off for other benefits.
+This lecture examines artificial intelligence's impact on human work and creativity through Hannah Arendt's framework distinguishing labor, work, and action [@arendt_human_condition]. We ask why meaningful work matters ethically, and consider three ways AI might transform it: by displacing workers, by deskilling crafts, or by augmenting human capabilities. The question extends beyond economics to work's role in flourishing, identity, and social meaning. Debates over AI-generated art show the broader anxiety: can activities central to human meaning be authentically performed by machines?
 :::
 
-## Before We Begin: You Never Have to Work Again
+## Before We Begin: You Never Have to Work Again {.build}
 
-<!-- COLD OPEN -->
-<!-- Sets up Arendt's labor / work / action distinction, which is the next slide. -->
+![](../images/gen/08/inheritance-key.png){.illus fig-alt="A key sliding out of an opened envelope beside a front door."}
+
 A relative you barely knew leaves you enough money to live comfortably for the rest of your life. It clears on **Monday**. Nobody will ever ask you to hold a job again.
 
 **Write down yes or no**: do you quit?
@@ -47,7 +47,7 @@ Say your Tuesday out loud. Then ask whether what you described is a **job**, and
 AI doesn't just threaten jobs—it threatens the human activities through which we find meaning, develop skills, and express ourselves.
 :::
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Previous IT revolutions—the printing press, the telegraph, automation—each transformed labor markets and produced moral panics about technological unemployment. What was different then? What might be different now?
 
@@ -63,11 +63,14 @@ Is the threat AI poses to work fundamentally different from previous automation,
 
 # Part I: What Is Work?
 
+::: {.prose}
+In Chaplin's *Modern Times* (1936), the Little Tramp is sucked into a conveyor belt and fed through the gears of an industrial machine. The image is funny precisely because it is also horrifying: the worker has become indistinguishable from a component. The machines Chaplin mocked could tighten bolts but could not write a report or design a building; today's AI can do both, at least in some sense of "do." To think clearly about this, we begin with Hannah Arendt.
+:::
+
 ## Arendt's Distinction: Labor vs. Work vs. Action
 
-<!-- PART I: WHAT IS WORK? %%% -->
 ::: {.prose}
-Hannah Arendt's *The Human Condition* [@arendt_human_condition] distinguishes three fundamental forms of human activity. Labor (*animal laborans*) refers to cyclical activities necessary for biological survival but producing nothing lasting. Work (*homo faber*) creates durable objects that outlast their maker, building a stable world of human artifice. Action involves self-disclosure through deeds in the public sphere. Arendt worried modernity reduces all activity to mere labor, eliminating durability and meaning. This framework proves especially useful for analyzing AI's impact on work, as AI threatens to eliminate precisely those activities Arendt categorizes as genuine "work"—skilled creation of lasting objects—while leaving only consumption and maintenance. Understanding this distinction helps clarify why AI's economic impacts raise deeper concerns about human flourishing beyond simple unemployment.
+Hannah Arendt's *The Human Condition* [@arendt_human_condition] distinguishes three fundamental forms of human activity. Arendt worried that modernity reduces all activity to mere labor, eliminating durability and meaning. The framework is especially useful for AI because AI threatens to eliminate just what she calls genuine "work"—skilled creation of lasting objects—leaving only consumption and maintenance.
 :::
 
 :::: {.columns}
@@ -82,16 +85,24 @@ Hannah Arendt, *The Human Condition* [@arendt_human_condition]:
 :::
 
 ::: {.column width="42%"}
-<!-- TODO diagram 1: TikZ picture at source line ~96 (14 lines). Rebuild per chapters/README.md. -->
-![](diagrams/08/fig01.svg){.diagram fig-alt="TODO"}
-Increasing durability and meaning
+::::: {.box .concept}
+### Action (meaning, identity)
+
+:::: {.box .example}
+### Work (durability)
+
+::: {.box .case}
+### Labor (survival)
+:::
+::::
+:::::
+
+[Increasing durability and meaning]{.caption}
 :::
 
 ::::
 
 ## Hannah Arendt: Thinker of Human Plurality
-
-<!-- IMAGE SLIDE: Hannah Arendt -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -110,14 +121,16 @@ Increasing durability and meaning
 :::
 
 ::: {.column width="47%"}
-![](../images/hannah_arendt.jpg){.photo fig-alt="TODO"}
+![](../images/hannah_arendt.jpg){.photo fig-alt="Black-and-white portrait photograph of the young Hannah Arendt, dark-haired, in a high-collared dark dress with buttons, looking directly at the camera."}
 
 [Hannah Arendt, 1933. Public domain.]{.credit}
 :::
 
 ::::
 
-## Why This Distinction Matters
+## Why This Distinction Matters {.build}
+
+![](../images/gen/08/labor-cycle.png){.illus fig-alt="A circular arrow passing through a cooking pot and a stack of dirty plates."}
 
 ::: {.box .quote}
 ### Arendt on Labor
@@ -131,9 +144,12 @@ Increasing durability and meaning
 
 **Arendt's worry**: Modernity reduces everything to labor—even art becomes “content” to be consumed. We become trapped in cycles of production and consumption with no lasting achievement.
 
-## Marx: The Four Alienations
+## Marx: The Four Alienations {.smaller .build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+Marx's four alienations map onto the psychology that follows: alienation from the activity disrupts autonomy, from species-being competence, and from other workers relatedness. Whether or not one accepts his broader politics, his vocabulary is precise about what is lost when work is degraded.
+:::
+
 Arendt asks what work *is*. Marx asks what happens when work **goes wrong** [@marx_manuscripts].
 
 ::: {.box .concept}
@@ -148,9 +164,9 @@ Under industrial capitalism, the worker is separated from four things:
 
 :::
 
-{**Why this matters for AI**: each has a contemporary echo. Who owns the output of an AI-assisted worker? Who sets the pace when an algorithm assigns the tasks? Is prompting still creative production?
+**Why this matters for AI**: each has a contemporary echo. Who owns the output of an AI-assisted worker? Who sets the pace when an algorithm assigns the tasks? Is prompting still creative production?
 
-**Note the disagreement**: for Marx the problem is who *owns* the process; for Arendt it is what the activity *is*.}
+**Note the disagreement**: for Marx the problem is who *owns* the process; for Arendt it is what the activity *is*.
 
 ::: {.box .discussion}
 ### Discussion
@@ -158,7 +174,9 @@ Under industrial capitalism, the worker is separated from four things:
 Take a job you have actually held. Which of the four alienations applied—and was the pay enough to make up for it?
 :::
 
-## Historical Anxiety: Technology Replacing Work with Labor
+## Historical Anxiety: Technology Replacing Work with Labor {.build}
+
+![](../images/gen/08/assembly-line.png){.illus fig-alt="A worker bent over a conveyor belt tightening a bolt, with a gear behind."}
 
 This worry is old! Technology has long threatened to eliminate *craft* while preserving *toil*.
 
@@ -171,9 +189,11 @@ This worry is old! Technology has long threatened to eliminate *craft* while pre
 The Tramp becomes a literal cog in the machine—tightening bolts on an assembly line until he has a breakdown. The famous “feeding machine” scene: technology optimizes labor but dehumanizes the worker. The film captures the fear that technology doesn't eliminate toil—it eliminates craft.
 :::
 
-## The Luddites: Technology and Craft in Conflict
+## The Luddites: Technology and Craft in Conflict {.smaller}
 
-<!-- IMAGE SLIDE: Luddites -->
+::: {.prose}
+Beginning in Nottinghamshire in 1811, textile workers destroyed the new machinery that was displacing their skilled trades. They were not technophobes but skilled craftsmen whose knowledge was being made worthless; their target was machinery used to undercut trained labor. The modern use of "Luddite" for a person who fears technology inverts what they actually argued.
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -192,14 +212,16 @@ The Tramp becomes a literal cog in the machine—tightening bolts on an assembly
 :::
 
 ::: {.column width="47%"}
-![](../images/luddites_1812.jpg){.photo fig-alt="TODO"}
+![](../images/luddites_1812.jpg){.photo fig-alt="Hand-coloured etching of a figure in a spotted blue dress and black cap, pointing one arm outward, with a building burning and a crowd of men with raised hats and weapons behind him."}
 
 [“The Leader of the Luddites,” hand-coloured etching, 1812. Public domain.]{.credit}
 :::
 
 ::::
 
-## Work Broadly Construed: Including Artistic Creation
+## Work Broadly Construed: Including Artistic Creation {.build}
+
+![](../images/gen/08/durable-chair.png){.illus fig-alt="A sturdy chair beside an hourglass whose sand has run out."}
 
 For Arendt, **artworks are the most durable products of work**—they persist across generations and build the cultural world.
 
@@ -215,7 +237,9 @@ For Arendt, **artworks are the most durable products of work**—they persist ac
 
 ## The Psychology of Meaningful Work
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+::: {.prose}
+Arendt distinguishes types of activity; psychologists tell us what happens to people when those activities are frustrated. The most influential account is Self-Determination Theory, developed by Edward Deci and Richard Ryan [@ryan_deci_sdt]. It explains why "having a job" is not the same as having meaningful work.
+:::
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -250,6 +274,8 @@ Name the most meaningful work you have done. Were you **paid** for it? What does
 
 ## Beyond Money: The Non-Monetary Value of Work
 
+![](../images/gen/08/lottery-ticket.png){.illus fig-alt="A ticket with a pile of coins beside it."}
+
 Work provides:
 
 - **Identity and self-expression**: “What do you do?”
@@ -266,7 +292,7 @@ Work provides:
 If you won the lottery tomorrow, would you still work? Why or why not?
 :::
 
-## Meaningful Work and Beneficence
+## Meaningful Work and Beneficence {.build}
 
 ::: {.box .concept}
 ### Four Pathways to Meaningful Work
@@ -284,7 +310,7 @@ This explains why “bullshit jobs” [@graeber_bullshit_jobs] feel soul-crushin
 Not all jobs feel meaningful—many are tedious, exploitative, or pointless. Should we idealize work?
 :::
 
-## Transition: Why Does This Matter for AI?
+## Transition: Why Does This Matter for AI? {.build}
 
 AI threatens to transform work in fundamental ways:
 
@@ -298,15 +324,41 @@ Before examining AI's impact, we need to understand *why* meaningful work is eth
 
 # Part II: Why Is Meaningful Work Ethically Valuable?
 
+::: {.prose}
+Meaningful work satisfies deep psychological needs, but that is not all ethics cares about. Three major frameworks each answer differently, and together they make a formidable case. Their independence is part of what makes them formidable: each tradition reaches the conclusion by its own route.
+:::
+
 ## Three Ethical Perspectives on Work
 
-<!-- PART II: WHY IS MEANINGFUL WORK ETHICALLY VALUABLE? %%% -->
-<!-- TODO diagram 2: TikZ picture at source line ~349 (16 lines). Rebuild per chapters/README.md. -->
-![](diagrams/08/fig02.svg){.diagram fig-alt="TODO"}
+::::: {.cards .lead}
+::: {.card}
+**Utilitarianism**
+
+Preference satisfaction
+
+Work satisfies deep preferences
+:::
+
+::: {.card .green}
+**Deontology**
+
+Human dignity
+
+Work respects persons as ends
+:::
+
+::: {.card .purple}
+**Virtue Ethics**
+
+Flourishing
+
+Work develops virtues
+:::
+:::::
 
 Each framework offers distinct reasons for valuing meaningful work—and for worrying about AI's impact on it.
 
-## Preference Utilitarianism: Work and Well-Being
+## Preference Utilitarianism: Work and Well-Being {.build}
 
 ::: {.box .pro}
 ### Utilitarian Argument for Meaningful Work
@@ -320,7 +372,7 @@ Each framework offers distinct reasons for valuing meaningful work—and for wor
 
 **Empirical support**: Work satisfaction strongly correlates with life satisfaction. Unemployment causes psychological harm beyond income loss.
 
-## Utilitarian Complications
+## Utilitarian Complications {.build}
 
 But utilitarians must weigh *all* preferences:
 
@@ -337,7 +389,7 @@ What if AI-produced goods satisfy more preferences overall? Shouldn't we accept 
 
 **Response**: Consider the *depth and durability* of work-related preferences vs. consumer preferences. Losing meaningful work may cause more suffering than slightly more expensive goods.
 
-## Deontology: Work and Human Dignity
+## Deontology: Work and Human Dignity {.build}
 
 ::: {.box .pro}
 ### Deontological Argument for Meaningful Work
@@ -351,7 +403,7 @@ What if AI-produced goods satisfy more preferences overall? Shouldn't we accept 
 
 Work that respects dignity allows for autonomous choice, develops rational capacities, and recognizes workers as persons with inherent worth.
 
-## Deontological Complications
+## Deontological Complications {.build}
 
 - Does anyone have a *right* to meaningful work?
 - Whose *duty* is it to provide meaningful work?
@@ -365,7 +417,7 @@ Kantian autonomy is about rational self-legislation, not job satisfaction. You c
 
 **Response**: But work conditions can enable or undermine our capacity for rational agency. Surveillance, algorithmic management, and deskilling reduce workers' ability to exercise judgment and make meaningful choices.
 
-## Virtue Ethics: Work and Human Flourishing
+## Virtue Ethics: Work and Human Flourishing {.build}
 
 ::: {.box .pro}
 ### Virtue Ethics Argument for Meaningful Work
@@ -381,7 +433,19 @@ Work as a site for developing: practical wisdom (*phronesis*), craftsmanship, pe
 
 MacIntyre's distinction: **Internal goods** (excellence in the practice) vs. **external goods** (money, status).
 
+::: {.book-only}
+::: {.box .concept}
+### Internal Goods and External Goods
+
+External goods are rewards that come from a practice but are not essential to it: money, status, recognition. Internal goods can only be recognized and appreciated by taking part in the practice itself: the surgeon's satisfaction in a technically perfect procedure, the chess player's appreciation of an elegant combination, the craftsman's pride in a well-made object. External goods can be delivered without meaningful work; a universal basic income could provide money without jobs. Internal goods cannot. A radiologist whose role is confirming AI diagnoses has the salary but has been separated from the trained perception that makes radiology intellectually rich.
+:::
+:::
+
 ## Summary: Three Perspectives on Meaningful Work
+
+::: {.prose}
+The three views differ over what counts as a fix. The utilitarian will accept almost any trade-off if the aggregate numbers come out right; the Kantian will not accept degrading work at any price; the virtue ethicist cares less about the transaction than about what kind of people the work produces over a lifetime.
+:::
 
 | **Framework** | **Key Value** | **Why Work Matters** | **Concern About AI** |
 |------------|--------------|----------------|------------------|
@@ -393,15 +457,19 @@ MacIntyre's distinction: **Internal goods** (excellence in the practice) vs. **e
 
 # Part III: How Might AI Transform Work?
 
+::: {.prose}
+The same capabilities can replace, deskill, or augment; which outcome we get depends on choices made by firms, governments, and societies. Three broad scenarios dominate the literature and the policy debate, and each raises different ethical stakes.
+:::
+
 ## Three Scenarios for AI and Work
 
-<!-- PART III: HOW MIGHT AI BE DEPLOYED? %%% -->
-<!-- TODO diagram 3: TikZ picture at source line ~488 (19 lines). Rebuild per chapters/README.md. -->
-![](diagrams/08/fig03.svg){.diagram fig-alt="TODO"}
+![](diagrams/08/ai-work-scenarios.svg){.diagram width="100%" fig-alt="A tree. At the top: AI deployment. It branches to three outcomes. Replacement: jobs eliminated entirely. Deskilling: work becomes mere labor. Augmentation: AI does labor, humans do work."}
 
 These aren't mutually exclusive—different jobs face different futures. The outcome depends on *how we choose to deploy AI*.
 
-## Scenario 1: Job Replacement
+## Scenario 1: Job Replacement {.build}
+
+![](../images/gen/08/toll-booth.png){.illus fig-alt="An empty toll booth with its barrier raised."}
 
 Some jobs will simply disappear:
 
@@ -415,7 +483,17 @@ Some jobs will simply disappear:
 
 This is the most *visible* AI threat—but perhaps not the most insidious.
 
-## Replacement: Ethical Analysis
+::: {.book-only}
+::: {.box .alert}
+### A Warning Label for Displacement Numbers
+
+The 400–800 million range is not a measurement; it is the spread between a slow-adoption and a fast-adoption scenario in a model. The most famous figure has the same problem. In 2013, Frey and Osborne estimated that 47 percent of U.S. employment was in occupations at "high risk" of computerization within one or two decades [@frey_osborne_future_employment]. It estimated how many occupations might become largely automatable, not how many people would lose work. OECD economists re-ran a similar analysis at the level of individual tasks and arrived at roughly 9 percent for the United States [@arntz_gregory_zierahn_2016], because most jobs are bundles of tasks and some tasks in almost every bundle resist automation. Such projections are contested models rather than observations, and the ethics of automation should not rest on any one figure.
+:::
+:::
+
+## Replacement: Ethical Analysis {.build}
+
+![](../images/gen/08/driverless-truck.png){.illus fig-alt="A lorry with an empty driver's seat."}
 
 - **Utilitarian**: Displaced workers suffer, but consumers and shareholders may benefit. Net calculation unclear.
 - **Deontological**: Workers aren't mere instruments—displacement without support violates dignity.
@@ -429,7 +507,9 @@ This is the most *visible* AI threat—but perhaps not the most insidious.
 
 ## The Power Loom: Automation's First Wave
 
-<!-- IMAGE SLIDE: Power Loom -->
+::: {.prose}
+The Jacquard loom of 1804 used punched cards to control the pattern being woven, and it directly inspired Babbage's Analytical Engine. The technology that eliminated skilled weaving became an ancestor of the computers now threatening to automate knowledge work. History rhymes.
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -452,14 +532,16 @@ Automation of **physical craft** then, of **cognitive work** now—the ethical q
 :::
 
 ::: {.column width="47%"}
-![](../images/power_loom.jpg){.photo fig-alt="TODO"}
+![](../images/power_loom.jpg){.photo fig-alt="A Jacquard loom in a museum: a tall wooden frame with iron levers, from which a long chain of punched cardboard cards hangs down."}
 
 [Jacquard loom, 19th century. Public domain.]{.credit}
 :::
 
 ::::
 
-## Scenario 2: Deskilling (Work → Labor)
+## Scenario 2: Deskilling (Work → Labor) {.smaller .build}
+
+![](../images/gen/08/human-in-the-loop.png){.illus fig-alt="A figure holding one finger over a button beside a machine that has already decided."}
 
 More insidious than replacement: AI doesn't eliminate jobs but **strips them of meaning**.
 
@@ -476,7 +558,7 @@ Workers become:
 
 The job *exists* but the *craft* is gone. This is Arendt's nightmare: work reduced to labor.
 
-## Examples of Deskilling
+## Examples of Deskilling {.build}
 
 | **Profession** | **Before AI** | **After AI** | **What's Lost** |
 |----------|-----------------|-----------------|-----------------|
@@ -487,7 +569,9 @@ The job *exists* but the *craft* is gone. This is Arendt's nightmare: work reduc
 
 In each case: The worker may still have a “job,” but the meaningful *work* has been hollowed out.
 
-## Deskilling: A Deeper Worry
+## Deskilling: A Deeper Worry {.build}
+
+![](../images/gen/08/wristband.png){.illus fig-alt="A wide wristband with a dial, connected by a line to a small box."}
 
 Deskilled workers may keep jobs but lose:
 
@@ -501,7 +585,7 @@ Deskilled workers may keep jobs but lose:
 Workers tracked by wristbands monitoring movements. Algorithmically determined pace—no human judgment about workflow. Bathroom breaks timed and penalized. Workers describe feeling like “robots” or “appendages to machines.” Jobs exist, but are they meaningful work?
 :::
 
-## Deskilling: Ethical Analysis
+## Deskilling: Ethical Analysis {.build}
 
 - **Utilitarian**: Workers may be employed but deeply unsatisfied; preferences for autonomy and mastery frustrated.
 - **Deontological**: Treating workers as mere instruments of production—means rather than ends.
@@ -515,7 +599,9 @@ Workers tracked by wristbands monitoring movements. Algorithmically determined p
 “Having a job” is not the same as “having meaningful work.”
 :::
 
-## Scenario 3: Augmentation (AI Does Labor, Humans Do Work)
+## Scenario 3: Augmentation (AI Does Labor, Humans Do Work) {.build}
+
+![](../images/gen/08/bicycle-for-the-mind.png){.illus fig-alt="A figure on a bicycle whose front wheel is a large gear."}
 
 **Optimistic vision**: AI handles tedious tasks, freeing humans for creative, meaningful work.
 
@@ -528,7 +614,9 @@ Workers tracked by wristbands monitoring movements. Algorithmically determined p
 
 AI as Steve Jobs's “bicycle for the mind”—amplifying human capabilities rather than replacing them.
 
-## The Augmentation Dream
+## The Augmentation Dream {.build}
+
+![](../images/gen/08/pair-drawing.png){.illus fig-alt="A human and a small robot drawing together at one table."}
 
 **Historical precedent**: Technology has augmented work before.
 
@@ -542,7 +630,19 @@ AI as Steve Jobs's “bicycle for the mind”—amplifying human capabilities ra
 AI coding assistant that suggests code completions. Programmers report: less time on boilerplate, more time on architecture and design. The *tedious* parts automated; the *creative* parts preserved. Is this the future of human-AI collaboration?
 :::
 
-## But Is Augmentation Inevitable?
+::: {.book-only}
+::: {.box .note}
+### Reading the Copilot Evidence Carefully
+
+In a controlled experiment run by GitHub itself, developers using Copilot finished a single benchmark task, a small web server, about 55% faster than a control group. Treat the headline figure carefully: one narrow task, measured by the vendor, and later independent studies have found smaller and more variable effects. There is also a hidden cost. Junior developers typically learn by writing boilerplate; the tedious parts build the understanding that enables the creative parts later. If Copilot removes that learning gradient, augmentation for senior developers could become a barrier to entry for newcomers.
+:::
+:::
+
+## But Is Augmentation Inevitable? {.build}
+
+::: {.prose}
+Augmentation is a choice, not a default. The same tool can hand the labor to the machine and leave the work with the human, or it can be used to cut headcount; which one happens depends on incentives and on who has a say.
+:::
 
 ::: {.box .objection}
 ### Objection
@@ -558,10 +658,9 @@ AI coding assistant that suggests code completions. Programmers report: less tim
 
 **Augmentation doesn't happen automatically**—it requires deliberate choices by employers, policymakers, and society.
 
-## You Be the Judge: The Automation Memo
+## You Be the Judge: The Automation Memo {.smaller .build}
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/08/claims-desk.png){.illus fig-alt="A desk with a full in-tray in front of three identical doors, one highlighted."}
 
 ::: {.box .case}
 ### On your desk Monday
@@ -581,7 +680,7 @@ You run a 200-person claims office. A vendor demo shows a system that handles ab
 You just chose one of **replacement, deskilling, or augmentation** without naming it. Which one? And would the workers describe your choice the same way you just did?
 :::
 
-## Policy Implications
+## Policy Implications {.build}
 
 If we want augmentation rather than replacement or deskilling, we need deliberate intervention:
 
@@ -597,7 +696,11 @@ If we want augmentation rather than replacement or deskilling, we need deliberat
 What policies would best preserve meaningful work while allowing society to benefit from AI?
 :::
 
-## Media Example: *WALL-E* (2008)
+## Media Example: *WALL-E* (2008) {.smaller .build}
+
+::: {.prose}
+The humans of the *Axiom*, the luxury spaceship where humanity has retreated while robots clean up Earth, have every external good and no internal ones: no practices, no challenges. The utilitarian calculus seems satisfied, yet something obviously missing is what Aristotle, Arendt, MacIntyre, and Self-Determination Theory all point to.
+:::
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -611,6 +714,7 @@ Pixar's vision of fully automated leisure:
 :::
 
 ::: {.column width="42%"}
+![](../images/gen/08/hover-chairs.png){width="55%" fig-alt="Three floating lounge chairs with sunk-in figures and a small robot below."}
 
 ::: {.box .discussion}
 ### Discussion
@@ -652,9 +756,12 @@ These anxieties from the early 20th century anticipate our AI concerns today.
 
 # Part IV: Meaningful Work Isn't the Only Value
 
-## Other Values Matter Too
+::: {.prose}
+Meaningful work is not the only thing that matters, and a complete account of AI and labor must weigh other values, some of which favor automation even when it displaces workers. Much agricultural labor is backbreaking and dangerous; if robots can harvest crops, it is not obvious that preserving that "meaningful work" outweighs the gains in health and safety.
+:::
 
-<!-- PART IV: OTHER VALUES MATTER TOO %%% -->
+## Other Values Matter Too {.build}
+
 We shouldn't fetishize work—other goods matter:
 
 - **Leisure and rest**: Time for family, friends, hobbies, contemplation
@@ -665,9 +772,9 @@ We shouldn't fetishize work—other goods matter:
 
 Even Arendt valued *action* (politics, civic engagement) over work. Work is important but not supreme.
 
-## The Problem of “Bullshit Jobs”
+## The Problem of “Bullshit Jobs” {.smaller .build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/08/stamp-pile.png){.illus fig-alt="A figure at a desk behind a tall pile of identical forms, holding a stamp above the top one."}
 
 ::: {.box .concept}
 ### David Graeber's Thesis [@graeber_bullshit_jobs]
@@ -693,6 +800,14 @@ But even “bullshit” jobs provide income, structure, and social connection. E
 If a job feels pointless to the person doing it but the employer keeps paying for it, **who is wrong about its value**—and how would you tell?
 :::
 
+::: {.book-only}
+::: {.box .note}
+### Is the Thesis Measurable?
+
+Graeber's headline evidence was a 2015 YouGov poll in which 37 percent of British workers said their job made no meaningful contribution to the world. A 2021 study by Soffia, Wood, and Burchell tested his claims against representative European survey data and found the share of workers describing their own job as useless was around 5 percent, and falling rather than rising [@soffia_alienation_not_bullshit]. They did confirm that useless work is corrosive to well-being, but concluded that what he had identified was ordinary alienation. Read as a thought experiment about what we protect when we protect jobs, the argument keeps its force; read as a measurement, it does not.
+:::
+:::
+
 ## Balancing Values Across Frameworks
 
 | **Framework** | **Values Beyond Work** | **How to Balance** |
@@ -703,7 +818,7 @@ If a job feels pointless to the person doing it but the employer keeps paying fo
 
 **Key insight**: The goal isn't to preserve all jobs—it's to preserve and create conditions for human flourishing, which includes but isn't limited to meaningful work.
 
-## A Balanced View
+## A Balanced View {.build}
 
 **Don't assume** all AI impact on work is bad.
 
@@ -719,9 +834,12 @@ If a job feels pointless to the person doing it but the employer keeps paying fo
 
 # Part V: Can AI Do “Real” Work?
 
-## The Question of AI Creativity
+::: {.prose}
+A prior question lurks in all of this: can AI do genuine work at all, or is it an instrument through which human creativity flows? If AI-generated art is genuine creative work, it can substitute for human creative work and the question is mainly about distribution and compensation. If it is not, the questions become ones about misrepresentation and what we are actually consuming.
+:::
 
-<!-- PART V: CAN AI DO "REAL" WORK? %%% -->
+## The Question of AI Creativity {.build}
+
 AI can now generate:
 
 - **Images**: DALL-E, Midjourney, Stable Diffusion
@@ -735,7 +853,7 @@ AI can now generate:
 - Or is it sophisticated pattern-matching that produces ephemeral content?
 - Can AI *originate* anything, or only recombine?
 
-## Arguments That AI Art Isn't “Real” Work
+## Arguments That AI Art Isn't “Real” Work {.build}
 
 - **No intention**: AI has no vision, nothing to “say”
 - **No lived experience**: Art expresses human life; AI has none
@@ -749,7 +867,9 @@ AI can now generate:
 “AI art is just remixing—but isn't all human art influenced by predecessors? What makes human creativity fundamentally different?”
 :::
 
-## Arguments That AI Art Can Be “Real” Work
+## Arguments That AI Art Can Be “Real” Work {.build}
+
+![](../images/gen/08/brush-and-camera.png){.illus fig-alt="A paintbrush crossed with an old box camera on an easel."}
 
 - **AI as tool**: The *human* using AI still makes choices, curates, refines
 - **Photography parallel**: “Anyone can press a button”—yet photography is art
@@ -762,7 +882,7 @@ AI can now generate:
 Artist uses AI to create large-scale data sculptures and immersive installations. AI generates; human curates, contextualizes, and presents. The work is displayed in major museums. Is this “real” art? Who is the artist?
 :::
 
-## Lovelace's Objection Revisited
+## Lovelace's Objection Revisited {.build}
 
 ::: {.box .quote}
 ### Ada Lovelace (1843)
@@ -782,9 +902,10 @@ Artist uses AI to create large-scale data sculptures and immersive installations
 
 **Critical question**: Is premise 3 true? All human creativity builds on influences and predecessors. What makes human “recombination” different from AI “recombination”?
 
-## The Stakes for Human Artists
+## The Stakes for Human Artists {.smaller .build}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/08/style-copies.png){.illus fig-alt="A framed painting with a tall stack of identical faded copies sliding away behind it."}
+
 If AI can produce “good enough” creative content cheaply:
 
 - Commercial illustration, stock photography, background music threatened
@@ -797,24 +918,27 @@ If AI can produce “good enough” creative content cheaply:
 Digital artist whose name became one of the top prompts in AI image generators. His distinctive style, developed over decades, is now replicated by anyone typing his name. No consent, no compensation. Is this theft? Homage? Something new?
 :::
 
+:::: {.columns}
+::: {.column width="48%"}
 ::: {.box .discussion}
 ### Discussion Question
 
 Should AI-generated art be labeled? Should artists be compensated when their work is used for training data?
 :::
+:::
 
+::: {.column width="48%"}
 ::: {.box .discussion}
 ### Discussion
 
 Would you rather live in a world with **more art** that nobody struggled to make, or **less art** that someone did? Be honest about the trade.
 :::
+:::
+::::
 
 # Part VI: Conclusion
 
-## Key Concepts
-
-<!-- PART VI: CONCLUSION %%% -->
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 2)
 
 **Hannah Arendt**
 :   (*The Human Condition*, 1958) distinguishes **labor** (cyclical survival activity, leaves nothing behind), **work** (creates durable objects—*homo faber*), and **action** (self-disclosure through deeds). AI threatens to eliminate genuine “work” while leaving only labor and consumption.
@@ -824,6 +948,8 @@ Would you rather live in a world with **more art** that nobody struggled to make
 
 **Meaningful work**
 :   is typically characterized by: skill and challenge, autonomy, clear contribution to a product, and recognition. These are the dimensions most at risk from AI replacement and deskilling.
+
+## Key Concepts (2 of 2)
 
 **Deskilling**
 :   (Braverman): technological change often degrades skilled trades into low-skill monitoring tasks, reducing worker autonomy and meaning even when jobs survive.
@@ -838,4 +964,14 @@ Would you rather live in a world with **more art** that nobody struggled to make
 ### Discussion
 
 What kind of future of work do we want? And what would it take to get there?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs.** Hannah Arendt, 1933: public domain. “The Leader of the Luddites,” hand-coloured etching, 1812: public domain. Jacquard loom, 19th century: public domain.
+
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/08/`.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the key and envelope, the lottery ticket, the circular arrow through pot and plates, the chair and hourglass, the assembly line, the stamp pile, the toll booth, the driverless lorry, the wristband, the human in the loop, the bicycle, the pair drawing, the claims desk, the floating chairs, the brush and camera, and the copies of a painting) will be generated from the prompts in `chapters/prompts.md`, sheet 08-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

@@ -1,0 +1,8 @@
+// Radio and television: one broadcaster, many passive listeners.
+digraph {
+  layout=twopi; root=b; ranksep=1.25;
+  node [shape=circle, label="", width=0.34, fixedsize=true, margin=0, color="@blue", fillcolor="@blue-tint"];
+  edge [color="@gray", penwidth=1.3, arrowsize=0.6];
+  b [label=<<b>Broadcaster</b>>, shape=circle, width=1.45, fixedsize=true, fontsize=14, color="@red", fillcolor="@red-tint"];
+  b -> l1; b -> l2; b -> l3; b -> l4; b -> l5; b -> l6; b -> l7; b -> l8; b -> l9; b -> l10;
+}

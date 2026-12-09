@@ -30,12 +30,12 @@ ax.axhline(cap, color=C.red, lw=1.6, ls=(0, (5, 3)))
 ax.text(2009.3, cap + 0.45, "21 million cap (the last coin is mined around 2140)", color=C.red, fontsize=12.5, va="bottom")
 ax.plot(xs, ys, color=C.gold, lw=3, solid_capstyle="round")
 for n, year in enumerate(HALVINGS[:6], start=1):
-    total = ys[2 * n - 1 + 0] if False else ys[2 * n]          # supply when halving n happens
+    total = ys[2 * n]                                   # supply at the moment of halving n
     ax.plot([year, year], [0, total], color=C.navy, lw=1, ls=(0, (2, 2)))
     ax.plot(year, total, "o", color=C.navy, ms=5)
-    label = f"Halving {n}\n{year:.0f}" if n <= 4 else f"Halving {n}\n(projected)" if n == 5 else None
     if n <= 4:
-        ax.text(year + 0.5, total - 0.5, f"Halving {n}, {int(year)}\n{total:.2f} million", fontsize=11, color=C.navy, va="top", ha="left")
+        ax.text(year - 0.35, 0.5, f"Halving {n}, {int(year)}", rotation=90, ha="right", va="bottom", fontsize=11, color=C.navy)
+        ax.text(year - 0.35, total + 0.35, f"{total:.2f}M".replace(".00", ""), ha="right", va="bottom", fontsize=11, color=C.navy)
 ax.set_xlim(2008, 2048)
 ax.set_ylim(0, 23.5)
 ax.set_yticks([0, 5, 10, 15, 20, 21])

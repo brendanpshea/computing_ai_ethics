@@ -3,7 +3,7 @@ title: "Virtue Ethics and Modern Technology"
 subtitle: "Are Social Media and AI Making Us Stupider, Meaner, and Less Happy?"
 lecture: 2
 title-slide-attributes:
-  data-background-image: ../images/fractal_02.png
+  data-background-image: theme/titles/02.svg
 format:
   html: default
   revealjs:
@@ -11,13 +11,13 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines how modern technology, particularly social media and artificial intelligence, affects human character and flourishing from the perspective of virtue ethics. Drawing on Aristotle's ethical framework [@aristotle_nicomachean] and contemporary applications by @vallor_technology_virtues and others, we explore whether digital technologies are systematically undermining our capacity to develop intellectual and moral virtues. The central question is not simply “What should we do?” but “What kind of people are we becoming?”
+Most ethical debates about technology focus on actions: should platforms remove harmful content, should companies collect data on children? A different tradition asks something more fundamental: not "What should I do?" but "What kind of person am I becoming?" That is the central question of virtue ethics, rooted in Aristotle [@aristotle_nicomachean] and applied to digital technology by @vallor_technology_virtues. If character is formed by what we repeatedly do, the habits built by hours of daily screen time are not ethically neutral. This chapter develops three arguments (that social media and AI may undermine intellectual virtues, erode moral virtues, and threaten eudaimonia), then surveys policy responses and the strongest objections.
 :::
 
-## Before We Begin: Take Out Your Phone
+## Before We Begin: Take Out Your Phone {.build}
 
-<!-- COLD OPEN -->
-<!-- The data is on their own phones, so nothing here can go stale. -->
+![](../images/gen/02/phone-pickup.png){.illus .pending fig-alt="A hand picks up a smartphone, with a row of tally marks above it."}
+
 **Guess first, then check.** Write down two numbers before you look:
 
 1. Your **daily average screen time** over the past week
@@ -51,9 +51,21 @@ Was your guess high or low? **Which direction did the class miss in**, and what 
 “We are what we repeatedly do. Excellence, then, is not an act, but a habit.”
 :::
 
+::: {.book-only}
+::: {.box .note}
+### Whose sentence is it?
+
+That sentence is almost always credited to Aristotle. It is not his. The words are Will Durant's, written in 1926 to summarize Aristotle on habituation in Book II of the *Nicomachean Ethics*. Over the following century the quotation marks quietly migrated from the summarizer to the philosopher summarized. Durant captures Aristotle faithfully, which is why it spread, but the difference between "Aristotle wrote this" and "someone summarized Aristotle this way" is the distinction this chapter's intellectual virtues protect.
+:::
+:::
+
 # Introduction: Virtue Ethics and Technology
 
-## Connections to Previous Lectures
+## Connections to Previous Lectures {.build}
+
+::: {.prose}
+Chapter 1 traced a recurring pattern: each technology reshapes not just what people can do but how they think and relate. Virtue ethics names what is at stake: our intellectual and moral character.
+:::
 
 **Lecture 1 (History)**: Every IT revolution changes not just what people do but how they think. Writing atrophied memory; mass media enabled propaganda. How might social media and AI reshape character at scale?
 
@@ -63,10 +75,10 @@ Was your guess high or low? **Which direction did the class miss in**, and what 
 - **Lectures 4–6 (IP, Crypto, Privacy)**: Platform design choices affect users' character—who is responsible?
 - **Lectures 7–8 (AI, Work)**: AI systems that learn from human behavior may reinforce vices at scale.
 
-## Who Was Aristotle?
+## Who Was Aristotle? {.smaller}
 
 :::: {.columns}
-\column{0.5\textwidth}
+::: {.column width="50%"}
 **Life (384–322 BCE)**
 
 - Born in Stagira, northern Greece
@@ -79,8 +91,9 @@ Was your guess high or low? **Which direction did the class miss in**, and what 
 - Focused on **observable nature**, not abstract forms
 - Bridged theory and practice
 - Founder of systematic logic
+:::
 
-\column{0.5\textwidth}
+::: {.column width="50%"}
 **Why Aristotle?**
 
 - He asked: *What is human flourishing?*
@@ -93,12 +106,10 @@ Was your guess high or low? **Which direction did the class miss in**, and what 
 
 Our character is not fixed. We *become* virtuous through practice.
 :::
-
+:::
 ::::
 
 ## Aristotle in Marble
-
-<!-- IMAGE SLIDE: Aristotle Bust -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -111,30 +122,41 @@ Our character is not fixed. We *become* virtuous through practice.
 - Tutor to the young **Alexander the Great**
 - Medieval scholars simply called him “**the Philosopher**”—no other name needed
 - His *Nicomachean Ethics* remains foundational to moral philosophy
-
 :::
-
 :::
 
 ::: {.column width="47%"}
-![](../images/aristotle_bust.jpg){.photo fig-alt="TODO"}
+![](../images/aristotle_bust.jpg){.photo fig-alt="Marble bust of Aristotle: a bearded man with wavy hair and blank eyes, on a draped shoulder of banded orange stone."}
 
 [Aristotle, Roman marble copy of a Greek bronze by Lysippos, c. 330 BCE. Museo Nazionale Romano, Rome. Public domain.]{.credit}
 :::
 
 ::::
 
-## Aristotle's Ethical Framework: The Big Picture
+## Aristotle's Ethical Framework: The Big Picture {.build}
+
+::: {.prose}
+Aristotle begins the *Nicomachean Ethics* with a simple observation: every action aims at some good. But is there a highest good, pursued for its own sake alone? He argues that the answer is eudaimonia, usually translated "happiness" or "flourishing," but richer than either word conveys.
+:::
 
 - Ethics as inquiry into the **good life** (not just right action)
 - The **function argument** (*ergon*): What is the distinctive function of human beings?
 - **Virtue** (*arête*) = excellence in performing our function
 - Virtue leads to **flourishing** (*eudaimonia*)
 
-<!-- TODO diagram 1: TikZ picture at source line ~146 (8 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig01.svg){.diagram fig-alt="TODO"}
+::: {.steps .across}
+1. **Human Function** (Reason)
+2. **Excellence** (Virtue)
+3. **Flourishing** (*Eudaimonia*)
+:::
 
 ## Eudaimonia Defined
+
+![](../images/gen/02/flourishing-tree.png){.illus .pending fig-alt="A potted tree in full leaf under a bright sun."}
+
+::: {.prose}
+Eudaimonia is neither the pleasant emotional state of a good day nor the life satisfaction you report when surveyed. One can feel pleasure while doing something vicious; a person living in eudaimonia is, by definition, living well. Social media is very good at momentary pleasure, but whether those pleasures contribute to flourishing is a separate question.
+:::
 
 - **Eudaimonia** = “flourishing,” “well-being,” “living well and doing well”
 - *Not* “happiness” in the modern hedonic sense (feeling good)
@@ -147,16 +169,28 @@ Our character is not fixed. We *become* virtuous through practice.
 | Source | Virtuous activity | Pleasant experiences | Meeting expectations |
 | Can be wrong? | No (constitutive) | Yes (can feel happy doing bad) | Yes (can be mistaken) |
 
-## The Nature of Virtue (*Arête*)
+## The Nature of Virtue (*Arête*) {.build}
+
+::: {.prose}
+Virtues are not rules followed from outside but traits of character internalized through practice. The mean is not a mathematical midpoint but what suits the situation and the person: patience with a search engine differs from patience in a friendship.
+:::
 
 - Virtues are stable **character traits** (*hexeis*)
 - The **Doctrine of the Mean**: Virtue as balance between excess and deficiency
 - Virtues are **acquired through practice** and habituation
 
-<!-- TODO diagram 2: TikZ picture at source line ~192 (18 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig02.svg){.diagram fig-alt="TODO"}
+::: {.spectrum}
+[Cowardice\
+*Vice (deficiency)*]{.pole} [**Courage**\
+*Virtue (mean)*]{.mark} [Recklessness\
+*Vice (excess)*]{.pole}
+:::
 
-## Intellectual vs. Moral Virtues
+## Intellectual vs. Moral Virtues {.build}
+
+::: {.prose}
+Intellectual virtues are excellences of the reasoning mind; moral virtues are excellences of character. Phronesis is the "master virtue" because every other virtue depends on knowing how much, when, toward whom, and in what manner it should be exercised.
+:::
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -198,7 +232,10 @@ Our character is not fixed. We *become* virtuous through practice.
 **Phronesis** (practical wisdom) is the “master virtue”—it tells us how to apply all the other virtues in particular situations.
 :::
 
-## The Role of Phronesis (Practical Wisdom)
+## The Role of Phronesis (Practical Wisdom) {.build}
+
+![](../images/gen/02/rulebook-compass.png){.illus .pending fig-alt="A closed rulebook beside a compass."}
+
 
 **Phronesis** involves:
 
@@ -207,8 +244,12 @@ Our character is not fixed. We *become* virtuous through practice.
 - **Integration**: Balancing competing considerations
 - **Judgment**: Knowing when and how to act
 
-<!-- TODO diagram 3: TikZ picture at source line ~260 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig03.svg){.diagram fig-alt="TODO"}
+::: {.steps .across}
+1. **Perceive** the situation
+2. **Deliberate** on options
+3. **Exercise** judgment
+4. **Act** virtuously
+:::
 
 ::: {.box .alert}
 ### Why This Matters for AI
@@ -216,7 +257,9 @@ Our character is not fixed. We *become* virtuous through practice.
 Phronesis *cannot be reduced to rules or algorithms*—it requires human judgment shaped by experience and character.
 :::
 
-## Habituation and Moral Development
+## Habituation and Moral Development {.build}
+
+![](../images/gen/02/habit-clay.png){.illus .pending fig-alt="Hands shaping clay on a potter's wheel into a vase."}
 
 ::: {.box .quote}
 ### Aristotle
@@ -227,12 +270,9 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 - Virtue requires **practice**—we learn by doing
 - **Moral education** and environment matter enormously
 
-<!-- TODO diagram 4: TikZ picture at source line ~291 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig04.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/habituation-loop.svg){.diagram width="50%" fig-alt="A feedback loop of three boxes in a circle: actions, repeated, become habits; habits harden into character; character shapes the next actions."}
 
 ## Plato and Aristotle: The School of Athens
-
-<!-- IMAGE SLIDE: Raphael's School of Athens -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -243,7 +283,6 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 - Painted for Pope Julius II's private library in the Vatican
 - The great thinkers of antiquity gathered in an idealized Athens
 - **Center**: Plato (pointing up—Ideal Forms) and Aristotle (hand level—observation)
-
 :::
 
 ::: {.box .example}
@@ -251,18 +290,21 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 
 Plato's ethics flows from ideal Forms; Aristotle's from observing how virtuous people actually live.
 :::
-
 :::
 
 ::: {.column width="47%"}
-![](../images/raphael_school_athens.jpg){.photo fig-alt="TODO"}
+![](../images/raphael_school_athens.jpg){.photo fig-alt="Raphael's fresco: a vaulted hall filled with robed thinkers; at the center, one figure points upward while the one beside him holds out a level hand."}
 
 [Raphael Sanzio, *The School of Athens*, 1509–1511. Apostolic Palace, Vatican City. Public domain.]{.credit}
 :::
 
 ::::
 
-## Modern Revival: Alasdair MacIntyre
+## Modern Revival: Alasdair MacIntyre {.build .smaller}
+
+::: {.prose}
+MacIntyre argued that modern moral philosophy had collapsed into fragmented, incommensurable viewpoints. His diagnosis hits close to home: moral discourse on platforms optimized for engagement rather than truth becomes a clash of incompatible emotional reactions, amplified by algorithms that reward outrage.
+:::
 
 **After Virtue** [@macintyre_after_virtue]: Diagnosis of moral fragmentation
 
@@ -274,7 +316,7 @@ Plato's ethics flows from ideal Forms; Aristotle's from observing how virtuous p
 ::: {.box .quote}
 ### MacIntyre [@macintyre_after_virtue]
 
-“I can only answer the question `What am I to do?' if I can answer the prior question `Of what story or stories do I find myself a part?'\,”
+“I can only answer the question ‘What am I to do?’ if I can answer the prior question ‘Of what story or stories do I find myself a part?’”
 :::
 
 ::: {.box .discussion}
@@ -283,7 +325,11 @@ Plato's ethics flows from ideal Forms; Aristotle's from observing how virtuous p
 Does social media help or hinder you in constructing a coherent life narrative?
 :::
 
-## Modern Revival: Rosalind Hursthouse
+## Modern Revival: Rosalind Hursthouse {.build}
+
+::: {.prose}
+Hursthouse answered the objection that virtue ethics fails to guide action. The virtuous person is not following a checklist but seeing what honesty requires here and now.
+:::
 
 Virtue ethics *is* action-guiding!
 
@@ -298,7 +344,7 @@ Virtue ethics *is* action-guiding!
 | Guidance | External constraints | Internal compass |
 | Flexibility | Rigid application | Contextual wisdom |
 
-## Modern Revival: Martha Nussbaum
+## Modern Revival: Martha Nussbaum {.build .smaller}
 
 **Capabilities Approach**: What must humans be able to do/be to flourish?
 
@@ -315,7 +361,6 @@ Virtue ethics *is* action-guiding!
 5. Practical reason—forming a conception of the good
 6. Affiliation—living with others, self-respect
 7. Play—recreational activities
-
 :::
 
 ::: {.box .discussion}
@@ -324,7 +369,11 @@ Virtue ethics *is* action-guiding!
 Which of these capabilities might technology enhance? Which might it diminish?
 :::
 
-## Shannon Vallor: Technology and the Virtues
+## Shannon Vallor: Technology and the Virtues {.build .smaller}
+
+::: {.prose}
+Vallor's *Technology and the Virtues* is the most systematic application of Aristotelian ethics to digital technologies. Character is still shaped by habituation, but our habituating environment now includes billions of hours with systems designed for profit rather than flourishing.
+:::
 
 **Technomoral Virtues** for 21st-century flourishing:
 
@@ -342,7 +391,6 @@ Which of these capabilities might technology enhance? Which might it diminish?
 - Self-control
 - Humility
 - Justice
-
 :::
 
 ::: {.column width="32%"}
@@ -351,7 +399,6 @@ Which of these capabilities might technology enhance? Which might it diminish?
 - Empathy
 - Care
 - Civility
-
 :::
 
 ::: {.column width="32%"}
@@ -360,20 +407,16 @@ Which of these capabilities might technology enhance? Which might it diminish?
 - Perspective
 - Magnanimity
 - **Technomoral Wisdom**
-
 :::
-
 ::::
-
 :::
 
 # Intellectual Virtues Under Threat
 
-## Intellectual Virtues at Stake
+## Intellectual Virtues at Stake {.build}
 
-<!-- PART II HEADER -->
 ::: {.prose}
-Intellectual virtues—including curiosity, intellectual humility, love of truth, open-mindedness, and intellectual courage—are essential for human flourishing. These virtues are cultivated through practices like sustained attention, effortful memory work, and engagement with diverse viewpoints. However, contemporary digital technologies may systematically undermine these practices by rewarding distraction, outsourcing cognitive work, creating echo chambers, and fostering intellectual dependency through AI tools.
+The intellectual virtues are not possessions but active dispositions. One becomes intellectually humble by repeatedly confronting the limits of one's knowledge; curious by following questions wherever they lead. Like physical fitness, intellectual virtue atrophies without practice.
 :::
 
 Key **intellectual virtues** under examination:
@@ -403,7 +446,7 @@ Key **intellectual virtues** under examination:
 Are social media and AI systematically undermining our capacity to develop and exercise these virtues?
 :::
 
-## Argument 1: Technology and Intellectual Vice
+## Argument 1: Technology and Intellectual Vice {.build}
 
 ::: {.box .argument}
 ### The Argument in Standard Form
@@ -412,12 +455,11 @@ Are social media and AI systematically undermining our capacity to develop and e
 2. Social media and AI systematically replace or undermine these practices.
 3. Habituation in intellectually passive behaviors cultivates intellectual vice, not virtue.
 - [**C.**]{.therefore} **Therefore, social media and AI tend to undermine intellectual virtue.**
-
 :::
 
 **Our task**: Examine the evidence for each premise.
 
-## Premise 1: How Intellectual Virtues Are Cultivated
+## Premise 1: How Intellectual Virtues Are Cultivated {.build}
 
 Intellectual virtue requires **effortful practice**:
 
@@ -433,18 +475,20 @@ Intellectual virtue requires **effortful practice**:
 “The faculty of voluntarily bringing back a wandering attention, over and over again, is the very root of judgment, character, and will.”
 :::
 
-## Premise 2a: The Attention Crisis
+## Premise 2a: The Attention Crisis {.build .smaller}
+
+![](../images/gen/02/slot-machine.png){.illus .pending fig-alt="A slot machine whose coin slot is a smartphone."}
 
 **Nicholas Carr**, *The Shallows* [@carr_shallows] and **Jonathan Haidt** [@haidt_anxious_generation]:
 
 - Internet use literally **rewires the brain** for distraction
 - **Variable reward schedules** hijack dopamine systems
 - “**Continuous partial attention**” replaces deep focus
-- Estimates of daily phone checks vary widely across studies ( 60–150+)—treat any precise number with caution
+- Estimates of daily phone checks vary widely across studies (~60–150+)—treat any precise number with caution
 
 | **Metric** | **2004** | **2020s** |
 |--------------------------------------|-----------|----------|
-| Avg. time on one screen before switching |  2.5 minutes |  47 seconds |
+| Avg. time on one screen before switching | 2.5 minutes | 47 seconds |
 
 [Gloria Mark's workplace-observation studies (*Attention Span*, 2023). Note: this measures **screen-switching**, not “attention span”—the headline version of this stat overstates the finding.]{.credit}
 
@@ -454,7 +498,9 @@ Intellectual virtue requires **effortful practice**:
 When was the last time you read for 30+ minutes without checking your phone?
 :::
 
-## Premise 2b: Outsourcing Memory and Cognition
+## Premise 2b: Outsourcing Memory and Cognition {.build}
+
+![](../images/gen/02/folder-memory.png){.illus .pending fig-alt="A head with an empty brain pointing to a filing cabinet."}
 
 **Cognitive offloading**: Using technology as external memory
 
@@ -469,9 +515,21 @@ When was the last time you read for 30+ minutes without checking your phone?
 If we don't *practice* remembering, analyzing, and reasoning, we don't develop the intellectual virtues that these activities cultivate.
 :::
 
-## Premise 2c: Epistemic Bubbles and Echo Chambers
+::: {.book-only}
+::: {.box .case}
+### The Google Effect Experiments (2011)
 
-**C. Thi Nguyen's** important distinction:
+In July 2011, Betsy Sparrow, Jenny Liu, and Daniel Wegner published "Google Effects on Memory" in *Science* [@sparrow_google_memory]: four experiments testing whether knowing that a computer will remember something for you changes whether you remember it yourself. In one, participants typed forty short trivia statements into a computer. Half were told the file would be saved; half that it would be erased. Those who believed the information had been saved recalled significantly fewer, despite identical typing and instructions. In a further experiment, participants who saved each statement into a named folder recalled the folder better than the statement.
+
+Two cautions: the effects were modest, and later replication work has been mixed, so treat this as suggestive rather than settled.
+:::
+:::
+
+## Premise 2c: Epistemic Bubbles and Echo Chambers {.build}
+
+![](../images/gen/02/echo-chamber.png){.illus .pending fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
+
+**C. Thi Nguyen's** [@nguyen_echo_chambers] important distinction:
 
 |  | **Epistemic Bubble** | **Echo Chamber** |
 |--------|---------------------|------------------------------|
@@ -483,7 +541,9 @@ If we don't *practice* remembering, analyzing, and reasoning, we don't develop t
 - Engagement-maximizing algorithms reward **confirmation bias**
 - Undermines **intellectual humility** and **open-mindedness**
 
-## Premise 2d: AI and Intellectual Dependency
+## Premise 2d: AI and Intellectual Dependency {.build}
+
+![](../images/gen/02/two-climbers.png){.illus .pending fig-alt="One figure climbs stairs while another rides an escalator beside them."}
 
 **Shannon Vallor** on “moral deskilling” through automation:
 
@@ -504,20 +564,18 @@ If we don't *practice* remembering, analyzing, and reasoning, we don't develop t
 When is it appropriate to use AI for help vs. when does it become intellectual “cheating”?
 :::
 
-## Synthesis: Intellectual Virtue Undermined
+## Synthesis: Intellectual Virtue Undermined {.build}
 
-<!-- TODO diagram 5: TikZ picture at source line ~614 (16 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig05.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/intellectual-synthesis.svg){.diagram width="85%" fig-alt="Four boxes (attention crisis, memory outsourcing, echo chambers, AI dependency) each with an arrow down to one highlighted conclusion: we practice intellectual laziness, not intellectual virtue."}
 
 **Connecting back to Aristotle**: We become what we repeatedly do. If we repeatedly practice distraction, outsourcing, and intellectual passivity, we cultivate intellectual *vice*.
 
 # Moral Virtues Under Threat
 
-## Moral Virtues at Stake
+## Moral Virtues at Stake {.build}
 
-<!-- PART III HEADER -->
 ::: {.prose}
-Moral virtues such as empathy, compassion, patience, temperance, civility, and honesty are traditionally cultivated through embodied, face-to-face social interactions that involve vulnerability and reciprocity. Digital mediation of human relationships may degrade these practices. Online environments characterized by anonymity, asynchronicity, and algorithmic amplification of outrage may actively habituate users toward moral vices including cruelty, impatience, and dishonesty. Evidence from empathy research, studies of online disinhibition, and analysis of social media business models suggests cause for concern.
+If intellectual virtues are developed through effortful cognitive practice, moral virtues are developed through the irreplaceable work of living alongside other people. Empathy develops through exposure to others' vulnerability; patience through waiting; honesty through repeatedly choosing truth over convenience. Consider what is lost when a difficult conversation that would once have been face-to-face is conducted by text: both people have been spared the discomfort that is, arguably, where moral learning happens.
 :::
 
 Key **moral virtues** under examination:
@@ -549,7 +607,7 @@ Key **moral virtues** under examination:
 Are social media and AI systematically undermining our capacity to develop and exercise these virtues?
 :::
 
-## Argument 2: Technology and Moral Vice
+## Argument 2: Technology and Moral Vice {.build}
 
 ::: {.box .argument}
 ### The Argument in Standard Form
@@ -558,12 +616,13 @@ Are social media and AI systematically undermining our capacity to develop and e
 2. Digital mediation systematically degrades or replaces these practices.
 3. Online environments actively habituate us toward moral vices (cruelty, impatience, dishonesty, outrage).
 - [**C.**]{.therefore} **Therefore, social media and AI tend to undermine moral virtue.**
-
 :::
 
 **Our task**: Examine the evidence for each premise.
 
-## Premise 1: How Moral Virtues Are Cultivated
+## Premise 1: How Moral Virtues Are Cultivated {.build}
+
+![](../images/gen/02/face-to-face.png){.illus .pending fig-alt="Two people face each other across a table, phones lying face down."}
 
 **Sherry Turkle**, *Reclaiming Conversation* [@turkle_reclaiming]:
 
@@ -584,7 +643,11 @@ Are social media and AI systematically undermining our capacity to develop and e
 Do you behave differently in text messages than in face-to-face conversation? How?
 :::
 
-## Premise 2a: The Empathy Decline
+## Premise 2a: The Empathy Decline {.build}
+
+::: {.prose}
+The study pooled seventy-two samples of American college students who took the Interpersonal Reactivity Index between 1979 and 2009. Two qualifications: these are self-reports, not observed behavior, and the data end in 2009, before smartphones were widespread, so the study cannot show smartphones caused the decline.
+:::
 
 **University of Michigan meta-study** [@konrath_empathy_decline]:
 
@@ -593,14 +656,19 @@ Do you behave differently in text messages than in face-to-face conversation? Ho
 - Teens spending less time in **face-to-face interaction**
 - Empathy requires **practice**—and we're practicing less
 
-<!-- TODO diagram 6: TikZ picture at source line ~722 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig06.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/empathy-decline.svg){.diagram width="62%" fig-alt="Schematic line chart, with no numeric scale: self-reported empathy among college students slopes downward from 1979 to 2009, falling more steeply after 2000."}
 
-Illustrative sketch of the trend reported by Konrath et al.—not plotted from the actual data.
+[Illustrative sketch of the trend reported by Konrath et al.—not plotted from the actual data.]{.credit}
 
-## Premise 2b: Online Disinhibition and Cruelty
+## Premise 2b: Online Disinhibition and Cruelty {.smaller}
 
-**John Suler's** “Online Disinhibition Effect”:
+![](../images/gen/02/mask-crowd.png){.illus .pending fig-alt="A masked figure at the head of a crowd pointing at one small figure."}
+
+::: {.prose}
+Suler's list is not a list of excuses but of the ordinary restraints in-person life supplies and online environments remove. Online disinhibition is therefore a moral habituation problem, not a content-moderation problem: every time a person says something cruel online that they would not say to a face, they practice cruelty.
+:::
+
+**John Suler's** “Online Disinhibition Effect” [@suler_disinhibition]:
 
 | Factor | Effect on Behavior |
 |-----------------------|-------------------------------------|
@@ -610,19 +678,32 @@ Illustrative sketch of the trend reported by Konrath et al.—not plotted from t
 | Dissociative imagination | Online self feels separate from “real” self |
 | Minimization of authority | Flattened hierarchies, less restraint |
 
-## Premise 2c: Outrage as Business Model
+::: {.book-only}
+::: {.box .case}
+### Justine Sacco and the Eleven-Hour Flight (December 2013)
+
+On 20 December 2013, Justine Sacco, a corporate communications director at IAC, posted a tasteless joke to her Twitter account before boarding an eleven-hour flight from London to Cape Town. She had 170 followers. Then she turned off her phone. By the time she landed, #HasJustineLandedYet was the top trending topic worldwide, and thousands who had never heard of her had spent the day composing jokes, calls for her firing, and in many cases wishes that she be raped or infected with HIV. She was fired, and Jon Ronson later reconstructed the episode [@ronson2015shamed].
+
+What makes the case philosophically interesting is not the tweet but the pile-on. Ronson found that participants were largely decent people who experienced the day as a satisfying act of collective justice. Every factor in Suler's table was in play: they could not see her, she could not answer, the crowd gave cover, the reward arrived immediately. That is what Aristotle predicts should be corrupting: not one monstrous choice by one monstrous person, but ordinary people getting a great deal of pleasurable practice at cruelty and calling it justice.
+:::
+:::
+
+## Premise 2c: Outrage as Business Model {.build .smaller}
+
+![](../images/gen/02/outrage-megaphone.png){.illus .pending fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
 
 **Jonathan Haidt** on social media's transformation:
 
 - **2009**: Facebook adds “Like”; Twitter adds “Retweet”
 - **Outrage generates engagement**—anger spreads faster than joy
-- **Moral grandstanding** rewarded over moral action
+- **Moral grandstanding** [@tosi_warmke_grandstanding] rewarded over moral action
 - **Tribal epistemology**: Demonization of the “other side”
 
-<!-- TODO diagram 7: TikZ picture at source line ~771 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig07.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/outrage-loop.svg){.diagram width="46%" fig-alt="A feedback loop of three red boxes in a circle: outrage generates engagement, engagement is rewarded by algorithmic boost, and the boost produces more outrage."}
 
-## Premise 2d: Dishonesty and Performative Identity
+## Premise 2d: Dishonesty and Performative Identity {.build}
+
+![](../images/gen/02/curated-frame.png){.illus .pending fig-alt="A polished picture frame held in front of a messy room."}
 
 Technology enables and encourages **inauthenticity**:
 
@@ -633,12 +714,16 @@ Technology enables and encourages **inauthenticity**:
 - These combine to cause a **collapse of trust** in media, institutions, and each other
 
 ::: {.box .quote}
-### Hannah Arendt
+### Hannah Arendt [@arendt_origins]
 
 “The ideal subject of totalitarian rule is not the convinced Nazi or the convinced Communist, but people for whom the distinction between fact and fiction … no longer exists.”
 :::
 
-## Synthesis: Moral Virtue Undermined
+## Synthesis: Moral Virtue Undermined {.build}
+
+::: {.prose}
+Each row is a substitution rather than a loss: text reaches people conversation cannot, and pseudonymity shelters harassers but also whistleblowers. The claim is not that every digital practice is worse, but that the replacements demand less of us, and virtue is built by what demands something of us.
+:::
 
 | Virtue | Traditional Practice | Digital Replacement |
 |---------|----------------------------|-----------------------|
@@ -656,11 +741,10 @@ We are practicing outrage instead of empathy, cruelty instead of kindness, perfo
 
 # Eudaimonia Under Threat
 
-## Eudaimonia Under Threat
+## Eudaimonia Under Threat {.build}
 
-<!-- PART IV HEADER -->
 ::: {.prose}
-Beyond specific virtues, Aristotelian ethics focuses on eudaimonia—human flourishing across a complete life. Eudaimonia requires integrated exercise of virtue, meaningful relationships, purposeful activity, and genuine self-knowledge. Contemporary evidence suggests that social media and AI may fragment attention, commodify relationships, and distort self-understanding in ways that directly impede the conditions necessary for flourishing. Rising rates of depression and anxiety, particularly among adolescents, coinciding with smartphone adoption provide troubling empirical support for these concerns.
+Beyond specific virtues, the deepest Aristotelian concern is the shape of a complete life: the integrated exercise of our highest capacities across time, amid genuine relationships, purposeful activity, and honest self-knowledge.
 :::
 
 Beyond individual virtues: the **whole flourishing life**
@@ -676,7 +760,7 @@ Beyond individual virtues: the **whole flourishing life**
 “Happiness” here means *eudaimonia*—not just feeling good, but genuinely flourishing as a human being.
 :::
 
-## Argument 3: Technology and Diminished Flourishing
+## Argument 3: Technology and Diminished Flourishing {.build}
 
 ::: {.box .argument}
 ### The Argument in Standard Form
@@ -685,12 +769,11 @@ Beyond individual virtues: the **whole flourishing life**
 2. Social media and AI fragment attention, commodify relationships, and distort self-understanding.
 3. These effects directly impede the conditions necessary for eudaimonia.
 - [**C.**]{.therefore} **Therefore, social media and AI tend to undermine human flourishing.**
-
 :::
 
 **Our task**: Examine the evidence for each premise.
 
-## Premise 2a: The Mental Health Crisis
+## Premise 2a: The Mental Health Crisis {.build}
 
 **Jonathan Haidt**, *The Anxious Generation* [@haidt_anxious_generation]:
 
@@ -699,21 +782,23 @@ Beyond individual virtues: the **whole flourishing life**
 - **Sleep deprivation**: Phones in bedrooms
 - Girls especially affected (social comparison + relational aggression)
 
-<!-- TODO diagram 8: TikZ picture at source line ~880 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig08.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/depression-rise.svg){.diagram width="62%" fig-alt="Schematic line chart, with no numeric scale: teen depression stays low and nearly flat from 2004 to 2012, then rises steeply to 2020; a dashed line marks 2012, when smartphones became the majority."}
 
-Illustrative sketch of the pattern Haidt describes—not plotted from the actual data.
+[Illustrative sketch of the pattern Haidt describes—not plotted from the actual data.]{.credit}
 
-## But Is It Causal? The Haidt Debate
+## But Is It Causal? The Haidt Debate {.build}
+
+::: {.prose}
+Public health authorities have taken the worry seriously without endorsing the causal claim: the 2023 United States Surgeon General's advisory concluded that the evidence of harm justified precaution but was insufficient to establish that social media is safe [@surgeon_general_2023].
+:::
 
 ::: {.box .objection}
-### The Skeptics' Critique (Candice Odgers; Orben & Przybylski)
+### The Skeptics' Critique (Candice Odgers [@odgers_anxious_review]; Orben & Przybylski [@orben_przybylski])
 
 - The evidence is largely **correlational**—and the correlations are small
 - One large-dataset analysis: social media explained less variance in teen well-being than **eating potatoes** or **wearing glasses**
 - **Reverse causation** is plausible: struggling teens may turn to social media
 - Rival explanations for the post-2012 rise: economic anxiety, academic pressure, better screening and reporting
-
 :::
 
 **Haidt's reply**: deactivation *experiments* show effects too, and the timing replicates across many countries at once.
@@ -724,9 +809,9 @@ Illustrative sketch of the pattern Haidt describes—not plotted from the actual
 A **live scientific debate**, not settled fact—hold the hypothesis seriously, but provisionally.
 :::
 
-## Premise 2b: Commodification of Relationships
+## Premise 2b: Commodification of Relationships {.build}
 
-**Turkle**: “Alone Together”
+**Turkle**: “Alone Together” [@turkle_alone_together]
 
 - **Friendship as metric**: Followers, likes, streaks
 - **Dating apps**: Optimization and commodification of romance
@@ -746,17 +831,17 @@ A **live scientific debate**, not settled fact—hold the hypothesis seriously, 
 How many of your online “friends” would you call in a genuine crisis?
 :::
 
-## Premise 2c: Distorted Self-Understanding
+## Premise 2c: Distorted Self-Understanding {.build .smaller}
 
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+![](../images/gen/02/funhouse-mirror.png){.illus .pending fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
+
 **Algorithmic identity**: You are what the algorithm thinks you are
 
 - **Filter bubbles** as distorting mirrors
 - The algorithm shows “more of what you'll predictably attend to”—but is that *you*?
 - It **shapes your behavior** to maximize engagement—which may not align with your flourishing
 
-<!-- TODO diagram 9: TikZ picture at source line ~950 (11 lines). Rebuild per chapters/README.md. -->
-![](diagrams/02/fig09.svg){.diagram fig-alt="TODO"}
+![](diagrams/02/algorithm-loop.svg){.diagram width="40%" fig-alt="A feedback loop of three gray boxes in a circle: your behavior is modeled by the algorithm, the algorithm selects content, and the content shapes your behavior."}
 
 ::: {.box .discussion}
 ### Discussion
@@ -766,11 +851,10 @@ Does your “For You” page reflect who you really are—or who the algorithm w
 
 # Policy Responses
 
-## From Diagnosis to Policy
+## From Diagnosis to Policy {.build}
 
-<!-- PART V HEADER -->
 ::: {.prose}
-If the virtue ethics diagnosis is correct, what practical responses follow? Individual responses like digital detoxes and mindful technology use have value but may be insufficient given the structural forces at play. Virtue ethics can ground arguments for regulatory interventions aimed at creating environments more conducive to flourishing, such as age restrictions on social media, design mandates that remove features encouraging vice, algorithm transparency requirements, and comprehensive digital literacy education. The challenge is balancing protection of human flourishing with respect for individual autonomy and pluralism.
+Virtue ethicists see both individual and structural responses as necessary, since willpower is limited and environmental design shapes what habits are even possible. Individual responses are limited because willpower runs out and the platforms do not; structural responses must survive political objection and the problem of enforcement.
 :::
 
 If the virtue ethics diagnosis is correct, what follows?
@@ -791,12 +875,16 @@ If the virtue ethics diagnosis is correct, what follows?
 Is changing individual behavior enough, or do we need systemic/policy changes?
 :::
 
-## Policy Proposals
+## Policy Proposals {.build}
+
+::: {.prose}
+The justification is the same for all of these proposals: we are entitled to design our shared environment to be more conducive to flourishing.
+:::
 
 ::: {.box .note}
 ### Australia's Social Media Minimum Age Law
 
-Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; we now have real data on how it went (next slide).
+Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; we now have real data on how it went (next slide) [@au_social_media_minimum_age_2024].
 :::
 
 | Policy Type | Virtue Ethics Rationale |
@@ -813,9 +901,11 @@ Minimum age of **16** for social media accounts, in force **10 December 2025**. 
 Should governments regulate social media to protect flourishing, or is this overreach?
 :::
 
-## Did It Work? Australia as a Natural Experiment
+## Did It Work? Australia as a Natural Experiment {.build .smaller}
 
-Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
+![](../images/gen/02/border-fence.png){.illus .pending fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
+
+Early evidence (regulator's July 2026 evaluation [@esafety_smma_compliance_2026]) on the first under-16 ban:
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -826,9 +916,7 @@ Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
 - **5 million+** under-16 accounts removed or restricted
 - Public support **rose** to roughly 77% of adults
 - The UK and others copied it; France's court **struck down** its version (2026)
-
 :::
-
 :::
 
 ::: {.column width="48%"}
@@ -837,16 +925,14 @@ Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
 ### What didn't
 
 - Usage fell only from **85.9% to 81.5%**; accounts from **52% to 42%**
-- A UK charity's poll: **70%** found circumvention “easy”
+- A UK charity's poll: **70%** found circumvention “easy” [@molly_rose_smma_survey_2026]
 - **No fines** yet; five platforms under investigation
-
 :::
-
 :::
 
 ::::
 
-The workaround was *social*, not technical—only 4–5% used a VPN; most used a parent's ID or an existing login. Economists found teens need about **two of three peers to comply before they will**, and that those who *did* comply reported more boredom and more trouble keeping up with friends.
+The workaround was *social*, not technical—only 4–5% used a VPN; most used a parent's ID or an existing login. Economists found [@bursztyn_bans_fail_2026] teens need about **two of three peers to comply before they will**, and that those who *did* comply reported more boredom and more trouble keeping up with friends.
 
 ::: {.box .discussion}
 ### Discussion
@@ -854,10 +940,17 @@ The workaround was *social*, not technical—only 4–5% used a VPN; most used a
 Does a law count as working if it is popular but unenforced? If partial compliance mainly costs the students who obeyed, is that fair?
 :::
 
-## You Be the Judge: Designing a Phone for a 14-Year-Old
+::: {.book-only}
+::: {.box .case}
+### A third question: who bears the privacy cost?
 
-<!-- YOU BE THE JUDGE -->
-<!-- TODO density: was [shrink=8] in Beamer — trim or split if check-slides flags it -->
+A platform cannot keep out under-16s without forming a view about how old everyone is: face estimation, document checks, or behavioral inference, applied to the whole adult population to exclude a minority of children. The cost of protecting children's flourishing is thus paid partly by adults, in a currency (identity data) that Chapter 6 will show is hard to contain. The Australian law softens this, since platforms may not require government identification without offering an alternative, but no age-assurance technique is at once accurate, cheap, and privacy-preserving.
+:::
+:::
+
+## You Be the Judge: Designing a Phone for a 14-Year-Old {.build}
+
+![](../images/gen/02/phone-switches.png){.illus .pending fig-alt="A phone screen showing nine toggle switches, three switched off."}
 
 ::: {.box .case}
 ### The brief
@@ -873,7 +966,7 @@ You are on the product team shipping a phone aimed at **13–15 year olds**. The
 Not “which is worst” — Aristotle's question. Each feature trains a **habit**. Name the habit yours would have built, and say what habit you are leaving in place because you ran out of cuts.
 :::
 
-## Vallor's Vision: Cultivating Technomoral Wisdom
+## Vallor's Vision: Cultivating Technomoral Wisdom {.build}
 
 Technology as **pharmakon** (Greek: both poison and cure):
 
@@ -889,16 +982,14 @@ Technology as **pharmakon** (Greek: both poison and cure):
 - **Face-to-face priority**: Protect in-person relationships
 - **Critical consumption**: Question algorithmic recommendations
 - **Moral “operating systems”**: Explicit frameworks for tech use
-
 :::
 
 # Objections and Responses
 
-## Objection 1: The Positive Liberty Problem
+## Objection 1: The Positive Liberty Problem {.build}
 
-<!-- PART VI HEADER -->
 ::: {.prose}
-The virtue ethics critique of contemporary technology faces important objections. Liberal critics like Isaiah Berlin warn that appealing to "positive liberty" or a particular conception of the good life risks paternalistic overreach that has historically justified tyranny. Nietzschean critics question whether we can reliably identify virtue versus vice, suggesting that historical "virtues" often merely reflected power structures or herd mentality. These objections are serious and demand careful responses concerning the distinction between protecting children and adults, the nature of autonomous choice under conditions of addiction and manipulation, the role of market failures in technology design, and the empirical basis for claims about human flourishing.
+The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liberty] insisted that a competent adult's "own good, either physical or moral, is not a sufficient warrant" for coercion. Berlin's concern, sharpened by bitter twentieth-century experience, was that appeals to people's "true" interests have justified some of history's worst tyrannies.
 :::
 
 ::: {.box .objection}
@@ -908,25 +999,20 @@ The virtue ethics critique of contemporary technology faces important objections
 2. In a pluralistic society, the state should not impose any conception of the good (**negative liberty**).
 3. Restricting social media treats citizens as children unable to choose their own good.
 - [**C.**]{.therefore} This is **paternalistic overreach** that threatens individual liberty.
-
 :::
 
 ::: {.box .quote}
-### Isaiah Berlin, “Two Concepts of Liberty”
+### Isaiah Berlin, “Two Concepts of Liberty” [@berlin_two_concepts]
 
 “Positive liberty”—the freedom *to* flourish—has historically justified tyranny in the name of people's “true” interests.
 :::
 
-## Responses to the Liberty Objection
+## Responses to the Liberty Objection {.build .smaller}
 
 1. **Children vs. adults**: Age-based restrictions less controversial
-
 2. **Addiction and autonomy**: Can you freely choose what undermines your capacity to choose?
-
 3. **Market failures**: “Choice architecture” already manipulated by corporations seeking profit
-
 4. **Harm to others**: Externalities of social media on democratic discourse
-
 5. **Soft vs. hard paternalism**: Nudges and defaults vs. outright bans
 
 ::: {.box .alert}
@@ -935,7 +1021,9 @@ The virtue ethics critique of contemporary technology faces important objections
 Is it “freedom” to be manipulated by algorithms designed to maximize engagement at the expense of your wellbeing?
 :::
 
-## Objection 2: The Nietzschean Worry
+## Objection 2: The Nietzschean Worry {.build .smaller}
+
+![](../images/gen/02/herd-sheep.png){.illus .pending fig-alt="A flock of sheep walking one way and a single sheep going the other way."}
 
 ::: {.box .objection}
 ### Nietzsche: Who Decides What Virtue Is?
@@ -944,11 +1032,18 @@ Is it “freedom” to be manipulated by algorithms designed to maximize engagem
 2. But historical “virtues” often reflected **power structures** or “**herd mentality**.”
 3. Some “vices” (pride, aggression) may be **necessary for excellence**.
 - [**C.**]{.therefore} The virtue critique of technology may reflect **conservative bias**.
+:::
 
+::: {.book-only}
+::: {.box .objection}
+### A third objection: the evidence
+
+A third objection is empirical, and this chapter has already conceded much of it: the correlations are small, reverse causation is live, and rival explanations for the post-2012 rise have not been ruled out. What that does not settle is what to do meanwhile. Australia acted on a disputed hypothesis and accepted the cost of being wrong; other governments waited and accepted a different cost. Neither is obviously the more rational response to uncertainty, and noticing that is more useful than pretending the evidence is stronger or weaker than it is.
+:::
 :::
 
 ::: {.box .quote}
-### Nietzsche, Beyond Good and Evil
+### Nietzsche, Beyond Good and Evil [@nietzsche_beyond]
 
 “What is called virtue in the herd-man would be vice for the higher man. … The virtues of the common man would perhaps signify vices and weaknesses in a philosopher.”
 :::
@@ -959,9 +1054,7 @@ Is it “freedom” to be manipulated by algorithms designed to maximize engagem
 Could “doom-scrolling” ever be reframed as a virtue? What would that require?
 :::
 
-## Key Concepts
-
-<!-- TODO split: was [allowframebreaks] — break into numbered slides -->
+## Key Concepts (1 of 2)
 
 **Aristotle (384–322 BCE)**
 :   argued that character is formed through *habituation*—repeated practice that makes a disposition stable. The ethical question is not just what we do once, but what we do repeatedly.
@@ -972,16 +1065,29 @@ Could “doom-scrolling” ever be reframed as a virtue? What would that require
 **Virtue / *arete***
 :   is a stable disposition to act, feel, and perceive in the right way; **vice** is its opposite. Both are cultivated—or corrupted—by the environments we inhabit, including digital ones.
 
+## Key Concepts (2 of 2)
+
 **Shannon Vallor**
 :   applies Aristotle to technology, arguing that social media and AI can habituate users into intellectual and moral vices that undermine flourishing.
 
 **Negative liberty**
 :   (Isaiah Berlin) is freedom *from* interference; **positive liberty** is freedom *to* flourish. The key objection to virtue-ethics regulation is that positive liberty arguments have historically justified paternalism and tyranny.
 
-:   [**Nietzsche**]'s challenge: who decides what counts as virtue? Historical “virtues” often reflected power structures; calling doom-scrolling a vice may simply reflect conservative bias.
+**Nietzsche**
+:   's challenge: who decides what counts as virtue? Historical “virtues” often reflected power structures; calling doom-scrolling a vice may simply reflect conservative bias.
 
 ::: {.box .discussion}
 ### Discussion
 
 What practices in your own technological life cultivate virtue? Which cultivate vice?
+:::
+
+## Image Credits
+
+::: {.credits}
+**Photographs and artwork.** Aristotle, Roman marble copy of a Greek bronze by Lysippos, c. 330 BCE, Museo Nazionale Romano, Rome: public domain. Raphael Sanzio, *The School of Athens*, 1509–1511, Apostolic Palace, Vatican City: public domain. Title background: generated for this course (`theme/titles/02.svg`).
+
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/02/`. The empathy-decline and depression-rise charts are schematic sketches of trends described in the sources, not plots of data.
+
+**AI-generated illustrations.** The spot illustrations in this chapter (the phone being picked up, the potted tree, the rulebook and compass, the potter's hands, the slot machine, the head and filing cabinet, the echo chamber, the two climbers, the two people at a table, the masked crowd, the megaphone, the picture frame, the funhouse mirror, the fence, the phone switches, and the flock of sheep) will be generated from the prompts in `chapters/prompts.md`, sheet 02-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

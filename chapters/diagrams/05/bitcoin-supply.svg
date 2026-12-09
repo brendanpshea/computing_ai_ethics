@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="604.3pt" height="270.636pt" viewBox="0 0 604.3 270.636" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 270.636 
+L 604.3 270.636 
+L 604.3 0 
+L 0 0 
+L 0 270.636 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.7 247.536 
+L 600.7 247.536 
+L 600.7 3.6 
+L 42.7 3.6 
+L 42.7 247.536 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mdc5e14b6c6" d="M 0 0 
+L 0 3 
+" style="stroke: #4f5967; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdc5e14b6c6" x="70.6" y="247.536" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="70.6" y="264.176" transform="rotate(-0 70.6 264.176)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mdc5e14b6c6" x="210.1" y="247.536" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="210.1" y="264.176" transform="rotate(-0 210.1 264.176)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mdc5e14b6c6" x="349.6" y="247.536" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="349.6" y="264.176" transform="rotate(-0 349.6 264.176)">2030</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mdc5e14b6c6" x="489.1" y="247.536" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="489.1" y="264.176" transform="rotate(-0 489.1 264.176)">2040</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <defs>
+       <path id="m4e57531810" d="M 0 0 
+L -3 0 
+" style="stroke: #4f5967; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="247.536" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="252.606" transform="rotate(-0 36.2 252.606)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="195.634723" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="200.704723" transform="rotate(-0 36.2 200.704723)">5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="143.733447" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="148.803447" transform="rotate(-0 36.2 148.803447)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="91.83217" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="96.90217" transform="rotate(-0 36.2 96.90217)">15</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="39.930894" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="45.000894" transform="rotate(-0 36.2 45.000894)">20</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4e57531810" x="42.7" y="29.550638" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="36.2" y="34.620638" transform="rotate(-0 36.2 34.620638)">21</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1b2430" x="13.74" y="125.568" transform="rotate(-90 13.74 125.568)">Bitcoin in existence (millions)</text>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 42.7 29.550638 
+L 600.7 29.550638 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 8,4.8; stroke-dashoffset: 0; stroke: #b93226; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 56.65 247.536 
+L 111.1945 138.543319 
+L 111.1945 138.543319 
+L 161.554 84.046979 
+L 161.554 84.046979 
+L 215.122 56.798809 
+L 215.122 56.798809 
+L 270.085 43.174723 
+L 270.085 43.174723 
+L 325.7455 36.362681 
+L 325.7455 36.362681 
+L 381.406 32.95666 
+L 381.406 32.95666 
+L 437.0665 31.253649 
+L 437.0665 31.253649 
+L 492.727 30.402144 
+L 492.727 30.402144 
+L 548.3875 29.976391 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke: #9a6408; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 111.1945 247.536 
+L 111.1945 138.543319 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_14">
+    <defs>
+     <path id="m36b3e61584" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #1e3a5f"/>
+    </defs>
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="111.1945" y="138.543319" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 161.554 247.536 
+L 161.554 84.046979 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_16">
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="161.554" y="84.046979" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 215.122 247.536 
+L 215.122 56.798809 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="215.122" y="56.798809" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 270.085 247.536 
+L 270.085 43.174723 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="270.085" y="43.174723" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 325.7455 247.536 
+L 325.7455 36.362681 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="325.7455" y="36.362681" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 381.406 247.536 
+L 381.406 32.95666 
+" clip-path="url(#p6e7fdb01d9)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #1e3a5f"/>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p6e7fdb01d9)">
+     <use xlink:href="#m36b3e61584" x="381.406" y="32.95666" style="fill: #1e3a5f; stroke: #1e3a5f"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.7 247.536 
+L 42.7 3.6 
+" style="fill: none; stroke: #4f5967; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.7 247.536 
+L 600.7 247.536 
+" style="fill: none; stroke: #4f5967; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12.5px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #b93226" x="60.835" y="22.129523" transform="rotate(-0 60.835 22.129523)">21 million cap (the last coin is mined around 2140)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(103.892 242.345872) rotate(-90)">Halving 1, 2012</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="106.312" y="132.49023" transform="rotate(-0 106.312 132.49023)">10.50M</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(154.2515 242.345872) rotate(-90)">Halving 2, 2016</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="156.6715" y="77.993889" transform="rotate(-0 156.6715 77.993889)">15.75M</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(207.8195 242.345872) rotate(-90)">Halving 3, 2020</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="210.2395" y="50.745719" transform="rotate(-0 210.2395 50.745719)">18.38M</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(262.7825 242.345872) rotate(-90)">Halving 4, 2024</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="265.2025" y="37.121634" transform="rotate(-0 265.2025 37.121634)">19.69M</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="597.91" y="235.079694" transform="rotate(-0 597.91 235.079694)">Later halvings projected: 210,000 blocks, about 4 years each</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6e7fdb01d9">
+   <rect x="42.7" y="3.6" width="558" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

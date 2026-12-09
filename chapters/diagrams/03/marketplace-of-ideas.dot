@@ -1,0 +1,9 @@
+// Premise 4: ideas compete in open debate and the best idea wins.
+digraph {
+  rankdir=LR; ranksep=0.7; nodesep=0.3;
+  a [label="Idea A"]; b [label="Idea B"]; c [label="Idea C"];
+  debate [label=<<b>Open Debate</b>>, color="@green", fillcolor="@green-tint", fontsize=18];
+  best [label="Best Idea Wins", color="@gold", fillcolor="@gold-tint"];
+  a -> debate; b -> debate; c -> debate;
+  debate -> best;
+}

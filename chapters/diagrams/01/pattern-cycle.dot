@@ -1,0 +1,13 @@
+// The Pattern Emerges: promise, adoption, consequences, reflection, control, and round again.
+// Five nodes pinned to a regular pentagon, clockwise from the top.
+digraph {
+  layout=neato; splines=true;
+  node [width=2.0, height=0.8, fixedsize=true];
+  promise [pos="0,2.1!",      label=<<b>Promise of<br/>Liberation</b>>, color="@gold", fillcolor="@gold-tint"];
+  adopt   [pos="2.5,0.65!",   label=<<b>Widespread<br/>Adoption</b>>];
+  conseq  [pos="1.55,-1.7!",  label=<<b>Unforeseen<br/>Consequences</b>>];
+  reflect [pos="-1.55,-1.7!", label=<<b>Critical<br/>Reflection</b>>];
+  control [pos="-2.5,0.65!",  label=<<b>New Forms<br/>of Control</b>>, color="@red", fillcolor="@red-tint"];
+  promise -> adopt -> conseq -> reflect -> control;
+  control -> promise [style=dashed, color="@red", fontcolor="@red", label="cycle repeats  ", labeljust=r];
+}
