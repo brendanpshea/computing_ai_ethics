@@ -3,7 +3,7 @@
   "chapter": 3,
   "title": "Free Speech in the Digital Age",
   "description": "Test your understanding of free speech theory, its key thinkers, historical cases, and the challenges posed by social media and AI.",
-  "chapter_url": "ch03_free_speech.html",
+  "chapter_url": "../chapters/03_free_speech.html",
   "questions": [
     {
       "id": "ch03-q01",

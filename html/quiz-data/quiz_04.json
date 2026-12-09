@@ -3,7 +3,7 @@
   "chapter": 4,
   "title": "Chapter 4 Quiz: Intellectual Property in the Digital Age",
   "description": "Twenty questions on the key people, cases, laws, and concepts covered in Chapter 4.",
-  "chapter_url": "ch04_intellectual_property.html",
+  "chapter_url": "../chapters/04_intellectual_property.html",
   "questions": [
     {
       "id": "ch04-q01",

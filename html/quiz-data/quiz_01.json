@@ -3,7 +3,7 @@
   "chapter": 1,
   "title": "Chapter 1 Quiz: The History of IT Ethics",
   "description": "Ten questions on the specific people, dates, inventions, and ideas covered in Chapter 1.",
-  "chapter_url": "ch01_history.html",
+  "chapter_url": "../chapters/01_history.html",
   "questions": [
     {
       "id": "ch01-q01",

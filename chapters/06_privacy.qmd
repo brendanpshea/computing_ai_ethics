@@ -67,8 +67,7 @@ What's the last thing you did to protect your privacy online?
 Is privacy a universal human value, or is it culturally contingent? Could you make the case either way?
 :::
 
-# Part I: Understanding Privacy
-
+# Part I: Understanding Privacy {#understanding-privacy}
 ::: {.prose}
 This part defines privacy, sorts it into types, and asks both what it is good for and where a right to it could come from. Early legal formulations were blunt but powerful: the 1890 essay that founded modern American privacy law was built around a right "to be let alone" — a phrase that captures an intuition most people share and then immediately runs into trouble. Does it mean no one can photograph you in public? That employers can't ask about your health? That the government can't monitor your calls?
 :::
@@ -364,8 +363,7 @@ Is **social media** a kind of panopticon—where the audience is both the watche
 Should people be able to erase their digital past?
 :::
 
-# Part II: A History of IT and Privacy
-
+# Part II: A History of IT and Privacy {#history-privacy}
 ::: {.prose}
 Privacy debates did not begin with the internet. Each information technology revolution has triggered its own version of the same argument — between those who see surveillance as a necessary tool of order and those who see it as a threat to freedom. The patterns are still playing out today.
 :::
@@ -567,8 +565,7 @@ A company that collects personal information about individuals it has no direct 
 “Surveillance capitalism unilaterally claims human experience as free raw material for translation into behavioral data.”
 :::
 
-# Part III: IT Surveillance in Authoritarian States
-
+# Part III: IT Surveillance in Authoritarian States {#authoritarian-surveillance}
 ::: {.prose}
 In authoritarian states, surveillance is an instrument of social control — identifying and suppressing political opposition, enforcing ideological conformity, and punishing dissent before it can organize. Understanding these systems, and the new capabilities information technology gives them, is essential context for evaluating surveillance in democracies.
 :::
@@ -769,8 +766,7 @@ At what point does surveillance cross from “security” to “control”?
 The question is not whether democracies *would* build authoritarian surveillance systems—it's whether the tools they build for legitimate purposes could *become* such systems under different leadership.
 :::
 
-# Part IV: Surveillance Debates in Liberal Democracies
-
+# Part IV: Surveillance Debates in Liberal Democracies {#democratic-debates}
 ::: {.prose}
 If the question is not whether surveillance is ever legitimate — most people accept that it is, under appropriate conditions — but when and under what constraints, what principles should govern it? This part sets out the case for and against, tests the arguments in standard form, and ends with frameworks for democratic oversight.
 :::

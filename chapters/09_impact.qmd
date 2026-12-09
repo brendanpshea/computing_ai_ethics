@@ -66,8 +66,7 @@ AI should be judged not only by whether it works, but by how it redistributes be
 Is AI best understood as a set of tools, or as a new social infrastructure?
 :::
 
-# Part I: AI Is Not "Virtual"
-
+# Part I: AI Is Not "Virtual" {#material-system}
 ::: {.prose}
 Most discussions of AI treat it as pure information: weightless, placeless, detached from the physical world. That framing is not just imprecise; it is ethically dangerous. It invites us to evaluate AI purely on what it produces while ignoring everything required to make that output possible.
 :::
@@ -182,8 +181,7 @@ Economists call such a cost an *externality*: a cost of production borne by some
 :::
 :::::
 
-# Part II: Environment and Climate Change
-
+# Part II: Environment and Climate Change {#environment}
 ::: {.prose}
 AI's relationship to the environment is genuinely two-sided. AI systems contribute to environmental problems through their energy and material demands; they may also help address them through better prediction and resource management. Understanding both sides is more useful than either dismissing AI's environmental costs or accepting "AI for climate" uncritically.
 :::
@@ -394,8 +392,7 @@ Possible answers:
 
 Which of these is necessary? Which are sufficient?
 
-# Part III: Medicine and Research
-
+# Part III: Medicine and Research {#medicine}
 ::: {.prose}
 Medicine is often presented as AI's strongest case: the domain where the benefits are most tangible and hardest to dismiss as convenience or commercial gain. That makes medical AI worth taking seriously on its merits, and worth examining critically, because the stakes of getting it wrong are correspondingly high.
 :::
@@ -572,8 +569,7 @@ This question forces a choice between competing standards:
 
 Different ethical frameworks give different answers.
 
-# Part IV: Good Governance
-
+# Part IV: Good Governance {#governance}
 ::: {.prose}
 Democratic governance has always faced a tension between efficiency and legitimacy. Efficient government decides quickly, cheaply, with uniform rule application; legitimate government makes decisions citizens can understand, contest, and hold accountable. AI intensifies the tension by promising efficiency at precisely the level where legitimacy requirements are most demanding: large-scale, consequential, population-affecting decisions.
 :::
@@ -739,8 +735,7 @@ A parliamentary inquiry reported in December 2020 under the title *Unprecedented
 :::
 :::::
 
-# Part V: Poverty and Global Inequality
-
+# Part V: Poverty and Global Inequality {#inequality}
 ::: {.prose}
 The most consequential questions about AI's social impact may be global rather than national. Claims that AI will transform human welfare need careful evaluation: not just whether particular applications provide value, but whether AI development as a whole reproduces or disrupts the structural inequalities that generate poverty.
 :::

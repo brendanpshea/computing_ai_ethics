@@ -61,8 +61,7 @@ AI doesn't just threaten jobs—it threatens the human activities through which 
 Is the threat AI poses to work fundamentally different from previous automation, or is this a familiar story?
 :::
 
-# Part I: What Is Work?
-
+# Part I: What Is Work? {#what-is-work}
 ::: {.prose}
 In Chaplin's *Modern Times* (1936), the Little Tramp is sucked into a conveyor belt and fed through the gears of an industrial machine. The image is funny precisely because it is also horrifying: the worker has become indistinguishable from a component. The machines Chaplin mocked could tighten bolts but could not write a report or design a building; today's AI can do both, at least in some sense of "do." To think clearly about this, we begin with Hannah Arendt.
 :::
@@ -322,8 +321,7 @@ AI threatens to transform work in fundamental ways:
 
 Before examining AI's impact, we need to understand *why* meaningful work is ethically valuable.
 
-# Part II: Why Is Meaningful Work Ethically Valuable?
-
+# Part II: Why Is Meaningful Work Ethically Valuable? {#meaningful-work-ethics}
 ::: {.prose}
 Meaningful work satisfies deep psychological needs, but that is not all ethics cares about. Three major frameworks each answer differently, and together they make a formidable case. Their independence is part of what makes them formidable: each tradition reaches the conclusion by its own route.
 :::
@@ -455,8 +453,7 @@ The three views differ over what counts as a fix. The utilitarian will accept al
 
 **Key insight**: All three frameworks give us reasons to care about the *quality* of work, not just whether jobs exist.
 
-# Part III: How Might AI Transform Work?
-
+# Part III: How Might AI Transform Work? {#ai-transform-work}
 ::: {.prose}
 The same capabilities can replace, deskill, or augment; which outcome we get depends on choices made by firms, governments, and societies. Three broad scenarios dominate the literature and the policy debate, and each raises different ethical stakes.
 :::
@@ -840,8 +837,7 @@ Graeber's headline evidence was a 2015 YouGov poll in which 37 percent of Britis
 4. How are **benefits and burdens distributed**?
 5. What **alternatives** are available to displaced workers?
 
-# Part V: Can AI Do “Real” Work?
-
+# Part V: Can AI Do “Real” Work? {#can-ai-work}
 ::: {.prose}
 A prior question lurks in all of this: can AI do genuine work at all, or is it an instrument through which human creativity flows? If AI-generated art is genuine creative work, it can substitute for human creative work and the question is mainly about distribution and compensation. If it is not, the questions become ones about misrepresentation and what we are actually consuming.
 :::

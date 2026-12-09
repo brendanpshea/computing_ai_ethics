@@ -47,8 +47,7 @@ Is that money — or is it a group of people agreeing to *pretend* it is money? 
 
 **Lectures 4 & 6 (IP, Privacy)**: Crypto transactions are pseudonymous, not anonymous. Who should have access to financial records—and under what conditions is surveillance of money flows justified?
 
-# Part I: Understanding Money and Cryptocurrency
-
+# Part I: Understanding Money and Cryptocurrency {#money}
 ::: {.prose}
 Money is a social technology whose form and control reflect underlying political arrangements. Throughout history, monetary systems have evolved from commodity money through representative currency backed by gold reserves to pure fiat currency based on government decree. Cryptocurrency represents a fourth paradigm: money based on cryptographic proof and algorithmic consensus rather than governmental or institutional authority. The history of banking crises helps explain why decentralized alternatives to traditional financial institutions appeal to many advocates.
 :::
@@ -367,8 +366,7 @@ Eric Hughes is an American mathematician and programmer who, with Timothy May an
 :::
 :::
 
-# Part II: The Case FOR Cryptocurrency
-
+# Part II: The Case FOR Cryptocurrency {#case-for}
 ::: {.prose}
 Cryptocurrency advocates make arguments spanning economics, political philosophy, and human rights. Understanding their strongest versions is essential, even if you ultimately find them unconvincing.
 :::
@@ -547,8 +545,7 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 Top-down adoption failed. Trust must be earned, not mandated.
 :::
 
-# Part III: Criticisms of Pro-Crypto Arguments
-
+# Part III: Criticisms of Pro-Crypto Arguments {#critiques-pro}
 ::: {.prose}
 Each of these arguments has attracted serious responses. Evaluating them fairly means holding the strongest versions of both sides in mind at once.
 :::
@@ -691,8 +688,7 @@ Treat per-transaction figures with care: they divide total mining energy by tran
 Does enabling criminal activity invalidate the technology, or is it a feature (like cash)?
 :::
 
-# Part IV: The Case FOR Regulation
-
+# Part IV: The Case FOR Regulation {#case-regulation}
 ::: {.prose}
 Mainstream economists, central bankers, and financial regulators have generally been skeptical of cryptocurrency. Understanding why sophisticated observers hold these views requires examining the strongest arguments for regulation.
 :::
@@ -994,8 +990,7 @@ When China banned Bitcoin mining in 2021, miners did not stop; they moved. Prohi
 Is crypto more like the internet (hard to regulate) or like banking (heavily regulated)?
 :::
 
-# Part VI: The Future and Conclusion
-
+# Part VI: The Future and Conclusion {#future}
 ::: {.prose}
 Cryptocurrency has prompted governments to consider issuing their own digital currencies. Central Bank Digital Currencies use some of the same blockchain-derived technology, but are issued and controlled by central banks under full government authority.
 :::

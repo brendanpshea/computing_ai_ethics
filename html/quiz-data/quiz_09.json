@@ -3,7 +3,7 @@
   "chapter": 9,
   "title": "Chapter 9 Quiz: AI and Its Environmental and Social Impact",
   "description": "Twenty questions on AI's material costs, environmental impact, medical applications, governance failures, and global inequality.",
-  "chapter_url": "ch09_social_impact.html",
+  "chapter_url": "../chapters/09_impact.html",
   "questions": [
     {
       "id": "ch09-q01",

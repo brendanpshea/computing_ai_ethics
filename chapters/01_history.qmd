@@ -153,8 +153,7 @@ We will examine five major information technology revolutions, each with its own
 Each revolution promised liberation—and each enabled new forms of control.
 :::
 
-# Revolution 1: Writing
-
+# Revolution 1: Writing {#writing}
 ::: {.prose}
 Writing began as a technology for keeping score, yet within a few centuries it had become a tool for preserving law, transmitting religion, and producing literature. It externalizes memory: before it, knowledge lived inside people and died with them unless passed on by direct instruction. Not everyone celebrated. Socrates, as recorded by @plato_phaedrus, saw a technology that would give people the appearance of wisdom without the reality.
 :::
@@ -423,8 +422,7 @@ Yet writing also enabled an imperial bureaucracy: tax records, tribute lists, an
 :::
 ::::
 
-# Revolution 2: The Printing Press
-
+# Revolution 2: The Printing Press {#printing}
 ::: {.prose}
 Before Gutenberg, books were handwritten one at a time by scribes, usually monks. Books then became cheap enough that a prosperous merchant, and eventually a schoolmaster, could own one; literacy spread beyond the clergy and aristocracy; and the Catholic Church's long monopoly over the production and interpretation of written texts was shattered.
 :::
@@ -667,8 +665,7 @@ Does the printing press bear **responsibility** for the witch trials—or is it 
 The technology **amplifies human intentions**—both good and bad. The question is always: **Who controls it, and for what ends?**
 :::
 
-# Revolution 3: Distance Communication
-
+# Revolution 3: Distance Communication {#distance}
 ::: {.prose}
 The telegraph was, by the standards of its time, magic: news that had traveled at the speed of a rider or a ship now arrived in seconds. The journalist Tom Standage calls it “the Victorian Internet” [@standage_victorian_internet]. Two thinkers, @mill1859liberty and Karl Marx [@marx_capital], read these technologies in sharply contrasting ways: Mill saw a neutral tool enabling individual liberty, while Marx argued that technology serves whoever controls it.
 :::
@@ -953,8 +950,7 @@ Is Marx right that whoever **owns the technology** controls the message—or can
 The telegraph and telephone that connected families also coordinated empires.
 :::
 
-# Revolution 4: Mass Media
-
+# Revolution 4: Mass Media {#mass-media}
 ::: {.prose}
 The first three revolutions moved information between individuals or small groups. Radio and then television introduced something qualitatively new: broadcast, the simultaneous transmission of identical content to millions of passive recipients. Two witnesses of totalitarianism's rise, @orwell_1984 and Hannah Arendt [@arendt_origins], supply our framework for what a small number of gatekeepers could do with that power.
 :::
@@ -1164,8 +1160,7 @@ The sets were built to listen with, not to answer back: cheaper models deliberat
 The same broadcast that showed the Civil Rights Movement to the nation also enabled unprecedented propaganda.
 :::
 
-# Revolution 5: The World Wide Web
-
+# Revolution 5: The World Wide Web {#the-web}
 ::: {.prose}
 In 1989 Tim Berners-Lee, working at the CERN particle physics laboratory, wrote a memo proposing a system for managing information across the lab's network; his supervisor wrote “Vague but exciting” on the cover. In 1993 CERN placed the Web software in the public domain, free for anyone to use or modify. The early web carried utopian overtones familiar from every previous revolution, and its second phase, Web 2.0, resembled the consolidation of broadcast media into a few powerful hands.
 :::
@@ -1288,8 +1283,7 @@ By 2013 the optimism had faded. Several uprisings devolved into civil wars, and 
 :::
 :::
 
-# Conclusion: Patterns and Lessons
-
+# Conclusion: Patterns and Lessons {#patterns}
 ::: {.prose}
 The most important lesson may be about technology and power. Technology is not a neutral tool societies simply pick up and use; its effects are shaped by who controls it, who has access to it, and what system it operates within. “Is this technology good or bad?” is usually the wrong question. The right ones are who controls it, who benefits, who bears the costs, and what governance could make the distribution of benefits more just.
 :::

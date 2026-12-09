@@ -61,8 +61,7 @@ Taking AI moral status seriously does not mean answering it quickly. The most de
 Is AI moral status a distraction from present human harms — or does taking it seriously *complement* concern for human and animal welfare?
 :::
 
-# Part I: What Is Moral Status?
-
+# Part I: What Is Moral Status? {#moral-status}
 ## The Moral Circle {.build}
 
 ![](../images/gen/11/widening-circle.png){.illus .pending fig-alt="Concentric rings with more figures in each outer ring, and a robot standing just outside the last solid ring."}
@@ -257,8 +256,7 @@ An American philosopher, University Professor Emeritus at New York University, k
 :::
 :::
 
-# Part II: Imagining Machine Minds
-
+# Part II: Imagining Machine Minds {#science-fiction}
 ::: {.prose}
 Before philosophers had AI systems to analyze, novelists and playwrights were already asking the hard questions. Four canonical works have done most to shape Western intuitions about artificial minds.
 :::
@@ -456,8 +454,7 @@ These four works converge on questions philosophy has not yet resolved:
 Fiction records human *anxieties* about technology, not evidence about it. Do not mistake compelling narrative for philosophical argument — the question must be answered by **careful reasoning**.
 :::
 
-# Part III: The Debate on AI Moral Status
-
+# Part III: The Debate on AI Moral Status {#ai-debate}
 ::: {.prose}
 The philosophical debate spans several sub-debates: the nature of mind, the adequacy of behavioral tests, what grounds moral consideration, and how much skepticism about current systems is warranted. The main positions follow in roughly historical order.
 :::
@@ -765,8 +762,7 @@ Even granting genuine uncertainty, the **asymmetry of errors** [@schwitzgebel_ga
 
 **Applied carefully**: this argument works for future AI where genuine uncertainty exists. It is *weaker* for current LLMs, where we have positive reasons to expect sophisticated self-reports **without** inner states. **The asymmetry is most powerful where our skeptical reasons are themselves weak.**
 
-# Part IV: Acting Under Uncertainty
-
+# Part IV: Acting Under Uncertainty {#uncertainty}
 ::: {.prose}
 Call the resulting position calibrated skepticism: current AI systems probably lack morally significant experience for architecture-dependent reasons, the question remains genuinely open for future systems that may be architecturally different, and we should prepare now.
 :::

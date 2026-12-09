@@ -3,7 +3,7 @@
   "chapter": 6,
   "title": "Chapter 6 Quiz: Privacy in the Information Age",
   "description": "Twenty questions on the key people, cases, laws, and concepts covered in Chapter 6.",
-  "chapter_url": "ch06_privacy.html",
+  "chapter_url": "../chapters/06_privacy.html",
   "questions": [
     {
       "id": "ch06-q01",

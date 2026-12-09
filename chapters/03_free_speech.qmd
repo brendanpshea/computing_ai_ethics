@@ -63,8 +63,7 @@ It comes from Justice Holmes in *Schenck* (1919) — as an aside, in a case upho
 “If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.”
 :::
 
-# Introduction: Freedom of Speech in the Digital Age
-
+# Introduction: Freedom of Speech in the Digital Age {#mill}
 ## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Every IT revolution triggers new speech controversies. Luther used the printing press for reform; authorities responded with censorship laws. The pattern repeats: liberation promised, then control.
@@ -344,8 +343,7 @@ The second argument shifts from consequences to rights. Even if censoring a view
 - Censorship is **paternalistic**—“We know better than you what you should hear”
 - Also present in Mill, though less emphasized
 
-# Threats to Free Speech
-
+# Threats to Free Speech {#threats}
 ::: {.prose}
 While government censorship represents the traditional threat to free expression, Mill recognized that social pressure can constitute an equally powerful form of tyranny. Contemporary digital contexts add corporate platform power and economic barriers to being heard. Private companies now control the primary forums for public discourse, creating tension between First Amendment protections against government censorship and corporate control over speech.
 :::
@@ -456,8 +454,7 @@ The internet *lowered* barriers to speaking—but *raised* barriers to being *he
 Does free speech mean anything if no one can hear you?
 :::
 
-# The Limits of Free Speech
-
+# The Limits of Free Speech {#limits}
 ::: {.prose}
 Even strong defenders of free expression like Mill recognize that speech rights are not absolute. The challenge lies in determining where to draw the line between protected and unprotected speech. We must consider whether categories of unprotected speech should be expanded to address harms Mill did not anticipate, while remaining mindful of the risks of government overreach and definitional manipulation.
 :::
@@ -623,8 +620,7 @@ Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,
 :::
 :::
 
-# Historical Applications
-
+# Historical Applications {#history}
 ::: {.prose}
 The broadcast era's scarcity rationale justified content regulations like the Fairness Doctrine that would be unconstitutional if applied to print media. The elimination of the doctrine in 1987 reflected changing technological conditions but may have contributed to contemporary media polarization. Technological change repeatedly forces reconsideration of how abstract principles translate into concrete policy.
 :::
@@ -738,8 +734,7 @@ Whether the repeal caused the rise of partisan media, or merely removed one obst
 Was ending the Fairness Doctrine a Millian triumph or a mistake?
 :::
 
-# Social Media Regulation
-
+# Social Media Regulation {#social-media}
 ::: {.prose}
 Social media platforms occupy an ambiguous position: they are private entities with First Amendment rights, yet they exercise public power over democratic discourse. Section 230 of the Communications Decency Act provides platforms immunity from liability for user content while allowing content moderation. That framework enabled platform growth but faces increasing criticism now that platforms have become essential infrastructure for public communication.
 :::
@@ -981,8 +976,7 @@ Spectrum: How much?
 Is there a meaningful difference between allowing speech and actively promoting it?
 :::
 
-# AI and Chatbots
-
+# AI and Chatbots {#ai}
 ::: {.prose}
 AI-generated speech blurs traditional categories: it is neither fully autonomous expression nor simple tool use. Questions arise about whether AI speech deserves protection, who bears responsibility for AI-generated harms, and how to handle AI impersonation and scaled misinformation. Mill's arguments for protecting speech rest on assumptions about human autonomy and truth-seeking that may not apply straightforwardly to artificial systems.
 :::
@@ -1083,8 +1077,7 @@ Users attempt to bypass AI safety restrictions through clever prompting:
 :::
 ::::
 
-# Synthesis and Conclusion
-
+# Synthesis and Conclusion {#objections}
 ::: {.prose}
 Mill's framework for free speech remains valuable but requires updating for digital contexts. The marketplace of ideas metaphor assumes conditions — including rough equality of access and audience rationality — that may not hold in algorithmic environments optimized for engagement over truth. Nevertheless, Mill's core insights about fallibility, the value of intellectual conflict, and the dangers of concentrated control over expression remain highly relevant.
 :::

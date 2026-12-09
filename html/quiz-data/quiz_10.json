@@ -3,7 +3,7 @@
   "chapter": 10,
   "title": "Chapter 10 Quiz: Existential Risk and AI Safety",
   "description": "Twenty questions on superintelligence, the alignment problem, autonomous weapons, longtermism, and the debate over AI existential risk.",
-  "chapter_url": "ch10_doomsday.html",
+  "chapter_url": "../chapters/10_doomsday.html",
   "questions": [
     {
       "id": "ch10-q01",

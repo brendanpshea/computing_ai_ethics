@@ -3,7 +3,7 @@
   "chapter": 2,
   "title": "Virtue Ethics and Modern Technology",
   "description": "Test your understanding of virtue ethics, its key thinkers, and how digital technology shapes moral character.",
-  "chapter_url": "ch02_virtue_ethics.html",
+  "chapter_url": "../chapters/02_virtues.html",
   "questions": [
     {
       "id": "ch02-q01",
@@ -68,7 +68,7 @@
       ],
       "correct": 1,
       "explanation": "MacIntyre's central diagnosis in After Virtue is that contemporary moral discourse has collapsed into emotivism — people argue as if making objective moral claims, but their statements are actually just expressions of personal or cultural preference. He attributed this to the loss of the Aristotelian tradition that gave moral vocabulary its coherent context.",
-      "section": "revival"
+      "section": "framework"
     },
     {
       "id": "ch02-q06",
@@ -81,7 +81,7 @@
       ],
       "correct": 2,
       "explanation": "Rosalind Hursthouse developed V-rules as a way of translating virtue ethics into action-guiding principles. Rather than asking 'what rule applies here?', V-rules direct agents to ask what a person of a specific virtue — honesty, courage, compassion — would do in the situation.",
-      "section": "revival"
+      "section": "framework"
     },
     {
       "id": "ch02-q07",
@@ -94,7 +94,7 @@
       ],
       "correct": 1,
       "explanation": "Martha Nussbaum's capabilities approach shifts attention from wealth and utility to the actual capacities people are able to exercise. In Creating Capabilities she argues that a just society must ensure all citizens have access to a threshold of core human capabilities — including bodily health, emotional development, practical reason, and affiliation — that are necessary for a fully human life.",
-      "section": "revival"
+      "section": "framework"
     },
     {
       "id": "ch02-q08",
@@ -256,7 +256,7 @@
         { "left": "Nicholas Carr", "right": "The Shallows" }
       ],
       "explanation": "MacIntyre's After Virtue (1981) diagnosed modern moral discourse as emotivist. Nussbaum's Creating Capabilities developed the capabilities approach to human flourishing. Vallor's Technology and the Virtues introduced the concept of technomoral virtues. Carr's The Shallows argued that internet use rewires the brain for distraction, replacing deep reading with shallow scanning.",
-      "section": "revival"
+      "section": "framework"
     },
     {
       "id": "ch02-q20",

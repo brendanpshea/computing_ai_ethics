@@ -3,7 +3,7 @@
   "chapter": 8,
   "title": "Chapter 8 Quiz: AI and the Future of Human Labor",
   "description": "Twenty questions on Hannah Arendt, Marx, the Luddites, Self-Determination Theory, and AI's impact on work.",
-  "chapter_url": "ch08_work_automation.html",
+  "chapter_url": "../chapters/08_work.html",
   "questions": [
     {
       "id": "ch08-q01",

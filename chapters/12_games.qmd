@@ -62,8 +62,7 @@ Games are not a retreat from the serious business of life — they may be its de
 Is play the *opposite* of work, or its **complement** — or could it someday be its **replacement**?
 :::
 
-# Part I: What Is Play?
-
+# Part I: What Is Play? {#what-is-play}
 ::: {.prose}
 Games and play appear in every human culture. The Royal Game of Ur, excavated in southern Iraq, dates to roughly 2600 BCE, and there are board games from Egypt, athletic competitions from ancient Greece, and ritual ball games from the pre-Columbian Americas. Animals play too, but no other species elaborates play into structured games with rules, stakes, and stories.
 :::
@@ -173,8 +172,7 @@ This is the tension Suits will try to resolve.
 Huizinga sketched several marks of play in *Homo Ludens*; the French sociologist Roger Caillois later tightened them into a six-part list: voluntary, separate, uncertain, unproductive, rule-governed, and make-believe [@caillois_man_play]. Many activities we do not call "games," such as courtroom procedure, diplomatic protocol, and religious ritual, fit the description. Huizinga's point is not that they are trivial but that the playful spirit animating them is what gives them their power.
 :::
 
-# Part II: Defining Games
-
+# Part II: Defining Games {#defining-games}
 ::: {.prose}
 Huizinga described play richly but left a question unanswered: what precisely makes something a game rather than just any rule-governed activity? The Canadian philosopher Bernard Suits spent decades on exactly this question, and his answer remains the most precise definition of games ever proposed.
 :::
@@ -390,8 +388,7 @@ Apply the three-part test to each. Does it have a prelusory goal, constitutive r
 **Which pass Suits' test? Which fail — and does it matter?**
 :::
 
-# Part III: Games, Moral Panic, and the Work Ethic
-
+# Part III: Games, Moral Panic, and the Work Ethic {#moral-panic}
 ::: {.prose}
 Before asking whether video games actually harm players, ask a prior question: why do new entertainment media so reliably produce moral panics? Each new medium triggers the same fears, that it will corrupt the young, undermine productivity, and erode character, and each time those fears turn out to be substantially overstated, even as genuine concerns are eventually identified.
 :::
@@ -533,8 +530,7 @@ A brief history:
 Video games are now among the largest entertainment industries in the world. The revenue and player figures are commercial market research rather than official statistics, so they are good estimates rather than exact counts [@newzoo_games_market_2025]. Questions about games' effects on attention, aggression, social skills, and moral character therefore matter for policy, for parenting, and for understanding what much of humanity is doing with much of its time.
 :::
 
-# Part IV: Video Games — Harm or Benefit?
-
+# Part IV: Video Games — Harm or Benefit? {#video-games}
 ## The Violence Debate: The Concern {.build}
 
 ::: {.box .concept}
@@ -812,8 +808,7 @@ The case also raises a question about Suits' definition. When the lusory attitud
 **What role, if any, should ethics play in our gaming choices?**
 :::
 
-# Part VI: Life as a Game — Suits' Grasshopper
-
+# Part VI: Life as a Game — Suits' Grasshopper {#suits-utopia}
 ::: {.prose}
 Suits' most profound contribution is not the definition of a game but the argument he builds on top of it. In *The Grasshopper*, he uses Aesop's fable to raise the deepest question in the philosophy of leisure: if the Ants work to survive, what is the point of surviving?
 :::

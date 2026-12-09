@@ -3,7 +3,7 @@
   "chapter": 7,
   "title": "Chapter 7 Quiz: Introduction to Artificial Intelligence",
   "description": "Twenty questions on key people, dates, systems, and philosophical arguments in the history and theory of AI.",
-  "chapter_url": "ch07_ai_intro.html",
+  "chapter_url": "../chapters/07_ai.html",
   "questions": [
     {
       "id": "ch07-q01",

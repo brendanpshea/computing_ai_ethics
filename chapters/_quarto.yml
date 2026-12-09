@@ -3,6 +3,7 @@
 #   NN_name-slides.html   the reveal.js lecture deck
 # Built files are gitignored; see chapters/README.md.
 project:
+  lib-dir: site_libs
   type: default
   render:
     - "[0-9][0-9]_*.qmd"
@@ -43,7 +44,7 @@ format:
     overview: true
     pdf-separate-fragments: false
     citations-hover: true
-    html-math-method: mathjax
+    html-math-method: plain
     template-partials:
       - theme/title-slide.html
   html:

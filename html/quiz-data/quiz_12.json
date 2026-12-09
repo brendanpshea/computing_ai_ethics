@@ -3,7 +3,7 @@
   "chapter": 12,
   "title": "Chapter 12 Quiz: Games, Play, and the Meaning of Life",
   "description": "Twenty questions on Huizinga, Suits, Caillois, loot boxes, moral panics, and the role of games in human flourishing.",
-  "chapter_url": "ch12_games.html",
+  "chapter_url": "../chapters/12_games.html",
   "questions": [
     {
       "id": "ch12-q01",

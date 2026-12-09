@@ -59,8 +59,7 @@ That sentence is almost always credited to Aristotle. It is not his. The words a
 :::
 :::
 
-# Introduction: Virtue Ethics and Technology
-
+# Introduction: Virtue Ethics and Technology {#framework}
 ## Connections to Previous Lectures
 
 ::: {.prose}
@@ -417,8 +416,7 @@ Vallor's *Technology and the Virtues* is the most systematic application of Aris
 ::::
 :::
 
-# Intellectual Virtues Under Threat
-
+# Intellectual Virtues Under Threat {#intellectual}
 ## Intellectual Virtues at Stake
 
 ::: {.prose}
@@ -582,8 +580,7 @@ When is it appropriate to use AI for help vs. when does it become intellectual �
 
 **Connecting back to Aristotle**: We become what we repeatedly do. If we repeatedly practice distraction, outsourcing, and intellectual passivity, we cultivate intellectual *vice*.
 
-# Moral Virtues Under Threat
-
+# Moral Virtues Under Threat {#moral}
 ## Moral Virtues at Stake
 
 ::: {.prose}
@@ -763,8 +760,7 @@ Each row is a substitution rather than a loss: text reaches people conversation 
 We are practicing outrage instead of empathy, cruelty instead of kindness, performance instead of authenticity. **We become what we practice.**
 :::
 
-# Eudaimonia Under Threat
-
+# Eudaimonia Under Threat {#eudaimonia}
 ## Eudaimonia Under Threat
 
 ::: {.prose}
@@ -879,8 +875,7 @@ How many of your online “friends” would you call in a genuine crisis?
 Does your “For You” page reflect who you really are—or who the algorithm wants you to be?
 :::
 
-# Policy Responses
-
+# Policy Responses {#policy}
 ## From Diagnosis to Policy
 
 ::: {.prose}

@@ -12,91 +12,77 @@ No prior background in philosophy or computer science is required.
 
 ## The book
 
-Every chapter comes as lecture slides, an HTML reading, an auto-graded quiz, and a Word download. The links below go to the **published site**, because that is where the built files live — see [Repository layout](#repository-layout) for why the PDFs are not in this repository.
+Every chapter comes as a web chapter, a slide deck, and an auto-graded quiz. The chapter and its slides are two views of one source file. The links below go to the **published site**, because that is where the built files live — see [Repository layout](#repository-layout).
 
-| # | Chapter | Slides | Reading | Quiz | Word |
-|---|---|---|---|---|---|
-| 1 | The History of IT Ethics | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_01_history.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch01_history.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_01.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch01_history.docx) |
-| 2 | Virtue Ethics and Modern Technology | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_02_virtues.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch02_virtue_ethics.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_02.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch02_virtue_ethics.docx) |
-| 3 | Free Speech in the Digital Age | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_03_free_speech.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch03_free_speech.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_03.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch03_free_speech.docx) |
-| 4 | Intellectual Property | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_04_intellectual_property.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch04_intellectual_property.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_04.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch04_intellectual_property.docx) |
-| 5 | Cryptography, Security, and Digital Money | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_05_crypto.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch05_crypto.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_05.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch05_crypto.docx) |
-| 6 | Privacy in the Information Age | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_06_privacy.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch06_privacy.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_06.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch06_privacy.docx) |
-| 7 | AI Ethics: Bias, Fairness, and Accountability | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_07_ai.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch07_ai_intro.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_07.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch07_ai_intro.docx) |
-| 8 | Work, Automation, and Economic Justice | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_08_work.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch08_work_automation.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_08.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch08_work_automation.docx) |
-| 9 | Technology and Social Impact | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_09_impact.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch09_social_impact.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_09.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch09_social_impact.docx) |
-| 10 | Existential Risk and AI Safety | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_10_doomsday.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch10_doomsday.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_10.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch10_doomsday.docx) |
-| 11 | Robot Rights and Moral Status | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_11_robot_rights.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch11_robot_rights.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_11.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch11_robot_rights.docx) |
-| 12 | Games, Play, and the Meaning of Life | [PDF](https://brendanpshea.github.io/computing_ai_ethics/PDFs/ai_ethics_12_games.pdf) | [Read](https://brendanpshea.github.io/computing_ai_ethics/html/ch12_games.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_12.html) | [.docx](https://brendanpshea.github.io/computing_ai_ethics/docx/ch12_games.docx) |
+| # | Chapter | Chapter | Slides | Quiz |
+|---|---|---|---|---|
+| 1 | The History of IT Ethics | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/01_history.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/01_history-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_01.html) |
+| 2 | Virtue Ethics and Modern Technology | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/02_virtues.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/02_virtues-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_02.html) |
+| 3 | Free Speech in the Digital Age | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/03_free_speech.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/03_free_speech-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_03.html) |
+| 4 | Intellectual Property | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/04_intellectual_property.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/04_intellectual_property-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_04.html) |
+| 5 | Cryptography, Security, and Digital Money | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/05_crypto.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/05_crypto-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_05.html) |
+| 6 | Privacy in the Information Age | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/06_privacy.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/06_privacy-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_06.html) |
+| 7 | AI Ethics: Bias, Fairness, and Accountability | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_07.html) |
+| 8 | Work, Automation, and Economic Justice | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/08_work.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/08_work-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_08.html) |
+| 9 | Technology and Social Impact | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/09_impact.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/09_impact-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_09.html) |
+| 10 | Existential Risk and AI Safety | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/10_doomsday.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/10_doomsday-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_10.html) |
+| 11 | Robot Rights and Moral Status | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/11_robot_rights.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/11_robot_rights-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_11.html) |
+| 12 | Games, Play, and the Meaning of Life | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/12_games.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/12_games-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_12.html) |
 
-**Lecture slides** are written in LaTeX (Beamer) and are the primary authored materials. **HTML readings** expand them into full prose with definition boxes, key-thinker profiles, argument boxes, case studies, and thought questions. **Quizzes** are auto-graded in the browser — 20 questions per chapter, mixing multiple choice, select-all-that-apply, and matching; progress is saved locally. **Word downloads** (beta) are generated from the readings via Pandoc, with Mermaid diagrams pre-rendered.
+**Chapters** follow the lectures closely: the slide content plus short connecting prose, key-thinker profiles and a few extra cases. **Slides** are reveal.js decks that run in any browser (`S` for speaker notes, `E` then print for a PDF). **Quizzes** are auto-graded in the browser — 20 questions per chapter, mixing multiple choice, select-all-that-apply, and matching; progress is saved locally.
 
 Course documents — syllabus, final project, final exam, and a glossary — are in [`docs/`](docs/).
+
+The **Fall 2026 edition** (Beamer slides in LaTeX, longer HTML readings, Word downloads, and their build tooling) is kept in [`archive/fall-2026/`](archive/fall-2026/).
 
 ---
 
 ## Repository layout
 
 ```
-latex/      Lecture sources (.tex) and the shared preamble
-html/       Chapter readings, quizzes, and their CSS/JS; quiz banks in quiz-data/
-images/     Figures and portraits, all public domain or openly licensed
-docs/       Syllabus, assignments, glossary, and authoring/build guides
+chapters/   One .qmd per chapter (the source for both views), theme, diagrams,
+            illustration prompts; see chapters/README.md for the authoring guide
+html/       Quizzes and their CSS/JS; quiz banks in quiz-data/
+images/     Figures and portraits (public domain or openly licensed);
+            generated spot illustrations in images/gen/
+docs/       Syllabus, assignments, glossary; fact-check notes in docs/fact-check/
 scripts/    Build and check tooling
-refs.bib    One bibliography, shared by the LaTeX slides and the HTML readings
+refs.bib    One bibliography for every chapter
 index.html  Landing page for the published site
-PDFs/       Built slides — NOT tracked in git (see below)
+archive/    Previous editions, kept for reference; not built or published
 ```
 
-**`main` is source-only.** The compiled lecture PDFs are deliberately *not* committed — they are large binaries that change on every edit, and keeping them in history would bloat every clone. They are built on demand and published to the `gh-pages` branch, which is force-pushed as a single commit each deploy so it never accumulates history either.
+**`main` is source-only.** The rendered chapters and slide decks are deliberately *not* committed — they are build output that changes on every edit. They are rendered on demand and published to the `gh-pages` branch, which is force-pushed as a single commit each deploy so it never accumulates history either.
 
-The practical consequence: **PDF links only work on the published site**, not when browsing this repository on GitHub. Run a build if you want them locally.
-
-`refs.bib` is shared. `\parencite{key}` in a `.tex` file and `<cite data-key="key">` in a chapter resolve against the same entries, so a source added once is available to both.
+The practical consequence: **chapter and slide links only work on the published site**, not when browsing this repository on GitHub. Run a build if you want them locally.
 
 ---
 
 ## Building
 
-**Slides** (needs TeX Live with Beamer, metropolis, plex, tcolorbox, fontawesome5, and biber):
+Needs [Quarto](https://quarto.org) 1.6 or later; nothing else, because diagrams are committed as SVG and fonts are bundled.
 
 ```bash
-./scripts/build-pdfs.sh          # all 12 decks → PDFs/
-./scripts/build-pdfs.sh 4        # just lecture 4
+./scripts/build-chapters.sh          # all 12 chapters, both views
+./scripts/build-chapters.sh 04       # just chapter 4
 ```
 
-```powershell
-.\build.ps1                      # Windows equivalent, with incremental + parallel builds
-```
+On Windows, run `quarto render` inside `chapters\`.
 
-Each deck runs `pdflatex → biber → pdflatex → pdflatex`; the build fails loudly on undefined citations rather than shipping `[?]` marks. Details in [`docs/BUILD.md`](docs/BUILD.md).
-
-**Word exports** (needs Pandoc and Node):
+**Checking the slides** before publishing (needs Node with Playwright):
 
 ```bash
-npm install
-node scripts/build-docx.js       # all chapters → docx/
-node scripts/build-docx.js ch03  # just chapter 3
+node scripts/check-slides.js 04      # does every slide fit? are any images missing?
 ```
 
-**Checking the chapters** before publishing:
+It finds overflow and missing images. It says nothing about prose or facts; **quotations still have to be verified by hand.**
 
-```bash
-python3 scripts/check-chapters.py
-```
-
-This enforces the mechanical parts of [`docs/CHAPTER_GUIDELINES.md`](docs/CHAPTER_GUIDELINES.md) — citation keys that resolve, alt text, table captions and header scopes, working anchors and chapter links, heading order, tag balance, and the per-chapter element minimums. It says nothing about prose or facts; **quotations still have to be verified by hand.**
-
-**Working on the chapters locally** requires a web server, because `cite.js` uses `fetch()` to load `refs.bib`:
-
-```bash
-python3 -m http.server 8000      # then open http://localhost:8000/html/ch01_history.html
-```
+Editing a diagram needs Python with matplotlib, and Graphviz: `python3 scripts/build-diagrams.py 04`. Everything about writing chapters is in [`chapters/README.md`](chapters/README.md).
 
 **Publishing:**
 
 ```powershell
-.\deploy-pages.ps1               # builds the PDFs, then force-pushes the site to gh-pages
+.\deploy-pages.ps1               # renders the chapters, then force-pushes the site to gh-pages
 ```
 
 GitHub Pages serves the `gh-pages` branch from the repository root (Settings → Pages → Deploy from a branch).
@@ -105,9 +91,9 @@ GitHub Pages serves the `gh-pages` branch from the repository root (Settings →
 
 ## Authorship and tools
 
-The lecture slides were written by Brendan Shea in LaTeX and are the primary authored materials. The HTML chapter readings were derived from those slides with assistance from large language models — primarily [Claude (Anthropic)](https://claude.ai). All content has been reviewed and edited by the author.
+The lectures were written by Brendan Shea and are the primary authored material. For this edition each chapter and its slide deck are built from one source file, converted from the original LaTeX slides and extended with assistance from large language models — primarily [Claude (Anthropic)](https://claude.ai). Diagrams are drawn in code; the spot illustrations are AI-generated from the prompts in [`chapters/prompts.md`](chapters/prompts.md) and credited at the end of each deck. All content is reviewed and edited by the author.
 
-A note for anyone adapting these materials: LLM-assisted drafting is unusually good at producing *plausible* citations and quotations. A July 2026 accuracy pass found several quotations that had been attributed to real thinkers but could not be traced to anything they wrote, along with ideas credited to the wrong person. If you reuse this material, treat direct quotations as unverified until you have checked them against the source. The reasoning is spelled out in [`docs/CHAPTER_GUIDELINES.md`](docs/CHAPTER_GUIDELINES.md) §5.7.
+A note for anyone adapting these materials: LLM-assisted drafting is unusually good at producing *plausible* citations and quotations. A July 2026 accuracy pass found several quotations that had been attributed to real thinkers but could not be traced to anything they wrote, along with ideas credited to the wrong person. If you reuse this material, treat direct quotations as unverified until you have checked them against the source. The reasoning is spelled out in [`archive/fall-2026/docs/CHAPTER_GUIDELINES.md`](archive/fall-2026/docs/CHAPTER_GUIDELINES.md) §5.7.
 
 ---
 

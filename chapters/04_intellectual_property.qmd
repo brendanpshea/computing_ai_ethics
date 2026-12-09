@@ -65,8 +65,7 @@ We will come back to this — along with the catch, which is that Disney still h
 :::
 
 
-# Introduction: Intellectual Property in the Digital Age
-
+# Introduction: Intellectual Property in the Digital Age {#intro}
 ::: {.prose}
 Computers are at their core copy machines, and networks distribute those copies globally for nothing, so nearly everything a computer does collides with traditional IP law's assumptions. Whether IP systems serve their stated purpose, or have been captured by incumbents, is a central debate of this chapter.
 :::
@@ -263,8 +262,7 @@ The striking feature of IP history is the relentless expansion of rights. Each e
 
 **Key observation**: IP terms have **consistently expanded**, always justified by “encouraging creativity”—but is that what's actually happening?
 
-# Philosophical Foundations
-
+# Philosophical Foundations {#justifications}
 ::: {.prose}
 Three traditions offer competing answers to why IP rights should exist at all, each with different policy consequences. A Lockean thinks IP should track the labor invested; a utilitarian cares only whether the system produces more creation than the alternatives; a Hegelian thinks certain authorial rights are inalienable regardless of economics.
 :::
@@ -416,8 +414,7 @@ The bargain is explicit in patent law, which requires disclosure for the monopol
 “We are in the middle of a second enclosure movement... ‘the enclosure of the intangible commons of the mind.’” [@boyle_public_domain]
 :::
 
-# Digital Disruption and Adaptation
-
+# Digital Disruption and Adaptation {#digital}
 ::: {.prose}
 IP law was built on assumptions about the physical world: that copying is expensive and imperfect, that distribution requires infrastructure, and that enforcement is practical at the level of commercial reproduction. Digital technology invalidated all three at once, and one of the severest disruptions any industry has experienced followed.
 :::
@@ -559,8 +556,7 @@ Streaming reveals a gap between formal IP rights and economic power. An independ
 Is “access to everything” better than “owning some things”?
 :::
 
-# Critiques and Abuses of IP
-
+# Critiques and Abuses of IP {#critiques}
 ::: {.prose}
 Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that contemporary IP law often serves concentrated corporate power rather than its stated goals of promoting innovation and creativity. Case studies including Disney's copyright extensions, pharmaceutical patent abuses, and patent trolls show how IP can become a tool for rent-seeking rather than innovation.
 :::
@@ -712,8 +708,7 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 Have you experienced enshittification? Which platforms?
 :::
 
-# Market Power and Control
-
+# Market Power and Control {#bigtech}
 ::: {.prose}
 Large technology companies deploy intellectual property strategically, as competitive weapons and defensive shields. Patents accumulate in vast portfolios enabling cross-licensing among giants while creating barriers for smaller competitors.
 :::
@@ -799,8 +794,7 @@ Have you ever read a Terms of Service agreement? Should they be regulated?
 Do you own a device if you can't repair it?
 :::
 
-# Beyond Traditional IP: Open Source and Creative Commons
-
+# Beyond Traditional IP: Open Source and Creative Commons {#alternatives}
 ::: {.prose}
 The open source movement demonstrates that significant innovation and value creation can occur outside traditional IP incentive structures. Open source licenses use copyright law itself to ensure works remain open rather than enclosed, and Creative Commons provides similar frameworks for non-software content.
 :::
@@ -847,8 +841,7 @@ Why do people contribute to open source for free?
 
 **The AI complication**: CC-licensed works have been used in AI training—was this the intent?
 
-# AI and Intellectual Property
-
+# AI and Intellectual Property {#ai}
 ::: {.prose}
 Artificial intelligence creates two clusters of IP problems that existing law is ill-equipped to handle: whether training on copyrighted works infringes, and who, if anyone, owns the copyright in what an AI generates. Public discussion runs them together, but they are separate questions with separate answers.
 :::

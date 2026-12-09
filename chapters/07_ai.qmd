@@ -69,8 +69,7 @@ This has a name — **Tesler's Theorem**, which we will meet in a moment — and
 :::
 
 
-# Defining AI: Definitional Challenges
-
+# Defining AI: Definitional Challenges {#defining-ai}
 ::: {.prose}
 The difficulty is not merely semantic. How we define AI shapes what we build, what risks we take seriously, and who we hold responsible when things go wrong. A system described as "just software" invites one set of ethical questions; "an intelligent agent" or "potentially conscious" invites entirely different ones.
 :::
@@ -219,8 +218,7 @@ AI achieves “agency without intelligence”—effective action without underst
 ::::
 
 
-# AI Through History: From Logic to Learning
-
+# AI Through History: From Logic to Learning {#history-ai}
 ::: {.prose}
 Artificial intelligence did not arrive suddenly with ChatGPT. It has a rich and humbling history — genuine breakthroughs, spectacular overpromises, funding collapses, patient rebuilding — and the pattern repeats often enough to be worth learning.
 :::
@@ -553,8 +551,7 @@ One of these forces disperses capability and the other tries to contain it. **Wh
 :::
 
 
-# Can Machines Think? Classical Philosophical Debates
-
+# Can Machines Think? Classical Philosophical Debates {#classical-debates}
 ::: {.prose}
 We have surveyed what AI systems *do*. Now a deeper question: what would it *mean* for a machine to be intelligent? The answer shapes whether current AI has achieved something remarkable or merely elaborate pattern matching, and whether AI systems could deserve moral consideration.
 :::
@@ -868,8 +865,7 @@ Does consciousness matter for AI ethics? If an AI acts as if it's suffering, doe
 :::
 
 
-# Contemporary Definitions and AI Approaches
-
+# Contemporary Definitions and AI Approaches {#modern-views}
 ::: {.prose}
 The classical debates remain unresolved, but AI researchers and ethicists still need working definitions. Two contemporary approaches — Russell's rational agency view and Floridi's information-theoretic reframing — have proved especially influential.
 :::
@@ -1128,8 +1124,7 @@ Which bench's test could you **actually run** on a system in front of you tomorr
 By the Turing Test, most current systems aren't AI. By agent-based definitions, almost all of them are. This matters for how we think about risks, benefits, and regulation.
 
 
-# Why AI Definitions Matter: Implications and Ethics
-
+# Why AI Definitions Matter: Implications and Ethics {#why-definitions-matter}
 ::: {.prose}
 We began by asking why it is hard to define artificial intelligence. The answer is that the definition does several jobs at once — scientific (what counts as an achievement?), philosophical (can machines have minds?), ethical (what moral status do AI systems have?), and political (what should we regulate?) — and changing it changes the answers.
 :::

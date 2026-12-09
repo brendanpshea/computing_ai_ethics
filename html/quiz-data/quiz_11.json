@@ -3,7 +3,7 @@
   "chapter": 11,
   "title": "Chapter 11 Quiz: Robot Rights and Moral Status",
   "description": "Twenty questions on moral status theory, science fiction as philosophy, the hard problem of consciousness, and the debate over AI sentience.",
-  "chapter_url": "ch11_robot_rights.html",
+  "chapter_url": "../chapters/11_robot_rights.html",
   "questions": [
     {
       "id": "ch11-q01",

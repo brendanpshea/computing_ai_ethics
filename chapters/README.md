@@ -11,8 +11,8 @@ The textbook view is the slides plus a few extras, not a separate book. What
 is on a slide is in the chapter; the chapter adds short connecting prose and a
 handful of reading-only elements.
 
-**Status:** Chapter 7 is the pilot. The other eleven still build from `latex/`
-and `html/` (see *Migrating a chapter* and *Archiving* below).
+**Status:** all twelve chapters are built this way. The Fall 2026 LaTeX decks and
+hand-written readings they were converted from are in `archive/fall-2026/`.
 
 ## Build
 
@@ -139,9 +139,6 @@ Pick the tool by what the figure *is*:
 | quantities, dates, axes, exact geometry | matplotlib | `diagrams/NN/name.py` |
 | a scene or object that sets a mood | generated illustration | `prompts.md` → `../images/gen/NN/` |
 
-`diagram-triage.md` has this decision already made for every TikZ picture in
-the old decks.
-
 **Graphviz and matplotlib.** Write only the content; house style (font,
 palette, line weights) comes from `diagrams/_defaults.dot` and
 `diagrams/_style.py`. Colours are tokens (`@blue`, `@green-tint`; `C.blue` in
@@ -163,23 +160,6 @@ depict a real person, come from 4 × 4 sheets cut by `scripts/slice-sheet.py`,
 and are credited on each chapter's Image Credits slide. Mark an image whose
 sheet has not been generated yet with `.pending`; `check-slides.js` counts them.
 
-## Migrating a chapter from Beamer
-
-1. `python3 scripts/tex2qmd.py latex/ai_ethics_NN_name.tex -o chapters/NN_name.qmd`
-   converts frames, lists, columns, boxes, tables, citations and the
-   `\mode<article>` paragraphs (as `.prose`). It leaves `TODO` markers for what
-   needs judgement.
-2. Replace each `TODO diagram` using `diagram-triage.md`.
-3. Write `fig-alt` for every image; add a `[credit]{.credit}` where the Beamer
-   caption had one; add the Image Credits slide.
-4. Build, run `check-slides.js NN`, and fix every overflow (see *Density*).
-   Beamer's `[shrink]` and `[allowframebreaks]` have no equivalent.
-5. Add the book extras: a few `.prose` blocks and `.book-only` elements, taken
-   from the existing `html/chNN_*.html` reading.
-6. Look at every slide once. The checker finds overflow; it does not find ugly.
-
-After step 1 the `.qmd` is the source. The converter is never run on it again.
-
 ## Files
 
 ```
@@ -191,5 +171,4 @@ filters/views.lua    the .prose / .book-only / .slide-only logic, box titles, SV
 diagrams/NN/         diagram sources and their rendered SVGs
 diagrams/_style.py   palette and matplotlib style;  _defaults.dot  Graphviz style
 prompts.md           illustration prompts and the sheet-to-file tables
-diagram-triage.md    what each old TikZ picture should become
 ```

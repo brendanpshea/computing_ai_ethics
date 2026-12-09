@@ -61,8 +61,7 @@ How we frame AI risk determines which problems get resources, which communities 
 If both near-term and long-term AI risks are real, how do we allocate attention and resources between them?
 :::
 
-# Part I: The Case for Existential Risk
-
+# Part I: The Case for Existential Risk {#existential-risk}
 ::: {.prose}
 The existential-risk case is not one argument but several, developed over two decades by thinkers who disagree on important points. What they share is a conviction that AI exceeding human cognitive capabilities could produce outcomes that are catastrophic, irreversible, and global. Section I surveys Bostrom's superintelligence argument, Yudkowsky's alignment pessimism, Russell's King Midas problem, and Ord's risk estimates.
 :::
@@ -333,8 +332,7 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 Are these incidents evidence for the existential-risk school—or for the critics' view that AI is a normal technology, sloppily engineered? What would a **genuine** warning shot look like, and would we recognize it?
 :::
 
-# Part II: The Critics Strike Back
-
+# Part II: The Critics Strike Back {#critics}
 ::: {.prose}
 The most substantive critiques of Part I's framing come from philosophers, researchers, and ethicists who take AI harms extremely seriously but argue that "existential risk from superintelligence" is empirically unfounded, politically harmful, or both. They do not claim AI is safe. They argue that the dominant narrative directs attention and resources away from harms AI causes now and toward scenarios that may never materialize.
 :::
@@ -489,8 +487,7 @@ Longtermism: because future people vastly outnumber present people, the *most im
 Is the tension between “present harms” and “future risks” a real trade-off, or a false dilemma? Can both be taken seriously simultaneously?
 :::
 
-# Part III: Autonomous Weapons and AI in Warfare
-
+# Part III: Autonomous Weapons and AI in Warfare {#autonomous-weapons}
 ::: {.prose}
 The debate over superintelligence can feel abstract; autonomous weapons are concrete. Militaries already deploy AI-powered systems that identify, track, and in some cases attack targets with varying degrees of human oversight, raising hard questions about accountability, the laws of armed conflict, and the moral meaning of violence: if a machine kills a civilian, who — if anyone — is responsible?
 :::
@@ -692,8 +689,7 @@ The Panel described a capability and a deployment. It did not state that anyone 
 If fully autonomous weapons are already deployed, does the debate about whether to *allow* them still matter? What regulatory mechanisms remain available?
 :::
 
-# Part IV: AI and Biological Threats
-
+# Part IV: AI and Biological Threats {#bioweapons}
 ::: {.prose}
 Of the near-term AI risks attracting serious expert attention, misuse in biological research may be the most alarming. Unlike alignment, which concerns hypothetical future systems, the biological threat involves technology that already exists: AI trained on research literature and molecular databases can assist actors who otherwise lack the expertise to design dangerous pathogens or chemical agents.
 :::
@@ -786,8 +782,7 @@ Current and proposed governance tools:
 The more powerful and broadly accessible AI tools become, the harder it is to prevent misuse without also suppressing legitimate research and scientific exchange.
 :::
 
-# Part V: Longtermism and the Precautionary Principle
-
+# Part V: Longtermism and the Precautionary Principle {#longtermism}
 ::: {.prose}
 The existential-risk debate is also a question about how to reason under deep uncertainty about the long-run future. Two frameworks dominate: longtermism, which gives the welfare of future generations substantial weight, and the precautionary principle, which puts the burden of proof on those who wish to proceed when an action risks severe or irreversible harm. Both are invoked by AI risk researchers; both have been seriously criticized.
 :::
@@ -907,8 +902,7 @@ The table simplifies: there are longtermists who take present harms seriously, a
 Unfold the paper from the start of class. Did your number move? **What moved it**—an argument, or the room?
 :::
 
-# Part VI: Conclusion
-
+# Part VI: Conclusion {#synthesis}
 ::: {.prose}
 It would be convenient if one side of this debate were clearly right and the other clearly wrong. Intellectual honesty requires sitting with the tensions.
 :::

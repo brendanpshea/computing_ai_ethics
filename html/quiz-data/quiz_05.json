@@ -3,7 +3,7 @@
   "chapter": 5,
   "title": "Chapter 5 Quiz: The Political Philosophy of Cryptocurrency",
   "description": "Twenty questions on the key people, dates, concepts, and events covered in Chapter 5.",
-  "chapter_url": "ch05_crypto.html",
+  "chapter_url": "../chapters/05_crypto.html",
   "questions": [
     {
       "id": "ch05-q01",
@@ -16,7 +16,7 @@
       ],
       "correct": 1,
       "explanation": "The genesis block was timestamped January 3, 2009. Satoshi Nakamoto had published the Bitcoin white paper on October 31, 2008 — Halloween — but the network went live on January 3. The two-month gap allowed early cypherpunks to review the protocol before launch.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q02",
@@ -29,7 +29,7 @@
       ],
       "correct": 1,
       "explanation": "The embedded headline — from that day's London Times — served as both a timestamp proving the genesis block was not pre-mined and a political statement: Bitcoin was born specifically in response to government bailouts of failing banks. Nakamoto's white paper was published six weeks after the Lehman Brothers collapse.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q03",
@@ -68,7 +68,7 @@
       ],
       "correct": 1,
       "explanation": "Bitcoin's protocol hard-codes a maximum supply of 21 million coins. New Bitcoin is created through mining, but the reward is halved approximately every four years ('the halving'). The last Bitcoin is expected to be mined around the year 2140. This fixed supply is central to the 'sound money' argument: unlike fiat currencies, Bitcoin cannot be inflated by any central authority.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q06",
@@ -94,7 +94,7 @@
       ],
       "correct": 1,
       "explanation": "Hal Finney — a cryptographer and one of the original cypherpunks — received ten Bitcoin from Satoshi Nakamoto in the network's first transaction. Finney had been an early collaborator on PGP and was deeply engaged with the Bitcoin whitepaper before launch. He died in 2014 from ALS; at the time of his death, his Bitcoin holdings were cryogenically preserved with his body.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q08",
@@ -228,7 +228,7 @@
       ],
       "correct": [0, 1, 2, 4],
       "explanation": "Proof of Work involves competitive puzzle-solving; winners earn new Bitcoin and add the next block. Hash chaining makes the ledger tamper-evident. Requiring a minimum stake is a feature of Proof of Stake (PoS), not PoW. The concentration of hashrate in four large pools is a documented centralization concern that undermines Bitcoin's 'decentralized' branding.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q18",
@@ -256,7 +256,7 @@
         { "left": "Friedrich Hayek",  "right": "'Denationalisation of Money' — competing private currencies (1976)" }
       ],
       "explanation": "The intellectual lineage of Bitcoin runs from Hayek's theoretical case for private currencies (1976), through the cypherpunk movement Hughes helped launch (1993), through Szabo's 'bit gold' design (2005), to Nakamoto's synthesis in the 2008 white paper. Each step added a piece: the political motivation, the privacy philosophy, the technical prototype, and the working implementation.",
-      "section": "how-it-works"
+      "section": "money"
     },
     {
       "id": "ch05-q20",
