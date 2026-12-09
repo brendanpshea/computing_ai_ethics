@@ -1,0 +1,12 @@
+// Feedback loop 2 of 3 (same pattern as habituation-loop, algorithm-loop): red = a vicious cycle.
+digraph {
+  layout=circo; mindist=1.1;
+  node [color="@red", fillcolor="@red-tint", fontsize=18, margin="0.3,0.16"];
+  edge [color="@red", fontcolor="@red", penwidth=2];
+  outrage    [label=<<b>Outrage</b>>];
+  engagement [label=<<b>Engagement</b>>];
+  boost      [label=<<b>Algorithmic boost</b>>];
+  outrage -> engagement [label="  generates  "];
+  engagement -> boost [label="  rewarded by  "];
+  boost -> outrage [label="  more outrage  "];
+}

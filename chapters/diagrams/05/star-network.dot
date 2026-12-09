@@ -1,0 +1,10 @@
+// Centralized network: every node depends on one hub.
+graph {
+  layout=neato; splines=line;
+  node [shape=circle, label="", width=0.42, fixedsize=true, color="@blue", fillcolor="@blue-tint"];
+  hub [width=0.8, color="@red", fillcolor="@red-tint", pos="0,0!"];
+  n0 [pos="2,0!"]; n1 [pos="1.414,1.414!"]; n2 [pos="0,2!"]; n3 [pos="-1.414,1.414!"];
+  n4 [pos="-2,0!"]; n5 [pos="-1.414,-1.414!"]; n6 [pos="0,-2!"]; n7 [pos="1.414,-1.414!"];
+  edge [penwidth=2.2, color="@gray"];
+  hub -- n0; hub -- n1; hub -- n2; hub -- n3; hub -- n4; hub -- n5; hub -- n6; hub -- n7;
+}

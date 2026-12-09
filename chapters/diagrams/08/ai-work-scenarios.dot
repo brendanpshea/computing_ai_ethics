@@ -1,0 +1,10 @@
+// Three Scenarios for AI and Work: one deployment, three outcomes.
+digraph {
+  ranksep=0.6; nodesep=0.5;
+  ai [label=<<b>AI deployment</b>>, color="@navy", fillcolor="@navy", fontcolor="white", fontsize=17];
+  node [margin="0.25,0.14"];
+  rep  [label=<<b>Replacement</b><br/><font point-size="13.5">Jobs eliminated entirely</font>>, color="@red", fillcolor="@red-tint"];
+  desk [label=<<b>Deskilling</b><br/><font point-size="13.5">Work → mere labor</font>>, color="@gold", fillcolor="@gold-tint"];
+  aug  [label=<<b>Augmentation</b><br/><font point-size="13.5">AI does labor,<br/>humans do work</font>>, color="@green", fillcolor="@green-tint"];
+  ai -> rep; ai -> desk; ai -> aug;
+}

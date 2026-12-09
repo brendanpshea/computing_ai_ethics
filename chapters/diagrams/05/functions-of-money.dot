@@ -1,0 +1,18 @@
+// The three functions of money. Each edge is a trade-off between two functions.
+graph {
+  layout=neato; splines=line;
+  node [margin="0.3,0.16", fontsize=18];
+  exch  [label=<<b>Medium of exchange</b>>, pos="0,3.1!"];
+  store [label=<<b>Store of value</b>>, pos="-3.6,0!"];
+  acct  [label=<<b>Unit of account</b>>, pos="3.6,0!"];
+  edge [penwidth=2.6, color="@blue"];
+  exch -- store; exch -- acct; store -- acct;
+  node [shape=plaintext, style="", fontsize=15, fontcolor="@ink", margin=0.05];
+  l1 [label=<Inflation helps exchange<br/>but hurts savings>, pos="-4.4,2.1!"];
+  l2 [label=<Stability aids accounting<br/>but limits flexibility>, pos="4.4,2.1!"];
+  l3 [label=<Volatility undermines both>, pos="0,-1.15!"];
+  node [shape=point, width=0.01, style=invis, label=""];
+  p1 [pos="-1.8,1.55!"]; p2 [pos="1.8,1.55!"]; p3 [pos="0,0!"];
+  edge [penwidth=1.3, color="@gray", arrowsize=0.8];
+  l1 -- p1 [dir=forward]; l2 -- p2 [dir=forward]; l3 -- p3 [dir=forward];
+}

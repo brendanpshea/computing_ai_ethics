@@ -1,0 +1,13 @@
+// Four lines of evidence merge into one conclusion.
+digraph {
+  rankdir=TB; ranksep=0.7; nodesep=0.35;
+  node [color="@red", fillcolor="@red-tint", fontsize=16];
+  edge [color="@red", penwidth=2];
+  a [label=<<b>Attention crisis</b>>];
+  m [label=<<b>Memory outsourcing</b>>];
+  e [label=<<b>Echo chambers</b>>];
+  d [label=<<b>AI dependency</b>>];
+  c [label=<<b>We practice intellectual laziness,<br/>not intellectual virtue</b>>, color="@red", fillcolor="@red", fontcolor="@white", fontsize=17, margin="0.35,0.18"];
+  {rank=same; a; m; e; d}
+  a -> c; m -> c; e -> c; d -> c;
+}

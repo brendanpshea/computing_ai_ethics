@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="251.136pt" height="251.136pt" viewBox="0 0 251.136 251.136" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 251.136 
+L 251.136 251.136 
+L 251.136 0 
+L 0 0 
+L 0 251.136 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 125.568 238.501333 
+C 155.51827 238.501333 184.245887 226.601965 205.423926 205.423926 
+C 226.601965 184.245887 238.501333 155.51827 238.501333 125.568 
+C 238.501333 95.61773 226.601965 66.890113 205.423926 45.712074 
+C 184.245887 24.534035 155.51827 12.634667 125.568 12.634667 
+C 95.61773 12.634667 66.890113 24.534035 45.712074 45.712074 
+C 24.534035 66.890113 12.634667 95.61773 12.634667 125.568 
+C 12.634667 155.51827 24.534035 184.245887 45.712074 205.423926 
+C 66.890113 226.601965 95.61773 238.501333 125.568 238.501333 
+z
+" clip-path="url(#p9f5d359016)" style="fill: #eae2f0; stroke: #6a3093; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 125.568 206.88 
+C 147.132194 206.88 167.816078 198.312455 183.064267 183.064267 
+C 198.312455 167.816078 206.88 147.132194 206.88 125.568 
+C 206.88 104.003806 198.312455 83.319922 183.064267 68.071733 
+C 167.816078 52.823545 147.132194 44.256 125.568 44.256 
+C 104.003806 44.256 83.319922 52.823545 68.071733 68.071733 
+C 52.823545 83.319922 44.256 104.003806 44.256 125.568 
+C 44.256 147.132194 52.823545 167.816078 68.071733 183.064267 
+C 83.319922 198.312455 104.003806 206.88 125.568 206.88 
+z
+" clip-path="url(#p9f5d359016)" style="fill: #d9c7e6; stroke: #6a3093; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 125.568 175.258667 
+C 138.746119 175.258667 151.38627 170.022945 160.704607 160.704607 
+C 170.022945 151.38627 175.258667 138.746119 175.258667 125.568 
+C 175.258667 112.389881 170.022945 99.74973 160.704607 90.431393 
+C 151.38627 81.113055 138.746119 75.877333 125.568 75.877333 
+C 112.389881 75.877333 99.74973 81.113055 90.431393 90.431393 
+C 81.113055 99.74973 75.877333 112.389881 75.877333 125.568 
+C 75.877333 138.746119 81.113055 151.38627 90.431393 160.704607 
+C 99.74973 170.022945 112.389881 175.258667 125.568 175.258667 
+z
+" clip-path="url(#p9f5d359016)" style="fill: #b895d2; stroke: #6a3093; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 125.568 148.154667 
+C 131.558054 148.154667 137.303577 145.774793 141.539185 141.539185 
+C 145.774793 137.303577 148.154667 131.558054 148.154667 125.568 
+C 148.154667 119.577946 145.774793 113.832423 141.539185 109.596815 
+C 137.303577 105.361207 131.558054 102.981333 125.568 102.981333 
+C 119.577946 102.981333 113.832423 105.361207 109.596815 109.596815 
+C 105.361207 113.832423 102.981333 119.577946 102.981333 125.568 
+C 102.981333 131.558054 105.361207 137.303577 109.596815 141.539185 
+C 113.832423 145.774793 119.577946 148.154667 125.568 148.154667 
+z
+" clip-path="url(#p9f5d359016)" style="fill: #ffffff; stroke: #6a3093; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1e3a5f" x="125.568" y="32.085333" transform="rotate(-0 125.568 32.085333)">Social</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1e3a5f" x="125.568" y="63.706667" transform="rotate(-0 125.568 63.706667)">Personal</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1b2430" x="125.568" y="93.069333" transform="rotate(-0 125.568 93.069333)">Intimate</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1e3a5f" x="125.568" y="129.208" transform="rotate(-0 125.568 129.208)">Self</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9f5d359016">
+   <rect x="3.6" y="3.6" width="243.936" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

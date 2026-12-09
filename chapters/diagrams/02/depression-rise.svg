@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="498pt" height="226.784pt" viewBox="0 0 498 226.784" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 226.784 
+L 498 226.784 
+L 498 0 
+L 0 0 
+L 0 226.784 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.1 203.184 
+L 494.4 203.184 
+L 494.4 3.6 
+L 20.1 3.6 
+L 20.1 203.184 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mafabbba201" d="M 0 0 
+L 0 3.5 
+" style="stroke: #4f5967; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mafabbba201" x="57.544737" y="203.184" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="57.544737" y="220.324" transform="rotate(-0 57.544737 220.324)">2004</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mafabbba201" x="257.25" y="203.184" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="257.25" y="220.324" transform="rotate(-0 257.25 220.324)">2012</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mafabbba201" x="456.955263" y="203.184" style="fill: #4f5967; stroke: #4f5967; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #4f5967" x="456.955263" y="220.324" transform="rotate(-0 456.955263 220.324)">2020</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_4">
+     <text style="font-size: 12.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #1b2430" x="13.35" y="103.392" transform="rotate(-90 13.35 103.392)">Teen depression  →  higher</text>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <path d="M 57.544737 155.28384 
+L 157.397368 149.29632 
+L 257.25 143.3088 
+" clip-path="url(#p833d8939fa)" style="fill: none; stroke: #1a4a7a; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 257.25 143.3088 
+L 307.176316 115.36704 
+L 357.102632 87.42528 
+L 456.955263 31.54176 
+" clip-path="url(#p833d8939fa)" style="fill: none; stroke: #b93226; stroke-width: 3.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 257.25 203.184 
+L 257.25 143.3088 
+" clip-path="url(#p833d8939fa)" style="fill: none; stroke-dasharray: 3.6,3.6; stroke-dashoffset: 0; stroke: #4f5967; stroke-width: 1.2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.1 203.184 
+L 20.1 3.6 
+" style="fill: none; stroke: #4f5967; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 20.1 203.184 
+L 494.4 203.184 
+" style="fill: none; stroke: #4f5967; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(267.235263 167.50312)">smartphones become</text>
+    <text style="font-size: 13px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(267.235263 184.40312)">the majority</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #b93226" x="30.085263" y="19.33752" transform="rotate(-0 30.085263 19.33752)">SCHEMATIC: shape only, not plotted from data</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p833d8939fa">
+   <rect x="20.1" y="3.6" width="474.3" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>

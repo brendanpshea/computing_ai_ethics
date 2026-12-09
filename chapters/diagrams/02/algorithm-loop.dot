@@ -1,0 +1,12 @@
+// Feedback loop 3 of 3 (same pattern as habituation-loop, outrage-loop): gray = a neutral mechanism.
+digraph {
+  layout=circo; mindist=1.1;
+  node [color="@gray", fillcolor="@gray-tint", fontsize=18, margin="0.3,0.16"];
+  edge [color="@gray", fontcolor="@gray", penwidth=2];
+  behavior  [label=<<b>Your behavior</b>>];
+  algorithm [label=<<b>Algorithm</b>>];
+  content   [label=<<b>Content</b>>];
+  behavior -> algorithm [label="  is modeled by  "];
+  algorithm -> content [label="  selects  "];
+  content -> behavior [label="  shapes  "];
+}

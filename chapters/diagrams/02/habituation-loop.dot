@@ -1,0 +1,12 @@
+// Feedback loop 1 of 3 (same pattern as outrage-loop, algorithm-loop): green = a virtuous cycle.
+digraph {
+  layout=circo; mindist=1.1;
+  node [color="@green", fillcolor="@green-tint", fontsize=18, margin="0.3,0.16"];
+  edge [color="@green", fontcolor="@green", penwidth=2];
+  actions   [label=<<b>Actions</b>>];
+  habits    [label=<<b>Habits</b>>];
+  character [label=<<b>Character</b>>];
+  actions -> habits [label="  repeated  "];
+  habits -> character [label="  harden into  "];
+  character -> actions [label="  shapes  "];
+}
