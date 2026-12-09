@@ -1,12 +1,13 @@
 // Threats to Free Speech: four sources converge on one speaker.
 digraph {
-  rankdir=LR; ranksep=1.7; nodesep=0.35;
+  rankdir=LR; ranksep=1.15; nodesep=0.35;
   node [color="@red", fillcolor="@red-tint"];
   gov  [label="Government\nCensorship"];
   soc  [label="Social\nTyranny"];
   corp [label="Corporate\nPower"];
   econ [label="Economic\nBarriers"];
   you  [label=<<b>Your Speech</b>>, color="@green", fillcolor="@green-tint", shape=ellipse, fontsize=19];
+  edge [fontsize=15];
   gov -> you [label="laws, prosecution", color="@red"];
   soc -> you [label="shaming, ostracism", color="@red"];
   corp -> you [label="deplatforming,\ndemonetization", color="@red"];

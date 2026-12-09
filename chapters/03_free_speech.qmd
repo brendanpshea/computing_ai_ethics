@@ -352,12 +352,18 @@ While government censorship represents the traditional threat to free expression
 
 ## Threats to Free Speech: An Overview
 
+::::: {.columns}
+:::: {.column width="34%"}
 Mill recognized **multiple sources** of suppression:
 
 - Not just government—social and economic power matter too
 - The question: **Who can silence you, and how?**
+::::
 
-![](diagrams/03/four-threats.svg){.diagram width="62%" fig-alt="Four boxes on the left, Government Censorship, Social Tyranny, Corporate Power and Economic Barriers, each with an arrow to Your Speech on the right. The arrows are labelled laws and prosecution, shaming and ostracism, deplatforming and demonetization, and no reach and no audience."}
+:::: {.column width="64%"}
+![](diagrams/03/four-threats.svg){.diagram width="100%" fig-alt="Four boxes on the left, Government Censorship, Social Tyranny, Corporate Power and Economic Barriers, each with an arrow to Your Speech on the right. The arrows are labelled laws and prosecution, shaming and ostracism, deplatforming and demonetization, and no reach and no audience."}
+::::
+:::::
 
 ## Threat 1: Government Censorship {.smaller}
 

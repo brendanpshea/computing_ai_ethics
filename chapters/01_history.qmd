@@ -1369,7 +1369,7 @@ Which of these thinkers or concepts will matter most as we move into AI, privacy
 ## Image Credits
 
 ::: {.credits}
-**Photographs.** Cuneiform tablet, c. 2041–2040 BCE: Kirkor Minassian collection, Library of Congress; public domain. Gutenberg Bible (Lenox Copy), New York Public Library: photo by Kevin Eng; CC BY-SA 2.0. Samuel F.B. Morse, 1840: Archives of American Art, Smithsonian Institution; public domain. Karl Marx (1818–1883): public domain. Title background: generated fractal (`scripts/generate_fractals.py`).
+**Photographs.** Cuneiform tablet, c. 2041–2040 BCE: Kirkor Minassian collection, Library of Congress; public domain. Gutenberg Bible (Lenox Copy), New York Public Library: photo by Kevin Eng; CC BY-SA 2.0. Samuel F.B. Morse, 1840: Archives of American Art, Smithsonian Institution; public domain. Karl Marx (1818–1883): public domain. Title background: generated for this course (`chapters/theme/titles/01.svg`).
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/01/`.
 
