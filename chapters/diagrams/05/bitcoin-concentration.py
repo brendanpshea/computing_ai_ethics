@@ -21,5 +21,5 @@ ax.set_yticks([0, 1]); ax.set_yticklabels(["Bitcoin held", "Addresses"], fontsiz
 ax.set_xlim(0, 100); ax.set_ylim(-0.5, 1.9)
 ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xticklabels(["0%", "25%", "50%", "75%", "100%"])
 ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
-fig.text(0.02, -0.06, "Figures as stated in the lecture; no source given.", fontsize=12, color=C.gray, ha="left")
+fig.text(0.02, -0.17, "Figures as stated in the lecture; no source given.", fontsize=12, color=C.gray, ha="left")
 save(fig, __file__)

@@ -543,7 +543,7 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 :::::
 
 ::: {.spectrum}
-[Radical]{.pole} `<span class="mark">Luther</span>`{=html} [Reform]{.pole} `<span class="mark">Erasmus</span>`{=html} [Gradual]{.pole}
+[Radical]{.pole} [Luther]{.here} [Reform]{.pole} [Erasmus]{.here} [Gradual]{.pole}
 :::
 
 ::: {.box .example}
@@ -868,7 +868,7 @@ Who owns today's media—and does that shape the message?
 ::::
 
 ::: {.spectrum}
-[**Mill**: Technology is neutral]{.pole} `<span class="mark">Same technology, different analyses</span>`{=html} [**Marx**: Technology reflects power]{.pole}
+[**Mill**: Technology is neutral]{.pole} [Same technology, different analyses]{.here} [**Marx**: Technology reflects power]{.pole}
 :::
 
 ## Quote: John Stuart Mill, *On Liberty* (1859) {.smaller .build}

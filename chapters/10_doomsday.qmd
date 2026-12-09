@@ -1035,8 +1035,3 @@ The existential risk debate is partly *empirical* (will AI become catastrophical
 
 **AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) will be generated from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::
-
-## References {.dense style="font-size:0.64em"}
-
-::: {#refs}
-:::

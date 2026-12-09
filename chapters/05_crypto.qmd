@@ -638,7 +638,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
 :::
 
-![](diagrams/05/bitcoin-concentration.svg){.diagram width="62%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given."}
+![](diagrams/05/bitcoin-concentration.svg){.diagram width="56%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given."}
 
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 

@@ -182,7 +182,7 @@ Virtues are not rules followed from outside but traits of character internalized
 ::: {.spectrum}
 [Cowardice\
 *Vice (deficiency)*]{.pole} [**Courage**\
-*Virtue (mean)*]{.pole} [Recklessness\
+*Virtue (mean)*]{.here} [Recklessness\
 *Vice (excess)*]{.pole}
 :::
 

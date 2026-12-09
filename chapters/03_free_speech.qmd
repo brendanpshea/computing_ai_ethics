@@ -471,7 +471,7 @@ Even Mill recognized **limits** on permissible speech:
 - Different frameworks give different answers
 
 ::: {.spectrum .one-way}
-[No speech]{.pole} [Restricted]{.pole} [**The Line?**]{.pole} [Protected Speech]{.pole} [All speech]{.pole}
+[No speech]{.pole} [Restricted]{.pole} [**The Line?**]{.here} [Protected Speech]{.pole} [All speech]{.pole}
 :::
 
 ## Mill's Own Limits: The Corn Dealer Example {.build}

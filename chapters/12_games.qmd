@@ -1078,8 +1078,3 @@ This is the last chapter, and its questions are the ones the whole book has been
 
 **AI-generated illustrations.** The spot illustrations in this chapter (the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) will be generated from the prompts in `chapters/prompts.md`, sheet 12-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
 :::
-
-## References {.dense}
-
-::: {#refs}
-:::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.133359pt" height="165.504pt" viewBox="0 0 510.133359 165.504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.133359pt" height="183.72pt" viewBox="0 0 510.133359 183.72" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,11 +20,11 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 165.504 
-L 510.133359 165.504 
-L 510.133359 -0 
-L 0 -0 
-L 0 165.504 
+   <path d="M 0 183.72 
+L 510.133359 183.72 
+L 510.133359 0 
+L 0 0 
+L 0 183.72 
 z
 " style="fill: none"/>
   </g>
@@ -44,7 +44,7 @@ L 95.082856 64.6995
 L 95.082856 38.1345 
 L 87.047656 38.1345 
 z
-" clip-path="url(#pe5cdc96fc8)" style="fill: #b93226"/>
+" clip-path="url(#p030b6200b2)" style="fill: #b93226"/>
    </g>
    <g id="patch_4">
     <path d="M 95.082856 64.6995 
@@ -52,7 +52,7 @@ L 488.807656 64.6995
 L 488.807656 38.1345 
 L 95.082856 38.1345 
 z
-" clip-path="url(#pe5cdc96fc8)" style="fill: #dfe6ec; stroke: #1a4a7a; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p030b6200b2)" style="fill: #dfe6ec; stroke: #1a4a7a; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 87.047656 117.8295 
@@ -60,7 +60,7 @@ L 468.719656 117.8295
 L 468.719656 91.2645 
 L 87.047656 91.2645 
 z
-" clip-path="url(#pe5cdc96fc8)" style="fill: #b93226"/>
+" clip-path="url(#p030b6200b2)" style="fill: #b93226"/>
    </g>
    <g id="patch_6">
     <path d="M 468.719656 117.8295 
@@ -68,7 +68,7 @@ L 488.807656 117.8295
 L 488.807656 91.2645 
 L 468.719656 91.2645 
 z
-" clip-path="url(#pe5cdc96fc8)" style="fill: #dfe6ec; stroke: #1a4a7a; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p030b6200b2)" style="fill: #dfe6ec; stroke: #1a4a7a; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -160,11 +160,11 @@ L 488.807656 131.112
    </g>
   </g>
   <g id="text_12">
-   <text style="font-size: 12px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #4f5967" x="32.615656" y="159.264" transform="rotate(-0 32.615656 159.264)">Figures as stated in the lecture; no source given.</text>
+   <text style="font-size: 12px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #4f5967" x="32.615656" y="177.48" transform="rotate(-0 32.615656 177.48)">Figures as stated in the lecture; no source given.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pe5cdc96fc8">
+  <clipPath id="p030b6200b2">
    <rect x="87.047656" y="3.6" width="401.76" height="127.512"/>
   </clipPath>
  </defs>

@@ -34,7 +34,7 @@ for n, year in enumerate(HALVINGS[:6], start=1):
     ax.plot([year, year], [0, total], color=C.navy, lw=1, ls=(0, (2, 2)))
     ax.plot(year, total, "o", color=C.navy, ms=5)
     if n <= 4:
-        ax.text(year - 0.3, 0.4, f"Halving {n}, {int(year)}\n{round(total, 2):g}M", rotation=90, ha="right", va="bottom",
+        ax.text(year + 0.25, 0.4, f"Halving {n}, {int(year)}\n{round(total, 2):g}M", rotation=90, ha="left", va="bottom",
                 fontsize=11.5, color=C.navy, linespacing=1.15)
 ax.set_xlim(2008, 2048)
 ax.set_ylim(0, 23.5)

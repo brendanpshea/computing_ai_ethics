@@ -88,7 +88,7 @@ every format this course ships:
   one per paragraph; the caption is the card text.
 - **Tape** (cells with a read/write head): see the Turing machine in `07_ai.qmd`.
 - **Spectrum** (positions along a scale): `::: {.spectrum}` around a line of
-  `[label]{.pole}` spans, with `[label]{.mark}` for the highlighted position.
+  `[label]{.pole}` spans, with `[label]{.here}` for the highlighted position.
 - **Cards** (a row of equal cells): `::: {.cards}` containing `::: {.card}`
   blocks; `.cards.two` / `.four` change the column count, and `.card.green`,
   `.red`, `.gold`, `.purple`, `.gray` the colour.

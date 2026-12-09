@@ -266,9 +266,10 @@ img[src*="/gen/"] { mix-blend-mode: multiply; }
 
 // ---- Spectrum: positions along a scale --------------------------------------
 //   ::: {.spectrum}
-//   [Cowardice]{.pole} [Courage]{.mark} [Recklessness]{.pole}
+//   [Cowardice]{.pole} [Courage]{.here} [Recklessness]{.pole}
 //   :::
-// .pole = an end or an ordinary position; .mark = the highlighted position.
+// .pole = an end or an ordinary position; .here = the highlighted position
+// (not ".mark": pandoc turns that class into a <mark> element).
 // Add a sentence under a label with a line break inside the span if needed.
 .spectrum p {
   display: flex;
@@ -300,7 +301,7 @@ img[src*="/gen/"] { mix-blend-mode: multiply; }
   text-align: center;
   line-height: 1.25;
 }
-.spectrum .mark { border-color: $green; background: color-mix(in srgb, $green 12%, white); color: $green; }
+.spectrum .here { border-color: $green; background: color-mix(in srgb, $green 12%, white); color: $green; }
 
 // ---- Cards: a row or grid of equal labelled cells ---------------------------
 //   ::: {.cards}            (.cards.two / .three / .four set the column count)
