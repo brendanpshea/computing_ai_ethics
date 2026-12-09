@@ -49,6 +49,11 @@ the slicer writes one `.svg` per cell.
   every sheet's prompt, so a sheet generated next year still matches.
 - Give every cell a file name, the slide it is for, and the alt text the slide
   uses, in the table. The slicer reads rows, columns and file names from it.
+- **People are filled, not outlined.** White-filled outline figures read as a
+  default (bald, broad-shouldered, pale) person; figures filled with navy or
+  slate blue, in varied silhouettes, read as nobody in particular. The House
+  style paragraph says so from sheet 08 on; sheet R-A redoes the earlier
+  drawings where it mattered most.
 - Sixteen cells exactly. If a deck needs fewer, use the spare cells for
   alternates of the drawings most likely to come out wrong.
 
@@ -859,6 +864,10 @@ no 3D rendering, no photorealism. A strict limited palette: deep navy
 accent: use it for the single most important object in each drawing. People,
 where they appear, are simple, friendly, faceless or near-faceless figures
 with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -971,6 +980,10 @@ no 3D rendering, no photorealism. A strict limited palette: deep navy
 accent: use it for the single most important object in each drawing. People,
 where they appear, are simple, friendly, faceless or near-faceless figures
 with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1091,6 +1104,10 @@ no 3D rendering, no photorealism. A strict limited palette: deep navy
 accent: use it for the single most important object in each drawing. People,
 where they appear, are simple, friendly, faceless or near-faceless figures
 with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1210,6 +1227,10 @@ no 3D rendering, no photorealism. A strict limited palette: deep navy
 accent: use it for the single most important object in each drawing. People,
 where they appear, are simple, friendly, faceless or near-faceless figures
 with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1331,6 +1352,10 @@ no 3D rendering, no photorealism. A strict limited palette: deep navy
 accent: use it for the single most important object in each drawing. People,
 where they appear, are simple, friendly, faceless or near-faceless figures
 with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1431,3 +1456,122 @@ prompt unchanged.
 | 4,2 | `grasshopper-and-ants` | The Grasshopper's Story | A grasshopper with a small stringed instrument resting in the sun beside a line of ants carrying seeds. |
 | 4,3 | `utopia-hammock` | The Utopian Paradox | A figure in a hammock while a small robot sets out food beside a chessboard. |
 | 4,4 | `extra-hurdle` | Life Is a Game: The Hollow Obstacle Problem | A runner about to jump a hurdle while a large hand places another hurdle on the track. |
+## Sheet R-A
+
+Redo sheet: sixteen drawings from chapters 1–7 whose people came out as
+white-filled outline figures, redrawn with the filled, varied figures the
+house style now asks for (chapters 8–12 use that wording from the start).
+Each file name carries its chapter, so one cut replaces the old files in
+place: `python3 scripts/slice-sheet.py R-A sheet.png --preview`. The slides
+and their alt text do not change.
+**Generated with:** not yet generated; the earlier versions stay in use until it is.
+
+```text
+Create one square image containing a 4 × 4 grid of sixteen separate small
+spot illustrations, for use as individual pictures on university lecture
+slides about the ethics of computing and artificial intelligence.
+
+HOUSE STYLE (identical for all sixteen): flat editorial vector illustration,
+in the manner of a modern textbook or a broadsheet newspaper explainer.
+Simple geometric shapes with clean, even outlines of medium weight in deep
+navy. Flat fills only: no gradients, no shading, no texture, no drop shadows,
+no 3D rendering, no photorealism. A strict limited palette: deep navy
+#1E3A5F, warm amber #D4880A, mid blue #1A4A7A, muted green #2E7D32, brick red
+#B93226, and white, on a warm off-white background #FBFAF7. Amber is the
+accent: use it for the single most important object in each drawing. People,
+where they appear, are simple, friendly, faceless or near-faceless figures
+with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures.
+Robots are simple rounded shapes, neither cute mascots nor menacing. Each
+drawing is one clear idea that reads instantly at thumbnail size, centred in
+its cell, with generous empty margin around it.
+
+FORMAT: the whole image has one continuous flat off-white background,
+#FBFAF7, with no frames, panels, borders, boxes, dividing lines or grid lines
+drawn anywhere. The sixteen drawings sit in four evenly spaced rows of four,
+all the same size, each occupying about two thirds of the width of its cell,
+so that a wide band of empty background separates every drawing from its
+neighbours and from the edges of the image. No drawing touches or overlaps
+another. ABSOLUTELY NO TEXT: no words, letters, numbers, labels, captions,
+signatures, watermarks, or writing-like marks anywhere, including on screens,
+books, signs and paper inside the drawings. Where a drawing needs to suggest
+writing, use plain horizontal bars or abstract square glyph-like blocks.
+
+THE SIXTEEN DRAWINGS, left to right, top row first:
+
+Row 1
+1. Two faceless figures facing each other, each holding out one object and
+   each turning the other's offer away: the left one holds a fish, the right
+   one holds a loaf of bread, and a small amber arrow curls between them.
+2. A bank building drawn small on a far hill at the end of a long winding
+   road, and in the foreground a faceless figure holding a smartphone with an
+   amber signal symbol of curved bars above it.
+3. Three identical judges' podiums in a row seen from the front, the middle
+   one raised higher than the other two, with a single amber gavel resting on
+   the middle podium, and no people in the drawing.
+4. A round workbench seen from slightly above with four faceless figures
+   seated around it, passing a single amber cog from one to the next, and a
+   plain open padlock in green hanging on the edge of the bench.
+Row 2
+5. A single faceless figure seated alone in an armchair in a large empty room,
+   facing a tall old-fashioned radio set on a table, with three amber curved
+   sound arcs coming out of it.
+6. Two figures sitting facing each other across a small table, a warm amber
+   circle lying between them on the table, their bodies turned fully toward
+   each other and two phones lying face down at the table edge.
+7. A tall funhouse mirror with a wavy outline reflecting a stretched,
+   distorted version of a simple standing figure beside it, the distorted
+   reflection in amber.
+8. A single figure wearing a plain theatrical mask held up on a stick in front
+   of its face, in amber, with a ring of many small identical shadowy figures
+   behind it, all pointing at one tiny figure at the centre.
+Row 3
+9. A small round room seen in cutaway with a single figure at its centre;
+   amber curved sound lines radiate from the figure, hit the curved walls and
+   bounce back, while two figures outside the wall are shown with their backs
+   turned.
+10. A small house with a sack of grain by its door, and a crowd of simple
+    faceless figures gathered outside with raised arms; the one nearest the
+    door, in amber, faces the crowd with an open mouth drawn as a small oval.
+11. A tiny navy outline speech bubble held by a small figure at the bottom,
+    almost covered by a huge amber speech bubble that looms over it from above
+    and to the side.
+12. A large round medal on a ribbon hanging from a hook, the medal's face a
+    plain amber disc with a star-shaped cut-out; beside it a small simple
+    figure at a lectern with one hand raised as if making a claim.
+Row 4
+13. A small house whose walls are drawn as clear glass outlines, with a simple
+    faceless figure sitting inside at a table in plain view and a single amber
+    lamp on the table.
+14. A small faceless standing figure with thin amber strings running up from
+    its head, shoulders and hands to a large open navy hand above, the
+    figure's limbs lifted by the strings.
+15. A faceless figure seated at a desk at the foot of four tall closed doors
+    in a row, the second door drawn in amber and the others navy.
+16. Two identical standing human silhouettes side by side: the left one has a
+    glowing amber circle in its head, the right one has an empty outlined
+    circle in the same place.
+```
+
+| Cell | File | Slide | Alt text used on the slide |
+|---|---|---|---|
+| 1,1 | `05/barter-mismatch` | Ch. 5: Ancient Money: The Lydian Electrum Coin | A fish-holder and a bread-holder each turning down the other's offer. |
+| 1,2 | `05/distant-bank` | Ch. 5: Argument 3: Financial Inclusion (Banking the Unbanked) | A bank building on a far hill at the end of a long winding road, with a figure in the foreground holding a smartphone. |
+| 1,3 | `05/three-benches` | Ch. 5: You Be the Judge: Ulbricht's Sentence | Three identical podiums in a row, the middle one raised higher and holding an amber gavel. |
+| 1,4 | `04/shared-workbench` | Ch. 4: The Open Source Movement | Four figures around a workbench pass a single cog from hand to hand. |
+| 2,1 | `01/lonely-listener` | Ch. 1: Hannah Arendt on Mass Society | A single figure seated alone in an armchair in a large empty room, facing a tall radio with sound arcs. |
+| 2,2 | `02/face-to-face` | Ch. 2: Premise 1: How Moral Virtues Are Cultivated | Two people face each other across a table, phones lying face down. |
+| 2,3 | `02/funhouse-mirror` | Ch. 2: Premise 2c: Distorted Self-Understanding | A figure beside a funhouse mirror that reflects a stretched version of them. |
+| 2,4 | `02/mask-crowd` | Ch. 2: Premise 2b: Online Disinhibition and Cruelty | A masked figure at the head of a crowd pointing at one small figure. |
+| 3,1 | `02/echo-chamber` | Ch. 2: Premise 2c: Epistemic Bubbles and Echo Chambers | A figure in a round room hearing only its own sound bounce back from the walls. |
+| 3,2 | `03/corn-dealer-mob` | Ch. 3: Mill's Own Limits: The Corn Dealer Example | A crowd of figures gathers outside a small house with a sack of grain by the door; one figure faces them with an open mouth. |
+| 3,3 | `03/drowned-out` | Ch. 3: Extending Mill: The Silencing Argument | A small speech bubble almost covered by a huge one looming over it. |
+| 3,4 | `03/medal-claim` | Ch. 3: Before We Begin | decorative |
+| 4,1 | `06/glass-house` | Ch. 6: The “Nothing to Hide” Argument | A small house whose walls are clear glass outlines, with a faceless figure seated at a table inside in plain view and an amber lamp on the table. |
+| 4,2 | `06/puppet-strings` | Ch. 6: The Attention Economy and Surveillance Capitalism | A small faceless figure whose head, shoulders and hands are lifted by thin amber strings running up to a large open navy hand above. |
+| 4,3 | `06/four-doors` | Ch. 6: You Be the Judge: The Attorney General's Options | A faceless figure seated at a desk facing four tall closed doors in a row, the second door amber and the others navy. |
+| 4,4 | `07/zombie-twins` | Ch. 7: David Chalmers and Consciousness | Two identical figures; one has a light glowing in its head, the other does not. |
+

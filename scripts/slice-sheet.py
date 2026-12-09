@@ -8,7 +8,9 @@
 
 The sheet id (07-A) names a `## Sheet 07-A` section in chapters/prompts.md. That
 section's table is the single source of truth: row, column and file name for
-every cell. Output goes to images/gen/NN/<file>.png (or .svg).
+every cell. Output goes to images/gen/NN/<file>.png (or .svg). A sheet whose
+file names are written `NN/name` (the redo sheet R-A) writes each cell into
+that chapter's folder instead.
 
 Raster sheets are cut on the empty background bands between cells, found by
 scanning for rows/columns with no ink near the expected 25/50/75% lines. Image
@@ -45,7 +47,7 @@ def cells_for(sheet):
     if not m:
         sys.exit(f"no '## Sheet {sheet}' section in chapters/prompts.md")
     out = []
-    for r, c, name in re.findall(r"^\|\s*(\d)\s*,\s*(\d)\s*\|\s*`([\w-]+)`", m.group(0), re.M):
+    for r, c, name in re.findall(r"^\|\s*(\d)\s*,\s*(\d)\s*\|\s*`((?:\d\d/)?[\w-]+)`", m.group(0), re.M):
         out.append((int(r), int(c), name))
     if len(out) != 16 or {(r, c) for r, c, _ in out} != {(r, c) for r in range(1, 5) for c in range(1, 5)}:
         sys.exit(f"Sheet {sheet}: expected 16 table rows covering 1,1 .. 4,4; found {len(out)}")
@@ -154,6 +156,10 @@ def main():
     a = ap.parse_args()
     cells = cells_for(a.sheet)
     outdir = os.path.join(ROOT, "images", "gen", a.sheet.split("-")[0])
+    if any("/" in n for _, _, n in cells):   # a mixed sheet: each file name carries its chapter
+        outdir = os.path.join(ROOT, "images", "gen")
+        if a.placeholders:
+            ap.error("a mixed sheet replaces existing drawings; it has no placeholders")
     os.makedirs(outdir, exist_ok=True)
     if a.placeholders:
         placeholders(cells, outdir)
