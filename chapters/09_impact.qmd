@@ -286,7 +286,7 @@ The environmental story is therefore not just about spectacular training runs. I
 
 ## Who Gets the Benefits and Who Bears the Burdens?
 
-![](diagrams/09/benefits-burdens.svg){.diagram width="80%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
+![](diagrams/09/benefits-burdens.svg){.diagram width="54%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
 
 One reason AI ethics is politically difficult: the people receiving the **benefits** are often not the people absorbing the **costs**.
 
