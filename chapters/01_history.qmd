@@ -67,7 +67,7 @@ Can you think of a recent technology that promised freedom but has been used for
 
 # Introduction: Information Technology and Ethics
 
-## Why Start with History? {.build}
+## Why Start with History? {.smaller .build}
 
 This course moves from **history** → **ethical frameworks** → **contemporary issues**.
 
@@ -217,7 +217,7 @@ The oldest surviving literary work—the *Epic of Gilgamesh*—was recorded on c
 :::
 
 ::: {.column width="47%"}
-![](../images/cuneiform_tablet.jpg){.photo fig-alt="A rectangular clay tablet, pale brown against a red background, its surface covered in dense rows of wedge-shaped cuneiform signs."}
+![](../images/cuneiform_tablet.jpg){.photo width="80%" fig-alt="A rectangular clay tablet, pale brown against a red background, its surface covered in dense rows of wedge-shaped cuneiform signs."}
 
 [Cuneiform tablet, c. 2041–2040 BCE. Kirkor Minassian collection, Library of Congress. Public domain.]{.credit}
 :::
@@ -263,7 +263,7 @@ The oldest surviving literary work—the *Epic of Gilgamesh*—was recorded on c
 Socrates distrusted writing—but we only know this **because Plato wrote it down**. Would Socrates have approved of Plato's project?
 :::
 
-## Socrates and Plato's Worries About Writing
+## Socrates and Plato's Worries About Writing {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -307,7 +307,7 @@ Judge (Skeptic): *judges* writing
 
 ::::
 
-## Quote: Plato's *Phaedrus* on Writing
+## Quote: Plato's *Phaedrus* on Writing {.smaller}
 
 ::: {.prose}
 Thamus draws a precise distinction between memory, actively held and internalized knowledge, and reminding, the passive retrieval of stored information. His worry is not that a written text is false, but that readers will mistake looking something up for understanding it. The same objection has since been raised about Google, Wikipedia, calculators, and AI chatbots.
@@ -352,7 +352,7 @@ Is this convincing? Something in it is undeniably right: students who can recite
 Is this argument **sound**—what might Socrates be missing? (The paradox: we only know his case against writing *because Plato wrote it down*.)
 :::
 
-## Social Consequences of Writing
+## Social Consequences of Writing {.smaller}
 
 ![](../images/gen/01/stele-and-grain.png){.illus fig-alt="A tall carved stone slab standing beside three sacks of grain and a tally of short strokes."}
 
@@ -406,8 +406,12 @@ Yet writing also enabled an imperial bureaucracy: tax records, tribute lists, an
 
 ## The Pattern Emerges
 
-![](diagrams/01/pattern-cycle.svg){.diagram width="62%" fig-alt="Five boxes joined in a cycle, clockwise from the top: Promise of Liberation, Widespread Adoption, Unforeseen Consequences, Critical Reflection, New Forms of Control. A dashed red arrow labelled cycle repeats returns from New Forms of Control to Promise of Liberation."}
+:::: {.columns}
+::: {.column width="56%"}
+![](diagrams/01/pattern-cycle.svg){.diagram fig-alt="Five boxes joined in a cycle, clockwise from the top: Promise of Liberation, Widespread Adoption, Unforeseen Consequences, Critical Reflection, New Forms of Control. A dashed red arrow labelled cycle repeats returns from New Forms of Control to Promise of Liberation."}
+:::
 
+::: {.column width="42%"}
 ::: {.box .note}
 ### Recurring Themes
 
@@ -416,6 +420,8 @@ Yet writing also enabled an imperial bureaucracy: tax records, tribute lists, an
 - **Both** turn out to be partially right
 - The technology **serves whoever controls it**
 :::
+:::
+::::
 
 # Revolution 2: The Printing Press
 
@@ -510,8 +516,8 @@ The Bible was the era's ultimate test case: could machine printing match the qua
 Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus saw a bazaar where the loudest voice, not the wisest, would win. Both men were partially right.
 :::
 
-:::: {.columns}
-::: {.column width="55%"}
+::::: {.columns}
+::: {.column width="49%"}
 
 ::: {.box .note}
 ### Martin Luther (1483–1546)
@@ -522,6 +528,10 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 - Saw printing as **providential**
 :::
 
+:::
+
+::: {.column width="49%"}
+
 ::: {.box .alert}
 ### Erasmus of Rotterdam (1466–1536)
 
@@ -530,11 +540,10 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 :::
 
 :::
-
-::: {.column width="42%"}
+:::::
 
 ::: {.spectrum}
-[Radical]{.pole} [Luther]{.mark} [Reform]{.pole} [Erasmus]{.mark} [Gradual]{.pole}
+[Radical]{.pole} <span class="mark">Luther</span> [Reform]{.pole} <span class="mark">Erasmus</span> [Gradual]{.pole}
 :::
 
 ::: {.box .example}
@@ -543,11 +552,7 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 Same technology, different visions—who gets to decide how it's used?
 :::
 
-:::
-
-::::
-
-## Quote: Martin Luther on Printing
+## Quote: Martin Luther on Printing {.smaller}
 
 ![](../images/gen/01/burning-page.png){.illus fig-alt="A printed page standing upright with a flame rising from its top edge."}
 
@@ -625,7 +630,7 @@ New technologies change not just the reach of ideas but their velocity. An idea 
 Printing *did* democratize knowledge and enable new forms of intellectual community.
 :::
 
-## Social Consequences of Printing: The Bad
+## Social Consequences of Printing: The Bad {.smaller}
 
 ![](../images/gen/01/pamphlet-flood.png){.illus fig-alt="A small hand press throwing a cloud of loose flyers into the air; most are plain and three are red."}
 
@@ -688,7 +693,7 @@ The telegraph was, by the standards of its time, magic: news that had traveled a
 Many believed these technologies would **unite humanity** and **end war** through better communication.
 :::
 
-## The Telegraph: “The Victorian Internet”
+## The Telegraph: “The Victorian Internet” {.smaller}
 
 ![](../images/gen/01/telegraph-key.png){.illus fig-alt="A telegraph key on a small wooden base with a wire running up to a pole; short and long dashes mark the wire."}
 
@@ -758,7 +763,7 @@ Compare to claims about the internet “democratizing” information and “conn
 
 ::::
 
-## Who Were Mill and Marx?
+## Who Were Mill and Marx? {.smaller}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -824,7 +829,7 @@ Who owns today's media—and does that shape the message?
 :::
 
 ::: {.column width="47%"}
-![](../images/karl_marx.jpg){.photo fig-alt="Black-and-white studio photograph of Karl Marx seated in an armchair, with white hair and a full white beard, in a dark coat."}
+![](../images/karl_marx.jpg){.photo width="85%" fig-alt="Black-and-white studio photograph of Karl Marx seated in an armchair, with white hair and a full white beard, in a dark coat."}
 
 [Karl Marx (1818–1883). Public domain.]{.credit}
 :::
@@ -863,10 +868,10 @@ Who owns today's media—and does that shape the message?
 ::::
 
 ::: {.spectrum}
-[**Mill**: Technology is neutral]{.pole} [Same technology, different analyses]{.mark} [**Marx**: Technology reflects power]{.pole}
+[**Mill**: Technology is neutral]{.pole} <span class="mark">Same technology, different analyses</span> [**Marx**: Technology reflects power]{.pole}
 :::
 
-## Quote: John Stuart Mill, *On Liberty* (1859)
+## Quote: John Stuart Mill, *On Liberty* (1859) {.smaller}
 
 ::: {.prose}
 Mill's argument rests on the claim that truth tends to emerge from open debate. Suppress a right opinion and we lose the truth; suppress a wrong one and we lose the chance to understand why it is wrong. But it assumes the market in ideas operates fairly, with equal access for all voices, and Marx challenges precisely that assumption.
@@ -1213,7 +1218,7 @@ Each information revolution has promised disintermediation, the removal of gatek
 Platform companies become the new **gatekeepers**—and they're driven by advertising revenue.
 :::
 
-## Web 3.0?—Contested Futures
+## Web 3.0?—Contested Futures {.smaller}
 
 ::: {.box .note}
 ### Competing Visions
@@ -1312,7 +1317,7 @@ The table also frames the topics ahead. Free speech, intellectual property, priv
 - The question is always: **Who controls the technology, and for what ends?**
 :::
 
-## You Be the Judge: The Phone Ban
+## You Be the Judge: The Phone Ban {.smaller}
 
 ![](../images/gen/01/phone-basket.png){.illus fig-alt="A round basket piled with smartphones beside a small school desk, with one phone on top."}
 

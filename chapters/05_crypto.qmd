@@ -122,7 +122,7 @@ Economists identify three core functions anything must perform to count as money
 
 **Key tension**: These functions can conflict with each other. A currency optimized for one function may fail at others.
 
-## How Traditional Banking Works {.build}
+## How Traditional Banking Works
 
 ::: {.prose}
 Banks lend out most of what they receive, keeping only a fraction in reserve; your account balance is a database entry, a promise to pay on demand. The 2008 financial crisis, with its complex instruments and concentrated risk inside regulated institutions, revealed how fragile that trust could be.
@@ -147,7 +147,7 @@ Banks serve as **trusted third parties** (intermediaries) in financial transacti
 2008 financial crisis: What happens when trust breaks down?
 :::
 
-## What Is Cryptocurrency? {.build}
+## What Is Cryptocurrency?
 
 ![](../images/gen/05/shared-ledgers.png){.illus .pending fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
 
@@ -524,7 +524,7 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 
 **The argument**: Centralized institutions accumulate power and become corrupt. “Too big to fail” creates moral hazard. Decentralized systems distribute power and increase resilience.
 
-## Case Study: El Salvador's Bitcoin Experiment {.build}
+## Case Study: El Salvador's Bitcoin Experiment
 
 ::: {.box .case}
 ### Timeline
@@ -577,7 +577,7 @@ Each of these arguments has attracted serious responses. Evaluating them fairly 
 
 Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 
-## Critique: The Dark Side of Privacy {.build}
+## Critique: The Dark Side of Privacy
 
 ::: {.box .objection}
 ### Response to Privacy Argument
@@ -644,7 +644,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 
-## The Environmental Critique {.smaller .build}
+## The Environmental Critique {.smaller}
 
 ::: {.prose}
 Treat per-transaction figures with care: they divide total mining energy by transaction count, and mining energy does not scale with transaction volume. Miners burn essentially the same electricity whether a block carries three thousand transactions or three. The honest claim is about total network consumption, not any individual payment.
@@ -669,7 +669,7 @@ Treat per-transaction figures with care: they divide total mining energy by tran
 
 **Counterargument**: Proof of Stake (Ethereum) uses 99.9% less energy; some mining uses renewable/stranded energy.
 
-## Case Study: Silk Road and Ross Ulbricht {.build}
+## Case Study: Silk Road and Ross Ulbricht
 
 ![](../images/gen/05/onion-layers.png){.illus .pending fig-alt="A cut-open onion with many layers and a small amber coin at its core."}
 
