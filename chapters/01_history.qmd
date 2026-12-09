@@ -197,7 +197,7 @@ Writing **externalizes** information—storing it outside the human mind for the
 ## Cuneiform: The World's First Writing System
 
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="56%"}
 
 ::: {.box .note}
 ### Key Facts
@@ -216,8 +216,8 @@ The oldest surviving literary work—the *Epic of Gilgamesh*—was recorded on c
 
 :::
 
-::: {.column width="47%"}
-![](../images/cuneiform_tablet.jpg){.photo width="80%" fig-alt="A rectangular clay tablet, pale brown against a red background, its surface covered in dense rows of wedge-shaped cuneiform signs."}
+::: {.column width="41%"}
+![](../images/cuneiform_tablet.jpg){.photo fig-alt="A rectangular clay tablet, pale brown against a red background, its surface covered in dense rows of wedge-shaped cuneiform signs."}
 
 [Cuneiform tablet, c. 2041–2040 BCE. Kirkor Minassian collection, Library of Congress. Public domain.]{.credit}
 :::
@@ -554,7 +554,7 @@ Same technology, different visions—who gets to decide how it's used?
 
 ## Quote: Martin Luther on Printing {.smaller}
 
-![](../images/gen/01/burning-page.png){.illus fig-alt="A printed page standing upright with a flame rising from its top edge."}
+![](../images/gen/01/burning-page.png){.illus width="15%" fig-alt="A printed page standing upright with a flame rising from its top edge."}
 
 ::: {.box .example}
 ### Martin Luther on the Printing Press
@@ -809,7 +809,7 @@ Mill and Marx offer fundamentally different analyses of **technology and power**
 ## Karl Marx: Technology, Power, and Ownership
 
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="56%"}
 
 ::: {.box .note}
 ### The Marxist Critique
@@ -828,8 +828,8 @@ Who owns today's media—and does that shape the message?
 
 :::
 
-::: {.column width="47%"}
-![](../images/karl_marx.jpg){.photo width="85%" fig-alt="Black-and-white studio photograph of Karl Marx seated in an armchair, with white hair and a full white beard, in a dark coat."}
+::: {.column width="41%"}
+![](../images/karl_marx.jpg){.photo fig-alt="Black-and-white studio photograph of Karl Marx seated in an armchair, with white hair and a full white beard, in a dark coat."}
 
 [Karl Marx (1818–1883). Public domain.]{.credit}
 :::
