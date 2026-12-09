@@ -260,7 +260,7 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 
 :::: {.columns}
 ::: {.column width="52%"}
-![](../images/gen/02/habit-clay.png){.illus .pending fig-alt="Hands shaping clay on a potter's wheel into a vase."}
+![](../images/gen/02/habit-clay.png){.illus .pending width="40%" fig-alt="Hands shaping clay on a potter's wheel into a vase."}
 
 ::: {.box .quote}
 ### Aristotle
@@ -532,10 +532,10 @@ Two cautions: the effects were modest, and later replication work has been mixed
 
 ## Premise 2c: Epistemic Bubbles and Echo Chambers {.build .smaller}
 
-![](../images/gen/02/echo-chamber.png){.illus .pending fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
-
 **C. Thi Nguyen's** important distinction:
 
+:::: {.columns}
+::: {.column width="72%"}
 |  | **Epistemic Bubble** | **Echo Chamber** |
 |--------|---------------------|------------------------------|
 | Mechanism | Other voices not heard | Other voices actively discredited |
@@ -545,6 +545,12 @@ Two cautions: the effects were modest, and later replication work has been mixed
 - **Algorithmic curation** creates bubbles by design
 - Engagement-maximizing algorithms reward **confirmation bias**
 - Undermines **intellectual humility** and **open-mindedness**
+:::
+
+::: {.column width="26%"}
+![](../images/gen/02/echo-chamber.png){.illus .pending width="100%" fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
+:::
+::::
 
 ## Premise 2d: AI and Intellectual Dependency {.build}
 
@@ -667,14 +673,14 @@ The study pooled seventy-two samples of American college students who took the I
 
 ## Premise 2b: Online Disinhibition and Cruelty {.smaller}
 
-![](../images/gen/02/mask-crowd.png){.illus .pending fig-alt="A masked figure at the head of a crowd pointing at one small figure."}
-
 ::: {.prose}
 Suler's list is not a list of excuses but of the ordinary restraints in-person life supplies and online environments remove. Online disinhibition is therefore a moral habituation problem, not a content-moderation problem: every time a person says something cruel online that they would not say to a face, they practice cruelty.
 :::
 
 **John Suler's** “Online Disinhibition Effect”:
 
+:::: {.columns}
+::: {.column width="72%"}
 | Factor | Effect on Behavior |
 |-----------------------|-------------------------------------|
 | Anonymity | “You don't know me”—reduced accountability |
@@ -682,6 +688,12 @@ Suler's list is not a list of excuses but of the ordinary restraints in-person l
 | Asynchronicity | No immediate feedback—say things you'd regret |
 | Dissociative imagination | Online self feels separate from “real” self |
 | Minimization of authority | Flattened hierarchies, less restraint |
+:::
+
+::: {.column width="26%"}
+![](../images/gen/02/mask-crowd.png){.illus .pending width="100%" fig-alt="A masked figure at the head of a crowd pointing at one small figure."}
+:::
+::::
 
 ::: {.book-only}
 ::: {.box .case}
@@ -697,7 +709,7 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 
 :::: {.columns}
 ::: {.column width="55%"}
-![](../images/gen/02/outrage-megaphone.png){.illus .pending fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
+![](../images/gen/02/outrage-megaphone.png){.illus .pending width="30%" fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
 
 **Jonathan Haidt** on social media's transformation:
 
@@ -846,7 +858,7 @@ How many of your online “friends” would you call in a genuine crisis?
 
 :::: {.columns}
 ::: {.column width="55%"}
-![](../images/gen/02/funhouse-mirror.png){.illus .pending fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
+![](../images/gen/02/funhouse-mirror.png){.illus .pending width="30%" fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
 
 **Algorithmic identity**: You are what the algorithm thinks you are
 

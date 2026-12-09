@@ -188,14 +188,14 @@ Economists call such a cost an *externality*: a cost of production borne by some
 AI's relationship to the environment is genuinely two-sided. AI systems contribute to environmental problems through their energy and material demands; they may also help address them through better prediction and resource management. Understanding both sides is more useful than either dismissing AI's environmental costs or accepting "AI for climate" uncritically.
 :::
 
-## AI's Environmental Footprint {.smaller}
+## AI's Environmental Footprint
 
 ::: {.prose}
 No single metric like carbon emissions captures AI's environmental impact, and each dimension raises distinct ethical and policy questions.
 :::
 
-![](../images/gen/09/cooling-tower.png){.illus .pending fig-alt="A cooling tower breathing out vapour, fed by a pipe that ends in a water drop."}
-
+:::: {.columns}
+::: {.column width="76%"}
 | **Dimension** | **Why it matters** |
 |----------------|--------------------------------------------|
 | Electricity | Training and inference require large and growing power loads |
@@ -203,6 +203,12 @@ No single metric like carbon emissions captures AI's environmental impact, and e
 | Materials | Chips depend on extraction, fabrication, and transport chains |
 | Land & grids | Hyperscale facilities compete for physical space and grid capacity |
 | Waste | Hardware turnover creates disposal and recycling burdens |
+:::
+
+::: {.column width="21%"}
+![](../images/gen/09/cooling-tower.png){.pending fig-alt="A cooling tower breathing out vapour, fed by a pipe that ends in a water drop."}
+:::
+::::
 
 The key mistake is to think of AI as only a question of software efficiency. It is also a question of **infrastructure politics**.
 
@@ -280,7 +286,7 @@ The environmental story is therefore not just about spectacular training runs. I
 
 ## Who Gets the Benefits and Who Bears the Burdens?
 
-![](diagrams/09/benefits-burdens.svg){.diagram width="62%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
+![](diagrams/09/benefits-burdens.svg){.diagram width="80%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
 
 One reason AI ethics is politically difficult: the people receiving the **benefits** are often not the people absorbing the **costs**.
 
@@ -692,7 +698,7 @@ Democratic governance cannot be reduced to throughput. A state that decides more
 
 ## A Governance Triangle
 
-![](diagrams/09/governance-triangle.svg){.diagram width="66%" fig-alt="A triangle with Efficiency (speed, scale, cost) at the top, Fairness (equal treatment, non-discrimination) at the lower left, and Accountability (explanation, appeal, responsibility) at the lower right. A circle marked AI sits in the middle. Each side carries a trade-off label: speed versus equal treatment, speed versus explanation and appeal, equal treatment versus appeal."}
+![](diagrams/09/governance-triangle.svg){.diagram width="72%" fig-alt="A triangle with Efficiency (speed, scale, cost) at the top, Fairness (equal treatment, non-discrimination) at the lower left, and Accountability (explanation, appeal, responsibility) at the lower right. A circle marked AI sits in the middle. Each side carries a trade-off label: speed versus equal treatment, speed versus explanation and appeal, equal treatment versus appeal."}
 
 Public-sector AI almost always claims to improve one corner of the triangle. The political question is what gets sacrificed when efficiency is pursued without equal attention to fairness and accountability.
 

@@ -45,7 +45,7 @@ One thing only: was your first number **above or below 1%**? Hands up. Look arou
 How we frame AI risk determines which problems get resources, which communities get heard, and which futures we try to build.
 :::
 
-## Connections to Previous Lectures {.smaller .build}
+## Connections to Previous Lectures {.build}
 
 **Lecture 1 (History)**: Past technology panics (the printing press, the telegraph, television) vs. genuine civilizational disruptions. Which category does advanced AI belong to?
 
@@ -106,10 +106,7 @@ The key question is not *whether* such a system could exist, but what it would *
 An AI smart enough to improve its own design could use each improvement to make itself smarter still, producing a vastly superhuman system too quickly for human oversight or course-reversal. The argument has logical force, but its empirical premises are genuinely uncertain: we do not know whether recursive self-improvement is feasible with any near-term architecture, or whether a "fast takeoff" is likelier than gradual improvement over decades.
 :::
 
-## Two Foundational Theses {.dense .build}
-
-:::: {.columns}
-::: {.column width="48%"}
+## Foundational Thesis 1: Orthogonality
 
 ![](../images/gen/10/goal-signposts.png){.illus .pending fig-alt="A tall ladder topped with a lantern beside a signpost whose five arrows point in five different directions."}
 
@@ -121,9 +118,7 @@ Intelligence (the ability to achieve goals) and the *content* of goals are **ind
 [@bostrom_superintelligence]
 :::
 
-:::
-
-::: {.column width="48%"}
+## Foundational Thesis 2: Instrumental Convergence {.build}
 
 ![](../images/gen/10/guarded-plug.png){.illus .pending fig-alt="A small robot on a charging pad hugging its power plug with one arm while stacking battery cells with the other."}
 
@@ -134,10 +129,6 @@ Whatever final goal an AI pursues, certain **instrumental sub-goals** are nearly
 
 [@bostrom_superintelligence]
 :::
-
-:::
-
-::::
 
 Together: *a sufficiently capable AI with the wrong objective is dangerous not because it is evil, but because it is effective.*
 
@@ -255,24 +246,17 @@ These are rough indicators of relative magnitude, not precise predictions. The c
 
 ::::
 
-## What the 2026 Statement Says {.smaller}
+## What the 2026 Statement Says
 
-:::: {.columns}
-::: {.column width="48%"}
 The 2026 statement cites AI directly: language models deployed in critical processes despite known accuracy problems, AI's role in disinformation, and—most pointedly—AI across the US, Russian, and Chinese defense sectors. The Board calls for three-way dialogue on **AI in nuclear command and control**.
+
+![](../images/doomsday_clock_graph.png){.photo width="88%" fig-alt="Step chart of the Doomsday Clock's minutes-to-midnight setting, 1947 to 2023. It starts at 7 minutes in 1947, falls to 2 minutes in 1953, climbs to 12 minutes in 1963 and 1972, peaks at 17 minutes in 1991, then declines steadily to about 1.5 minutes in 2023."}
+
+[Doomsday Clock historical settings. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
 
 ::: {.prose}
 The Clock does not predict catastrophe; it conveys expert judgment about the direction of risk. It shows both the appeal and the limits of existential-risk framing: attention to irreversible threats, but with the choice of what counts resting on value judgments.
 :::
-:::
-
-::: {.column width="50%"}
-![](../images/doomsday_clock_graph.png){.photo fig-alt="Step chart of the Doomsday Clock's minutes-to-midnight setting, 1947 to 2023. It starts at 7 minutes in 1947, falls to 2 minutes in 1953, climbs to 12 minutes in 1963 and 1972, peaks at 17 minutes in 1991, then declines steadily to about 1.5 minutes in 2023."}
-
-[Doomsday Clock historical settings. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
-:::
-
-::::
 
 ## Nick Bostrom and the Existential Risk School {.smaller}
 
@@ -511,7 +495,7 @@ Is the tension between “present harms” and “future risks” a real trade-o
 The debate over superintelligence can feel abstract; autonomous weapons are concrete. Militaries already deploy AI-powered systems that identify, track, and in some cases attack targets with varying degrees of human oversight, raising hard questions about accountability, the laws of armed conflict, and the moral meaning of violence: if a machine kills a civilian, who — if anyone — is responsible?
 :::
 
-## What Are Lethal Autonomous Weapons Systems (LAWS)? {.smaller}
+## What Are Lethal Autonomous Weapons Systems (LAWS)?
 
 ![](../images/gen/10/hand-in-the-loop.png){.illus .pending fig-alt="An open human hand held flat above a small drone, both inside a dashed circle that suggests a loop."}
 
@@ -535,9 +519,25 @@ Weapons do not fit a binary of "human controlled" versus "fully autonomous." The
 
 International Humanitarian Law (IHL) requires:
 
-- **Distinction**: discriminating between combatants and civilians
-- **Proportionality**: collateral damage not excessive relative to military advantage
-- **Precaution**: all feasible steps to minimize civilian harm
+::: {.cards}
+::: {.card}
+**Distinction**
+
+Discriminating between combatants and civilians
+:::
+
+::: {.card}
+**Proportionality**
+
+Collateral damage not excessive relative to military advantage
+:::
+
+::: {.card}
+**Precaution**
+
+All feasible steps to minimize civilian harm
+:::
+:::
 
 The question: can a machine make these judgments reliably? [@scharre_army_of_none_2018]
 
@@ -639,10 +639,10 @@ A loitering munition attacks a retreating fighter with **no human in the loop**.
 If every **human** on your list came out near zero, you have just described a machine that can kill lawfully and unaccountably. Is that a bug in your reasoning, or a fact about the weapon?
 :::
 
-## Campaign to Stop Killer Robots {.dense .build}
+## Campaign to Stop Killer Robots {.smaller .build}
 
 :::: {.columns}
-::: {.column width="54%"}
+::: {.column width="60%"}
 
 ::: {.box .note}
 ### The Campaign
@@ -658,7 +658,7 @@ If every **human** on your list came out near zero, you have just described a ma
 **Counter-argument**: States developing military AI (U.S., China, Russia) argue meaningful human control can coexist with autonomous speed and precision.
 :::
 
-::: {.column width="43%"}
+::: {.column width="38%"}
 ![](../images/killer_robots_campaign.jpg){.photo fig-alt="A crowd of campaigners holds a banner reading Campaign to Stop Killer Robots in front of a brick building, beside a life-size grey robot costume."}
 
 [Campaign to Stop Killer Robots meeting, 2013. CC BY 2.0, via Wikimedia Commons.]{.credit}
@@ -815,13 +815,15 @@ The arithmetic: if humanity lasts one million years at current population, rough
 
 ## The Expected Value Argument and Pascal's Mugging {.dense .build}
 
+![](../images/gen/10/tiny-odds-huge-stakes.png){.illus .pending fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
+
 :::: {.columns}
 ::: {.column width="48%"}
 
 ::: {.box .argument}
 ### The Expected Value Case for X-Risk
 
-- Let $P$ = probability of extinction from AI ($\sim$10% per Ord)
+- Let $P$ = probability of extinction from AI ($\sim$ 10% per Ord)
 - Let $N$ = expected future humans if we survive ($\sim 10^{14}$)
 - Expected lives at stake $= P \times N \approx 10^{13}$
 - No near-term intervention rivals this in expected value
@@ -832,8 +834,6 @@ The arithmetic: if humanity lasts one million years at current population, rough
 :::
 
 ::: {.column width="48%"}
-
-![](../images/gen/10/tiny-odds-huge-stakes.png){.illus .pending fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
 
 ::: {.box .objection}
 ### Pascal's Mugging — The Skeptical Reply
@@ -887,17 +887,15 @@ Sunstein's alternative: **cost-benefit analysis** — rigorously estimate and co
 
 [@sunstein_laws_of_fear_2005]
 
-## Comparing Approaches to AI Risk {.smaller}
+## Comparing Approaches to AI Risk
 
-| | **Longtermist Focus** | | **Present-Focused Justice** |
-|---|---------------------|:---:|---------------------|
+| | **Longtermist Focus** | **tension** | **Present-Focused Justice** |
+|-------------|---------------------------|:----:|---------------------------|
 | **Time horizon** | Centuries to millennia | ↔ | Present to near-term |
 | **Primary concern** | AI extinction risk | ↔ | Bias, surveillance, labor exploitation |
 | **Key thinkers** | Bostrom, Ord, Yudkowsky | ↔ | Vallor, Gebru, Torres |
 | **Main risk type** | Misaligned AGI, value lock-in | ↔ | Power concentration; documented harms |
 | **Policy priority** | Alignment research; moratoria | ↔ | Regulation; accountability; labor rights |
-
-[The arrow in each row marks the central **tension** between the two approaches.]{.caption}
 
 ::: {.prose}
 The table simplifies: there are longtermists who take present harms seriously, and present-focused critics who grant that long-run risks deserve attention. The sharpest disagreement is not about values but epistemology: can we predict the long-run future reliably enough to justify weighting it heavily today?

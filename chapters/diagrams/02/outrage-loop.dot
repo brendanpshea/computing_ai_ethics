@@ -7,6 +7,6 @@ digraph {
   engagement [label=<<b>Engagement</b>>];
   boost      [label=<<b>Algorithmic boost</b>>];
   outrage -> engagement [label="  generates  "];
-  engagement -> boost [label="  rewarded by  "];
+  engagement -> boost [label="  triggers  "];
   boost -> outrage [label="  more outrage  "];
 }

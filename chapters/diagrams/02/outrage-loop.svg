@@ -38,7 +38,7 @@
 <title>engagement&#45;&gt;boost</title>
 <path fill="none" stroke="#b93226" stroke-width="2" d="M187.01,-272.68C247.94,-260.62 267.02,-244.46 316.64,-182.4"/>
 <polygon fill="#b93226" stroke="#b93226" stroke-width="2" points="319.23,-183.93 322.19,-175.43 314.57,-180.22 319.23,-183.93"/>
-<text text-anchor="middle" x="222.86" y="-241.94" font-family="IBM Plex Sans" font-size="13.50" fill="#b93226"> &#160;rewarded by &#160;</text>
+<text text-anchor="middle" x="236.86" y="-241.94" font-family="IBM Plex Sans" font-size="13.50" fill="#b93226"> &#160;triggers &#160;</text>
 </g>
 <!-- boost&#45;&gt;outrage -->
 <g id="edge3" class="edge">

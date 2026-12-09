@@ -1,13 +1,15 @@
 // A governance triangle: efficiency, fairness, accountability, with AI at the centre.
 graph {
-  layout=neato; splines=false; overlap=true; forcelabels=true;
+  layout=neato; splines=false; overlap=true;
   node [margin="0.3,0.16"];
-  eff  [pos="0,3.2!", label=<<b>Efficiency</b><br/><font point-size="13.5">speed, scale, cost</font>>, color="@green", fillcolor="@green-tint"];
-  fair [pos="-3.6,-0.4!", label=<<b>Fairness</b><br/><font point-size="13.5">equal treatment,<br/>non-discrimination</font>>, color="@blue", fillcolor="@blue-tint"];
-  acc  [pos="3.6,-0.4!", label=<<b>Accountability</b><br/><font point-size="13.5">explanation, appeal,<br/>responsibility</font>>, color="@red", fillcolor="@red-tint"];
-  ai   [pos="0,0.7!", shape=circle, width=0.9, fixedsize=true, label=<<b>AI</b>>, color="@gold", fillcolor="@gold-tint", fontsize=18];
-  edge [penwidth=2, color="@gray", fontsize=13.5, fontcolor="@gray"];
-  eff -- fair [xlabel=<speed vs.<br/>equal treatment  >];
-  eff -- acc  [xlabel=<  speed vs.<br/>explanation, appeal>];
-  fair -- acc [xlabel=<equal treatment vs. appeal>];
+  eff  [pos="0,2.6!", label=<<b>Efficiency</b><br/><font point-size="13.5">speed, scale, cost</font>>, color="@green", fillcolor="@green-tint"];
+  fair [pos="-3,-0.4!", label=<<b>Fairness</b><br/><font point-size="13.5">equal treatment,<br/>non-discrimination</font>>, color="@blue", fillcolor="@blue-tint"];
+  acc  [pos="3,-0.4!", label=<<b>Accountability</b><br/><font point-size="13.5">explanation, appeal,<br/>responsibility</font>>, color="@red", fillcolor="@red-tint"];
+  ai   [pos="0,0.6!", shape=circle, width=0.9, fixedsize=true, label=<<b>AI</b>>, color="@gold", fillcolor="@gold-tint", fontsize=18];
+  node [shape=plaintext, style="", fontcolor="@gray", fontsize=14, margin="0.02,0.02"];
+  l1 [pos="-2.55,1.55!", label=<speed vs.<br/>equal treatment>];
+  l2 [pos="2.55,1.55!", label=<speed vs.<br/>explanation and appeal>];
+  l3 [pos="0,-1.05!", label=<equal treatment vs. appeal>];
+  edge [penwidth=2, color="@gray"];
+  eff -- fair; eff -- acc; fair -- acc;
 }

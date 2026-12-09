@@ -12,12 +12,12 @@ EVENTS = [  # (year, label, level, alignment, x offset)
     (1986, "ECPA", 1.0, "center", 0),
 ]
 YEARS = [(1970, "center", 0), (1973, "right", -0.15), (1974, "left", 0.15), (1978, "center", 0), (1986, "center", 0)]
-fig, ax = plt.subplots(figsize=(9, 2.7))
+fig, ax = plt.subplots(figsize=(11, 2.7))
 ax.axhline(0, color=C.blue, lw=2.2)
 for year, label, level, ha, dx in EVENTS:
     ax.plot([year, year], [0, level - 0.12], color=C.gray, lw=1.1)
     ax.plot(year, 0, "o", color=C.navy, ms=8, zorder=3)
-    ax.text(year + dx, level, label, ha=ha, va="bottom", fontsize=15, fontweight="bold", color=C.navy)
+    ax.text(year + dx, level, label, ha=ha, va="bottom", fontsize=14, fontweight="bold", color=C.navy)
 for year, ha, dx in YEARS:
     ax.text(year + dx, -0.2, str(year), ha=ha, va="top", fontsize=14, color=C.gray)
 ax.set_xlim(1968.5, 1987.5)

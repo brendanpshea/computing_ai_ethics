@@ -395,7 +395,7 @@ Privacy concerns predate computers:
 The most influential product of this era was not a law but a framework. The FIPPs became the foundation for privacy regulation worldwide; the GDPR is essentially FIPPs with real enforcement.
 :::
 
-![](diagrams/06/privacy-law-timeline.svg){.diagram fig-alt="A timeline on a true year axis from 1970 to 1986 with six marked US privacy laws: FCRA in 1970, FIPPs in 1973, the Privacy Act and FERPA both in 1974, FISA in 1978, and ECPA in 1986."}
+![](diagrams/06/privacy-law-timeline.svg){.diagram width="78%" fig-alt="A timeline on a true year axis from 1970 to 1986 with six marked US privacy laws: FCRA in 1970, FIPPs in 1973, the Privacy Act and FERPA both in 1974, FISA in 1978, and ECPA in 1986."}
 
 **1973 HEW Report**: Established **Fair Information Practice Principles** (FIPPs):
 

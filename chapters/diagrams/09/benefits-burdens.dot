@@ -1,14 +1,13 @@
 // Who gets the benefits and who bears the burdens: AI infrastructure serves users, burdens others.
 digraph {
-  ranksep=0.8; nodesep=0.9;
+  ranksep=0.75; nodesep=0.45;
   node [margin="0.3,0.16"];
   users [label=<<b>Users and Firms</b><br/><font point-size="13.5">speed, convenience, profit</font>>, color="@green", fillcolor="@green-tint"];
   infra [label=<<b>AI Infrastructure</b><br/><font point-size="13.5">data centers, chips, models</font>>, color="@blue", fillcolor="@blue-tint"];
   local [label=<<b>Local Communities</b><br/><font point-size="13.5">water, land, grid strain</font>>, color="@red", fillcolor="@red-tint"];
   glob  [label=<<b>Global Supply Chains</b><br/><font point-size="13.5">mining, labor, e-waste</font>>, color="@gold", fillcolor="@gold-tint"];
-  {rank=same; local; glob;}
-  infra -> users;
-  users -> infra [style=dashed, label="demand  ", constraint=false];
+  users -> infra [style=dashed, label="demand  "];
+  infra -> users [constraint=false];
   infra -> local;
   infra -> glob;
 }

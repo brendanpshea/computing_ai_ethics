@@ -481,7 +481,7 @@ Turing's modest claim: if a machine can *behave* indistinguishably from a thinki
 - Still: dismissing machine thought because it “just computes” **assumes** exactly what is at issue
 
 ::: {.prose}
-Large language models are trained explicitly to mimic human conversation, so a system optimized to pass the test gives us less evidence of inner experience, not more. Training on the test undermines its evidential value.
+Turing did not claim the test proved inner experience, only that consistent behavioral indistinguishability was a reasonable practical criterion. The hard problem, he tacitly acknowledged, might never yield to behavior alone. Large language models are trained explicitly to mimic human conversation, so a system optimized to pass the test gives us less evidence of inner experience, not more. Training on the test undermines its evidential value.
 :::
 
 ## Searle's Chinese Room (1980) {.build}
@@ -594,6 +594,10 @@ After a regulator raised concerns about minors and vulnerable users, Replika str
 
 **Not a fringe phenomenon**: **72%** of US teens report having used an AI companion and about half use one regularly; roughly **a third** say the conversations are as satisfying as talking to a real friend [@commonsense_ai_companions_2025].
 
+::: {.prose}
+It would be comfortable to treat this as fringe behavior. The survey evidence says otherwise: this is an ordinary adolescent social practice now, not a curiosity. Whether or not the system has moral status, the people talking to it certainly do.
+:::
+
 ::: {.box .alert}
 ### Where the two halves of this lecture collide
 
@@ -640,7 +644,7 @@ Run the Aristotelian taxonomy: friendships of utility, of pleasure, of virtue. @
 **The sharpest single objection** comes from @nyholm_frank_love_robots: love requires valuing someone in their *distinctive particularity*. A companion that would have been anyone's, with the same warmth, does not value *you*.
 
 ::: {.prose}
-Turkle is not claiming the AI lacks moral status, but that the human is degraded by the substitution.
+John Danaher applies the relational view's own logic to friendship rather than rights: if status is conferred through interaction, why should the value of the relationship be different? Turkle is not claiming the AI lacks moral status, but that the human is degraded by the substitution.
 :::
 
 ## Companion Chatbots: What Happened Next
@@ -699,6 +703,10 @@ Name the evidence you would accept. If your honest answer is **“nothing would�
 ## The Case for Skepticism about Current AI (1) {.build}
 
 Good reasons to doubt that *current* AI systems have morally significant experiences:
+
+::: {.prose}
+The LaMDA case points toward broader reasons for skepticism about the moral status of current AI systems: not default dismissal, but a reasoned position grounded in how these systems work.
+:::
 
 1. **Architecture**: LLMs are **next-token predictors** — they produce statistically likely continuations of text. Nothing in this architecture requires or implies phenomenal experience.
 
