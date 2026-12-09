@@ -264,9 +264,7 @@ Acting under a persistent false name rather than under no name at all. A pseudon
 :::
 :::
 
-## Bitcoin—The Original Cryptocurrency {.dense .build}
-
-![](../images/gen/05/genesis-newspaper.png){.illus .pending fig-alt="A folded newspaper made of horizontal bars, with a single amber coin resting on top of it."}
+## Bitcoin—The Original Cryptocurrency {.smaller .build}
 
 Created **January 3, 2009** by “Satoshi Nakamoto” [@nakamoto_bitcoin] (pseudonymous, identity unknown).
 
@@ -640,7 +638,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
 :::
 
-![](diagrams/05/bitcoin-concentration.svg){.diagram width="70%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given, and that addresses are not people."}
+![](diagrams/05/bitcoin-concentration.svg){.diagram width="62%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given."}
 
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 
@@ -1063,5 +1061,5 @@ After considering all arguments, what's your view? Should crypto be banned, regu
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/05/`. The Bitcoin supply chart is computed from the protocol's halving schedule (50 BTC per block, halving every 210,000 blocks, 21 million cap).
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the genesis newspaper, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

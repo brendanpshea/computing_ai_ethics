@@ -34,13 +34,13 @@ for n, year in enumerate(HALVINGS[:6], start=1):
     ax.plot([year, year], [0, total], color=C.navy, lw=1, ls=(0, (2, 2)))
     ax.plot(year, total, "o", color=C.navy, ms=5)
     if n <= 4:
-        ax.text(year - 0.35, 0.5, f"Halving {n}, {int(year)}", rotation=90, ha="right", va="bottom", fontsize=11, color=C.navy)
-        ax.text(year + 0.45, total - 1.0, f"{total:.2f}M".replace(".00", ""), ha="left", va="top", fontsize=11, color=C.navy)
+        ax.text(year - 0.3, 0.4, f"Halving {n}, {int(year)}\n{round(total, 2):g}M", rotation=90, ha="right", va="bottom",
+                fontsize=11.5, color=C.navy, linespacing=1.15)
 ax.set_xlim(2008, 2048)
 ax.set_ylim(0, 23.5)
 ax.set_yticks([0, 5, 10, 15, 20])
 ax.set_ylabel("Bitcoin in existence (millions)")
 ax.set_xticks([2010, 2020, 2030, 2040])
 ax.tick_params(length=3)
-ax.text(2047.8, 2.0, "Halvings after 2024 are projected:\n210,000 blocks, about 4 years each", ha="right", va="bottom", fontsize=11, color=C.gray)
+ax.text(2047.8, 2.0, "Halvings after 2024 are projected:\n210,000 blocks, about 4 years each", ha="right", va="bottom", fontsize=12, color=C.gray)
 save(fig, __file__)

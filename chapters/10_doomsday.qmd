@@ -811,7 +811,7 @@ The existential-risk debate is also a question about how to reason under deep un
 @macaskill_future_2022
 :::
 
-The arithmetic: if humanity lasts one million years at current population, roughly $10^{14}$ future people exist. Even a 0.001% reduction in extinction probability “saves” millions of expected lives.
+The arithmetic: if humanity lasts one million years at current population, roughly $10^{14}$ future people exist. Even a 0.001% reduction in extinction probability “saves” about a billion expected lives.
 
 ## The Expected Value Argument and Pascal's Mugging {.dense .build}
 

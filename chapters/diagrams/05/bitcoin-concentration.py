@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 from _style import C, setup, save
 
 setup()
-fig, ax = plt.subplots(figsize=(8, 2.3))
+fig, ax = plt.subplots(figsize=(7.2, 2.3))
 ax.barh([1], [2], color=C.red, height=0.5)
 ax.barh([1], [98], left=[2], color=C.blue_tint, ec=C.blue, lw=1.2, height=0.5)
 ax.barh([0], [95], color=C.red, height=0.5)
@@ -21,6 +21,5 @@ ax.set_yticks([0, 1]); ax.set_yticklabels(["Bitcoin held", "Addresses"], fontsiz
 ax.set_xlim(0, 100); ax.set_ylim(-0.5, 1.9)
 ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xticklabels(["0%", "25%", "50%", "75%", "100%"])
 ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
-fig.text(0.02, -0.06, "Figures as stated in the lecture (no source given). Addresses are not people: an exchange address can pool millions of users' funds.",
-         fontsize=11.5, color=C.gray, ha="left")
+fig.text(0.02, -0.06, "Figures as stated in the lecture; no source given.", fontsize=12, color=C.gray, ha="left")
 save(fig, __file__)

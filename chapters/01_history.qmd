@@ -89,7 +89,7 @@ When debates about technology seem new, they're often ancient questions in moder
 Looking ahead to our study of virtues, free speech, IP, and AI—what historical lessons might apply?
 :::
 
-## What is Information Technology?
+## What is Information Technology? {.build}
 
 ::: {.prose}
 This broad definition matters because it prevents us from treating the digital revolution as unprecedented. Every generation has faced the question of what new communication technologies mean for society, for truth, and for power.
@@ -105,7 +105,7 @@ Information technology is **ancient**—not just computers!
 
 ![](diagrams/01/five-revolutions-timeline.svg){.diagram fig-alt="A horizontal date axis from 3000 BCE to 2000 CE drawn to scale. Writing, about 3200 BCE, sits at the far left. Printing, about 1440 CE, then the telegraph in the 1840s, radio and television in the 1920s and the web in the 1990s are crowded into the last tenth of the line, so their labels fan out below on leader lines."}
 
-## What is Normative Ethics?
+## What is Normative Ethics? {.build}
 
 ::: {.prose}
 This course is primarily concerned with normative ethics applied to technology: not just describing what societies have done with their information tools, but evaluating whether they did it well.
@@ -127,7 +127,7 @@ This course is primarily concerned with normative ethics applied to technology: 
 Ethics is also **ancient**—as old as philosophy itself!
 :::
 
-## The Five IT Revolutions
+## The Five IT Revolutions {.build}
 
 ::: {.prose}
 The five revolutions ahead are chronological, and each gives us new concepts and cases for the project of evaluating how societies used their information tools.
@@ -159,7 +159,7 @@ Each revolution promised liberation—and each enabled new forms of control.
 Writing began as a technology for keeping score, yet within a few centuries it had become a tool for preserving law, transmitting religion, and producing literature. It externalizes memory: before it, knowledge lived inside people and died with them unless passed on by direct instruction. Not everyone celebrated. Socrates, as recorded by @plato_phaedrus, saw a technology that would give people the appearance of wisdom without the reality.
 :::
 
-## Revolution 1: A Brief History of Writing
+## Revolution 1: A Brief History of Writing {.build}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -307,7 +307,7 @@ Judge (Skeptic): *judges* writing
 
 ::::
 
-## Quote: Plato's *Phaedrus* on Writing {.smaller}
+## Quote: Plato's *Phaedrus* on Writing {.smaller .build}
 
 ::: {.prose}
 Thamus draws a precise distinction between memory, actively held and internalized knowledge, and reminding, the passive retrieval of stored information. His worry is not that a written text is false, but that readers will mistake looking something up for understanding it. The same objection has since been raised about Google, Wikipedia, calculators, and AI chatbots.
@@ -352,7 +352,7 @@ Is this convincing? Something in it is undeniably right: students who can recite
 Is this argument **sound**—what might Socrates be missing? (The paradox: we only know his case against writing *because Plato wrote it down*.)
 :::
 
-## Social Consequences of Writing {.smaller}
+## Social Consequences of Writing {.smaller .build}
 
 ![](../images/gen/01/stele-and-grain.png){.illus fig-alt="A tall carved stone slab standing beside three sacks of grain and a tally of short strokes."}
 
@@ -404,7 +404,7 @@ Yet writing also enabled an imperial bureaucracy: tax records, tribute lists, an
 :::
 :::
 
-## The Pattern Emerges
+## The Pattern Emerges {.build}
 
 :::: {.columns}
 ::: {.column width="56%"}
@@ -429,7 +429,7 @@ Yet writing also enabled an imperial bureaucracy: tax records, tribute lists, an
 Before Gutenberg, books were handwritten one at a time by scribes, usually monks. Books then became cheap enough that a prosperous merchant, and eventually a schoolmaster, could own one; literacy spread beyond the clergy and aristocracy; and the Catholic Church's long monopoly over the production and interpretation of written texts was shattered.
 :::
 
-## Revolution 2: A Brief History of Printing
+## Revolution 2: A Brief History of Printing {.build}
 
 ![](../images/gen/01/book-and-house.png){.illus fig-alt="A level balance with a small house in one pan and a single book in the other."}
 
@@ -510,7 +510,7 @@ The Bible was the era's ultimate test case: could machine printing match the qua
 
 ::::
 
-## Luther vs. Erasmus: Revolution vs. Reform
+## Luther vs. Erasmus: Revolution vs. Reform {.build}
 
 ::: {.prose}
 Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus saw a bazaar where the loudest voice, not the wisest, would win. Both men were partially right.
@@ -543,7 +543,7 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 :::::
 
 ::: {.spectrum}
-[Radical]{.pole} <span class="mark">Luther</span> [Reform]{.pole} <span class="mark">Erasmus</span> [Gradual]{.pole}
+[Radical]{.pole} `<span class="mark">Luther</span>`{=html} [Reform]{.pole} `<span class="mark">Erasmus</span>`{=html} [Gradual]{.pole}
 :::
 
 ::: {.box .example}
@@ -552,7 +552,7 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 Same technology, different visions—who gets to decide how it's used?
 :::
 
-## Quote: Martin Luther on Printing {.smaller}
+## Quote: Martin Luther on Printing {.dense .build}
 
 ![](../images/gen/01/burning-page.png){.illus width="15%" fig-alt="A printed page standing upright with a flame rising from its top edge."}
 
@@ -611,7 +611,7 @@ New technologies change not just the reach of ideas but their velocity. An idea 
 :::
 :::
 
-## Social Consequences of Printing: The Good
+## Social Consequences of Printing: The Good {.build}
 
 ::: {.box .note}
 ### Benefits of the Printing Revolution
@@ -630,7 +630,7 @@ New technologies change not just the reach of ideas but their velocity. An idea 
 Printing *did* democratize knowledge and enable new forms of intellectual community.
 :::
 
-## Social Consequences of Printing: The Bad {.smaller}
+## Social Consequences of Printing: The Bad {.smaller .build}
 
 ![](../images/gen/01/pamphlet-flood.png){.illus fig-alt="A small hand press throwing a cloud of loose flyers into the air; most are plain and three are red."}
 
@@ -650,7 +650,7 @@ Printing *did* democratize knowledge and enable new forms of intellectual commun
 Does the printing press bear **responsibility** for the witch trials—or is it just a tool? (The same press enabled the Scientific Revolution *and* mass propaganda.)
 :::
 
-## The Pattern Repeats
+## The Pattern Repeats {.build}
 
 |  | **Writing** | **Printing** |
 |--------------|-----------------------|-----------------------|
@@ -673,7 +673,7 @@ The technology **amplifies human intentions**—both good and bad. The question 
 The telegraph was, by the standards of its time, magic: news that had traveled at the speed of a rider or a ship now arrived in seconds. The journalist Tom Standage calls it “the Victorian Internet” [@standage_victorian_internet]. Two thinkers, @mill1859liberty and Karl Marx [@marx_capital], read these technologies in sharply contrasting ways: Mill saw a neutral tool enabling individual liberty, while Marx argued that technology serves whoever controls it.
 :::
 
-## Revolution 3: The Technologies of the Long 19th Century
+## Revolution 3: The Technologies of the Long 19th Century {.build}
 
 ![](../images/gen/01/cable-ship.png){.illus fig-alt="A small steamship on waves with a coil of cable on deck and a cable trailing from its stern into the sea."}
 
@@ -693,7 +693,7 @@ The telegraph was, by the standards of its time, magic: news that had traveled a
 Many believed these technologies would **unite humanity** and **end war** through better communication.
 :::
 
-## The Telegraph: “The Victorian Internet” {.smaller}
+## The Telegraph: “The Victorian Internet” {.smaller .build}
 
 ![](../images/gen/01/telegraph-key.png){.illus fig-alt="A telegraph key on a small wooden base with a wire running up to a pole; short and long dashes mark the wire."}
 
@@ -836,7 +836,7 @@ Who owns today's media—and does that shape the message?
 
 ::::
 
-## Mill vs. Marx: Liberal vs. Radical Visions
+## Mill vs. Marx: Liberal vs. Radical Visions {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -868,10 +868,10 @@ Who owns today's media—and does that shape the message?
 ::::
 
 ::: {.spectrum}
-[**Mill**: Technology is neutral]{.pole} <span class="mark">Same technology, different analyses</span> [**Marx**: Technology reflects power]{.pole}
+[**Mill**: Technology is neutral]{.pole} `<span class="mark">Same technology, different analyses</span>`{=html} [**Marx**: Technology reflects power]{.pole}
 :::
 
-## Quote: John Stuart Mill, *On Liberty* (1859) {.smaller}
+## Quote: John Stuart Mill, *On Liberty* (1859) {.smaller .build}
 
 ::: {.prose}
 Mill's argument rests on the claim that truth tends to emerge from open debate. Suppress a right opinion and we lose the truth; suppress a wrong one and we lose the chance to understand why it is wrong. But it assumes the market in ideas operates fairly, with equal access for all voices, and Marx challenges precisely that assumption.
@@ -914,7 +914,7 @@ You do not need to be a Marxist to find this argument troubling. Most major medi
 Is Marx right that whoever **owns the technology** controls the message—or can you think of counterexamples?
 :::
 
-## Social Consequences of Distance Communication
+## Social Consequences of Distance Communication {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1049,7 +1049,7 @@ A state **monopoly on information** makes **reality itself malleable**. If the P
 Orwell wrote *1984* in 1948, having witnessed the rise of Nazi Germany and Stalinist Russia—both masters of propaganda.
 :::
 
-## Quote: George Orwell, *1984*
+## Quote: George Orwell, *1984* {.build}
 
 ::: {.box .example}
 ### George Orwell, *Nineteen Eighty-Four*, Book 1, Chapter 7
@@ -1123,7 +1123,7 @@ The sets were built to listen with, not to answer back: cheaper models deliberat
 :::
 :::
 
-## Social Consequences of Mass Media
+## Social Consequences of Mass Media {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1170,7 +1170,7 @@ The same broadcast that showed the Civil Rights Movement to the nation also enab
 In 1989 Tim Berners-Lee, working at the CERN particle physics laboratory, wrote a memo proposing a system for managing information across the lab's network; his supervisor wrote “Vague but exciting” on the cover. In 1993 CERN placed the Web software in the public domain, free for anyone to use or modify. The early web carried utopian overtones familiar from every previous revolution, and its second phase, Web 2.0, resembled the consolidation of broadcast media into a few powerful hands.
 :::
 
-## Revolution 5: Web 1.0—The Read-Only Web (1990s)
+## Revolution 5: Web 1.0—The Read-Only Web (1990s) {.build}
 
 ![](../images/gen/01/open-web.png){.illus fig-alt="Many small faceless figures, each beside a tiny screen with one amber lamp glowing on top, joined by thin lines into an irregular mesh."}
 
@@ -1189,7 +1189,7 @@ In 1989 Tim Berners-Lee, working at the CERN particle physics laboratory, wrote 
 The early web was hailed as the **great equalizer**—anyone could publish, anyone could access.
 :::
 
-## Web 2.0—The Participatory Web (2000s)
+## Web 2.0—The Participatory Web (2000s) {.build}
 
 ::: {.prose}
 Each information revolution has promised disintermediation, the removal of gatekeepers; each has been followed by reintermediation, with new intermediaries often more powerful than those they replaced. By 2010 a handful of American technology companies had become the new gatekeepers of global information, living on advertising revenue that depends on engagement. Shoshana Zuboff named the arrangement “surveillance capitalism” [@zuboff_surveillance_capitalism].
@@ -1218,7 +1218,7 @@ Each information revolution has promised disintermediation, the removal of gatek
 Platform companies become the new **gatekeepers**—and they're driven by advertising revenue.
 :::
 
-## Web 3.0?—Contested Futures {.smaller}
+## Web 3.0?—Contested Futures {.smaller .build}
 
 ::: {.box .note}
 ### Competing Visions
@@ -1262,7 +1262,7 @@ Platform companies become the new **gatekeepers**—and they're driven by advert
 What would a truly **decentralized** internet look like? Is it even possible?
 :::
 
-## Current Debates
+## Current Debates {.build}
 
 | **Debate** | **Position A** | **Position B** |
 |--------------------|--------------------|--------------------|

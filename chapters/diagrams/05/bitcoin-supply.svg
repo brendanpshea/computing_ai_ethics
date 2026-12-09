@@ -258,32 +258,24 @@ L 600.7 247.536
     <text style="font-size: 12.5px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #b93226" x="60.835" y="22.129523" transform="rotate(-0 60.835 22.129523)">21 million cap (the last coin is mined around 2140)</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(103.892 242.345872) rotate(-90)">Halving 1, 2012</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(90.20782 243.383898) rotate(-90)">Halving 1, 2012</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(104.41032 195.073117) rotate(-90)">10.5M</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="117.472" y="157.503574" transform="rotate(-0 117.472 157.503574)">10.50M</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(140.56732 243.383898) rotate(-90)">Halving 2, 2016</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(154.700641 201.973117) rotate(-90)">15.75M</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(154.2515 242.345872) rotate(-90)">Halving 2, 2016</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(194.13532 243.383898) rotate(-90)">Halving 3, 2020</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(208.33782 201.973117) rotate(-90)">18.38M</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="167.8315" y="103.007234" transform="rotate(-0 167.8315 103.007234)">15.75M</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(249.09832 243.383898) rotate(-90)">Halving 4, 2024</text>
+    <text style="font-size: 11.5px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(263.30082 201.973117) rotate(-90)">19.69M</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(207.8195 242.345872) rotate(-90)">Halving 3, 2020</text>
-   </g>
-   <g id="text_17">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="221.3995" y="75.759064" transform="rotate(-0 221.3995 75.759064)">18.38M</text>
-   </g>
-   <g id="text_18">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #1e3a5f" transform="translate(262.7825 242.345872) rotate(-90)">Halving 4, 2024</text>
-   </g>
-   <g id="text_19">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1e3a5f" x="276.3625" y="62.134979" transform="rotate(-0 276.3625 62.134979)">19.69M</text>
-   </g>
-   <g id="text_20">
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(429.498281 208.405489)">Halvings after 2024 are projected:</text>
-    <text style="font-size: 11px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(421.732969 222.705489)">210,000 blocks, about 4 years each</text>
+    <text style="font-size: 12px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(414.188125 206.735489)">Halvings after 2024 are projected:</text>
+    <text style="font-size: 12px; font-family: 'IBM Plex Sans'; fill: #4f5967" transform="translate(405.716875 222.335489)">210,000 blocks, about 4 years each</text>
    </g>
   </g>
  </g>

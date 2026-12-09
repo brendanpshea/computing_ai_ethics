@@ -219,7 +219,7 @@ The International Energy Agency (IEA) is the standard reference here. A projecti
 :::
 
 - Data centers used roughly **415 TWh in 2024** (about **1.5%** of world electricity), rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_electricity_2026].
-- The IEA projects a roughly **doubling to ~950 TWh by 2030**, about **3%** of global electricity. **AI-specific** use grew about **50% in 2025** alone [@iea_electricity_2026].
+- The IEA projects a rough **doubling to ~950 TWh by 2030**, about **3%** of global electricity. **AI-specific** use grew about **50% in 2025** alone [@iea_electricity_2026].
 - In the **United States**, data centers account for close to **half** of all projected electricity demand growth through 2030 [@iea_electricity_2026].
 - More than **2,500 GW** of projects sit stalled in grid connection queues worldwide [@iea_electricity_2026].
 
