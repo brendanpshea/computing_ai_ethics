@@ -519,7 +519,7 @@ The Jacquard loom of 1804 used punched cards to control the pattern being woven,
 
 - Jacquard's **punched-card** loom (1804) could replace **several skilled weavers**
 - Inspired Babbage's **Analytical Engine**—and thus modern computing
-- Lovelace: it “weaves algebraic patterns as the loom weaves flowers”
+- Lovelace: it “weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves”
 
 :::
 

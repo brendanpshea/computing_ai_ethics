@@ -133,7 +133,7 @@ British philosopher, economist, MP. Radical for his time: supported women's suff
 
 - Published *On Liberty* in **1859**—the same year as Darwin's *Origin of Species*
 - Longtime employee of the East India Company; became a Member of Parliament in 1865
-- Introduced the **first parliamentary bill** for women's suffrage (1866)
+- Presented the **first mass petition** for women's suffrage to Parliament (1866) and moved to amend the 1867 Reform Bill to include women
 - Collaborated extensively with Harriet Taylor, whose ideas shaped his feminism
 - Died in Avignon, France, in 1873
 
@@ -316,7 +316,7 @@ Just as economic markets let goods compete so that the best tend, over time and 
 
 ![](../images/gen/03/market-stall.png){.illus .pending fig-alt="A market stall whose goods are three light bulbs; the middle one glows."}
 
-**The metaphor**: Ideas compete like goods in a market
+**The metaphor** (a later label; the phrase is not Mill's): Ideas compete like goods in a market
 
 - Bad ideas are best defeated by **better ideas**, not suppression
 - Suppression drives ideas underground; open debate exposes weaknesses
@@ -607,7 +607,7 @@ Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,
 
 - **Slippery slope**: Who decides what counts as “silencing”? Risk of abuse.
 
-- **Counter-speech alternative**: “The remedy for bad speech is more speech” (Brandeis)
+- **Counter-speech alternative**: “the remedy to be applied is more speech, not enforced silence” (Brandeis)
 
 - **Chilling effects**: Vague restrictions deter legitimate speech
 
@@ -678,7 +678,7 @@ Unlike a printing press, which anyone could own, a broadcast license was a scarc
 
 **Facts**: Radio station aired personal attack; FCC required reply time.
 
-**Holding**: Supreme Court **upheld** Fairness Doctrine (unanimously).
+**Holding**: Supreme Court **upheld** Fairness Doctrine (8–0).
 
 **Key quote**: “It is the right of the *viewers and listeners*, not the right of the broadcasters, which is paramount.”
 :::
@@ -1139,7 +1139,7 @@ On power imbalances, he would likely argue that they justify structural reforms 
 :   Mill holds that the only legitimate reason to restrict speech is preventing direct harm to others—not offense, immorality, or bad taste.
 
 **The marketplace of ideas**
-:   Mill's metaphor that free competition among ideas tends over time to produce truth. Critics argue this assumes rational audiences and equal access that social media does not provide.
+:   The metaphor, attached to Mill's argument by later writers and U.S. courts, that free competition among ideas tends over time to produce truth. Critics argue this assumes rational audiences and equal access that social media does not provide.
 
 **Silencing speech**
 :   Paradoxically, some speech (harassment, flooding the zone) can suppress other speech—a challenge Mill's framework did not fully address.

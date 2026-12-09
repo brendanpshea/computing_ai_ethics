@@ -349,7 +349,7 @@ Is **social media** a kind of panopticon—where the audience is both the watche
 
 **Mario Costeja González**: Wanted old newspaper links about debt removed from Google search results.
 
-**EU Court ruling**: Individuals can request removal of “inadequate, irrelevant, or excessive” information.
+**EU Court ruling**: Individuals can request removal of information that is “inadequate, irrelevant or no longer relevant, or excessive”.
 :::
 
 **Now in GDPR Article 17**: The “right to erasure”

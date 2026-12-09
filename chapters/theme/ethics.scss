@@ -116,7 +116,7 @@ $presentation-block-margin: 0.5em;
   line-height: 1.28;
   columns: 3;
   column-gap: 2em;
-  .csl-entry { break-inside: avoid; margin-bottom: 0.45em; padding-left: 1.5em; text-indent: -1.5em; }
+  .csl-entry { break-inside: avoid; overflow-wrap: anywhere; margin-bottom: 0.45em; padding-left: 1.5em; text-indent: -1.5em; }
 }
 .reveal .credits { font-size: 0.68em; line-height: 1.35; }
 

@@ -806,7 +806,7 @@ Mill and Marx offer fundamentally different analyses of **technology and power**
 
 **A caution about how we're using them**: Mill and Marx never staged a debate about the telegraph, and neither wrote a systematic philosophy of communications technology. However, their ideas provide useful lenses for analyzing the social and political implications of technology.
 
-## Karl Marx: Technology, Power, and Ownership
+## Karl Marx: Technology, Power, and Ownership {.smaller}
 
 :::: {.columns}
 ::: {.column width="56%"}
@@ -817,7 +817,7 @@ Mill and Marx offer fundamentally different analyses of **technology and power**
 - Technology is **not neutral**: it reinforces existing power structures
 - Press and telegraph served **bourgeois** commercial interests
 - Whoever **owns** the means of communication controls discourse
-- “The ruling ideas of each age have been the ideas of its ruling class” [@marx_communist_manifesto]
+- “The ruling ideas of each age have ever been the ideas of its ruling class” [@marx_communist_manifesto]
 :::
 
 ::: {.box .discussion}
@@ -845,7 +845,7 @@ Who owns today's media—and does that shape the message?
 ### John Stuart Mill (1806–1873)
 
 - Technology enables **individual liberty**
-- “Marketplace of ideas”
+- Open contest of ideas (later called the “marketplace of ideas”)
 - Truth wins through **free competition**
 - Technology is a **neutral tool**
 :::
@@ -890,7 +890,7 @@ Mill's argument rests on the claim that truth tends to emerge from open debate. 
 ::: {.box .note}
 ### The Assumption
 
-Mill assumes a “marketplace of ideas” where truth wins out. What conditions must hold for this to work?
+Mill assumes an open contest of ideas (later called the “marketplace of ideas”) where truth wins out. What conditions must hold for this to work?
 :::
 
 ## Marx's Counterargument {.build}

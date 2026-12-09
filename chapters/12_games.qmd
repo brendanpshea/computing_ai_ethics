@@ -268,7 +268,7 @@ Instead, golfers use **clubs**, start far away, and count every stroke. These ru
 The player who carries the ball to the hole **achieved the prelusory goal** but **abandoned the game**. Cheating means you haven't really won anything.
 :::
 
-Suits' famous summary: a game is “the **voluntary acceptance of unnecessary obstacles**.”
+Suits' famous summary: a game is “the **voluntary attempt to overcome unnecessary obstacles**.”
 
 ## Caillois: Four Types of Games
 
@@ -1047,7 +1047,7 @@ This is the last chapter, and its questions are the ones the whole book has been
 :   play is culture's foundation; the **magic circle** is a voluntary, rule-bound space separate from ordinary life.
 
 **Suits**
-:   a game = prelusory goal + constitutive rules + **lusory attitude** (voluntary acceptance of unnecessary obstacles).
+:   a game = prelusory goal + constitutive rules + **lusory attitude** (the voluntary attempt to overcome unnecessary obstacles).
 
 **Caillois**
 :   four types — *agôn*, *alea*, *mimicry*, *ilinx*; video games combine all four.

@@ -664,7 +664,7 @@ The study pooled seventy-two samples of American college students who took the I
 **University of Michigan meta-study** [@konrath_empathy_decline]:
 
 - **40% decline** in empathy among college students (1979–2009)
-- Steepest decline after 2000—correlates with digital communication rise
+- Steepest decline after 2000 (the data end in 2009, before smartphones)
 - Teens spending less time in **face-to-face interaction**
 - Empathy requires **practice**—and we're practicing less
 
