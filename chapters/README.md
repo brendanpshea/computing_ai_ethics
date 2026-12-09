@@ -23,8 +23,10 @@ node scripts/check-slides.js 07    # does every slide fit? (must pass before pub
 ```
 
 Needs [Quarto](https://quarto.org) 1.6 or later; nothing else. Fonts are
-bundled (`theme/fonts/`), math is MathML, and there are no CDN requests, so a
-built deck works offline. Output is gitignored.
+bundled (`theme/fonts/`), so a built deck displays correctly offline. One
+exception to fix before Chapter 5 is migrated: the deck's math plugin still
+fetches MathJax from a CDN, so formulas would not typeset without a network
+connection (Chapter 7 has none). Output is gitignored.
 
 Open `NN_name-slides.html` in a browser. Useful keys: `S` speaker view (shows
 the prose as notes), `O` overview, `F` fullscreen, `E` then print for a PDF

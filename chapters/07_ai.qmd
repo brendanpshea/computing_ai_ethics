@@ -11,7 +11,7 @@ format:
 ---
 
 ::: {.prose}
-This chapter provides a comprehensive introduction to artificial intelligence from philosophical and historical perspectives. The very definition of "AI" proves contested and unstable, with technologies once considered intelligent being reclassified as "mere computation" once understood—a pattern known as Tesler's Theorem. We examine various distinctions used to categorize AI systems (narrow vs. general, weak vs. strong, symbolic vs. connectionist) and their implications for ethical evaluation and policy development. The chapter traces AI's development from the Dartmouth Conference [@dartmouth_proposal] through expert systems to modern machine learning and neural networks. We consider classical philosophical debates about machine intelligence from @turing_computing_machinery, @searle_minds_brains, and others, then examine how definitional choices shape contemporary discussions of AI capabilities, risks, and moral status.
+"Artificial intelligence" is one of the most widely used — and most poorly defined — terms in contemporary discourse. Politicians promise to regulate it; companies compete to claim they have it; researchers argue about whether any current system achieves it. So: what are we actually talking about?
 :::
 
 ## Before We Begin: Which of These Is Artificial Intelligence?
@@ -71,6 +71,11 @@ This has a name — **Tesler's Theorem**, which we will meet in a moment — and
 
 # Defining AI: Definitional Challenges
 
+::: {.prose}
+The difficulty is not merely semantic. How we define AI shapes what we build, what risks we take seriously, and who we hold responsible when things go wrong. A system described as "just software" invites one set of ethical questions; "an intelligent agent" or "potentially conscious" invites entirely different ones.
+:::
+
+
 ## Connections to Previous Lectures
 
 **Lecture 1 (History)**: AI is the newest in our series of IT revolutions. It promises liberation (tool for productivity, creativity) and raises concerns about control (surveillance, job loss, autonomous weapons).
@@ -89,10 +94,6 @@ Which previous lecture's concerns appear most urgent in the context of AI?
 
 ## Why Definition Matters
 
-::: {.prose}
-Defining artificial intelligence matters profoundly for how we understand its capabilities, assess its risks, and determine its moral status. The "moving goalposts problem" suggests that "AI" functions more as placeholder for unsolved problems than stable category, with successful AI repeatedly reclassified as "just" search algorithms, statistics, or optimization. Contemporary AI discourse employs multiple overlapping distinctions: narrow systems excelling at specific tasks versus hypothetical artificial general intelligence; weak AI that simulates intelligence versus strong AI that genuinely possesses minds; and symbolic rule-based approaches versus connectionist neural networks. Each distinction carries philosophical commitments about cognition, consciousness, and intelligence that shape both technical development and ethical evaluation.
-:::
-
 ![](diagrams/07/definition-matters.svg){.diagram width="72%" fig-alt="A tree. At the top: how we define AI. It branches to three consequences. Capabilities: what can it do, and is this real AI? Risks: how dangerous is it, and what gets regulated? Moral status: does it deserve rights, and can it suffer?"}
 
 The “AI” label carries weight: it influences funding decisions, public fear and hype, and regulatory responses. How we define AI shapes what we build, how we deploy it, and how we think about ourselves.
@@ -104,6 +105,11 @@ If a law regulates “artificial intelligence,” who benefits from the definiti
 :::
 
 ## The Moving Goalposts Problem
+
+::: {.prose}
+Tesler's Theorem is named for the computer scientist Larry Tesler. His own wording was "Intelligence is whatever machines haven't done yet"; the snappier version, popularized by Douglas Hofstadter, is the one that stuck. Whenever an AI system succeeds at a task once thought to require genuine intelligence, that task tends to get reclassified as "mere computation."
+:::
+
 
 ::: {.box .quote}
 ### Tesler's Theorem
@@ -215,7 +221,17 @@ AI achieves “agency without intelligence”—effective action without underst
 
 # AI Through History: From Logic to Learning
 
+::: {.prose}
+Artificial intelligence did not arrive suddenly with ChatGPT. It has a rich and humbling history — genuine breakthroughs, spectacular overpromises, funding collapses, patient rebuilding — and the pattern repeats often enough to be worth learning.
+:::
+
+
 ## Prehistory—Dreams of Artificial Minds
+
+::: {.prose}
+What these visions share is the intuition that intelligence might be separable from biology. Babbage's Analytical Engine was a mechanical general-purpose computer never built in his lifetime, and it was in Lovelace's notes on this machine that the first serious philosophical argument about machine intelligence appeared.
+:::
+
 
 ![](../images/gen/07/automaton.png){.illus .pending fig-alt="A statue-like mechanical figure with gears at its joints."}
 
@@ -283,6 +299,11 @@ This objection—that machines merely follow instructions—remains central to d
 
 ## The Dartmouth Conference and Early AI (1956–1970s)
 
+::: {.prose}
+The confidence is remarkable: a two-month effort was expected to make serious progress on machine learning, natural language processing, and artificial neural networks. The timelines proved wildly optimistic; the research agenda proved remarkably durable. The early symbolic approach was later nicknamed "Good Old-Fashioned AI" by the philosopher John Haugeland [@haugeland_ai_very_idea].
+:::
+
+
 ::: {.box .case}
 ### The Dartmouth Proposal [@dartmouth_proposal]
 
@@ -301,6 +322,11 @@ McCarthy, Minsky, Shannon, and Rochester coin “artificial intelligence” and 
 
 ## The AI Winters and Expert Systems {.smaller}
 
+::: {.prose}
+Both "AI winters" — periods of funding collapse and disillusionment — followed the same pattern: narrow successes generated overconfident predictions about general capability; the predictions failed; funders withdrew. Every expert-system rule had to be hand-coded by extracting expertise from domain specialists, and the result was brittle — a rule base assembled from adult cases had no way of knowing it should not be applied to a six-year-old. The deeper problem is that human expertise is largely *tacit*: experts cannot fully articulate what they know.
+:::
+
+
 ![](diagrams/07/ai-winters.svg){.diagram fig-alt="Timeline from 1956 to the present. Early optimism, 1956 to 1974, is followed by the first AI winter, 1974 to 1980. Expert systems boom from 1980 to 1987, followed by the second winter, 1987 to 1993. The machine learning era runs from 1993 onward. Landmarks: Dartmouth 1956, Deep Blue 1997, AlexNet 2012, ChatGPT 2022."}
 
 **Expert Systems** (1980s): MYCIN (medical diagnosis), DENDRAL (chemistry). Encode human expertise as if-then rules.
@@ -309,7 +335,23 @@ McCarthy, Minsky, Shannon, and Rochester coin “artificial intelligence” and 
 
 **Lesson**: Narrow successes don't generalize. Overpromising leads to funding collapse.
 
+::: {.book-only}
+::: {.box .case}
+### Case Study: IBM Watson for Oncology (2012–2022)
+
+After Watson beat two human champions at *Jeopardy!* in 2011, IBM announced that the same technology would be turned on cancer. A University of Texas audit released in February 2017 found that MD Anderson had spent roughly \$62 million on its Watson project, that the system had never been integrated with the hospital's medical records, and that it had never been used on a patient. In July 2018, STAT News obtained internal IBM presentations showing that Watson for Oncology had produced "unsafe and incorrect" treatment recommendations [@ross_swetlitz_watson_2018]. The cause was instructive: it had been trained not on real patient records but on a small number of *hypothetical* cases written by a handful of specialists, so it reproduced their preferences and blind spots with the authority of a machine. IBM sold Watson Health in 2022.
+
+Watson for Oncology was not an expert system in the 1980s sense — it used modern statistical methods — but it failed in the 1980s way. What got encoded was not "all of oncology" but the tacit judgments of a few people in a few rooms. The knowledge bottleneck had been obscured, not overcome.
+:::
+:::
+
+
 ## Machine Learning—A Different Approach
+
+::: {.prose}
+What the three paradigms have in common is that the human contribution moves upstream. Nobody writes the rules; people choose the data, the labels, or the reward. That is why questions about training data, labeling labor, and reward design became *ethical* questions rather than merely technical ones.
+:::
+
 
 Instead of hand-coding rules, let the machine *learn* patterns from data.
 
@@ -324,6 +366,15 @@ Instead of hand-coding rules, let the machine *learn* patterns from data.
 **The insight**: Rather than programming intelligence, create conditions for it to emerge from data.
 
 ## Neural Networks and Deep Learning
+
+::: {.book-only}
+::: {.box .concept}
+### Neural Network
+
+A network of simple units ("neurons") in layers. Each unit adds up the numbers coming into it, each multiplied by an adjustable *weight*, and passes the result on if it is large enough. Training means nudging those weights until the output gets closer to the desired one. Nothing stores a rule or a fact; what is stored is a very large list of numbers.
+:::
+:::
+
 
 :::: {.columns}
 ::: {.column width="45%"}
@@ -395,6 +446,11 @@ Instead of hand-coding rules, let the machine *learn* patterns from data.
 
 ## Prediction and Classification Systems
 
+::: {.prose}
+In 2016 ProPublica analyzed COMPAS, a commercial risk tool used in US pretrial and parole decisions, and reported that among defendants who did not go on to reoffend, Black defendants were labeled high risk at roughly twice the rate of white defendants (about 45% versus 23%) [@angwin_machine_bias_2016]. The vendor replied that COMPAS was equally *calibrated* for both groups, and later work showed that, given unequal base rates, no classifier can satisfy both criteria at once. The disagreement is about which definition of fairness a court should use.
+:::
+
+
 AI systems increasingly make consequential decisions about people's lives.
 
 | **Domain** | **System** | **What It Predicts/Classifies** |
@@ -430,6 +486,11 @@ Systems that predict what you'll want to see, buy, or do.
 
 ## Large Language Models and Generative AI {.dense}
 
+::: {.prose}
+The 2017 transformer architecture made training language models at previously impossible scales practical [@vaswani_attention]. Its central trick, *attention*, lets the network decide, for every word it processes, how much weight to give every other word in the passage. The model is then trained on one simple task — predict the next chunk of text — and everything else it appears to do is a side effect of getting very good at that.
+:::
+
+
 | **Year** | **Milestone** |
 |----------|--------------------------------------------------|
 | 2017 | Transformer architecture introduced (“Attention Is All You Need”) |
@@ -451,6 +512,19 @@ You have used one of these systems. Describe one moment it seemed to **understan
 :::
 
 ## Two Changes Worth Naming {.smaller}
+
+::: {.prose}
+Toby Ord pointed out in 2025 that charts showcasing inference scaling almost always put compute on a *logarithmic* x-axis [@ord_inference_scaling_2025]. A line that looks reassuringly straight on such a chart is not linear growth: compute — and therefore cost, and therefore electricity — must rise *exponentially* to buy each constant increment of capability.
+:::
+
+::: {.book-only}
+::: {.box .concept}
+### Training vs. Inference
+
+*Training* is the one-time, enormously expensive process of adjusting a model's internal parameters by exposing it to data. *Inference* is what happens every time you use the finished model. Training is where the model is made; inference is where it is run.
+:::
+:::
+
 
 :::: {.columns}
 ::: {.column width="49%"}
@@ -481,6 +555,11 @@ One of these forces disperses capability and the other tries to contain it. **Wh
 
 # Can Machines Think? Classical Philosophical Debates
 
+::: {.prose}
+We have surveyed what AI systems *do*. Now a deeper question: what would it *mean* for a machine to be intelligent? The answer shapes whether current AI has achieved something remarkable or merely elaborate pattern matching, and whether AI systems could deserve moral consideration.
+:::
+
+
 ## Transition: From History to Philosophy
 
 We've surveyed what AI systems *do*—from chess to self-driving cars to chatbots.
@@ -496,6 +575,11 @@ Now: What would it *mean* for a machine to be intelligent?
 These debates from the 20th century remain remarkably relevant as we grapple with increasingly capable AI systems.
 
 ## Turing's Proposal—The Imitation Game (1950)
+
+::: {.prose}
+Turing predicted that around 2000 an average interrogator would have no better than a 70% chance of identifying the machine after five minutes of questioning. Nothing in 2000 clearly met that bar. The first controlled study to report a machine passing the standard three-party version came in 2025: a leading model prompted to adopt a human persona was judged to be the human 73% of the time [@jones_bergen_turing_2025]. What such a result shows remains as contested as in 1950.
+:::
+
 
 :::: {.columns}
 ::: {.column width="52%"}
@@ -517,6 +601,11 @@ Rather than ask “Can machines think?” (too vague), Turing proposes an *opera
 ::::
 
 ## The Turing Test Argument (Standard Form)
+
+::: {.prose}
+Turing's key philosophical move is *pragmatism* about mental concepts: he proposes an operational criterion grounded in the evidence we already use for other people. We cannot peer inside anyone else's mind; we infer intelligence from behavior.
+:::
+
 
 ::: {.box .pro}
 ### Turing's Argument
@@ -606,6 +695,19 @@ Is behavioral equivalence sufficient for attributing thought?
 
 **Unresolved**: What counts as “originating” something new? Is recombination sufficient?
 
+::: {.book-only}
+::: {.box .case}
+### Case Study: AlphaGo's Move 37 (Seoul, March 2016)
+
+Go had long been the standing counterexample to machine intelligence: the board is too large for brute-force search, and strong players describe their choices in the language of shape and intuition rather than calculation. In March 2016, DeepMind's AlphaGo beat Lee Sedol, one of the strongest players of his generation, 4–1 in Seoul.
+
+The moment that mattered came in game two. AlphaGo's thirty-seventh move — a shoulder hit on the fifth line — violated centuries of received wisdom about opening play; commentators assumed it was a mistake, and AlphaGo's own estimate was that a human would have played it roughly one time in ten thousand. A hundred moves later the stone turned out to be perfectly placed, and the game was decided. Lee Sedol said it made him reconsider what creativity in Go could mean. (His own game-four Move 78, the "divine move," beat AlphaGo in return.)
+
+Was Move 37 *originated*? Its programmers did not give it the move, none of them could have found it, and AlphaGo's own model of human play said no human would play it — yet it was produced by search and pattern evaluation over self-play games, precisely the sort of "doing what we know how to order it to perform" Lovelace had in mind. Both descriptions are accurate at once, which is the real content of her objection.
+:::
+:::
+
+
 ## Objections to the Turing Test
 
 | **Objection** | **Core Claim** | **Possible Response** |
@@ -618,6 +720,11 @@ Is behavioral equivalence sufficient for attributing thought?
 The Turing Test reveals our uncertainty about what “thinking” means. It doesn't resolve the question—it reframes it.
 
 ## Enter John Searle—The Chinese Room (1980)
+
+::: {.prose}
+Searle's argument: a digital computer is in exactly the position of the person in the room. It manipulates symbols according to syntactic rules; however perfect its outputs, it has no understanding of their meaning [@searle_minds_brains].
+:::
+
 
 :::: {.columns}
 ::: {.column width="52%"}
@@ -711,6 +818,11 @@ Where does understanding reside? In parts, or in systems? Can it “emerge”?
 
 ## Searle vs. Dennett—The Core Disagreement
 
+::: {.prose}
+Read across the rows of the table and the disagreement turns out to be one disagreement wearing four costumes. Everything follows from the bottom row: if consciousness is essentially biological, the Chinese Room is decisive; if it is functional organization, the Chinese Room is a level confusion. Neither side has produced an argument the other accepts.
+:::
+
+
 | **Issue** | **Searle** | **Dennett** |
 |-----------------|----------------------|----------------------|
 | What is a mind? | A biological phenomenon | A functional organization |
@@ -757,6 +869,11 @@ Does consciousness matter for AI ethics? If an AI acts as if it's suffering, doe
 
 
 # Contemporary Definitions and AI Approaches
+
+::: {.prose}
+The classical debates remain unresolved, but AI researchers and ethicists still need working definitions. Two contemporary approaches — Russell's rational agency view and Floridi's information-theoretic reframing — have proved especially influential.
+:::
+
 
 ## Transition: From Philosophy to Practice
 
@@ -1012,6 +1129,11 @@ By the Turing Test, most current systems aren't AI. By agent-based definitions, 
 
 
 # Why AI Definitions Matter: Implications and Ethics
+
+::: {.prose}
+We began by asking why it is hard to define artificial intelligence. The answer is that the definition does several jobs at once — scientific (what counts as an achievement?), philosophical (can machines have minds?), ethical (what moral status do AI systems have?), and political (what should we regulate?) — and changing it changes the answers.
+:::
+
 
 ## Implications for AI Research
 
