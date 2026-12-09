@@ -18,7 +18,7 @@ This lecture examines the political philosophy underlying cryptocurrency technol
 
 <!-- Cold open. Deliberately not named here: the reveal is the Yap stone money slide later in Part I. -->
 
-![](../images/gen/05/sunken-stone.png){.illus .pending fig-alt="A large round stone disc with a hole in its centre lying on the sea floor, with a small boat on the surface far above it."}
+![](../images/gen/05/sunken-stone.png){.illus fig-alt="A large round stone disc with a hole in its centre lying on the sea floor, with a small boat on the surface far above it."}
 
 A community uses the following currency:
 
@@ -96,7 +96,7 @@ The most fundamental problem money solves is the double coincidence of wants. In
 ::: {.box .example}
 ### The Insight
 
-![](../images/gen/05/barter-mismatch.png){.illus .pending fig-alt="Two faceless figures, one offering a fish and one offering a loaf of bread, each turning down the other's offer."}
+![](../images/gen/05/barter-mismatch.png){.illus fig-alt="Two faceless figures, one offering a fish and one offering a loaf of bread, each turning down the other's offer."}
 
 Coins solved the **double coincidence of wants**: no need to find someone who wanted exactly what you had.
 :::
@@ -127,7 +127,7 @@ Economists identify three core functions anything must perform to count as money
 Banks lend out most of what they receive, keeping only a fraction in reserve; your account balance is a database entry, a promise to pay on demand. The 2008 financial crisis, with its complex instruments and concentrated risk inside regulated institutions, revealed how fragile that trust could be.
 :::
 
-![](../images/gen/05/bank-run.png){.illus .pending fig-alt="A line of faceless figures waiting outside the closed door of a bank building."}
+![](../images/gen/05/bank-run.png){.illus fig-alt="A line of faceless figures waiting outside the closed door of a bank building."}
 
 Banks serve as **trusted third parties** (intermediaries) in financial transactions.
 
@@ -148,7 +148,7 @@ Banks serve as **trusted third parties** (intermediaries) in financial transacti
 
 ## What Is Cryptocurrency?
 
-![](../images/gen/05/shared-ledgers.png){.illus .pending fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
+![](../images/gen/05/shared-ledgers.png){.illus fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
 
 ::: {.box .argument}
 ### Definition
@@ -338,7 +338,7 @@ Bitcoin's blockchain is a **digital ledger of consensus**—like the Yapese oral
 Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a loose community of cryptographers, libertarians, and privacy advocates active from the late 1980s onward. Its informal motto, "Don't trust, verify," carries the deeper claim that code can be more reliable than institutional promises.
 :::
 
-![](../images/gen/05/hooded-figure.png){.illus .pending fig-alt="A faceless figure in a hooded cloak with an empty outlined circle where the head should be."}
+![](../images/gen/05/hooded-figure.png){.illus fig-alt="A faceless figure in a hooded cloak with an empty outlined circle where the head should be."}
 
 ::: {.box .case}
 ### The Cypherpunk Movement (1990s)
@@ -399,7 +399,7 @@ An Austrian-British economist and philosopher who won the 1974 Nobel Prize in Ec
 
 ## Argument 1: Sound Money and Inflation Protection {.smaller .build}
 
-![](../images/gen/05/wheelbarrow-of-cash.png){.illus .pending fig-alt="A wheelbarrow piled high with banknotes beside a single small loaf of bread."}
+![](../images/gen/05/wheelbarrow-of-cash.png){.illus fig-alt="A wheelbarrow piled high with banknotes beside a single small loaf of bread."}
 
 ::: {.box .pro}
 ### The Sound Money Argument
@@ -429,7 +429,7 @@ Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central 
 
 ## Argument 2: Financial Freedom and Privacy {.smaller .build}
 
-![](../images/gen/05/frozen-card.png){.illus .pending fig-alt="A bank card encased in a block of ice and fastened with a padlock."}
+![](../images/gen/05/frozen-card.png){.illus fig-alt="A bank card encased in a block of ice and fastened with a padlock."}
 
 ::: {.box .pro}
 ### The Financial Privacy Argument
@@ -453,7 +453,7 @@ Where should the line between privacy and accountability be?
 
 ## Argument 3: Financial Inclusion (Banking the Unbanked) {.smaller .build}
 
-![](../images/gen/05/distant-bank.png){.illus .pending fig-alt="A bank building on a far hill at the end of a long winding road, with a figure in the foreground holding a smartphone."}
+![](../images/gen/05/distant-bank.png){.illus fig-alt="A bank building on a far hill at the end of a long winding road, with a figure in the foreground holding a smartphone."}
 
 ::: {.box .pro}
 ### The Inclusion Argument
@@ -552,7 +552,7 @@ Each of these arguments has attracted serious responses. Evaluating them fairly 
 
 ## Critique: The Deflation Problem {.smaller .build}
 
-![](../images/gen/05/roller-coaster.png){.illus .pending fig-alt="A roller-coaster track with a single amber coin riding the cars at the top of a steep drop."}
+![](../images/gen/05/roller-coaster.png){.illus fig-alt="A roller-coaster track with a single amber coin riding the cars at the top of a steep drop."}
 
 ::: {.box .objection}
 ### Response to Sound Money Argument
@@ -645,7 +645,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 Treat per-transaction figures with care: they divide total mining energy by transaction count, and mining energy does not scale with transaction volume. Miners burn essentially the same electricity whether a block carries three thousand transactions or three. The honest claim is about total network consumption, not any individual payment.
 :::
 
-![](../images/gen/05/cooling-tower.png){.illus .pending fig-alt="A tall power-station cooling tower with an amber coin rising out of its steam."}
+![](../images/gen/05/cooling-tower.png){.illus fig-alt="A tall power-station cooling tower with an amber coin rising out of its steam."}
 
 ::: {.box .objection}
 ### Bitcoin's Energy Consumption (2025)
@@ -666,7 +666,7 @@ Treat per-transaction figures with care: they divide total mining energy by tran
 
 ## Case Study: Silk Road and Ross Ulbricht
 
-![](../images/gen/05/onion-layers.png){.illus .pending fig-alt="A cut-open onion with many layers and a small amber coin at its core."}
+![](../images/gen/05/onion-layers.png){.illus fig-alt="A cut-open onion with many layers and a small amber coin at its core."}
 
 ::: {.box .case}
 ### The Dark Web Marketplace
@@ -697,7 +697,7 @@ Mainstream economists, central bankers, and financial regulators have generally 
 
 <!-- YOU BE THE JUDGE -->
 
-![](../images/gen/05/three-benches.png){.illus .pending fig-alt="Three identical podiums in a row, the middle one raised higher and holding an amber gavel."}
+![](../images/gen/05/three-benches.png){.illus fig-alt="Three identical podiums in a row, the middle one raised higher and holding an amber gavel."}
 
 ::: {.box .case}
 ### The record
@@ -801,7 +801,7 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 
 ## Argument 4: The “Greater Fool” Theory {.build}
 
-![](../images/gen/05/tulip-bubble.png){.illus .pending fig-alt="An amber tulip floating inside a large soap bubble that is just about to burst."}
+![](../images/gen/05/tulip-bubble.png){.illus fig-alt="An amber tulip floating inside a large soap bubble that is just about to burst."}
 
 ::: {.box .argument}
 ### The Speculative Bubble Argument
@@ -866,7 +866,7 @@ Judge Kaplan: “There was a risk that this man will be in a position to do some
 
 ## Case Study: Terra/Luna and Do Kwon {.build}
 
-![](../images/gen/05/death-spiral.png){.illus .pending fig-alt="A coin spiralling downward inside a funnel, with a second coin tumbling after it."}
+![](../images/gen/05/death-spiral.png){.illus fig-alt="A coin spiralling downward inside a funnel, with a second coin tumbling after it."}
 
 ::: {.box .case}
 ### Algorithmic Stablecoin Failure
@@ -1056,5 +1056,5 @@ After considering all arguments, what's your view? Should crypto be banned, regu
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/05/`. The Bitcoin supply chart is computed from the protocol's halving schedule (50 BTC per block, halving every 210,000 blocks, 21 million cap).
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

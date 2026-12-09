@@ -405,7 +405,7 @@ prompt unchanged.
 ## Sheet 04-A
 
 Lecture 4, *Intellectual Property in the Digital Age*.
-**Generated with:** not yet generated.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -528,7 +528,7 @@ prompt unchanged.
 ## Sheet 05-A
 
 Lecture 5, *The Political Philosophy of Cryptocurrency*.
-**Generated with:** not yet generated (placeholders only).
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -639,7 +639,7 @@ the rest of the prompt unchanged.
 ## Sheet 06-A
 
 Lecture 6, *Privacy in the Information Age*.
-**Generated with:** (not yet generated).
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small

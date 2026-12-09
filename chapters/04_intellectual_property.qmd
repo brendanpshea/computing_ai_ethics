@@ -29,7 +29,7 @@ Say your two numbers out loud. Whoever guessed the **longest** term for question
 
 ## The Answer: 2024, and Your Whole Life Plus Seventy Years {.build}
 
-![](../images/gen/04/steamboat.png){.illus .pending fig-alt="A small paddle-wheel riverboat with a long ribbon unrolling from its funnel and a padlock hanging on the ribbon."}
+![](../images/gen/04/steamboat.png){.illus fig-alt="A small paddle-wheel riverboat with a long ribbon unrolling from its funnel and a padlock hanging on the ribbon."}
 
 ::: {.box .case}
 ### Ninety-six years for a seven-minute cartoon
@@ -56,7 +56,7 @@ We will come back to this — along with the catch, which is that Disney still h
 
 ## Jefferson's Taper
 
-![](../images/gen/04/candle.png){.illus .pending fig-alt="A lit candle lights a second candle; the first flame is no smaller."}
+![](../images/gen/04/candle.png){.illus fig-alt="A lit candle lights a second candle; the first flame is no smaller."}
 
 ::: {.box .quote}
 ### Thomas Jefferson, Letter to Isaac McPherson
@@ -86,7 +86,7 @@ Computers are at their core copy machines, and networks distribute those copies 
 Unlike physical property rights, which protect what already exists, IP rights create legal scarcity where nature provides abundance. A book can be copied perfectly at near-zero cost; IP law manufactures the scarcity deliberately, on the argument that without it creators would have too little incentive to create.
 :::
 
-![](../images/gen/04/sandwich-and-idea.png){.illus .pending fig-alt="A sandwich cut in half beside two identical glowing light bulbs."}
+![](../images/gen/04/sandwich-and-idea.png){.illus fig-alt="A sandwich cut in half beside two identical glowing light bulbs."}
 
 **Definition**: Legal rights that protect creations of the mind
 
@@ -162,7 +162,7 @@ If you write a song that sounds exactly like another song but you never heard th
 Patents differ from copyright in requiring public disclosure. The theory is a fair bargain: society gets the knowledge, the inventor a temporary exclusive right, and afterwards the invention is free for anyone.
 :::
 
-![](../images/gen/04/patent-bargain.png){.illus .pending fig-alt="One hand passes a blueprint scroll to another hand while receiving a key in return."}
+![](../images/gen/04/patent-bargain.png){.illus fig-alt="One hand passes a blueprint scroll to another hand while receiving a key in return."}
 
 **What it protects**: Novel, useful, non-obvious inventions
 
@@ -212,7 +212,7 @@ Did Edison's patents protect innovation—or lock down technology others could h
 
 ## Trademarks and Trade Secrets
 
-![](../images/gen/04/genericide.png){.illus .pending fig-alt="A pill tablet, a zipper and an escalator, with a brand tag lying detached beside them."}
+![](../images/gen/04/genericide.png){.illus fig-alt="A pill tablet, a zipper and an escalator, with a brand tag lying detached beside them."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -404,7 +404,7 @@ The bargain is explicit in patent law, which requires disclosure for the monopol
 :::
 [Time]{.caption}
 
-![](../images/gen/04/enclosure.png){.illus .pending fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
+![](../images/gen/04/enclosure.png){.illus fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
 
 **Is this bargain still working?** Terms keep **extending**; enforcement **expanding**; IP concentrating in **fewer hands**.
 
@@ -425,7 +425,7 @@ IP law was built on assumptions about the physical world: that copying is expens
 Digital technology severed content from carrier. A music file is not an object but a pattern of numbers, copyable perfectly at negligible cost.
 :::
 
-![](../images/gen/04/copy-machine.png){.illus .pending fig-alt="One sheet of paper goes into a copying machine and a tall stack of identical sheets comes out."}
+![](../images/gen/04/copy-machine.png){.illus fig-alt="One sheet of paper goes into a copying machine and a tall stack of identical sheets comes out."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -487,7 +487,7 @@ Digital technology severed content from carrier. A music file is not an object b
 Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, with the value in platforms rather than labels or artists.
 :::
 
-![](../images/gen/04/peer-to-peer.png){.illus .pending fig-alt="Six laptops linked in a ring, with a musical note travelling along one of the links."}
+![](../images/gen/04/peer-to-peer.png){.illus fig-alt="Six laptops linked in a ring, with a musical note travelling along one of the links."}
 
 ::: {.box .case}
 ### Napster (1999–2001)
@@ -513,7 +513,7 @@ Did Napster “kill” the music industry—or force it to innovate?
 The EFF and others argue the law shifted power from content owners to manufacturers: you can own a DVD but not legally back it up. Copyright Office exemptions, renewed every three years, give limited relief.
 :::
 
-![](../images/gen/04/digital-lock.png){.illus .pending fig-alt="An optical disc fastened with a large padlock, an unused screwdriver beside it."}
+![](../images/gen/04/digital-lock.png){.illus fig-alt="An optical disc fastened with a large padlock, an unused screwdriver beside it."}
 
 **The Digital Millennium Copyright Act (1998)**:
 
@@ -586,7 +586,7 @@ The mechanism was leverage: IP protection was bundled with access to wealthy-cou
 
 ## Cory Doctorow: Chokepoint Capitalism {.smaller}
 
-![](../images/gen/04/chokepoint.png){.illus .pending fig-alt="An hourglass whose narrow waist lets only a few boxes pass from the wide top to the bottom."}
+![](../images/gen/04/chokepoint.png){.illus fig-alt="An hourglass whose narrow waist lets only a few boxes pass from the wide top to the bottom."}
 
 **Key work**: *Chokepoint Capitalism* [@doctorow_chokepoint]
 
@@ -647,7 +647,7 @@ Should corporations be able to own characters indefinitely through trademark?
 
 ## Case Study: Pharmaceutical Patents and Access to Medicine {.build}
 
-![](../images/gen/04/pill-in-case.png){.illus .pending fig-alt="A pill capsule in a locked glass case, a hand reaching toward it through a gap."}
+![](../images/gen/04/pill-in-case.png){.illus fig-alt="A pill capsule in a locked glass case, a hand reaching toward it through a gap."}
 
 ::: {.box .case}
 ### The Pharma IP Problem
@@ -666,7 +666,7 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 
 ## Case Study: Patent Trolls and Strategic Litigation
 
-![](../images/gen/04/patent-troll.png){.illus .pending fig-alt="A hunched figure under a stone bridge holds out a sack while a small cart waits."}
+![](../images/gen/04/patent-troll.png){.illus fig-alt="A hunched figure under a stone bridge holds out a sack while a small cart waits."}
 
 ::: {.box .case}
 ### Patent Trolls (Non-Practicing Entities)
@@ -776,7 +776,7 @@ Have you ever read a Terms of Service agreement? Should they be regulated?
 
 ## Case Study: Right to Repair Movement
 
-![](../images/gen/04/locked-tractor.png){.illus .pending fig-alt="A tractor with a padlock clamped over its hood and a wrench leaning against the wheel."}
+![](../images/gen/04/locked-tractor.png){.illus fig-alt="A tractor with a padlock clamped over its hood and a wrench leaning against the wheel."}
 
 ::: {.box .case}
 ### The Right to Repair Problem
@@ -805,7 +805,7 @@ The open source movement demonstrates that significant innovation and value crea
 Researchers studying these communities find a mix of motives: professional reputation, community belonging, ideological commitment to open knowledge, and the benefit of improving tools one uses oneself. None require exclusivity.
 :::
 
-![](../images/gen/04/shared-workbench.png){.illus .pending fig-alt="Four figures around a workbench pass a single cog from hand to hand."}
+![](../images/gen/04/shared-workbench.png){.illus fig-alt="Four figures around a workbench pass a single cog from hand to hand."}
 
 **Core idea**: Use copyright to keep things **open**, not closed
 
@@ -884,7 +884,7 @@ Almost nothing here is binding precedent yet. Expect the ground to shift during 
 
 ## You Be the Judge: The Authors v. the Model {.build}
 
-![](../images/gen/04/book-scanner.png){.illus .pending fig-alt="A scanner with an open book on the glass, a neat stack of books beside it and a sack of loose books apart."}
+![](../images/gen/04/book-scanner.png){.illus fig-alt="A scanner with an open book on the glass, a neat stack of books beside it and a sack of loose books apart."}
 
 ::: {.box .case}
 ### The facts, stipulated
@@ -942,7 +942,7 @@ The fight is turning less on *what models learn* than on **how the corpus was ac
 Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough."
 :::
 
-![](../images/gen/04/robot-easel.png){.illus .pending fig-alt="A robot at an easel with an empty canvas, a human hand with a pencil at the edge, and an empty picture frame floating between them."}
+![](../images/gen/04/robot-easel.png){.illus fig-alt="A robot at an easel with an empty canvas, a human hand with a pencil at the edge, and an empty picture frame floating between them."}
 
 **The question**: If AI creates something, who owns the copyright?
 
@@ -1029,5 +1029,5 @@ If you could redesign IP law from scratch, what would you prioritize: creator in
 
 **Diagrams.** The two diagrams in this chapter (property types and the IP social contract) are built from page components in `chapters/04_intellectual_property.qmd`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the riverboat, the two candles, the sandwich and light bulbs, the patent bargain, the genericide objects, the fenced meadow, the copying machine, the peer-to-peer ring, the padlocked disc, the locked tractor, the patent troll, the pill in its case, the hourglass chokepoint, the book scanner, the robot at the easel, and the shared workbench) will be generated from the prompts in `chapters/prompts.md`, sheet 04-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the riverboat, the two candles, the sandwich and light bulbs, the patent bargain, the genericide objects, the fenced meadow, the copying machine, the peer-to-peer ring, the padlocked disc, the locked tractor, the patent troll, the pill in its case, the hourglass chokepoint, the book scanner, the robot at the easel, and the shared workbench) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 04-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

@@ -16,7 +16,7 @@ Privacy feels obvious until you try to define it. Ask anyone whether they value 
 
 ## Before We Begin: Open Your Settings
 
-![](../images/gen/06/phone-permissions.png){.illus .pending fig-alt="A smartphone showing a list of five toggle switches, three switched on and highlighted in amber."}
+![](../images/gen/06/phone-permissions.png){.illus fig-alt="A smartphone showing a list of five toggle switches, three switched on and highlighted in amber."}
 
 **Guess first.** How many apps on your phone are currently allowed to see your **location**? How many can use your **microphone**?
 
@@ -222,7 +222,7 @@ Should the US adopt GDPR-style comprehensive protections?
 
 ## Skeptical Views: Is Privacy a Distinct Right? {.build}
 
-![](../images/gen/06/telephoto-window.png){.illus .pending fig-alt="A camera on a tripod with a long lens, standing on a pavement and aimed across the street at a lit apartment window where a figure is silhouetted."}
+![](../images/gen/06/telephoto-window.png){.illus fig-alt="A camera on a tripod with a long lens, standing on a pavement and aimed across the street at a lit apartment window where a figure is silhouetted."}
 
 ::: {.box .concept}
 ### Judith Jarvis Thomson's Reductionist Challenge [@thomson_privacy]
@@ -257,7 +257,7 @@ Posner argued that privacy is often economically inefficient because it enables 
 
 ## The “Nothing to Hide” Argument {.build}
 
-![](../images/gen/06/glass-house.png){.illus .pending fig-alt="A small house whose walls are clear glass outlines, with a faceless figure seated at a table inside in plain view and an amber lamp on the table."}
+![](../images/gen/06/glass-house.png){.illus fig-alt="A small house whose walls are clear glass outlines, with a faceless figure seated at a table inside in plain view and an amber lamp on the table."}
 
 **The most common objection to privacy**: “If you have nothing to hide, you have nothing to fear.”
 
@@ -270,7 +270,7 @@ This argument is important enough to deserve a careful treatment. We will put it
 
 ## The Privacy Paradox {.build}
 
-![](../images/gen/06/candy-vs-lock.png){.illus .pending fig-alt="Balance scales with a tiny wrapped sweet on one pan and a large padlock on the other; the sweet side hangs lower."}
+![](../images/gen/06/candy-vs-lock.png){.illus fig-alt="Balance scales with a tiny wrapped sweet on one pan and a large padlock on the other; the sweet side hangs lower."}
 
 ::: {.box .concept}
 ### The Paradox
@@ -341,7 +341,7 @@ Is **social media** a kind of panopticon—where the audience is both the watche
 
 ## Case Study: The “Right to Be Forgotten” {.build}
 
-![](../images/gen/06/erasure-trail.png){.illus .pending fig-alt="A trail of footprints crossing the picture, the right half already rubbed away by a large amber pencil eraser lying at the end of the trail."}
+![](../images/gen/06/erasure-trail.png){.illus fig-alt="A trail of footprints crossing the picture, the right half already rubbed away by a large amber pencil eraser lying at the end of the trail."}
 
 ::: {.box .case}
 ### Google Spain v. AEPD (2014)
@@ -370,7 +370,7 @@ Privacy debates did not begin with the internet. Each information technology rev
 
 ## Pre-Digital Privacy Concerns
 
-![](../images/gen/06/old-telephone-tap.png){.illus .pending fig-alt="A candlestick-style desk telephone with an extra amber wire clipped to its cord, leading to a separate earphone."}
+![](../images/gen/06/old-telephone-tap.png){.illus fig-alt="A candlestick-style desk telephone with an extra amber wire clipped to its cord, leading to a separate earphone."}
 
 ::: {.prose}
 Brandeis, by then on the Supreme Court, dissented in *Olmstead* (1928), arguing that wiretapping violated the Fourth Amendment even without physical trespass. His view lost then but won in *Katz* (1967).
@@ -515,7 +515,7 @@ Within a decade, most Americans carried a device that tracked their location con
 
 ## The Current Landscape (2020s)
 
-![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
+![](../images/gen/06/data-broker-chain.png){.illus fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
 
 **New technologies**:
 
@@ -547,7 +547,7 @@ A company that collects personal information about individuals it has no direct 
 
 ## The Attention Economy and Surveillance Capitalism {.build}
 
-![](../images/gen/06/puppet-strings.png){.illus .pending fig-alt="A small faceless figure whose head, shoulders and hands are lifted by thin amber strings running up to a large open navy hand above."}
+![](../images/gen/06/puppet-strings.png){.illus fig-alt="A small faceless figure whose head, shoulders and hands are lifted by thin amber strings running up to a large open navy hand above."}
 
 ::: {.box .concept}
 ### Shoshana Zuboff's Framework [@zuboff_surveillance_capitalism]
@@ -675,7 +675,7 @@ Russia's system is less comprehensive than China's but highly targeted:
 
 ## Case Study: The Pegasus Spyware Scandal
 
-![](../images/gen/06/spyware-phone.png){.illus .pending fig-alt="A smartphone lying untouched with a small amber beetle-shaped bug on its screen and thin lines running from the bug into the phone."}
+![](../images/gen/06/spyware-phone.png){.illus fig-alt="A smartphone lying untouched with a small amber beetle-shaped bug on its screen and thin lines running from the bug into the phone."}
 
 ::: {.box .case}
 ### NSO Group's “Lawful Intercept” Tool
@@ -773,7 +773,7 @@ If the question is not whether surveillance is ever legitimate — most people a
 
 ## The Core Tension
 
-![](../images/gen/06/balance-scales.png){.illus .pending fig-alt="Old-fashioned beam scales held exactly level, one pan filled green and the other mid blue, with an amber pivot at the centre."}
+![](../images/gen/06/balance-scales.png){.illus fig-alt="Old-fashioned beam scales held exactly level, one pan filled green and the other mid blue, with an amber pivot at the centre."}
 
 ::: {.cards .two}
 ::: {.card .green}
@@ -844,7 +844,7 @@ Let's examine one of these arguments more carefully...
 
 ## The Chilling Effects Argument (Standard Form) {.smaller .build}
 
-![](../images/gen/06/chilling-speech.png){.illus .pending fig-alt="A speech bubble made of horizontal bars with a frosted lower edge hung with small icicles, and an amber snowflake-like star above it."}
+![](../images/gen/06/chilling-speech.png){.illus fig-alt="A speech bubble made of horizontal bars with a frosted lower edge hung with small icicles, and an amber snowflake-like star above it."}
 
 ::: {.box .objection}
 ### Argument Against Surveillance
@@ -873,7 +873,7 @@ In a November 2013 survey of more than 520 American writers, PEN America found t
 
 ## The “Nothing to Hide” Argument (Standard Form) {.build}
 
-![](../images/gen/06/aggregation-puzzle.png){.illus .pending fig-alt="A jigsaw puzzle almost complete in the outline of a standing human silhouette, with three loose pieces nearby, one of them amber."}
+![](../images/gen/06/aggregation-puzzle.png){.illus fig-alt="A jigsaw puzzle almost complete in the outline of a standing human silhouette, with three loose pieces nearby, one of them amber."}
 
 ::: {.box .pro}
 ### The Argument
@@ -939,7 +939,7 @@ The objections are independent: someone unmoved by chilling effects still has to
 
 ## Case Study: Clearview AI {.smaller}
 
-![](../images/gen/06/face-scrape.png){.illus .pending fig-alt="Small blank round head-and-shoulder outlines drifting from the left into a wide funnel-shaped net with an amber mouth, which holds a growing heap of the same outlines."}
+![](../images/gen/06/face-scrape.png){.illus fig-alt="Small blank round head-and-shoulder outlines drifting from the left into a wide funnel-shaped net with an amber mouth, which holds a growing heap of the same outlines."}
 
 ::: {.box .case}
 ### The Controversial Facial Recognition Company
@@ -967,7 +967,7 @@ Should police be able to identify anyone, anywhere, anytime?
 
 ## You Be the Judge: The Attorney General's Options {.build}
 
-![](../images/gen/06/four-doors.png){.illus .pending fig-alt="A faceless figure seated at a desk facing four tall closed doors in a row, the second door amber and the others navy."}
+![](../images/gen/06/four-doors.png){.illus fig-alt="A faceless figure seated at a desk facing four tall closed doors in a row, the second door amber and the others navy."}
 
 You are your state's **attorney general**. Clearview has scraped tens of billions of images, your residents' faces among them, and sells identification to police. Four options on your desk:
 
@@ -984,7 +984,7 @@ Fines across several countries have already gone largely **unpaid**. Given that,
 
 ## Predictive Policing {.build}
 
-![](../images/gen/06/hotspot-loop.png){.illus .pending fig-alt="A street grid seen from above with one block circled in amber, a small patrol car beside it and a curved arrow looping from the car back to the circle."}
+![](../images/gen/06/hotspot-loop.png){.illus fig-alt="A street grid seen from above with one block circled in amber, a small patrol car beside it and a curved arrow looping from the car back to the circle."}
 
 ::: {.prose}
 Both face a fundamental problem: sending more police to predicted hotspots produces more arrests there, which feeds the model, which predicts still more crime there — a feedback loop that amplifies existing enforcement patterns, including any bias in the historical data.
@@ -1010,7 +1010,7 @@ Both face a fundamental problem: sending more police to predicted hotspots produ
 
 ## Workplace and Consumer Surveillance
 
-![](../images/gen/06/desk-webcam.png){.illus .pending fig-alt="An office desk with an open laptop, a round webcam with an amber lens on top of it, and a large stopwatch beside it."}
+![](../images/gen/06/desk-webcam.png){.illus fig-alt="An office desk with an open laptop, a round webcam with an amber lens on top of it, and a large stopwatch beside it."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1101,5 +1101,5 @@ Where do you draw the line? What surveillance, if any, is acceptable in a free s
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/06/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the phone permissions list, the glass house, the jigsaw figure, the telephoto lens, the sweet and the padlock, the telephone tap, the erased footprints, the data broker's folder, the puppet strings, the spyware bug, the balance scales, the frosted speech bubble, the face-scraping net, the four doors, the hotspot loop, and the desk webcam) will be generated from the prompts in `chapters/prompts.md`, sheet 06-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the phone permissions list, the glass house, the jigsaw figure, the telephoto lens, the sweet and the padlock, the telephone tap, the erased footprints, the data broker's folder, the puppet strings, the spyware bug, the balance scales, the frosted speech bubble, the face-scraping net, the four doors, the hotspot loop, and the desk webcam) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 06-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::
