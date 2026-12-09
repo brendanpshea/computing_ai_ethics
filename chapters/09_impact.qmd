@@ -72,7 +72,7 @@ Is AI best understood as a set of tools, or as a new social infrastructure?
 Most discussions of AI treat it as pure information: weightless, placeless, detached from the physical world. That framing is not just imprecise; it is ethically dangerous. It invites us to evaluate AI purely on what it produces while ignoring everything required to make that output possible.
 :::
 
-## Against the Myth of Immaterial Intelligence {.build}
+## Against the Myth of Immaterial Intelligence {.smaller .build}
 
 ![](../images/gen/09/data-center-building.png){.illus .pending fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
 
@@ -188,7 +188,7 @@ Economists call such a cost an *externality*: a cost of production borne by some
 AI's relationship to the environment is genuinely two-sided. AI systems contribute to environmental problems through their energy and material demands; they may also help address them through better prediction and resource management. Understanding both sides is more useful than either dismissing AI's environmental costs or accepting "AI for climate" uncritically.
 :::
 
-## AI's Environmental Footprint
+## AI's Environmental Footprint {.smaller}
 
 ::: {.prose}
 No single metric like carbon emissions captures AI's environmental impact, and each dimension raises distinct ethical and policy questions.
@@ -262,13 +262,19 @@ This is why "smaller and cheaper models" can be environmentally ambiguous: lower
 
 Early public discussion focused on the cost of **training** frontier models. But recent evidence suggests that **inference** can be the larger long-run burden.
 
-![](../images/gen/09/bonfire-and-candles.png){.illus .pending fig-alt="One large bonfire beside a long row of small candles."}
-
+:::: {.columns}
+::: {.column width="76%"}
 | **Stage** | **Main cost pattern** | **Ethical relevance** |
 |----------------|----------------------|----------------------|
 | Training | Large one-time or periodic compute spikes | Concentrated in frontier firms and labs |
 | Inference | Ongoing cost per query or use | Scales with mass adoption and everyday use |
 | Deployment | Integration into search, office tools, medicine, government | Converts technical possibility into social impact |
+:::
+
+::: {.column width="21%"}
+![](../images/gen/09/bonfire-and-candles.png){.pending fig-alt="One large bonfire beside a long row of small candles."}
+:::
+::::
 
 The environmental story is therefore not just about spectacular training runs. It is about what happens when AI becomes ordinary infrastructure.
 
@@ -406,15 +412,14 @@ Unlike many AI use cases, medical gains can be stated in terms of **reduced suff
 Asking how a statistic was constructed, not merely how large it is, is among this chapter's most transferable skills. What looks like a census is really a search result: the best public inventory available, but with an error bar it never displays.
 :::
 
-:::: {.columns}
-::: {.column width="56%"}
 - Stanford HAI reports that the FDA approved **223 AI-enabled medical devices in 2023**, up from just **6 in 2015** [@stanford_ai_index_2025].
 - The FDA's public list passed **1,600 AI-enabled devices** in 2026 and is updated several times a year [@fda_ai_medical_devices_2026]. Roughly **three-quarters are radiology** devices—the adoption is real but highly concentrated.
 - Read that list carefully: the FDA itself cautions it is **not a comprehensive inventory**, but a keyword-derived sample drawn from public authorization summaries. Even our regulatory statistics are constructed artifacts.
-- Of those, **radiology dominates** the field: 1,104 devices (early-2026 list), followed by cardiovascular and neurology applications.
-:::
 
-::: {.column width="42%"}
+## Current Medical AI Statistics: Where the Devices Are
+
+- Of those, **radiology dominates** the field: 1,104 devices (early-2026 list), followed by cardiovascular and neurology applications.
+
 | **FDA panel (lead)** | **Count** |
 |--------------------------------------------|----------------|
 | Radiology | 1104 |
@@ -422,8 +427,6 @@ Asking how a statistic was constructed, not merely how large it is, is among thi
 | Neurology | 67 |
 | Anesthesiology | 27 |
 | Gastroenterology–Urology | 26 |
-:::
-::::
 
 ## AI in Research: The AlphaFold Example
 
@@ -503,7 +506,7 @@ Medical AI is often discussed as if it were one thing. In practice, its ethical 
 
 The strongest arguments for medical AI usually concern **augmentation**. The strongest objections concern replacing professional judgment or hiding institutional scarcity behind algorithms.
 
-## Case Study: Scarcity and Triage {.build}
+## Case Study: Scarcity and Triage {.smaller .build}
 
 ![](../images/gen/09/triage-queue.png){.illus .pending fig-alt="A line of figures waiting at a counter that has only two open slots."}
 

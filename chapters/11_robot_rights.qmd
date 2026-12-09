@@ -774,7 +774,7 @@ Call the resulting position calibrated skepticism: current AI systems probably l
 :::
 
 ::: {.column width="21%"}
-![](../images/gen/11/uneven-scales.png){.illus .pending fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
+![](../images/gen/11/uneven-scales.png){width="100%" .pending fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
 :::
 ::::
 
@@ -937,8 +937,6 @@ Philosophical humility is not paralysis. It means: **hold the question open**, r
 
 **Robota**
 :   Czech for forced labor or drudgery, from which Čapek coined “robot” in *R.U.R.* (1921). The etymology reveals the original framing of artificial beings as labor instruments — and the political valence of the question of their status.
-
-## Key Concepts: The Central Tension
 
 ::: {.box .alert}
 ### The Central Tension

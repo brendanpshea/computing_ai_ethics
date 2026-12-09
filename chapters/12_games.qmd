@@ -190,7 +190,7 @@ What do these have in common?
 Wittgenstein: there is **no single essence** — only “family resemblances.” Suits disagreed:
 
 ::: {.box .quote}
-### Suits ([-@suits_grasshopper])
+### Suits [-@suits_grasshopper]
 
 “I propose to demonstrate that games can be defined, and that Wittgenstein is wrong.”
 :::
@@ -457,7 +457,9 @@ If salvation was predetermined and unknowable, anxious Calvinists sought reassur
 Do you feel guilty spending an afternoon playing a video game? Where does that feeling come from?
 :::
 
-## The Moral Panic Pattern
+## The Moral Panic Pattern {.build}
+
+![](../images/gen/12/comic-hearing.png){.illus .pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
 
 ::: {.box .concept}
 ### Moral Panic
@@ -472,10 +474,6 @@ A **moral panic** is a widespread social reaction to a perceived threat, usually
 | 1970s--80s | Dungeons & Dragons | Satanism, suicide |
 | 1990s--2000s | Video game violence | Mass shootings |
 | 2010s | Social media | Depression, radicalization |
-
-## How a Panic Unfolds {.build}
-
-![](../images/gen/12/comic-hearing.png){.illus .pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
 
 ::: {.steps .across}
 1. **New medium**
@@ -859,7 +857,7 @@ Suits: they **play games**, because games are the **only rational activity remai
 ![](../images/gen/12/extra-hurdle.png){.illus .pending fig-alt="A runner about to jump a hurdle while a large hand places another hurdle on the track."}
 
 ::: {.box .quote}
-### Suits ([-@suits_grasshopper])
+### Suits [-@suits_grasshopper]
 
 “Utopia is a world where games are played … the very problems of life become the game of life.”
 :::

@@ -517,6 +517,8 @@ Within a decade, most Americans carried a device that tracked their location con
 
 ## The Current Landscape (2020s)
 
+![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
+
 **New technologies**:
 
 - AI and machine learning power facial recognition and predictive systems.
@@ -527,8 +529,6 @@ Within a decade, most Americans carried a device that tracked their location con
 **COVID-19 impact**: Contact tracing, health passports, remote work surveillance
 
 ## The Data Broker Economy {.smaller .build}
-
-![](../images/gen/06/data-broker-chain.png){.illus .pending fig-alt="A file folder in amber passed from hand to hand along a row of three small shopfronts, none of them labelled."}
 
 | **Data Broker Stats** |  |
 |-----------------------------------------------|-------------|
@@ -576,7 +576,7 @@ In authoritarian states, surveillance is an instrument of social control — ide
 ## Surveillance and Regime Type
 
 ::: {.spectrum}
-[**Totalitarian**<br>Total control]{.pole} [**Authoritarian**<br>Targeted]{.pole} [Hybrid]{.pole} [**Liberal democracy**<br>Constrained]{.mark}
+[**Totalitarian**<br>Total control]{.pole} [**Authoritarian**<br>Targeted]{.pole} [Hybrid]{.pole} [**Liberal democracy**<br>Constrained]{.pole}
 :::
 
 **Key insight**: Technology has made comprehensive surveillance far cheaper and more effective than ever before.
@@ -784,7 +784,7 @@ If the question is not whether surveillance is ever legitimate — most people a
 **Security**
 :::
 
-::: {.card .blue}
+::: {.card .purple}
 **Liberty**
 :::
 :::

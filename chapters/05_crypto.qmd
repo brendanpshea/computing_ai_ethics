@@ -474,7 +474,7 @@ Where should the line between privacy and accountability be?
 | Sub-Saharan Africa | 58% | +35% |
 | **Global** | **79%** | **+28%** |
 
-[Source: World Bank Global Findex 2025 [@worldbank_findex_2025]]{.credit}
+[Source: World Bank Global Findex 2025]{.credit}
 
 ## Argument 4: Protection from Government Overreach {.build}
 
@@ -628,7 +628,7 @@ Kenya's M-Pesa, launched in 2007, reaches roughly 96% of Kenyan households and p
 ## Critique: Is Cryptocurrency Actually Decentralized? {.build}
 
 ::: {.prose}
-Such figures overstate how concentrated *ownership* is, though the underlying point, that Bitcoin wealth is highly unequal, survives careful measurement. Critics call this "decentralization theater": crypto is marketed as a radical departure from centralized control, but economic forces reconcentrate power. The block size debate of 2015–2017, in which a small group of developers and miners effectively decided for the entire network, showed that "governance by code" does not eliminate governance; it merely obscures it.
+Addresses are not people: one exchange address may pool the holdings of millions of customers, while one individual may spread coins across hundreds. Concentration figures therefore overstate how concentrated *ownership* is, though the underlying point, that Bitcoin wealth is highly unequal, survives careful measurement. Critics call this "decentralization theater": crypto is marketed as a radical departure from centralized control, but economic forces reconcentrate power. The block size debate of 2015–2017, in which a small group of developers and miners effectively decided for the entire network, showed that "governance by code" does not eliminate governance; it merely obscures it.
 :::
 
 ::: {.box .objection}
@@ -904,7 +904,7 @@ Advocates respond with several counter-arguments. Some are *tu quoque* arguments
 ## Critique: Traditional Finance Also Has Problems {.build}
 
 ::: {.prose}
-The response is not that the comparison is wrong, but that it is a *tu quoque*. The question is whether regulation would make crypto better, not whether traditional finance is good.
+The response is not that this is wrong, but that it is a *tu quoque*. The question is whether regulation would make crypto better, not whether traditional finance is good.
 :::
 
 ::: {.box .objection}
@@ -999,7 +999,7 @@ Is crypto more like the internet (hard to regulate) or like banking (heavily reg
 # Part VI: The Future and Conclusion
 
 ::: {.prose}
-Cryptocurrency has prompted governments to consider issuing their own digital currencies. Central Bank Digital Currencies use some of the same blockchain-derived technology, but are issued and controlled by central banks under full government authority [@atlanticcouncil_cbdc_tracker].
+Cryptocurrency has prompted governments to consider issuing their own digital currencies. Central Bank Digital Currencies use some of the same blockchain-derived technology, but are issued and controlled by central banks under full government authority.
 :::
 
 ## Central Bank Digital Currencies (CBDCs)—A Middle Path? {.smaller .build}
