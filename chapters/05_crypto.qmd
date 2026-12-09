@@ -76,7 +76,7 @@ Key transition: Nixon ended gold convertibility in 1971, ushering in the pure fi
 What gives money its value if it's not backed by gold?
 :::
 
-## Ancient Money: The Lydian Electrum Coin
+## Ancient Money: The Lydian Electrum Coin {.smaller}
 
 ::: {.prose}
 The most fundamental problem money solves is the double coincidence of wants. In a barter economy, if you have fish and want bread, you must find someone who has bread and wants fish at the same moment. Money removes that constraint: you sell fish for money and buy bread from someone else entirely.
@@ -118,7 +118,7 @@ Coins solved the **double coincidence of wants**: no need to find someone who wa
 Economists identify three core functions anything must perform to count as money: a medium of exchange (people accept it in trade), a store of value (it holds worth, so you can save today and spend tomorrow), and a unit of account (a standard measure for prices and debts). They pull against each other: a currency rising rapidly in value is a good store of value but a poor medium of exchange, since people hoard it.
 :::
 
-![](diagrams/05/functions-of-money.svg){.diagram width="72%" fig-alt="A triangle with the three functions of money at its corners: medium of exchange at the top, store of value at the bottom left, unit of account at the bottom right. Each side is a trade-off. Between exchange and store: inflation helps exchange but hurts savings. Between exchange and account: stability aids accounting but limits flexibility. Between store and account: volatility undermines both."}
+![](diagrams/05/functions-of-money.svg){.diagram width="88%" fig-alt="A triangle with the three functions of money at its corners: medium of exchange at the top, store of value at the bottom left, unit of account at the bottom right. Each side is a trade-off. Between exchange and store: inflation helps exchange but hurts savings. Between exchange and account: stability aids accounting but limits flexibility. Between store and account: volatility undermines both."}
 
 **Key tension**: These functions can conflict with each other. A currency optimized for one function may fail at others.
 
@@ -149,6 +149,8 @@ Banks serve as **trusted third parties** (intermediaries) in financial transacti
 
 ## What Is Cryptocurrency? {.build}
 
+![](../images/gen/05/shared-ledgers.png){.illus .pending fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
+
 ::: {.box .argument}
 ### Definition
 
@@ -171,8 +173,6 @@ First and most famous: **Bitcoin** (2009)
 ::: {.prose}
 The central problem Nakamoto solved was double-spending: digital files copy perfectly, so how do you stop someone spending the same coin twice? The traditional answer is a trusted third party, a bank, keeping the authoritative record. Nakamoto's answer was a distributed, public ledger of every transaction ever made, maintained by thousands of computers at once.
 :::
-
-![](../images/gen/05/shared-ledgers.png){.illus .pending fig-alt="A ring of faceless figures, each holding an identical open ledger book with the same rows of bars."}
 
 ::: {.steps .across}
 1. **Block 1**\
@@ -206,8 +206,6 @@ A shared Google Doc everyone can read and some can write to, but no one can dele
 ::: {.prose}
 Bitcoin uses Proof of Work: computers compete to solve difficult puzzles, and the winner adds the next block and collects newly created Bitcoin. The competition is intentionally expensive, since attacking the network requires more computational power than all legitimate participants combined. Ethereum switched in 2022 to Proof of Stake, in which participants lock up existing cryptocurrency as collateral to validate transactions.
 :::
-
-![](../images/gen/05/mining-rig.png){.illus .pending fig-alt="A rack of boxy computer units with a lightning bolt above it, glowing in the middle."}
 
 How do we trust a system with no central authority? Different **consensus mechanisms**:
 
@@ -266,7 +264,7 @@ Acting under a persistent false name rather than under no name at all. A pseudon
 :::
 :::
 
-## Bitcoin—The Original Cryptocurrency {.smaller .build}
+## Bitcoin—The Original Cryptocurrency {.dense .build}
 
 ![](../images/gen/05/genesis-newspaper.png){.illus .pending fig-alt="A folded newspaper made of horizontal bars, with a single amber coin resting on top of it."}
 
@@ -290,7 +288,7 @@ Treat that last figure as a snapshot: the asset shed about a third of its value 
 Satoshi disappeared in 2011. Estimated holdings: ≈1.1 million BTC—roughly **5% of all Bitcoin that will ever exist**, unmoved since 2010. (Inferred from early-block patterns, not proof of ownership.)
 :::
 
-## Yap Stone Money: Trust Without Technology
+## Yap Stone Money: Trust Without Technology {.smaller}
 
 ::: {.prose}
 The Yapese stones illustrate a principle at the heart of all monetary systems: money is ultimately a social ledger, a shared record of who owes what to whom. Gold coins made that ledger tangible; bank computers made it digital and centralized. Blockchain makes it digital, distributed, and mathematically enforced, with no central authority.
@@ -433,7 +431,7 @@ Is inflation always bad? What are its purposes?
 
 Unlike fiat currency, Bitcoin's supply is **algorithmically fixed**. No central bank can “print” more. Block rewards halve every ≈4 years until all 21 million are mined (≈2140).
 
-## Argument 2: Financial Freedom and Privacy {.build}
+## Argument 2: Financial Freedom and Privacy {.smaller .build}
 
 ![](../images/gen/05/frozen-card.png){.illus .pending fig-alt="A bank card encased in a block of ice and fastened with a padlock."}
 
@@ -509,7 +507,7 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 ::: {.column width="46%"}
 **Centralized System**
 
-![](diagrams/05/star-network.svg){.diagram width="80%" fig-alt="A star-shaped network. One large red hub sits in the middle, joined by a line to each of eight small blue nodes arranged in a ring around it. The nodes are not linked to one another."}
+![](diagrams/05/star-network.svg){.diagram width="58%" fig-alt="A star-shaped network. One large red hub sits in the middle, joined by a line to each of eight small blue nodes arranged in a ring around it. The nodes are not linked to one another."}
 
 [Single point of failure]{.caption}
 :::
@@ -517,7 +515,7 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 ::: {.column width="46%"}
 **Decentralized System**
 
-![](diagrams/05/mesh-network.svg){.diagram width="80%" fig-alt="A fully meshed network of eight green nodes arranged in a ring, with a line between every pair of nodes, twenty-eight lines in all. There is no central node."}
+![](diagrams/05/mesh-network.svg){.diagram width="58%" fig-alt="A fully meshed network of eight green nodes arranged in a ring, with a line between every pair of nodes, twenty-eight lines in all. There is no central node."}
 
 [No single point of failure]{.caption}
 :::
@@ -557,7 +555,7 @@ Top-down adoption failed. Trust must be earned, not mandated.
 Each of these arguments has attracted serious responses. Evaluating them fairly means holding the strongest versions of both sides in mind at once.
 :::
 
-## Critique: The Deflation Problem {.build}
+## Critique: The Deflation Problem {.smaller .build}
 
 ![](../images/gen/05/roller-coaster.png){.illus .pending fig-alt="A roller-coaster track with a single amber coin riding the cars at the top of a steep drop."}
 
@@ -627,7 +625,7 @@ Kenya's M-Pesa, launched in 2007, reaches roughly 96% of Kenyan households and p
 :::
 :::
 
-## Critique: Is Cryptocurrency Actually Decentralized? {.build}
+## Critique: Is Cryptocurrency Actually Decentralized? {.smaller .build}
 
 ::: {.prose}
 Addresses are not people: one exchange address may pool the holdings of millions of customers, while one individual may spread coins across hundreds. Concentration figures therefore overstate how concentrated *ownership* is, though the underlying point, that Bitcoin wealth is highly unequal, survives careful measurement. Critics call this "decentralization theater": crypto is marketed as a radical departure from centralized control, but economic forces reconcentrate power. The block size debate of 2015–2017, in which a small group of developers and miners effectively decided for the entire network, showed that "governance by code" does not eliminate governance; it merely obscures it.
@@ -642,7 +640,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
 :::
 
-![](diagrams/05/bitcoin-concentration.svg){.diagram width="78%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given, and that addresses are not people."}
+![](diagrams/05/bitcoin-concentration.svg){.diagram width="70%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given, and that addresses are not people."}
 
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 
@@ -1065,5 +1063,5 @@ After considering all arguments, what's your view? Should crypto be banned, regu
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/05/`. The Bitcoin supply chart is computed from the protocol's halving schedule (50 BTC per block, halving every 210,000 blocks, 21 million cap).
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the mining rig, the genesis newspaper, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the genesis newspaper, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) will be generated from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::
