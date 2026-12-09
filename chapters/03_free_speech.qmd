@@ -18,7 +18,7 @@ Few topics sit closer to the center of democratic life than freedom of speech. E
 
 Hands up for each one. **Commit** — no hedging, no phones.
 
-::: {.tiles}
+::: {.tiles .two}
 ![Burning an American flag at a political protest](../images/gen/03/flag-burning.png)
 
 ![Telling one specific person you are going to kill them, and meaning it](../images/gen/03/threatening-note.png)
@@ -291,7 +291,7 @@ Can you think of ideas once considered dangerous that are now mainstream?
 
 ## Premise 3: The Problem of “Dead Dogma” {.build}
 
-![](../images/gen/03/dead-dogma-book.png){.illus .pending fig-alt="A closed book gathering dust and cobwebs on a shelf, with a bookmark hanging out."}
+![](../images/gen/03/dead-dogma-book.png){.illus fig-alt="A closed book gathering dust and cobwebs on a shelf, with a bookmark hanging out."}
 
 Even if an opinion IS true, suppressing opposition **harms us**:
 
@@ -313,7 +313,7 @@ Even if an opinion IS true, suppressing opposition **harms us**:
 Just as economic markets let goods compete so that the best tend, over time and imperfectly, to prevail, an open marketplace lets arguments compete so the strongest positions win out. Suppression is counterproductive: it keeps bad ideas from being publicly refuted, drives them underground, and makes martyrs of their advocates.
 :::
 
-![](../images/gen/03/market-stall.png){.illus .pending fig-alt="A market stall whose goods are three light bulbs; the middle one glows."}
+![](../images/gen/03/market-stall.png){.illus fig-alt="A market stall whose goods are three light bulbs; the middle one glows."}
 
 **The metaphor** (a later label; the phrase is not Mill's): Ideas compete like goods in a market
 
@@ -473,7 +473,7 @@ Even Mill recognized **limits** on permissible speech:
 
 ## Mill's Own Limits: The Corn Dealer Example {.build}
 
-![](../images/gen/03/corn-dealer-mob.png){.illus .pending fig-alt="A crowd of figures gathers outside a small house with a sack of grain by the door; one figure faces them with an open mouth."}
+![](../images/gen/03/corn-dealer-mob.png){.illus fig-alt="A crowd of figures gathers outside a small house with a sack of grain by the door; one figure faces them with an open mouth."}
 
 ::: {.box .case}
 ### Mill's Famous Example
@@ -556,7 +556,7 @@ Should the U.S. adopt hate speech laws like most other democracies?
 The point of free speech protections, these theorists argue, is not speech itself but the goods it produces: truth-seeking, self-government, human flourishing. If some speech systematically prevents vulnerable groups from participating, a consistent commitment to those values may require restricting it.
 :::
 
-![](../images/gen/03/drowned-out.png){.illus .pending fig-alt="A small speech bubble almost covered by a huge one looming over it."}
+![](../images/gen/03/drowned-out.png){.illus fig-alt="A small speech bubble almost covered by a huge one looming over it."}
 
 ::: {.box .argument}
 ### Argument 3: The Argument from Equal Speech
@@ -627,7 +627,7 @@ The broadcast era's scarcity rationale justified content regulations like the Fa
 
 ## Millian Principles Meet Technology {.build}
 
-![](../images/gen/03/printing-press.png){.illus .pending fig-alt="A hand printing press lifting a freshly printed sheet."}
+![](../images/gen/03/printing-press.png){.illus fig-alt="A hand printing press lifting a freshly printed sheet."}
 
 Each new communication technology raises free speech questions:
 
@@ -648,7 +648,7 @@ How have Mill's principles been applied before? What lessons for today?
 Unlike a printing press, which anyone could own, a broadcast license was a scarce government grant, and whoever held one reached an audience competitors could not. This scarcity rationale became the constitutional foundation for broadcast content regulation that would be clearly unconstitutional if applied to print.
 :::
 
-![](../images/gen/03/broadcast-mast.png){.illus .pending fig-alt="A radio mast broadcasting to a row of five radio sets, only two of them lit."}
+![](../images/gen/03/broadcast-mast.png){.illus fig-alt="A radio mast broadcasting to a row of five radio sets, only two of them lit."}
 
 **The problem**: Limited electromagnetic spectrum = limited speakers
 
@@ -691,7 +691,7 @@ Unlike a printing press, which anyone could own, a broadcast license was a scarc
 Whether the repeal caused the rise of partisan media, or merely removed one obstacle to a fragmentation that cable and the internet were driving anyway, is much harder to establish than the fact that the shift happened.
 :::
 
-![](../images/gen/03/two-microphones.png){.illus .pending fig-alt="Two identical microphones with a level pair of scales between them."}
+![](../images/gen/03/two-microphones.png){.illus fig-alt="Two identical microphones with a level pair of scales between them."}
 
 **FCC eliminated** the Fairness Doctrine under Reagan administration
 
@@ -741,7 +741,7 @@ Social media platforms occupy an ambiguous position: they are private entities w
 
 ## Free Speech in the Platform Age {.build}
 
-![](../images/gen/03/private-square.png){.illus .pending fig-alt="A town square with a fountain, enclosed by a fence whose gate is padlocked, with people waiting outside."}
+![](../images/gen/03/private-square.png){.illus fig-alt="A town square with a fountain, enclosed by a fence whose gate is padlocked, with people waiting outside."}
 
 Social media as the new **public square**—but owned by **private corporations**
 
@@ -942,7 +942,7 @@ Should governments be able to force platforms to carry (and pay for) news?
 A platform that algorithmically pushes vaccine misinformation to maximize engagement is doing something qualitatively different from failing to remove it: it is editorially endorsing it with a massive amplification budget. Whether amplification should face the same legal scrutiny as moderation is a live question in platform regulation.
 :::
 
-![](../images/gen/03/megaphone-feed.png){.illus .pending fig-alt="A megaphone lifting one speech bubble high above a crowd of many small ones."}
+![](../images/gen/03/megaphone-feed.png){.illus fig-alt="A megaphone lifting one speech bubble high above a crowd of many small ones."}
 
 It's not just about what's **allowed**—it's about what's **promoted**
 
@@ -983,7 +983,7 @@ AI-generated speech blurs traditional categories: it is neither fully autonomous
 
 ## You Be the Judge: The Trust and Safety Queue
 
-![](../images/gen/03/moderation-queue.png){.illus .pending fig-alt="A conveyor belt of cards ending at a desk, with three bins in front of it."}
+![](../images/gen/03/moderation-queue.png){.illus fig-alt="A conveyor belt of cards ending at a desk, with three bins in front of it."}
 
 You are the moderation team. **Ninety seconds each**: leave it up, label it, remove it, or ban the account.
 
@@ -1005,7 +1005,7 @@ Which of your five calls would you be **least comfortable defending in public** 
 Neither of Mill's arguments maps cleanly onto AI. An AI system is not a person with dignity who deserves to express itself, and it has no epistemic stake in truth-seeking; yet a model that confidently produces plausible misinformation at scale degrades the environment the marketplace of ideas depends on.
 :::
 
-![](../images/gen/03/empty-lectern.png){.illus .pending fig-alt="A lectern with a microphone and a speech bubble floating above it, with no speaker behind it."}
+![](../images/gen/03/empty-lectern.png){.illus fig-alt="A lectern with a microphone and a speech bubble floating above it, with no speaker behind it."}
 
 Chatbots, AI assistants, deepfakes: **Who is “speaking”?**
 
@@ -1047,7 +1047,7 @@ Should AI have “free speech” rights? What would that even mean?
 
 ## Case Study: Chatbot “Jailbreaking” and Alignment {.build}
 
-![](../images/gen/03/open-padlock-robot.png){.illus .pending fig-alt="A robot with an open padlock on its chest and a small key hovering beside it."}
+![](../images/gen/03/open-padlock-robot.png){.illus fig-alt="A robot with an open padlock on its chest and a small key hovering beside it."}
 
 ::: {.box .case}
 ### The Jailbreaking Phenomenon
@@ -1161,5 +1161,5 @@ Where would Mill come down on social media regulation if he were alive today?
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/03/`; the other figures (the harm-principle cards, the speech scale, the platform dilemma and the moderation-versus-curation comparison) are built from the deck's own components.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the four cold-open tiles, the corn dealer's mob, the market stall, the dusty book, the printing press, the radio mast, the two microphones, the fenced square, the megaphone, the drowned-out voice, the moderation queue, the empty lectern, and the robot with an open padlock) will be generated from the prompts in `chapters/prompts.md`, sheet 03-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the four cold-open tiles, the corn dealer's mob, the market stall, the dusty book, the printing press, the radio mast, the two microphones, the fenced square, the megaphone, the drowned-out voice, the moderation queue, the empty lectern, and the robot with an open padlock) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 03-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

@@ -16,7 +16,7 @@ Most ethical debates about technology focus on actions: should platforms remove 
 
 ## Before We Begin: Take Out Your Phone {.build}
 
-![](../images/gen/02/phone-pickup.png){.illus .pending fig-alt="A hand picks up a smartphone, with a row of tally marks above it."}
+![](../images/gen/02/phone-pickup.png){.illus fig-alt="A hand picks up a smartphone, with a row of tally marks above it."}
 
 **Guess first, then check.** Write down two numbers before you look:
 
@@ -151,7 +151,7 @@ Aristotle begins the *Nicomachean Ethics* with a simple observation: every actio
 
 ## Eudaimonia Defined
 
-![](../images/gen/02/flourishing-tree.png){.illus .pending fig-alt="A potted tree in full leaf under a bright sun."}
+![](../images/gen/02/flourishing-tree.png){.illus fig-alt="A potted tree in full leaf under a bright sun."}
 
 ::: {.prose}
 Eudaimonia is neither the pleasant emotional state of a good day nor the life satisfaction you report when surveyed. One can feel pleasure while doing something vicious; a person living in eudaimonia is, by definition, living well. Social media is very good at momentary pleasure, but whether those pleasures contribute to flourishing is a separate question.
@@ -233,7 +233,7 @@ Intellectual virtues are excellences of the reasoning mind; moral virtues are ex
 
 ## The Role of Phronesis (Practical Wisdom) {.build}
 
-![](../images/gen/02/rulebook-compass.png){.illus .pending fig-alt="A closed rulebook beside a compass."}
+![](../images/gen/02/rulebook-compass.png){.illus fig-alt="A closed rulebook beside a compass."}
 
 
 **Phronesis** involves:
@@ -260,7 +260,7 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 
 :::: {.columns}
 ::: {.column width="52%"}
-![](../images/gen/02/habit-clay.png){.illus .pending width="40%" fig-alt="Hands shaping clay on a potter's wheel into a vase."}
+![](../images/gen/02/habit-clay.png){.illus width="40%" fig-alt="Hands shaping clay on a potter's wheel into a vase."}
 
 ::: {.box .quote}
 ### Aristotle
@@ -481,7 +481,7 @@ Intellectual virtue requires **effortful practice**:
 
 ## Premise 2a: The Attention Crisis {.build .smaller}
 
-![](../images/gen/02/slot-machine.png){.illus .pending fig-alt="A slot machine whose coin slot is a smartphone."}
+![](../images/gen/02/slot-machine.png){.illus fig-alt="A slot machine whose coin slot is a smartphone."}
 
 **Nicholas Carr**, *The Shallows* [@carr_shallows] and **Jonathan Haidt** [@haidt_anxious_generation]:
 
@@ -504,7 +504,7 @@ When was the last time you read for 30+ minutes without checking your phone?
 
 ## Premise 2b: Outsourcing Memory and Cognition {.build}
 
-![](../images/gen/02/folder-memory.png){.illus .pending fig-alt="A head with an empty brain pointing to a filing cabinet."}
+![](../images/gen/02/folder-memory.png){.illus fig-alt="A head with an empty brain pointing to a filing cabinet."}
 
 **Cognitive offloading**: Using technology as external memory
 
@@ -547,13 +547,13 @@ Two cautions: the effects were modest, and later replication work has been mixed
 :::
 
 ::: {.column width="26%"}
-![](../images/gen/02/echo-chamber.png){.illus .pending width="100%" fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
+![](../images/gen/02/echo-chamber.png){.illus width="100%" fig-alt="A figure in a round room hearing only its own sound bounce back from the walls."}
 :::
 ::::
 
 ## Premise 2d: AI and Intellectual Dependency {.build}
 
-![](../images/gen/02/two-climbers.png){.illus .pending fig-alt="One figure climbs stairs while another rides an escalator beside them."}
+![](../images/gen/02/two-climbers.png){.illus fig-alt="One figure climbs stairs while another rides an escalator beside them."}
 
 **Shannon Vallor** on “moral deskilling” through automation:
 
@@ -631,7 +631,7 @@ Are social media and AI systematically undermining our capacity to develop and e
 
 ## Premise 1: How Moral Virtues Are Cultivated {.build}
 
-![](../images/gen/02/face-to-face.png){.illus .pending fig-alt="Two people face each other across a table, phones lying face down."}
+![](../images/gen/02/face-to-face.png){.illus fig-alt="Two people face each other across a table, phones lying face down."}
 
 **Sherry Turkle**, *Reclaiming Conversation* [@turkle_reclaiming]:
 
@@ -689,7 +689,7 @@ Suler's list is not a list of excuses but of the ordinary restraints in-person l
 :::
 
 ::: {.column width="26%"}
-![](../images/gen/02/mask-crowd.png){.illus .pending width="100%" fig-alt="A masked figure at the head of a crowd pointing at one small figure."}
+![](../images/gen/02/mask-crowd.png){.illus width="100%" fig-alt="A masked figure at the head of a crowd pointing at one small figure."}
 :::
 ::::
 
@@ -707,7 +707,7 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 
 :::: {.columns}
 ::: {.column width="55%"}
-![](../images/gen/02/outrage-megaphone.png){.illus .pending width="30%" fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
+![](../images/gen/02/outrage-megaphone.png){.illus width="30%" fig-alt="A megaphone breathing flames while small heart and thumb shapes fly toward it."}
 
 **Jonathan Haidt** on social media's transformation:
 
@@ -724,7 +724,7 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 
 ## Premise 2d: Dishonesty and Performative Identity {.build}
 
-![](../images/gen/02/curated-frame.png){.illus .pending fig-alt="A polished picture frame held in front of a messy room."}
+![](../images/gen/02/curated-frame.png){.illus fig-alt="A polished picture frame held in front of a messy room."}
 
 Technology enables and encourages **inauthenticity**:
 
@@ -855,7 +855,7 @@ How many of your online “friends” would you call in a genuine crisis?
 
 :::: {.columns}
 ::: {.column width="55%"}
-![](../images/gen/02/funhouse-mirror.png){.illus .pending width="30%" fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
+![](../images/gen/02/funhouse-mirror.png){.illus width="30%" fig-alt="A figure beside a funhouse mirror that reflects a stretched version of them."}
 
 **Algorithmic identity**: You are what the algorithm thinks you are
 
@@ -928,7 +928,7 @@ Should governments regulate social media to protect flourishing, or is this over
 
 ## Did It Work? Australia as a Natural Experiment {.build .dense}
 
-![](../images/gen/02/border-fence.png){.illus .pending fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
+![](../images/gen/02/border-fence.png){.illus fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
 
 Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
 
@@ -975,7 +975,7 @@ The law took effect on 10 December 2025 [@au_social_media_minimum_age_2024], and
 
 ## You Be the Judge: Designing a Phone for a 14-Year-Old {.build}
 
-![](../images/gen/02/phone-switches.png){.illus .pending fig-alt="A phone screen showing nine toggle switches, three switched off."}
+![](../images/gen/02/phone-switches.png){.illus fig-alt="A phone screen showing nine toggle switches, three switched off."}
 
 ::: {.box .case}
 ### The brief
@@ -1048,7 +1048,7 @@ Is it “freedom” to be manipulated by algorithms designed to maximize engagem
 
 ## Objection 2: The Nietzschean Worry {.build .smaller}
 
-![](../images/gen/02/herd-sheep.png){.illus .pending fig-alt="A flock of sheep walking one way and a single sheep going the other way."}
+![](../images/gen/02/herd-sheep.png){.illus fig-alt="A flock of sheep walking one way and a single sheep going the other way."}
 
 ::: {.box .objection}
 ### Nietzsche: Who Decides What Virtue Is?
@@ -1114,5 +1114,5 @@ What practices in your own technological life cultivate virtue? Which cultivate 
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/02/`. The empathy-decline and depression-rise charts are schematic sketches of trends described in the sources, not plots of data.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the phone being picked up, the potted tree, the rulebook and compass, the potter's hands, the slot machine, the head and filing cabinet, the echo chamber, the two climbers, the two people at a table, the masked crowd, the megaphone, the picture frame, the funhouse mirror, the fence, the phone switches, and the flock of sheep) will be generated from the prompts in `chapters/prompts.md`, sheet 02-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the phone being picked up, the potted tree, the rulebook and compass, the potter's hands, the slot machine, the head and filing cabinet, the echo chamber, the two climbers, the two people at a table, the masked crowd, the megaphone, the picture frame, the funhouse mirror, the fence, the phone switches, and the flock of sheep) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 02-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

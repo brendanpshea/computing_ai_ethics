@@ -57,7 +57,7 @@ the slicer writes one `.svg` per cell.
 ## Sheet 01-A
 
 Lecture 1, *The History of Information Technology and Ethics*.
-**Generated with:** not yet generated (fill in the generator and date here once the sheet exists).
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -172,7 +172,7 @@ prompt unchanged.
 ## Sheet 02-A
 
 Lecture 2, *Virtue Ethics and Modern Technology*.
-**Generated with:** not yet generated.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -287,7 +287,7 @@ prompt unchanged.
 ## Sheet 03-A
 
 Lecture 3, *Freedom of Speech in the Digital Age*.
-**Generated with:** not yet generated.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
