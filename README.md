@@ -52,7 +52,7 @@ index.html  Landing page for the published site
 archive/    Previous editions, kept for reference; not built or published
 ```
 
-**`main` is source-only.** The rendered chapters and slide decks are deliberately *not* committed — they are build output that changes on every edit. They are rendered on demand and published to the `gh-pages` branch, which is force-pushed as a single commit each deploy so it never accumulates history either.
+**`main` is source-only.** The rendered chapters and slide decks are deliberately *not* committed — they are build output that changes on every edit. A GitHub Actions workflow renders them and publishes the site on every push to `main`.
 
 The practical consequence: **chapter and slide links only work on the published site**, not when browsing this repository on GitHub. Run a build if you want them locally.
 
@@ -79,13 +79,12 @@ It finds overflow and missing images. It says nothing about prose or facts; **qu
 
 Editing a diagram needs Python with matplotlib, and Graphviz: `python3 scripts/build-diagrams.py 04`. Everything about writing chapters is in [`chapters/README.md`](chapters/README.md).
 
-**Publishing:**
+**Publishing** is automatic: every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which renders the chapters, assembles the site with `scripts/assemble-site.sh`, and deploys it to GitHub Pages (Settings → Pages → Source = GitHub Actions). To redeploy without a change, use *Run workflow* on the Actions tab. To preview exactly what will be published:
 
-```powershell
-.\deploy-pages.ps1               # renders the chapters, then force-pushes the site to gh-pages
+```bash
+./scripts/build-chapters.sh && ./scripts/assemble-site.sh _site
+python3 -m http.server -d _site 8000
 ```
-
-GitHub Pages serves the `gh-pages` branch from the repository root (Settings → Pages → Deploy from a branch).
 
 ---
 
