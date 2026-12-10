@@ -1464,7 +1464,7 @@ house style now asks for (chapters 8–12 use that wording from the start).
 Each file name carries its chapter, so one cut replaces the old files in
 place: `python3 scripts/slice-sheet.py R-A sheet.png --preview`. The slides
 and their alt text do not change.
-**Generated with:** not yet generated; the earlier versions stay in use until it is.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. These sixteen replaced the earlier versions.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
