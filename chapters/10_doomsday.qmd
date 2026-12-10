@@ -16,7 +16,7 @@ Headlines warning that AI could threaten not merely jobs or democratic instituti
 
 ## Before We Begin: Write Down Two Numbers {.build}
 
-![](../images/gen/10/folded-note.png){.illus .pending fig-alt="A sheet of paper folded in half and standing open like a tent, with a pencil beside it."}
+![](../images/gen/10/folded-note.png){.illus fig-alt="A sheet of paper folded in half and standing open like a tent, with a pencil beside it."}
 
 No conferring, no phones. On a scrap of paper:
 
@@ -86,7 +86,7 @@ Unlike ordinary catastrophes (wars, pandemics, economic crashes), existential ri
 
 ## The Superintelligence Argument {.build}
 
-![](../images/gen/10/intelligence-ladder.png){.illus .pending fig-alt="A staircase of five robots, each taller than the one before, with a small arrow on each step pointing up to the next."}
+![](../images/gen/10/intelligence-ladder.png){.illus fig-alt="A staircase of five robots, each taller than the one before, with a small arrow on each step pointing up to the next."}
 
 ::: {.box .argument}
 ### The Intelligence Explosion (Bostrom)
@@ -107,7 +107,7 @@ An AI smart enough to improve its own design could use each improvement to make 
 
 ## Foundational Thesis 1: Orthogonality
 
-![](../images/gen/10/goal-signposts.png){.illus .pending fig-alt="A tall ladder topped with a lantern beside a signpost whose five arrows point in five different directions."}
+![](../images/gen/10/goal-signposts.png){.illus fig-alt="A tall ladder topped with a lantern beside a signpost whose five arrows point in five different directions."}
 
 ::: {.box .concept}
 ### Orthogonality Thesis
@@ -119,7 +119,7 @@ Intelligence (the ability to achieve goals) and the *content* of goals are **ind
 
 ## Foundational Thesis 2: Instrumental Convergence {.build}
 
-![](../images/gen/10/guarded-plug.png){.illus .pending fig-alt="A small robot on a charging pad hugging its power plug with one arm while stacking battery cells with the other."}
+![](../images/gen/10/guarded-plug.png){.illus fig-alt="A small robot on a charging pad hugging its power plug with one arm while stacking battery cells with the other."}
 
 ::: {.box .concept}
 ### Instrumental Convergence Thesis
@@ -171,7 +171,7 @@ Yudkowsky's own position is far more pessimistic than Bostrom's. Most researcher
 
 ## Stuart Russell: The King Midas Problem {.build}
 
-![](../images/gen/10/king-midas.png){.illus .pending fig-alt="A crowned figure reaching out to touch an apple, which turns to gold."}
+![](../images/gen/10/king-midas.png){.illus fig-alt="A crowned figure reaching out to touch an apple, which turns to gold."}
 
 ::: {.box .case}
 ### The King Midas Analogy
@@ -339,7 +339,7 @@ The most substantive critiques of Part I's framing come from philosophers, resea
 
 ## Vallor: The AI Mirror {.smaller .build}
 
-![](../images/gen/10/mirror-robot.png){.illus .pending fig-alt="A hand holds up a mirror in which the reflection is a simple amber robot rather than the hand."}
+![](../images/gen/10/mirror-robot.png){.illus fig-alt="A hand holds up a mirror in which the reflection is a simple amber robot rather than the hand."}
 
 ::: {.box .quote}
 ### Shannon Vallor, *The AI Mirror* (2024)
@@ -389,7 +389,7 @@ Their book turns on a distinction the word "AI" hides. Generative AI genuinely w
 
 ## Stochastic Parrots and the Distraction Argument {.build}
 
-![](../images/gen/10/parrot.png){.illus .pending fig-alt="A parrot on a branch beside a stack of closed books, with a ribbon of plain bars coming from its beak."}
+![](../images/gen/10/parrot.png){.illus fig-alt="A parrot on a branch beside a stack of closed books, with a ribbon of plain bars coming from its beak."}
 
 ::: {.box .objection}
 ### Bender & Gebru — Stochastic Parrots (2021)
@@ -494,7 +494,7 @@ The debate over superintelligence can feel abstract; autonomous weapons are conc
 
 ## What Are Lethal Autonomous Weapons Systems (LAWS)?
 
-![](../images/gen/10/hand-in-the-loop.png){.illus .pending fig-alt="An open human hand held flat above a small drone, both inside a dashed circle that suggests a loop."}
+![](../images/gen/10/hand-in-the-loop.png){.illus fig-alt="An open human hand held flat above a small drone, both inside a dashed circle that suggests a loop."}
 
 ::: {.box .concept}
 ### LAWS — A Spectrum of Autonomy
@@ -618,7 +618,7 @@ The problem is structural, not a matter of reliability: autonomous weapons remov
 
 ## You Be the Judge: Who Is Responsible? {.smaller .build}
 
-![](../images/gen/10/responsibility-ring.png){.illus .pending fig-alt="Five figures seated in a ring, each pointing at the next, around an empty amber chair."}
+![](../images/gen/10/responsibility-ring.png){.illus fig-alt="Four figures seated in a ring, each pointing at the next, around an empty amber chair."}
 
 A loitering munition attacks a retreating fighter with **no human in the loop**. A civilian nearby is killed. An inquiry convenes. Every candidate has a defense.
 
@@ -665,7 +665,7 @@ If every **human** on your list came out near zero, you have just described a ma
 
 ## Case Study: The Kargu-2 in Libya (2020) {.smaller .build}
 
-![](../images/gen/10/loitering-drone.png){.illus .pending fig-alt="A small quadcopter drone flying over low hills, with a dashed amber arc sweeping beneath it as a search pattern."}
+![](../images/gen/10/loitering-drone.png){.illus fig-alt="A small quadcopter drone flying over low hills, with a dashed amber arc sweeping beneath it as a search pattern."}
 
 ::: {.box .case}
 ### The First Autonomous Lethal Attack?
@@ -742,7 +742,7 @@ Every capability on this slide has a legitimate use. Where would you actually **
 
 ## Case Study: The Nerve Agent Experiment (2022) {.smaller .build}
 
-![](../images/gen/10/molecule-dial.png){.illus .pending fig-alt="A ball-and-stick molecule model above a dial whose amber pointer has swung from a green zone to a red zone."}
+![](../images/gen/10/molecule-dial.png){.illus fig-alt="A ball-and-stick molecule model above a dial whose amber pointer has swung from a green zone to a red zone."}
 
 ::: {.box .case}
 ### AI Designs VX Analogs in Hours
@@ -761,7 +761,7 @@ In 2022, researchers at Collaborations Pharmaceuticals published a disturbing re
 
 ## Governance Responses to AI Biosecurity Risk {.smaller .build}
 
-![](../images/gen/10/synthesis-screen.png){.illus .pending fig-alt="DNA strands on a conveyor pass through a scanner arch; one amber strand is held back by a red bar at the exit."}
+![](../images/gen/10/synthesis-screen.png){.illus fig-alt="DNA strands on a conveyor pass through a scanner arch; one amber strand is held back by a red bar at the exit."}
 
 ::: {.box .concept}
 ### Information Hazard
@@ -789,7 +789,7 @@ The existential-risk debate is also a question about how to reason under deep un
 
 ## What Is Longtermism? {.smaller .build}
 
-![](../images/gen/10/long-road.png){.illus .pending fig-alt="A road winding toward a distant sunrise, with many tiny walkers and one amber figure at the front."}
+![](../images/gen/10/long-road.png){.illus fig-alt="A road winding toward a distant sunrise, with many tiny walkers and one amber figure at the front."}
 
 ::: {.box .concept}
 ### Longtermism — MacAskill (2022)
@@ -810,7 +810,7 @@ The arithmetic: if humanity lasts one million years at current population, rough
 
 ## The Expected Value Argument and Pascal's Mugging {.dense .build}
 
-![](../images/gen/10/tiny-odds-huge-stakes.png){.illus .pending fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
+![](../images/gen/10/tiny-odds-huge-stakes.png){.illus fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -862,7 +862,7 @@ Precautionary logic underlies the Future of Life Institute's pause letter (2023)
 
 ## Sunstein: The Precautionary Principle Is Incoherent {.smaller .build}
 
-![](../images/gen/10/fork-both-warned.png){.illus .pending fig-alt="A figure at a fork in a path, with a red warning triangle on each branch."}
+![](../images/gen/10/fork-both-warned.png){.illus fig-alt="A figure at a fork in a path, with a red warning triangle on each branch."}
 
 ::: {.box .objection}
 ### Sunstein's Critique
@@ -946,7 +946,7 @@ Vallor's technomoral virtues from Lecture 2 offer a compass for navigating genui
 
 ## Final Discussion: The $1 Billion Question {.smaller}
 
-![](../images/gen/10/four-jars.png){.illus .pending fig-alt="Four glass jars holding different amounts of coins, with one loose coin hovering above the half-full jar."}
+![](../images/gen/10/four-jars.png){.illus fig-alt="Four glass jars holding different amounts of coins, with one loose coin hovering above the half-full jar."}
 
 ::: {.box .discussion}
 ### Resource Allocation Under Uncertainty
@@ -1027,5 +1027,5 @@ The existential risk debate is partly *empirical* (will AI become catastrophical
 
 **Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course; there are no other diagrams in this chapter.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) will be generated from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

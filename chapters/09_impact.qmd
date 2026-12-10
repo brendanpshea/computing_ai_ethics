@@ -18,7 +18,7 @@ This lecture examines artificial intelligence not merely as software but as a ma
 
 <!-- Cold open. Sets up "Against the Myth of Immaterial Intelligence." -->
 
-![](../images/gen/09/cloud-pointing.png){.illus .pending fig-alt="A faceless figure seen from behind points one arm up at a cloud."}
+![](../images/gen/09/cloud-pointing.png){.illus fig-alt="A faceless figure seen from behind points one arm up at a cloud."}
 
 Everyone point — right now, with an actual finger — in the direction of **the cloud**.
 
@@ -73,7 +73,7 @@ Most discussions of AI treat it as pure information: weightless, placeless, deta
 
 ## Against the Myth of Immaterial Intelligence {.smaller .build}
 
-![](../images/gen/09/data-center-building.png){.illus .pending fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
+![](../images/gen/09/data-center-building.png){.illus fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
 
 Many discussions of AI treat it as if it were pure information: weightless, placeless, and detached from material constraints.
 
@@ -150,7 +150,7 @@ The ethical question is never just "What does the model do?" It is also: **What 
 This structure of immediate, visible benefits and delayed, dispersed, often invisible costs resists individual decision-making, because no individual's choice looks significant in isolation. Hence the need for institutional ethics: collective standards enforced through regulation, procurement policy, reporting requirements, and democratic oversight.
 :::
 
-![](../images/gen/09/query-drops.png){.illus .pending fig-alt="A row of speech bubbles each letting a drop fall into a shared basin whose water line is highlighted."}
+![](../images/gen/09/query-drops.png){.illus fig-alt="A row of speech bubbles each letting a drop fall into a shared basin whose water line is highlighted."}
 
 Many AI harms are **distributed**, **delayed**, and **offloaded**.
 
@@ -204,7 +204,7 @@ No single metric like carbon emissions captures AI's environmental impact, and e
 :::
 
 ::: {.column width="21%"}
-![](../images/gen/09/cooling-tower.png){.pending fig-alt="A cooling tower breathing out vapour, fed by a pipe that ends in a water drop."}
+![](../images/gen/09/cooling-tower.png){ fig-alt="A cooling tower breathing out vapour, fed by a pipe that ends in a water drop."}
 :::
 ::::
 
@@ -245,7 +245,7 @@ The case also carries a warning about evidence. When central Iowa's water utilit
 The rebound effect, also called the Jevons paradox, is a well-documented pattern in which efficiency improvements raise total resource use because cheaper systems get deployed more widely. The upshot is a test for any sustainability claim: if emissions per query fell 40%, ask what happened to the number of queries.
 :::
 
-![](../images/gen/09/rebound-cars.png){.illus .pending fig-alt="A long queue of identical small cars on a road."}
+![](../images/gen/09/rebound-cars.png){.illus fig-alt="A long queue of identical small cars on a road."}
 
 ::: {.box .concept}
 ### Efficiency is not the same as reduction
@@ -276,7 +276,7 @@ Early public discussion focused on the cost of **training** frontier models. But
 :::
 
 ::: {.column width="21%"}
-![](../images/gen/09/bonfire-and-candles.png){.pending fig-alt="One large bonfire beside a long row of small candles."}
+![](../images/gen/09/bonfire-and-candles.png){ fig-alt="One large bonfire beside a long row of small candles."}
 :::
 ::::
 
@@ -290,7 +290,7 @@ One reason AI ethics is politically difficult: the people receiving the **benefi
 
 ## A Climate Case for Skepticism {.build}
 
-![](../images/gen/09/green-billboard.png){.illus .pending fig-alt="A billboard showing a green leaf, with a smoking chimney behind it."}
+![](../images/gen/09/green-billboard.png){.illus fig-alt="A billboard showing a green leaf, with a smoking chimney behind it."}
 
 ::: {.box .objection}
 ### The skeptical view
@@ -375,7 +375,7 @@ Public value depends on who has access to the tools, the data, and the response 
 "AI is an environmental disaster" and "AI will save the climate" are claims about a category containing wildfire detection systems and advertising-copy generators, things with nothing in common but the technique used to build them. Comparative justification is necessary, not sufficient: a system could pass the test in aggregate while the harms fall on one population and the benefits on another.
 :::
 
-![](../images/gen/09/balance-scale.png){.illus .pending fig-alt="A level balance scale with a server rack in one pan and a flame and a small tree in the other."}
+![](../images/gen/09/balance-scale.png){.illus fig-alt="A level balance scale with a server rack in one pan and a flame and a small tree in the other."}
 
 ::: {.box .discussion}
 ### Discussion Question
@@ -511,7 +511,7 @@ The strongest arguments for medical AI usually concern **augmentation**. The str
 
 ## Case Study: Scarcity and Triage {.smaller .build}
 
-![](../images/gen/09/triage-queue.png){.illus .pending fig-alt="A line of figures waiting at a counter that has only two open slots."}
+![](../images/gen/09/triage-queue.png){.illus fig-alt="A line of figures waiting at a counter that has only two open slots."}
 
 Suppose a hospital uses AI to prioritize appointments, flag likely no-shows, and rank patients by risk.
 
@@ -534,7 +534,7 @@ AI may allocate scarce care more efficiently. That is not the same thing as maki
 
 ## You Be the Judge: The Hospital Board {.build}
 
-![](../images/gen/09/hospital-choice.png){.illus .pending fig-alt="One coin on a table between a scanning machine and two figures in long coats."}
+![](../images/gen/09/hospital-choice.png){.illus fig-alt="One coin on a table between a scanning machine and two figures in long coats."}
 
 ::: {.box .case}
 ### One budget line, two proposals
@@ -704,7 +704,7 @@ Public-sector AI almost always claims to improve one corner of the triangle. The
 The algorithm did not create the inequality; it automated and laundered it. Be precise, though, about what automation is responsible for: blaming the algorithm is sometimes accurate and sometimes a way of avoiding the political question.
 :::
 
-![](../images/gen/09/sieve-screening.png){.illus .pending fig-alt="A sieve letting most figures fall through while a few red ones are caught on top."}
+![](../images/gen/09/sieve-screening.png){.illus fig-alt="A sieve letting most figures fall through while a few red ones are caught on top."}
 
 @eubanks_automating_inequality identifies a recurring pattern:
 
@@ -742,7 +742,7 @@ The most consequential questions about AI's social impact may be global rather t
 
 ## The Optimistic Case: AI for Development {.build}
 
-![](../images/gen/09/farmer-phone.png){.illus .pending fig-alt="A figure in a crop field holds up a phone showing a sun and a raincloud."}
+![](../images/gen/09/farmer-phone.png){.illus fig-alt="A figure in a crop field holds up a phone showing a sun and a raincloud."}
 
 Advocates often argue that AI can help reduce poverty by improving:
 
@@ -762,7 +762,7 @@ A mobile agricultural assistant that gives farmers localized weather alerts and 
 
 ## The Structural Critique {.build}
 
-![](../images/gen/09/tethered-house.png){.illus .pending fig-alt="A small house tied by a long cable across a river to a distant tower."}
+![](../images/gen/09/tethered-house.png){.illus fig-alt="A small house tied by a long cable across a river to a distant tower."}
 
 **But development gains depend on underlying power relations.**
 
@@ -785,7 +785,7 @@ If a country gains better AI services but loses control over its data, public in
 Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody became poorer the day the poverty line moved; the count changed because the definition did. That is not a reason to dismiss poverty statistics, but a reason to ask of any headline figure who drew the line, in what currency, and for what year.
 :::
 
-![](../images/gen/09/moving-line.png){.illus .pending fig-alt="A hand pushing the crossbar of a measuring pole upward past a row of figures."}
+![](../images/gen/09/moving-line.png){.illus fig-alt="A hand pushing the crossbar of a measuring pole upward past a row of figures."}
 
 - In 2025 the World Bank raised the extreme-poverty line to \$3.00 per day; on that line about **800 million people** (**roughly 10%** of the global population) live in extreme poverty [@worldbank_poverty_update_2025].
 - On the World Bank's older lines, about **3.5 billion people** (**44%** of the world) lived on less than \$6.85 per day [@worldbank_poverty_planet_2024].
@@ -799,7 +799,7 @@ If AI development reproduces existing hierarchies of infrastructure, capital, an
 
 ## What "AI for Development" Often Leaves Out {.build}
 
-![](../images/gen/09/language-gap.png){.illus .pending fig-alt="A conveyor belt feeding one large round speech bubble into a machine while small odd-shaped bubbles fall off the belt."}
+![](../images/gen/09/language-gap.png){.illus fig-alt="A conveyor belt feeding one large round speech bubble into a machine while small odd-shaped bubbles fall off the belt."}
 
 The optimistic story usually emphasizes applications. The critical story asks about preconditions.
 
@@ -816,7 +816,7 @@ This means that AI can widen dependency even when it improves some services at t
 The sentence in the box is a paraphrase of Sen's central claim in *Development as Freedom*, not a quotation. Output is a proxy; capability is what the proxy stands for. Separate the two and you can ask a question no productivity statistic answers: whether the people an AI system touches end up with more genuine options than before.
 :::
 
-![](../images/gen/09/crossroads.png){.illus .pending fig-alt="A figure holding a compass where a path divides into four."}
+![](../images/gen/09/crossroads.png){.illus fig-alt="A figure holding a compass where a path divides into four."}
 
 ::: {.box .quote}
 ### Amartya Sen
@@ -1026,5 +1026,5 @@ If AI can simultaneously improve medicine, intensify resource use, and deepen in
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/09/`. The supply-chain and value-flow rows are built from the course's step component.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the cloud-pointing figure, the data-center building, the query drops, the cooling tower, the bonfire and candles, the queue of cars, the balance scale, the green billboard, the triage queue, the hospital choice, the sieve, the farmer with a phone, the tethered house, the language gap, the crossroads, and the moving poverty line) will be generated from the prompts published in `chapters/prompts.md`, sheet 09-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the cloud-pointing figure, the data-center building, the query drops, the cooling tower, the bonfire and candles, the queue of cars, the balance scale, the green billboard, the triage queue, the hospital choice, the sieve, the farmer with a phone, the tethered house, the language gap, the crossroads, and the moving poverty line) were generated in December 2026 from the prompts published in `chapters/prompts.md`, sheet 09-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

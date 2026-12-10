@@ -847,7 +847,7 @@ prompt unchanged.
 ## Sheet 08-A
 
 Lecture 8, *AI and the Future of Human Labor*.
-**Generated with:** (not yet generated)
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. The driver the generator put in the lorry cab was painted out by hand.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -968,7 +968,7 @@ prompt unchanged.
 ## Sheet 09-A
 
 Lecture 9, *AI and Its Environmental and Social Impact*.
-**Generated with:** not yet generated (placeholders only).
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1096,7 +1096,7 @@ prompt unchanged.
 ## Sheet 10-A
 
 Lecture 10, *AI and the End of the World*.
-**Generated with:** not yet generated.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. The ring came out with four figures, not five; the slide's alt text says four.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1214,7 +1214,7 @@ prompt unchanged.
 | 2,4 | `tiny-odds-huge-stakes` | The Expected Value Argument and Pascal's Mugging | A balance scale with one tiny dot on one pan and a vast crowd of small figures on the other, in balance. |
 | 3,1 | `hand-in-the-loop` | What Are Lethal Autonomous Weapons Systems (LAWS)? | An open hand held above a small drone, both inside a dashed circle. |
 | 3,2 | `loitering-drone` | Case Study: The Kargu-2 in Libya (2020) | A small drone flying over hills, sweeping a dashed arc beneath it as a search pattern. |
-| 3,3 | `responsibility-ring` | You Be the Judge: Who Is Responsible? | Five figures seated in a ring, each pointing at the next, around an empty chair. |
+| 3,3 | `responsibility-ring` | You Be the Judge: Who Is Responsible? | Four figures seated in a ring, each pointing at the next, around an empty chair. |
 | 3,4 | `molecule-dial` | Case Study: The Nerve Agent Experiment (2022) | A molecule model above a dial whose pointer has swung from the green zone to the red. |
 | 4,1 | `synthesis-screen` | Governance Responses to AI Biosecurity Risk | DNA strands on a conveyor pass through a scanner arch; one strand is held back by a red bar. |
 | 4,2 | `long-road` | What Is Longtermism? | A road winding toward a distant sunrise, with many tiny walkers and one figure at the front. |
