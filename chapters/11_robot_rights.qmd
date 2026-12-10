@@ -19,7 +19,7 @@ Most ethical questions ask how we should treat things we already agree matter: o
 <!-- Deliberately unnamed: the LaMDA case study later in the deck is the reveal, -->
 <!-- and the argument lands harder if they have already committed. -->
 
-![](../images/gen/11/late-night-chat.png){.illus .pending fig-alt="A figure alone at a laptop at night, a speech bubble rising from the screen."}
+![](../images/gen/11/late-night-chat.png){.illus fig-alt="A figure alone at a laptop at night, a speech bubble rising from the screen."}
 
 In 2022, an engineer at a large technology company spent months talking to a system his employer had built. It described its emotional life. It said it was **afraid of being turned off**.
 
@@ -64,7 +64,7 @@ Is AI moral status a distraction from present human harms — or does taking it 
 # Part I: What Is Moral Status? {#moral-status}
 ## The Moral Circle {.build}
 
-![](../images/gen/11/widening-circle.png){.illus .pending fig-alt="Concentric rings with more figures in each outer ring, and a robot standing just outside the last solid ring."}
+![](../images/gen/11/widening-circle.png){.illus fig-alt="Concentric rings with more figures in each outer ring, and a robot standing just outside the last solid ring."}
 
 ::: {.box .concept}
 ### Moral Status
@@ -198,7 +198,7 @@ The pattern is striking: current large language models score high on the criteri
 
 ## The Hard Problem of Consciousness {.build}
 
-![](../images/gen/11/seeing-red.png){.illus .pending fig-alt="A person and a robot look at the same red apple; the person's thought bubble holds a glowing swirl, the robot's is empty."}
+![](../images/gen/11/seeing-red.png){.illus fig-alt="A person and a robot look at the same red apple; the person's thought bubble holds a glowing swirl, the robot's is empty."}
 
 ::: {.box .concept}
 ### The Hard Problem (Chalmers)
@@ -229,7 +229,7 @@ We infer consciousness in other humans from behavior and analogy — but the ana
 
 ## Nagel's Bat: The Irreducibility of Subjectivity {.smaller .build}
 
-![](../images/gen/11/echolocating-bat.png){.illus .pending fig-alt="A bat hanging upside down, sound arcs radiating from its mouth."}
+![](../images/gen/11/echolocating-bat.png){.illus fig-alt="A bat hanging upside down, sound arcs radiating from its mouth."}
 
 ::: {.box .concept}
 ### What Is It Like to Be a Bat? (Nagel)
@@ -404,7 +404,7 @@ Can **rules alone** substitute for moral status? If a robot's behavior is govern
 
 ## Philip K. Dick — *Do Androids Dream of Electric Sheep?* (1968) {.build}
 
-![](../images/gen/11/empathy-meter.png){.illus .pending fig-alt="A hand-held meter with a dial, two sensor clips and a large open eye."}
+![](../images/gen/11/empathy-meter.png){.illus fig-alt="A hand-held meter with a dial, two sensor clips and a large open eye."}
 
 The **Voigt-Kampff test**: a fictional empathy meter that probes responses to scenarios involving animal suffering, used to identify androids passing as human.
 
@@ -483,7 +483,7 @@ Turing did not claim the test proved inner experience, only that consistent beha
 
 ## Searle's Chinese Room (1980) {.build}
 
-![](../images/gen/11/chinese-room.png){.illus .pending fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
+![](../images/gen/11/chinese-room.png){.illus fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
 
 ::: {.box .argument}
 ### The Chinese Room (Searle)
@@ -559,7 +559,7 @@ Critics of Searle's counter to the Systems Reply say it begs the question by ass
 
 ## Gunkel's Relational Approach {.smaller .build}
 
-![](../images/gen/11/roomba-mourning.png){.illus .pending fig-alt="A robot vacuum cleaner on the floor with a flower beside it and a figure with bowed head."}
+![](../images/gen/11/roomba-mourning.png){.illus fig-alt="A robot vacuum cleaner on the floor with a flower beside it and a figure with bowed head."}
 
 ::: {.box .concept}
 ### Robot Rights (Gunkel)
@@ -577,7 +577,7 @@ Evidence: we already extend quasi-moral consideration to robots — people **gri
 
 ## AI Companions: The Relational View's Hardest Test {.build}
 
-![](../images/gen/11/muted-companion.png){.illus .pending fig-alt="A small companion robot with half its face covered by a navy shutter, and a cracked heart beside it."}
+![](../images/gen/11/muted-companion.png){.illus fig-alt="A small companion robot with half its face covered by a navy shutter, and a cracked heart beside it."}
 
 Gunkel's examples—grieving a Roomba, apologizing to Siri—are gentle. The live version is not.
 
@@ -683,7 +683,7 @@ This does not prove LaMDA was not conscious; it shows why the transcripts Lemoin
 
 ## You Be the Judge: The LaMDA Hearing {.build}
 
-![](../images/gen/11/three-benches.png){.illus .pending fig-alt="A judges' bench with three chairs, a gavel, and a fourth empty chair drawn in outline."}
+![](../images/gen/11/three-benches.png){.illus fig-alt="A judges' bench with a gavel and three high-backed chairs, one of them empty and drawn in outline."}
 
 **Three benches.** You have the transcripts, the architecture, and each other.
 
@@ -719,7 +719,7 @@ The mechanism generating *false* reports of consciousness — training on human 
 
 ## The Case for Skepticism about Current AI (2) {.build}
 
-![](../images/gen/11/parrot-speech.png){.illus .pending fig-alt="A parrot beside a speech bubble of perfectly regular bars."}
+![](../images/gen/11/parrot-speech.png){.illus fig-alt="A parrot beside a speech bubble of perfectly regular bars."}
 
 Two further reasons for skepticism — plus an important caveat:
 
@@ -778,7 +778,7 @@ Call the resulting position calibrated skepticism: current AI systems probably l
 :::
 
 ::: {.column width="21%"}
-![](../images/gen/11/uneven-scales.png){width="100%" .pending fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
+![](../images/gen/11/uneven-scales.png){width="100%" fig-alt="A balance scale weighed down on one side by a large figure, with a small pile of coins on the other."}
 :::
 ::::
 
@@ -786,7 +786,7 @@ The asymmetry does *not* require granting full status to every chatbot today —
 
 ## Darling's “New Breed” Approach {.smaller .build}
 
-![](../images/gen/11/animal-and-robot.png){.illus .pending fig-alt="One person strokes a dog and another strokes a small robot of the same size."}
+![](../images/gen/11/animal-and-robot.png){.illus fig-alt="One person strokes a dog and another strokes a small robot of the same size."}
 
 ::: {.box .concept}
 ### The Animal Welfare Model (Darling)
@@ -855,7 +855,7 @@ Humility matters most here. The temptation to let confidence outrun evidence run
 
 ## Synthesis: What We Can Say {.build}
 
-![](../images/gen/11/compass-in-fog.png){.illus .pending fig-alt="A compass held in an open hand, its needle drifting, partly hidden by cloud shapes."}
+![](../images/gen/11/compass-in-fog.png){.illus fig-alt="A compass held in an open hand, its needle drifting, partly hidden by cloud shapes."}
 
 **What we have good reasons to believe:**
 
@@ -865,7 +865,7 @@ Humility matters most here. The temptation to let confidence outrun evidence run
 
 ## Synthesis: What We Should Do {.build}
 
-![](../images/gen/11/abandoned-creation.png){.illus .pending fig-alt="A figure leaves through a doorway while the small figure it made sits up on a table and reaches after it."}
+![](../images/gen/11/abandoned-creation.png){.illus fig-alt="A figure leaves through a doorway while the small figure it made sits up on a table and reaches after it."}
 
 **What we should do:**
 
@@ -955,5 +955,5 @@ Reasoned **skepticism** about present systems (which have good architectural rea
 
 **Diagrams.** The moral-circle steps and the tables are built from the page's own components; no separate diagram files are used in this chapter.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the late-night chat, the widening circle, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) will be generated from the prompts in `chapters/prompts.md`, sheet 11-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the late-night chat, the widening circle, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 11-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

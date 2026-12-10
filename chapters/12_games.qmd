@@ -16,7 +16,7 @@ This lecture explores games, from ancient philosophy to modern video games, as a
 
 ## Before We Begin: The Button {.build}
 
-![](../images/gen/12/the-button.png){.illus .pending fig-alt="A single round button on a pedestal, waiting to be pressed."}
+![](../images/gen/12/the-button.png){.illus fig-alt="A single round button on a pedestal, waiting to be pressed."}
 
 There is a button. Press it and you get, instantly and permanently, **everything you would otherwise have had to work for**:
 
@@ -69,7 +69,7 @@ Games and play appear in every human culture. The Royal Game of Ur, excavated in
 
 ## Play as a Human Universal {.build}
 
-![](../images/gen/12/dice-and-board.png){.illus .pending fig-alt="A pair of dice beside a stone board with rows of shallow hollows."}
+![](../images/gen/12/dice-and-board.png){.illus fig-alt="A pair of dice beside a stone board with rows of shallow hollows."}
 
 Games and play appear in **every human culture**:
 
@@ -132,7 +132,7 @@ Huizinga lived through the Nazi occupation. In 1942 he was interned in the Germa
 
 ## Features of Play {.build .smaller}
 
-![](../images/gen/12/magic-circle.png){.illus .pending fig-alt="A circle drawn on the ground with a figure holding a ball inside it and an ordinary street outside."}
+![](../images/gen/12/magic-circle.png){.illus fig-alt="A circle drawn on the ground with a figure holding a ball inside it and an ordinary street outside."}
 
 Building on Huizinga, Roger Caillois lists the defining features of **play** [@caillois_man_play]:
 
@@ -253,7 +253,7 @@ Rules that **define** the game by **prohibiting efficient means**: you must use 
 
 ## The Golf Example {.build}
 
-![](../images/gen/12/golf-shortcut.png){.illus .pending fig-alt="A ball on a tee, a club, and a hole with a flag; a short straight line runs from ball to hole."}
+![](../images/gen/12/golf-shortcut.png){.illus fig-alt="A ball on a tee, a club, and a hole with a flag; a short straight line runs from ball to hole."}
 
 ::: {.box .case}
 ### The Simplest Example: Golf
@@ -316,7 +316,7 @@ Roger Caillois classified games into four types [@caillois_man_play]:
 
 ::::
 
-![](../images/gen/12/four-kinds-of-play.png){.illus .pending fig-alt="A game controller surrounded by a trophy, dice, a theatre mask and a spiral."}
+![](../images/gen/12/four-kinds-of-play.png){.illus fig-alt="A game controller surrounded by a trophy, dice, a theatre mask and a spiral."}
 
 ::: {.box .alert}
 ### Video Games as Hybrid
@@ -375,7 +375,7 @@ Recognizing when our values have been captured by a simplified scoring system, N
 
 ## Discussion: Is This a Game? {.build}
 
-![](../images/gen/12/idle-game.png){.illus .pending fig-alt="A phone on a bedside table showing a growing stack of coins while its owner sleeps."}
+![](../images/gen/12/idle-game.png){.illus fig-alt="A phone on a bedside table showing a growing stack of coins while its owner sleeps."}
 
 ::: {.box .discussion}
 ### Testing Suits' Definition
@@ -485,7 +485,7 @@ A **moral panic** is a widespread social reaction to a perceived threat, usually
 :::
 
 ::: {.column width="28%"}
-![](../images/gen/12/comic-hearing.png){.pending fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
+![](../images/gen/12/comic-hearing.png){ fig-alt="Three figures behind a long desk, one holding up a thin booklet."}
 :::
 ::::
 
@@ -591,7 +591,7 @@ The diagnosis remains contested, and prevalence estimates vary widely with the c
 
 ## Predatory Design: Loot Boxes {.build}
 
-![](../images/gen/12/loot-crate.png){.illus .pending fig-alt="A closed crate with sparkles above its lid and three coins on the ground in front."}
+![](../images/gen/12/loot-crate.png){.illus fig-alt="A closed crate with sparkles above its lid and three coins on the ground in front."}
 
 ::: {.box .case}
 ### Loot Boxes and Gambling Mechanics
@@ -617,7 +617,7 @@ It is a common error to say that both countries banned loot boxes: only Belgium'
 
 ## You Be the Judge: Is a Loot Box a Slot Machine?
 
-![](../images/gen/12/slot-machine.png){.illus .pending fig-alt="A slot machine with three reels and a side lever."}
+![](../images/gen/12/slot-machine.png){.illus fig-alt="A slot machine with three reels and a side lever."}
 
 ::: {.box .case}
 ### The split decision
@@ -633,7 +633,7 @@ Belgium banned loot boxes as gambling in **2018**. A Dutch ruling went the same 
 
 ## You Be the Judge: The Three Benches
 
-![](../images/gen/12/three-lecterns.png){.illus .pending fig-alt="Three lecterns in a row, holding a gamepad, two small figures, and a scroll."}
+![](../images/gen/12/three-lecterns.png){.illus fig-alt="Three lecterns in a row, holding a gamepad, two small figures, and a scroll."}
 
 **Three benches**: the studio, a parents' group, and the gaming commission that has to write the rule.
 
@@ -717,7 +717,7 @@ Chapter 2 introduced Aristotle's account of virtue: character is formed by habit
 
 Does practice **inside** the magic circle shape character **outside** it?
 
-![](../images/gen/12/worn-path.png){.illus .pending fig-alt="A lawn seen from above with one path worn into it by footsteps in the same places."}
+![](../images/gen/12/worn-path.png){.illus fig-alt="A lawn seen from above with one path worn into it by footsteps in the same places."}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -773,7 +773,7 @@ Shannon Vallor is a philosopher and AI ethicist who holds the Baillie Gifford Ch
 
 ## Cooperative Games as Virtue Laboratories {.build}
 
-![](../images/gen/12/coop-kitchen.png){.illus .pending fig-alt="Two figures at a counter divided by a partition, one passing a steaming pot to the other."}
+![](../images/gen/12/coop-kitchen.png){.illus fig-alt="Two figures at a counter divided by a partition, one passing a steaming pot to the other."}
 
 ::: {.box .pro}
 ### The Positive Case
@@ -816,7 +816,7 @@ Suits' most profound contribution is not the definition of a game but the argume
 
 ## The Grasshopper's Story {.build}
 
-![](../images/gen/12/grasshopper-and-ants.png){.illus .pending fig-alt="A grasshopper with a small stringed instrument resting in the sun beside a line of ants carrying seeds."}
+![](../images/gen/12/grasshopper-and-ants.png){.illus fig-alt="A grasshopper with a small stringed instrument resting in the sun beside a line of ants carrying seeds."}
 
 ::: {.box .case}
 ### The Grasshopper and the Ants — @suits_grasshopper
@@ -836,7 +836,7 @@ His answer: the end of work is **leisure**, and the highest form of leisure is *
 
 ## The Utopian Paradox {.build .smaller}
 
-![](../images/gen/12/utopia-hammock.png){.illus .pending fig-alt="A figure in a hammock while a small robot sets out food beside a chessboard."}
+![](../images/gen/12/utopia-hammock.png){.illus fig-alt="A figure in a hammock while a small robot sets out food beside a chessboard."}
 
 ::: {.box .concept}
 ### Suits' Utopia
@@ -858,7 +858,7 @@ Suits: they **play games**, because games are the **only rational activity remai
 
 ## Life *Is* a Game {.build}
 
-![](../images/gen/12/extra-hurdle.png){.illus .pending fig-alt="A runner about to jump a hurdle while a large hand places another hurdle on the track."}
+![](../images/gen/12/extra-hurdle.png){.illus fig-alt="A runner about to jump a hurdle while a large hand places another hurdle on the track."}
 
 ::: {.box .quote}
 ### Suits [-@suits_grasshopper]
@@ -963,7 +963,7 @@ Human-AI collaboration is itself a new kind of meaningful game.
 
 ## Position 1: The Grasshopper Was Right {.build}
 
-![](../images/gen/12/folding-ribbon.png){.illus .pending fig-alt="A tangled ribbon beside the same ribbon folded into a compact helix."}
+![](../images/gen/12/folding-ribbon.png){.illus fig-alt="A tangled ribbon beside the same ribbon folded into a compact helix."}
 
 ::: {.box .pro}
 ### McGonigal's Optimism
@@ -1072,5 +1072,5 @@ This is the last chapter, and its questions are the ones the whole book has been
 
 **Diagrams.** The process strip and the three response cards are built from slide components; no separate diagram files are used in this chapter.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) will be generated from the prompts in `chapters/prompts.md`, sheet 12-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 12-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
 :::

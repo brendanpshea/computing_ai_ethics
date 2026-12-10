@@ -1224,7 +1224,7 @@ prompt unchanged.
 ## Sheet 11-A
 
 Lecture 11, *Robot Rights and the Moral Status of AI*.
-**Generated with:** not yet generated.
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1346,7 +1346,7 @@ the rest of the prompt unchanged.
 | 2,4 | `chinese-room` | Searle's Chinese Room | A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot. |
 | 3,1 | `muted-companion` | AI Companions: The Relational View's Hardest Test | A small companion robot with half its face covered by a navy shutter, and a cracked heart beside it. |
 | 3,2 | `parrot-speech` | The Case for Skepticism about Current AI (2) | A parrot beside a speech bubble of perfectly regular bars. |
-| 3,3 | `three-benches` | You Be the Judge: The LaMDA Hearing | A judges' bench with three chairs, a gavel, and a fourth empty chair drawn in outline. |
+| 3,3 | `three-benches` | You Be the Judge: The LaMDA Hearing | A judges' bench with a gavel and three high-backed chairs, one of them empty and drawn in outline. |
 | 3,4 | `uneven-scales` | Two Types of Error: The Moral Asymmetry | A balance scale weighed down on one side by a large figure, with a small pile of coins on the other. |
 | 4,1 | `animal-and-robot` | Darling's "New Breed" Approach | One person strokes a dog and another strokes a small robot of the same size. |
 | 4,2 | `bomb-disposal-robot` | alternate: Darling's "New Breed" Approach | A tracked robot with a medal on its arm and flowers in front of it. |
@@ -1356,7 +1356,7 @@ the rest of the prompt unchanged.
 ## Sheet 12-A
 
 Lecture 12, *Games and the Meaning of Life*.
-**Generated with:** (not yet generated)
+**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
