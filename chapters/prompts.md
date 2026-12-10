@@ -62,7 +62,7 @@ the slicer writes one `.svg` per cell.
 ## Sheet 01-A
 
 Lecture 1, *The History of Information Technology and Ethics*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -177,7 +177,7 @@ prompt unchanged.
 ## Sheet 02-A
 
 Lecture 2, *Virtue Ethics and Modern Technology*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -292,7 +292,7 @@ prompt unchanged.
 ## Sheet 03-A
 
 Lecture 3, *Freedom of Speech in the Digital Age*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -410,7 +410,7 @@ prompt unchanged.
 ## Sheet 04-A
 
 Lecture 4, *Intellectual Property in the Digital Age*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -533,7 +533,7 @@ prompt unchanged.
 ## Sheet 05-A
 
 Lecture 5, *The Political Philosophy of Cryptocurrency*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -644,7 +644,7 @@ the rest of the prompt unchanged.
 ## Sheet 06-A
 
 Lecture 6, *Privacy in the Information Age*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -847,7 +847,7 @@ prompt unchanged.
 ## Sheet 08-A
 
 Lecture 8, *AI and the Future of Human Labor*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. The driver the generator put in the lorry cab was painted out by hand.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px). The driver the generator put in the lorry cab was painted out by hand.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -968,7 +968,7 @@ prompt unchanged.
 ## Sheet 09-A
 
 Lecture 9, *AI and Its Environmental and Social Impact*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1096,7 +1096,7 @@ prompt unchanged.
 ## Sheet 10-A
 
 Lecture 10, *AI and the End of the World*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. The ring came out with four figures, not five; the slide's alt text says four.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px). The ring came out with four figures, not five; the slide's alt text says four.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1224,7 +1224,7 @@ prompt unchanged.
 ## Sheet 11-A
 
 Lecture 11, *Robot Rights and the Moral Status of AI*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1356,7 +1356,7 @@ the rest of the prompt unchanged.
 ## Sheet 12-A
 
 Lecture 12, *Games and the Meaning of Life*.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px).
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small
@@ -1491,7 +1491,7 @@ house style now asks for (chapters 8–12 use that wording from the start).
 Each file name carries its chapter, so one cut replaces the old files in
 place: `python3 scripts/slice-sheet.py R-A sheet.png --preview`. The slides
 and their alt text do not change.
-**Generated with:** December 2026 (raster sheet, 2000 px); generator not recorded. These sixteen replaced the earlier versions.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px). These sixteen replaced the earlier versions.
 
 ```text
 Create one square image containing a 4 × 4 grid of sixteen separate small

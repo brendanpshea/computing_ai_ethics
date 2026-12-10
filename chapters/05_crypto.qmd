@@ -1056,5 +1056,5 @@ After considering all arguments, what's your view? Should crypto be banned, regu
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/05/`. The Bitcoin supply chart is computed from the protocol's halving schedule (50 BTC per block, halving every 210,000 blocks, 21 million cap).
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the sunken stone, the barter mismatch, the bank run, the shared ledgers, the hooded figure, the wheelbarrow of cash, the frozen card, the distant bank, the roller coaster, the cooling tower, the onion, the three benches, the tulip bubble, and the death spiral) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 05-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

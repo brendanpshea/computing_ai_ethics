@@ -1211,5 +1211,5 @@ How would *you* define artificial intelligence—and does your definition commit
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/07/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were generated (Google Gemini, December 2026) from the prompts published in `chapters/prompts.md`, sheet 07-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheet 07-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

@@ -1372,5 +1372,5 @@ Which of these thinkers or concepts will matter most as we move into AI, privacy
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/01/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the clay tablet, Theuth and Thamus, the elixir bottle, the stele and grain, the printing press, the book and house, the burning page, the gatekeeper, the pamphlet flood, the telegraph key, the cable ship, the telescreen, the lonely listener, the open web, the toll gates, and the basket of phones) were generated in December 2026 from the prompts in `chapters/prompts.md`, sheet 01-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the clay tablet, Theuth and Thamus, the elixir bottle, the stele and grain, the printing press, the book and house, the burning page, the gatekeeper, the pamphlet flood, the telegraph key, the cable ship, the telescreen, the lonely listener, the open web, the toll gates, and the basket of phones) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 01-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::
