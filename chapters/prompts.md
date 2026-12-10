@@ -867,7 +867,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -897,11 +898,12 @@ Row 1
 4. A sturdy wooden chair standing on a low plinth beside a small hourglass
    that has run out: the chair is amber, the hourglass is navy outline.
 Row 2
-5. A figure in a cap leaning forward at a conveyor belt where an amber bolt
-   is being tightened with a large spanner, a small gear wheel visible
-   behind the figure's back.
-6. A figure seated at a small desk behind a tall stack of identical sheets
-   of paper, one hand holding an amber stamp raised above the top sheet.
+5. A figure in a cap leaning forward at a conveyor belt where an amber bolt is
+   being tightened with a large spanner, a small gear wheel visible behind the
+   figure's back. The figure has a long ponytail under the cap.
+6. A figure seated at a small desk behind a tall stack of identical sheets of
+   paper, one hand holding an amber stamp raised above the top sheet. The
+   figure is broad and round-shouldered with short curly hair.
 7. A road toll booth seen from the front with its barrier arm raised and an
    amber post-mounted sensor on the roof; the booth window is empty.
 8. A large lorry seen from the side with an amber cab, a clear empty
@@ -912,20 +914,23 @@ Row 3
    hand pointing at the top, a thin line running from the wristband to a
    small box with a single blinking light.
 10. A figure standing beside a conveyor belt holding one finger over a large
-    green button, while a boxy machine on the belt has an amber lamp lit,
-    and the figure's hands are otherwise empty.
-11. A figure riding a bicycle along a gentle hill, the front wheel replaced
-    by a large amber gear wheel, with two small speed lines behind.
+    green button, while a boxy machine on the belt has an amber lamp lit, and
+    the figure's hands are otherwise empty. The figure is slight, with
+    shoulder-length hair.
+11. A figure riding a bicycle along a gentle hill, the front wheel replaced by
+    a large amber gear wheel, with two small speed lines behind. The rider has
+    long hair streaming back.
 12. Two figures sharing one drawing table: one human, one a small rounded
-    robot, both leaning over the same sheet where an amber line is being
-    drawn together.
+    robot, both leaning over the same sheet where an amber line is being drawn
+    together. The human has a bun of hair on top of the head.
 Row 4
 13. A tidy office desk seen from the front with an in-tray stacked high, a
     small meeting table beside it, and three identical doors on the wall
     behind, the middle door picked out in amber.
-14. Three floating lounge chairs hovering just above the ground, each with
-    a round figure sunk in the cushions holding a cup, with a small boxy
-    tracked robot below, an amber light on its head.
+14. Three floating lounge chairs hovering just above the ground, each with a
+    round figure sunk in the cushions holding a cup, with a small boxy tracked
+    robot below, an amber light on its head. The three figures differ: one
+    with long hair, one with a beard, one with a high bun.
 15. A traditional paintbrush crossed with an old box camera, the camera's
     lens in amber, both resting on a small artist's easel.
 16. A single framed landscape painting in amber, with a tall stack of
@@ -983,7 +988,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1002,9 +1008,10 @@ writing, use plain horizontal bars or abstract square glyph-like blocks.
 THE SIXTEEN DRAWINGS, left to right, top row first:
 
 Row 1
-1. A simple faceless figure seen from behind, one arm raised, pointing up at
-   a fluffy cloud outline; the cloud is filled amber and the figure and
-   everything else are navy outline on the off-white background.
+1. A simple faceless figure seen from behind, one arm raised, pointing up at a
+   fluffy cloud outline; the cloud is filled amber and the figure is filled
+   navy and everything else is navy outline on the off-white background. The
+   figure has shoulder-length hair.
 2. A plain windowless rectangular building with a flat roof, a short fence
    in front drawn as a simple lattice, a small amber door, a tall power
    pylon beside it, and two small rooftop cooling units with wavy vapour
@@ -1027,18 +1034,21 @@ Row 2
    on an off-white panel, with a factory chimney behind it and a plume of
    smoke rising from the chimney, the smoke plume drawn in amber.
 Row 3
-9. A queue of five identical faceless figures standing in line in front of a
-   counter with a small amber ticket window; the counter has only two open
-   slots, and the last figure in the line is drawn in brick red.
-10. A table with a single large amber coin in the middle; on its left a
-    boxy scanning machine with a round opening, on its right two simple
-    figures in long coats standing side by side.
+9. A queue of five faceless figures standing in line in front of a counter
+   with a small amber ticket window; the counter has only two open slots, and
+   the last figure in the line is drawn in brick red. The five differ in
+   height and build: one tall and thin, one short and round, one with long
+   hair, one with a head covering, one leaning on a walking stick.
+10. A table with a single large amber coin in the middle; on its left a boxy
+    scanning machine with a round opening, on its right two simple figures in
+    long coats standing side by side. One is tall with a ponytail, the other
+    shorter and stocky with short hair.
 11. A large round sieve held at an angle above a gap: most of the small
     circles and figures pass through the mesh and fall, while a handful of
     brick-red figures are caught on top of it; the sieve rim is amber.
 12. A faceless figure standing in a field of crop rows, holding up a
-    smartphone that shows a simple sun-and-raincloud picture, with the sun
-    in amber.
+    smartphone that shows a simple sun-and-raincloud picture, with the sun in
+    amber. The figure wears a wide-brimmed hat.
 Row 4
 13. A small house on the left with a long cable running from its roof across
     a wide river to a single tall tower on the far bank; the cable is amber.
@@ -1047,9 +1057,9 @@ Row 4
     is going in neatly, while several small odd-shaped bubbles have fallen
     off the belt onto the ground.
 15. A faceless figure standing where a path divides into four, each branch
-    leading to a different small object in the distance (a house, a
-    sprouting plant, a book, a cross-shaped medical sign), the figure
-    holding a small amber compass.
+    leading to a different small object in the distance (a house, a sprouting
+    plant, a book, a cross-shaped medical sign), the figure holding a small
+    amber compass. The figure has a long braid down its back.
 16. A tall measuring pole with a sliding crossbar drawn in amber, which a
     hand is pushing upward; a row of identical small faceless figures of
     different heights stands beside the pole, and the figures now under the
@@ -1107,7 +1117,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1139,8 +1150,9 @@ Row 1
    its chest and the other arm stacking battery cells beside it, with an amber
    lightning bolt on the plug.
 Row 2
-5. A crowned figure reaching out one hand to touch an apple, the apple and
-   the fingertips turning solid amber with two small sparkle marks.
+5. A crowned figure reaching out one hand to touch an apple, the apple and the
+   fingertips turning solid amber with two small sparkle marks. The figure has
+   long hair under the crown.
 6. A hand mirror held up by a human hand; in the mirror the reflection is a
    simple rounded robot silhouette in amber, while the hand itself is navy.
 7. A parrot perched on a branch in navy and green, with a stack of three
@@ -1159,7 +1171,8 @@ Row 3
 11. Five identical plain chairs arranged in a ring, each with a faceless
     seated figure in a different palette colour, every figure pointing one arm
     at the next figure's chair, the arrows going round the ring, and an amber
-    empty chair at the centre.
+    empty chair at the centre. The five differ in build and hair: tall, short,
+    broad, slight, one with long hair and one with a bun.
 12. A ball-and-stick molecule model of navy and blue spheres on rods, above a
     large round dial; the dial's pointer, in amber, has been swung from a
     green zone on its left to a brick-red zone on its right.
@@ -1173,7 +1186,8 @@ Row 4
 15. A single figure standing at a fork in a path; both branches are marked
     with a brick-red warning triangle, one branch leading to a small amber
     hospital-cross shape and the other to a small amber leaf, the figure
-    unable to decide.
+    unable to decide. The figure has short curly hair and uses a walking
+    stick.
 16. Four tall glass jars side by side holding different amounts of amber
     coins, one nearly empty, one half full, one nearly full and one full,
     with a single loose coin hovering above the half-full jar.
@@ -1230,7 +1244,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1249,32 +1264,37 @@ writing, use plain horizontal bars or abstract square glyph-like blocks.
 THE SIXTEEN DRAWINGS, left to right, top row first:
 
 Row 1
-1. A figure seated alone at a desk late at night in front of a laptop, a
-   small crescent moon in the window behind, with a speech bubble made of
-   horizontal bars rising from the screen and one bar in amber.
+1. A figure seated alone at a desk late at night in front of a laptop, a small
+   crescent moon in the window behind, with a speech bubble made of horizontal
+   bars rising from the screen and one bar in amber. The figure has long hair
+   tied back.
 2. Four concentric rings drawn as a target, the innermost ring holding one
    small figure, each outer ring holding more small figures, the outermost
-   ring dashed and holding a small amber round robot standing just outside
-   the last solid ring.
+   ring dashed and holding a small amber round robot standing just outside the
+   last solid ring. The small figures vary in height and build, some with long
+   hair, one using a wheelchair.
 3. A round robot vacuum cleaner stopped on a floor with a small amber flower
-   laid beside it and a figure standing next to it with bowed head.
+   laid beside it and a figure standing next to it with bowed head. The figure
+   is elderly and stooped, with a bun of hair.
 4. A bat hanging upside down on a branch with three curved amber sound arcs
    radiating from its mouth towards the right.
 Row 2
 5. Two side-by-side scenes sharing one red apple: on the left a figure looks
    at the apple and a thought bubble above them holds an amber swirl; on the
    right a simple robot looks at the same apple and its thought bubble is
-   empty and outlined only.
+   empty and outlined only. The figure has shoulder-length hair.
 6. A simple figure walking out through an open doorway on the right, one hand
    on the door, leaving behind on a laboratory table a small amber humanoid
-   figure that sits up and reaches an arm towards the door.
+   figure that sits up and reaches an arm towards the door. The figure has a
+   long ponytail.
 7. A hand-held meter with a round dial and an amber needle, two thin wires
    running from it to small sensor clips, and a large open eye drawn above
    the dial.
 8. A closed room seen in cutaway from the front: a figure sits inside at a
    desk with a large open book, a slip of paper covered in abstract square
    glyphs comes in through a slot on the left wall, and another slip goes out
-   through a slot on the right wall; the slip going out is amber.
+   through a slot on the right wall; the slip going out is amber. The figure
+   has short curly hair.
 Row 3
 9. A small round companion robot with a friendly simple face on a phone-like
    screen, one half of its face covered by a plain navy shutter sliding in
@@ -1292,7 +1312,8 @@ Row 3
 Row 4
 13. A figure on the left gently stroking a dog, and a figure on the right
     gently stroking a small rounded robot of the same size as the dog, the
-    robot's body amber.
+    robot's body amber. The left figure is tall with long hair; the right
+    figure is shorter and broad with short hair.
 14. A small tracked bomb-disposal robot with a gripper arm, an amber ribbon
     medal hanging from its arm, and a small bouquet of flowers resting in
     front of its tracks.
@@ -1355,7 +1376,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
@@ -1383,8 +1405,9 @@ Row 1
    hollows, the board in mid blue and one die in amber, resting on a flat
    ground line.
 3. A wide thin circle drawn on the ground in amber, seen at a slight angle:
-   inside it a simple figure holds a ball; outside it, a few navy paving
-   lines and a small kerb mark show an ordinary street.
+   inside it a simple figure holds a ball; outside it, a few navy paving lines
+   and a small kerb mark show an ordinary street. The figure is a child with
+   two short pigtails.
 4. A small putting green seen from the side: a flag in a hole at the right,
    a ball on a tee at the far left, a golf club leaning in the middle; a
    short dashed straight amber line runs directly from the ball to the hole,
@@ -1398,7 +1421,8 @@ Row 2
    grows taller bar by bar.
 7. A stern seated row of three figures behind a long raised desk, a stack of
    thin booklets on the desk, the top booklet amber and held up by one of the
-   figures; all faces blank.
+   figures; all faces blank. The three differ: one tall with a bun, one broad
+   with short hair, one slight with long hair.
 8. A closed wooden treasure-style crate with a plain amber latch and a few
    small sparkle marks above its lid, with three plain circles (coins) on the
    ground in front of it.
@@ -1408,13 +1432,15 @@ Row 3
    square, triangle), and a side lever in amber.
 10. Three identical lecterns in a row on a low stage: a plain gamepad lies on
     the left one, a pair of small figures stands behind the middle one, and an
-    amber rolled scroll lies on the right one.
+    amber rolled scroll lies on the right one. The pair differ: one tall with
+    long hair, one shorter and stocky.
 11. A lawn seen from above with a single worn path in amber looping across it
     from one edge to the other, and a few navy footprints along the path, all
     stepping in the same places.
 12. Two simple figures at a kitchen counter divided by a low partition: one
     hands a pot in amber across the partition to the other, who reaches out to
-    take it; plain steam lines rise from the pot.
+    take it; plain steam lines rise from the pot. One is tall and thin with a
+    ponytail, the other short and round with cropped hair.
 Row 4
 13. A tangled ribbon in mid blue on the left and, on the right, the same
     ribbon folded into a compact helix shape, with its end loop in amber and
@@ -1424,10 +1450,11 @@ Row 4
     carrying grain seeds, the largest seed amber.
 15. A figure reclining in a hammock between two trees, a small rounded robot
     placing a plate of food on a table beside it, and a chessboard with a few
-    pieces on the table; the chessboard is amber.
+    pieces on the table; the chessboard is amber. The figure has long hair
+    hanging over the side of the hammock.
 16. A running track seen from the side with a simple runner about to jump a
     low hurdle; a large amber hand comes down from the top edge of the drawing
-    and places one more hurdle on the track ahead.
+    and places one more hurdle on the track ahead. The runner has a ponytail.
 ```
 
 **SVG variant.** Replace the first sentence with: "Output a single SVG file,
@@ -1484,7 +1511,8 @@ with no specific ethnicity, age or gender, never resembling any real person.
 Fill every human figure with solid navy or slate blue, never white or any
 skin tone, unless its description gives it another colour. Where a drawing
 has more than one figure, vary the silhouettes (different builds, heights and
-hair shapes) unless the description asks for identical figures.
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
 Robots are simple rounded shapes, neither cute mascots nor menacing. Each
 drawing is one clear idea that reads instantly at thumbnail size, centred in
 its cell, with generous empty margin around it.
