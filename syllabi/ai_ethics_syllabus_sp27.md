@@ -141,6 +141,8 @@ All four graded assessments (Exams 1 & 2 and Essays 1 & 2) are completed in D2L 
 
 **System Requirements:** A computer (Windows or Mac) with webcam and microphone, a second device with a camera (such as a phone or tablet), stable internet connection, and a quiet, well-lit private space for 70 uninterrupted minutes. **The second device is required:** you cannot take the essays or exams without it. Make sure you have one, and that it works, before the practice run in Week 1.
 
+**If you don't have a second device or a private space:** loaner devices are available, and so are campus computer labs with webcams. Email me before the practice run in Week 1, or as soon as your situation changes, so that everything is arranged before the first graded assessment.
+
 **Testing Accommodations:** If you have an approved accommodation plan through Disability Support Services (such as extended time, screen reader compatibility, alternative testing environments, or assistive hardware), please contact me during Week 1 so accommodation settings can be configured in D2L prior to the first assessment.
 
 ### Plagiarism and Academic Integrity

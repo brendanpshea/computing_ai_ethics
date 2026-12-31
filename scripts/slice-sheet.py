@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cut a generated 4x4 illustration sheet into the 16 files a deck uses.
+"""Cut a generated 4x4 (or 5x5) illustration sheet into the files a deck uses.
 
     python3 scripts/slice-sheet.py 07-A path/to/sheet.png      # raster sheet
     python3 scripts/slice-sheet.py 07-A path/to/sheet.svg      # vector sheet
@@ -13,7 +13,7 @@ file names are written `NN/name` (the redo sheet R-A) writes each cell into
 that chapter's folder instead.
 
 Raster sheets are cut on the empty background bands between cells, found by
-scanning for rows/columns with no ink near the expected 25/50/75% lines. Image
+scanning for rows/columns with no ink near the evenly spaced lines. Image
 models do not hold a grid exactly, so an even split would clip drawings; if no
 clean band is found for a cut, the even position is used and a warning printed
 -- look at the --preview before committing.
@@ -49,16 +49,17 @@ def cells_for(sheet):
     out = []
     for r, c, name in re.findall(r"^\|\s*(\d)\s*,\s*(\d)\s*\|\s*`((?:\d\d/)?[\w-]+)`", m.group(0), re.M):
         out.append((int(r), int(c), name))
-    if len(out) != 16 or {(r, c) for r, c, _ in out} != {(r, c) for r in range(1, 5) for c in range(1, 5)}:
-        sys.exit(f"Sheet {sheet}: expected 16 table rows covering 1,1 .. 4,4; found {len(out)}")
+    k = round(len(out) ** 0.5)
+    if k not in (4, 5) or sorted((r, c) for r, c, _ in out) != [(r, c) for r in range(1, k + 1) for c in range(1, k + 1)]:
+        sys.exit(f"Sheet {sheet}: expected a full 4x4 or 5x5 table; found {len(out)} rows")
     return out
 
 
-def find_cuts(ink, n):
-    """Positions of the 3 interior cuts along one axis. ink: 1-D bool, True = has drawing."""
+def find_cuts(ink, n, k_cells):
+    """Positions of the interior cuts along one axis. ink: 1-D bool, True = has drawing."""
     cuts = []
-    for k in (1, 2, 3):
-        expect, win = k * n // 4, n // 10
+    for k in range(1, k_cells):
+        expect, win = k * n // k_cells, 4 * n // (10 * k_cells)
         best, run_start = None, None
         for i in range(max(1, expect - win), min(n - 1, expect + win) + 1):
             if not ink[i]:
@@ -83,8 +84,9 @@ def slice_raster(path, cells, outdir, preview):
     a = np.asarray(im).astype(int)
     bg = np.median(np.concatenate([a[:8].reshape(-1, 3), a[-8:].reshape(-1, 3)]), axis=0)
     ink = (np.abs(a - bg).sum(axis=2) > 40)
-    xs = find_cuts(ink.mean(axis=0) > 0.004, im.width)
-    ys = find_cuts(ink.mean(axis=1) > 0.004, im.height)
+    k = max(r for r, _, _ in cells)
+    xs = find_cuts(ink.mean(axis=0) > 0.004, im.width, k)
+    ys = find_cuts(ink.mean(axis=1) > 0.004, im.height, k)
     for r, c, name in cells:
         box = (xs[c - 1], ys[r - 1], xs[c], ys[r])
         sub = ink[box[1]:box[3], box[0]:box[2]]
@@ -121,8 +123,9 @@ def slice_svg(path, cells, outdir):
     if not m:
         sys.exit("SVG sheet has no viewBox; ask the generator for one (see prompts.md)")
     x0, y0, w, h = map(float, m.groups())
+    k = max(r for r, _, _ in cells)
     for r, c, name in cells:
-        vb = f'viewBox="{x0 + (c - 1) * w / 4:g} {y0 + (r - 1) * h / 4:g} {w / 4:g} {h / 4:g}"'
+        vb = f'viewBox="{x0 + (c - 1) * w / k:g} {y0 + (r - 1) * h / k:g} {w / k:g} {h / k:g}"'
         cell = svg[:m.start()] + vb + svg[m.end():]
         cell = re.sub(r'(<svg[^>]*?)\s(width|height)="[^"]*"', r"\1", cell)
         cell = re.sub(r'(<svg[^>]*?)\s(width|height)="[^"]*"', r"\1", cell)

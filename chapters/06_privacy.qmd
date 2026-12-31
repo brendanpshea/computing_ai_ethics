@@ -1076,7 +1076,7 @@ You know this case from the inside. In this course, exams and essays are recorde
 ### What does it cost?
 
 - A camera in your **home**, not a classroom
-- You need two devices and a private room
+- You need two devices and a private place
 - Being watched can make it harder to think
 :::
 :::
@@ -1085,7 +1085,7 @@ You know this case from the inside. In this course, exams and essays are recorde
 **Contextual integrity**: a classroom has always had a teacher watching. What is **different** here: who sees, what they see, or how long it is kept?
 
 ::: {.prose}
-The software, Respondus Monitor, records the session, and an automated system marks moments that look unusual. No one from the company watches live. According to the company, only instructors see the results, the college owns the recordings, and the college sets how long they are kept [@respondus_privacy]. A flag is a suggestion to look. It is not a finding that someone cheated.
+The software, Respondus Monitor, records the session, and an automated system marks moments that look unusual. No one from the company watches live. According to the company, only instructors see the results, the college owns the recordings, and the college sets how long they are kept [@respondus_privacy]. A flag is a suggestion to look. It is not a finding that someone cheated. Students in this course who lack a second device or a private place can use a loaner device or a campus lab with webcams. That answers part of the fairness worry, though not all of it: a trip to campus costs time that other students do not have to spend.
 :::
 
 ## Who Gets Flagged? {.build}
@@ -1122,7 +1122,7 @@ In 2022 a federal judge called a **public** university's scan of a student's bed
 
 - **Keep it**: two cameras for everyone
 - **Loosen it**: one camera, no recording of the room
-- **Offer a choice**: cameras at home, or a proctored room on campus
+- **Offer a choice**: cameras at home, or a person watching on campus
 - **Drop it**: open-book essays, and trust
 
 ::: {.box .discussion}

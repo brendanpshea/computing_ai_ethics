@@ -54,7 +54,8 @@ the slicer writes one `.svg` per cell.
   slate blue, in varied silhouettes, read as nobody in particular. The House
   style paragraph says so from sheet 08 on; sheet R-A redoes the earlier
   drawings where it mattered most.
-- Sixteen cells exactly. If a deck needs fewer, use the spare cells for
+- Sixteen cells exactly, or twenty-five for a 5 × 5 sheet; the slicer counts the
+  table rows. If a deck needs fewer, use the spare cells for
   alternates of the drawings most likely to come out wrong.
 
 ---
@@ -1603,3 +1604,182 @@ Row 4
 | 4,3 | `06/four-doors` | Ch. 6: You Be the Judge: The Attorney General's Options | A faceless figure seated at a desk facing four tall closed doors in a row, the second door amber and the others navy. |
 | 4,4 | `07/zombie-twins` | Ch. 7: David Chalmers and Consciousness | Two identical figures; one has a light glowing in its head, the other does not. |
 
+---
+
+## Sheet S27-A
+
+Spring 2027 sheet: **twenty-five** drawings, a 5 × 5 grid, for slides in
+chapters 3 and 5–12 that had room for a picture and none. Most are on slides
+written in December 2026. Ask for the largest output available (at least
+2500 px: each cell is one twenty-fifth of the sheet). Each file name carries
+its chapter: `python3 scripts/slice-sheet.py S27-A sheet.png --preview`.
+**Generated with:** not yet generated.
+
+The slides do not point at these files yet, so nothing is broken meanwhile.
+Once the files exist, add each image under its slide's title with the alt text
+below. All were tested for fit at the normal size, except `08/missing-rung` and
+`08/poisoned-letter`, which need `width="16%"`, and `10/loop-robots`, a spare.
+
+```text
+Create one square image containing a 5 × 5 grid of twenty-five separate small
+spot illustrations, for use as individual pictures on university lecture
+slides about the ethics of computing and artificial intelligence.
+
+HOUSE STYLE (identical for all twenty-five): flat editorial vector illustration,
+in the manner of a modern textbook or a broadsheet newspaper explainer.
+Simple geometric shapes with clean, even outlines of medium weight in deep
+navy. Flat fills only: no gradients, no shading, no texture, no drop shadows,
+no 3D rendering, no photorealism. A strict limited palette: deep navy
+#1E3A5F, warm amber #D4880A, mid blue #1A4A7A, muted green #2E7D32, brick red
+#B93226, and white, on a warm off-white background #FBFAF7. Amber is the
+accent: use it for the single most important object in each drawing. People,
+where they appear, are simple, friendly, faceless or near-faceless figures
+with no specific ethnicity, age or gender, never resembling any real person.
+Fill every human figure with solid navy or slate blue, never white or any
+skin tone, unless its description gives it another colour. Where a drawing
+has more than one figure, vary the silhouettes (different builds, heights and
+hair shapes) unless the description asks for identical figures. Follow each
+drawing's own note about a figure's build or hair.
+Robots are simple rounded shapes, neither cute mascots nor menacing. Each
+drawing is one clear idea that reads instantly at thumbnail size, centred in
+its cell, with generous empty margin around it.
+
+FORMAT: the whole image has one continuous flat off-white background,
+#FBFAF7, with no frames, panels, borders, boxes, dividing lines or grid lines
+drawn anywhere. The twenty-five drawings sit in five evenly spaced rows of five,
+all the same size, each occupying about two thirds of the width of its cell,
+so that a wide band of empty background separates every drawing from its
+neighbours and from the edges of the image. No drawing touches or overlaps
+another. ABSOLUTELY NO TEXT: no words, letters, numbers, labels, captions,
+signatures, watermarks, or writing-like marks anywhere, including on screens,
+books, signs and paper inside the drawings. Where a drawing needs to suggest
+writing, use plain horizontal bars or abstract square glyph-like blocks.
+
+THE TWENTY-FIVE DRAWINGS, left to right, top row first:
+
+Row 1
+1. Three figures of different builds standing in front of one large closed
+   vault door seen from the front: the left one, in brick red, holds a
+   crowbar; the middle one, in green, holds a clipboard; the right one, in
+   navy, holds up a glowing amber lantern.
+2. A small camera with a solar panel on a tall roadside pole, with a flat
+   amber cone of view falling on a simple navy car driving past; the car has a
+   completely blank white licence plate.
+3. A student in navy with short curly hair sitting at a desk and writing on a
+   laptop, seen from the side; a phone on a small stand at the desk's edge
+   points at the desk, and two flat amber cones of view, one from the laptop
+   and one from the phone, meet on the student.
+4. A tall wall of closed navy filing drawers with one single drawer in amber
+   hanging open, and a student in slate blue with a backpack standing in front
+   of it, pointing at the open drawer with one hand and holding a sealed
+   envelope in the other.
+5. Two identical small rounded robots side by side: the left one walks out
+   through a wide open garden gate; the right one stands still behind an
+   identical closed gate with a large amber padlock.
+Row 2
+6. Two sheets of paper that are exactly identical, each with the same plain
+   horizontal bars and the same blank round portrait outline; a simple robot
+   arm lifts the left sheet up toward a high shelf and an amber arrow pushes
+   the right sheet down toward a low shelf.
+7. A single high counter with an amber bell on top. A tall figure in navy
+   reaches the bell easily; beside it a figure in slate blue seated in a
+   wheelchair reaches up and cannot reach the bell. Both are the same distance
+   from the counter.
+8. Two round archery targets on stands side by side: an amber arrow sits
+   exactly in the centre of the left target, whose centre is drawn as a plain
+   gold coin; the right target, whose centre is drawn as a simple green heart,
+   has no arrow in it.
+9. A line of four varied figures in navy and slate blue holding folders,
+   waiting at a waist-high turnstile; a small rounded robot beside the
+   turnstile holds up one flat amber palm to stop the first person, and an
+   empty office chair stands beyond the turnstile.
+10. A judge in a navy robe, seen from behind, sitting at a bench and looking
+   at a large round dial with an amber needle and no numbers; a small cluster
+   of simple houses stands to the left of the dial and a different small
+   cluster of apartment blocks to the right.
+Row 3
+11. A tall navy ladder leaning against a wall with its three lowest rungs
+   missing, leaving a wide gap; a small figure in slate blue with a ponytail
+   stands at its foot and reaches up toward the lowest remaining rung, which
+   is amber and too high.
+12. A figure in navy with a bun holding out a ring of several navy keys to a
+   small rounded robot with one open hand, while holding one large amber key
+   behind their own back.
+13. A small rounded robot standing alone in a wooden courtroom dock, and
+   beside it a figure in navy with a briefcase tiptoeing away toward the edge;
+   a single amber spotlight shape on the floor falls on the tiptoeing figure
+   and not on the robot.
+14. A small rounded robot at a desk holding up an open letter that has plain
+   horizontal bars on it; on the back of the letter, hidden from the robot but
+   visible to us, an amber fishhook hangs on a line that leads up and out of
+   the drawing.
+15. A small rounded robot behind a shop counter cheerfully handing out a
+   stream of amber coins to three varied figures in line, each carrying an
+   already bulging sack; a manager in slate blue sleeps in a chair at the far
+   side.
+Row 4
+16. A tall radio tower with curved signal arcs, and in front of it a single
+   large amber studio microphone on a stand with one figure on each side of
+   it, the left one in navy leaning back and the right one in slate blue with
+   long hair stepping up to speak.
+17. A tall tower of stacked coins with a cut-away side showing that it is
+   empty inside; at the back, a navy hand reaches in and takes out the last
+   amber coin while the tower begins to lean.
+18. A conveyor belt carrying a rapid row of identical papers under an amber
+   automatic stamp; beside it a single figure in slate blue, an older person
+   with a cane, stands with one hand raised, waiting to speak to an empty
+   service window.
+19. Two identical large control levers side by side on a plain navy panel: a
+   human hand in slate blue firmly holds the left lever; the right lever, in
+   amber, is tilted forward with no hand on it.
+20. A rope bridge over a deep gap, with fog hiding its far end; a figure in
+   navy with a backpack holds the rope post and carefully tests the first
+   plank, drawn in amber, with one foot.
+Row 5
+21. A teenager in slate blue with messy hair lying on their stomach on a bed,
+   smiling at a phone propped on the pillow; the phone shows a simple rounded
+   robot face in amber, and a crescent moon hangs in a small window.
+22. A small rounded robot with a large amber speech bubble that is empty
+   except for a simple heart shape; a tube runs from the back of the robot
+   down into a tall pile of navy books behind it.
+23. A figure in navy sitting on the floor holding a game controller whose
+   amber cable winds once loosely around them; beside them an untouched plate
+   of food and, in a doorway, a friend in slate blue waiting with a ball under
+   one arm.
+24. Two figures side by side, the left one in green kneeling in a field and
+   watering a small real plant, the right one in navy sitting cross-legged and
+   watering an identical plant shown on a handheld game screen; both plants
+   carry one identical amber flower.
+25. Three identical small round drones in a row at the same height: a figure
+   in navy holds the first by a string; a figure in slate blue stands back and
+   watches the second with folded arms; the third, in amber, flies alone above
+   an empty stool.
+```
+
+| Cell | File | Slide | Alt text used on the slide |
+|---|---|---|---|
+| 1,1 | `06/three-hackers` | Ch. 6: Three Hackers, One Skill | Three figures at one locked door: one with a crowbar, one with a clipboard, one holding up a lantern. |
+| 1,2 | `06/plate-camera` | Ch. 6: Cameras That Read Your Plate | A camera on a roadside pole pointed at a passing car. |
+| 1,3 | `06/two-camera-exam` | Ch. 6: Watching You Take the Exam | A student at a laptop, watched by the laptop camera and by a phone on a stand. |
+| 1,4 | `06/open-side-door` | Ch. 6: You Be the Judge: The Student Who Found the Hole | A student beside a wall of filing drawers, one drawer hanging open. |
+| 1,5 | `07/two-front-runners` | Ch. 7: Two Changes Worth Naming | Two identical robots: one walks through an open gate, the other stands behind a locked one. |
+| 2,1 | `07/same-resume` | Ch. 7: Same Résumé, Different Name | Two identical résumés; a robot hand puts one on a high pile and the other on a low one. |
+| 2,2 | `07/fence-boxes` | Ch. 7: What Makes a Decision Discriminatory? | Two people face the same high counter; only the taller one can reach it. |
+| 2,3 | `07/wrong-target` | Ch. 7: Health Care: The Wrong Target | An arrow in the center of the wrong target, with the right target untouched. |
+| 2,4 | `07/hiring-gate` | Ch. 7: Hiring: Mobley v. Workday | A line of applicants at a turnstile run by a robot, which turns one away. |
+| 2,5 | `07/county-scale` | Ch. 7: You Be the Judge: The County’s Risk Tool | A judge at a bench looks at a dial that sits between two neighborhoods. |
+| 3,1 | `08/missing-rung` | Ch. 8: The Missing First Rung | A person at the foot of a ladder whose lowest rungs are missing. |
+| 3,2 | `08/handing-keys` | Ch. 8: What May You Hand Over? | A person holds out a ring of keys to a robot, keeping one key back. |
+| 3,3 | `08/empty-dock` | Ch. 8: Who Answers in Court? | A small robot in a courtroom dock while a person in a suit tiptoes away. |
+| 3,4 | `08/poisoned-letter` | Ch. 8: Agents Can Be Tricked | A robot reads a letter with a fishhook hidden behind it. |
+| 3,5 | `08/refund-agent` | Ch. 8: You Be the Judge: The Refund Agent | A robot at a shop counter hands out coins to a long line of people. |
+| 4,1 | `03/radio-reply` | Ch. 3: Case Study: Red Lion v. FCC (1969) | Two people share one microphone in front of a radio tower. |
+| 4,2 | `05/hollow-tower` | Ch. 5: Case Study: The FTX Collapse | A shiny tower of coins that is hollow inside, with a hand taking coins from the back. |
+| 4,3 | `09/service-window` | Ch. 9: Efficiency vs. Legitimacy | A fast conveyor of stamped papers beside a person with a raised hand waiting to be heard. |
+| 4,4 | `10/human-hand-lever` | Ch. 10: Scharre: Army of None | A hand on a lever, with a second identical lever that nobody is holding. |
+| 4,5 | `10/bridge-check` | Ch. 10: The Precautionary Principle | A person tests the first plank of a rope bridge with one foot. |
+| 5,1 | `11/phone-companion` | Ch. 11: Companions: Not a Fringe Phenomenon | A teenager in bed at night, face lit by a phone showing a small robot. |
+| 5,2 | `11/mirror-voice` | Ch. 11: Case Study: The LaMDA Affair (2022) | A robot speaks, and its words come from a tall pile of books behind it. |
+| 5,3 | `12/tangled-controller` | Ch. 12: Gaming Disorder: When Gaming Becomes a Problem | A figure absorbed in a game while a meal, a friend and a window wait. |
+| 5,4 | `12/farm-and-game` | Ch. 12: Final Discussion: A Life of Games? | Two people grow the same plant: one in a field, one on a screen. |
+| 5,5 | `10/loop-robots` | Ch. 10: Spare: a human in, on and out of the loop (Lecture 10) | Three identical drones: one held by a person on a string, one watched by a person, one with no person. |
