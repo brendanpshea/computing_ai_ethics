@@ -847,6 +847,8 @@ The figures are from the August 2026 update of "Canaries in the Coal Mine?" by E
 
 ## The Missing First Rung {.build}
 
+![](../images/gen/08/missing-rung.png){.illus width="16%" fig-alt="A child reaches up toward a ladder whose lowest rungs are missing."}
+
 ::: {.box .argument}
 ### The Apprentice Argument
 
@@ -871,6 +873,8 @@ If beginners cost money to train, **who should pay**: the firm, the beginner, or
 :::
 
 ## What May You Hand Over? {.build}
+
+![](../images/gen/08/handing-keys.png){.illus fig-alt="A person holds out a ring of keys to a robot, keeping one key back."}
 
 For each task, would it be all right to let an agent do it, **start to finish**?
 
@@ -927,6 +931,8 @@ Is **paying** for a harm the same as being **to blame** for it?
 
 ## Who Answers in Court? {.build}
 
+![](../images/gen/08/empty-dock.png){.illus fig-alt="A small robot in a courtroom dock while a person in a suit tiptoes away."}
+
 ::: {.box .case}
 ### *Moffatt v. Air Canada* (2024)
 
@@ -953,6 +959,8 @@ The Air Canada case is small, about 650 Canadian dollars before a Canadian tribu
 
 ## Agents Can Be Tricked {.build}
 
+![](../images/gen/08/poisoned-letter.png){.illus width="16%" fig-alt="A robot reads a letter that hangs from a fishhook."}
+
 An agent is reading your email for you. One message contains, in tiny white text:
 
 ::: {.box .quote}
@@ -974,6 +982,8 @@ To the agent, **your orders** and **a stranger's text** both arrive as words. Th
 - Keep a log someone actually reads
 
 ## You Be the Judge: The Refund Agent {.build}
+
+![](../images/gen/08/refund-agent.png){.illus fig-alt="A robot at a counter hands out coins to a line of people with full sacks while a manager leans back in a chair."}
 
 ::: {.box .case}
 ### Monday morning
@@ -1206,5 +1216,5 @@ A landlord uses an AI agent to answer tenants. A tenant writes that the heat is 
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/08/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the key and envelope, the lottery ticket, the circular arrow through pot and plates, the chair and hourglass, the assembly line, the stamp pile, the toll booth, the driverless lorry, the wristband, the human in the loop, the bicycle, the pair drawing, the claims desk, the floating chairs, the brush and camera, and the copies of a painting) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 08-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the key and envelope, the lottery ticket, the circular arrow through pot and plates, the chair and hourglass, the assembly line, the stamp pile, the toll booth, the driverless lorry, the wristband, the human in the loop, the bicycle, the pair drawing, the claims desk, the floating chairs, the brush and camera, and the copies of a painting) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheets 08-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

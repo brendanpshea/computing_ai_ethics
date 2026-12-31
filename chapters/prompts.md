@@ -1613,12 +1613,12 @@ chapters 3 and 5–12 that had room for a picture and none. Most are on slides
 written in December 2026. Ask for the largest output available (at least
 2500 px: each cell is one twenty-fifth of the sheet). Each file name carries
 its chapter: `python3 scripts/slice-sheet.py S27-A sheet.png --preview`.
-**Generated with:** not yet generated.
+**Generated with:** Google Gemini, December 2026 (raster sheet, 2000 px). In
+`08/missing-rung` the three lowest rungs were then removed by hand.
 
-The slides do not point at these files yet, so nothing is broken meanwhile.
-Once the files exist, add each image under its slide's title with the alt text
-below. All were tested for fit at the normal size, except `08/missing-rung` and
-`08/poisoned-letter`, which need `width="16%"`, and `10/loop-robots`, a spare.
+All are on their slides except `10/loop-robots`, a spare kept for the
+additions planned to Lecture 10. The alt text below describes the drawings as
+they came out, which differs in places from what the prompt asked for.
 
 ```text
 Create one square image containing a 5 × 5 grid of twenty-five separate small
@@ -1760,26 +1760,26 @@ Row 5
 |---|---|---|---|
 | 1,1 | `06/three-hackers` | Ch. 6: Three Hackers, One Skill | Three figures at one locked door: one with a crowbar, one with a clipboard, one holding up a lantern. |
 | 1,2 | `06/plate-camera` | Ch. 6: Cameras That Read Your Plate | A camera on a roadside pole pointed at a passing car. |
-| 1,3 | `06/two-camera-exam` | Ch. 6: Watching You Take the Exam | A student at a laptop, watched by the laptop camera and by a phone on a stand. |
-| 1,4 | `06/open-side-door` | Ch. 6: You Be the Judge: The Student Who Found the Hole | A student beside a wall of filing drawers, one drawer hanging open. |
+| 1,3 | `06/two-camera-exam` | Ch. 6: Watching You Take the Exam | A student writes at a laptop while a phone on a stand points its camera at them. |
+| 1,4 | `06/open-side-door` | Ch. 6: You Be the Judge: The Student Who Found the Hole | A student with a sealed envelope stands beside a wall of filing drawers, one of them open. |
 | 1,5 | `07/two-front-runners` | Ch. 7: Two Changes Worth Naming | Two identical robots: one walks through an open gate, the other stands behind a locked one. |
-| 2,1 | `07/same-resume` | Ch. 7: Same Résumé, Different Name | Two identical résumés; a robot hand puts one on a high pile and the other on a low one. |
-| 2,2 | `07/fence-boxes` | Ch. 7: What Makes a Decision Discriminatory? | Two people face the same high counter; only the taller one can reach it. |
+| 2,1 | `07/same-resume` | Ch. 7: Same Résumé, Different Name | Two identical résumés: a robot claw lifts one up, and an arrow pushes the other down. |
+| 2,2 | `07/fence-boxes` | Ch. 7: What Makes a Decision Discriminatory? | Two people reach for a bell on a high counter: one standing, one in a wheelchair who cannot quite reach it. |
 | 2,3 | `07/wrong-target` | Ch. 7: Health Care: The Wrong Target | An arrow in the center of the wrong target, with the right target untouched. |
 | 2,4 | `07/hiring-gate` | Ch. 7: Hiring: Mobley v. Workday | A line of applicants at a turnstile run by a robot, which turns one away. |
 | 2,5 | `07/county-scale` | Ch. 7: You Be the Judge: The County’s Risk Tool | A judge at a bench looks at a dial that sits between two neighborhoods. |
-| 3,1 | `08/missing-rung` | Ch. 8: The Missing First Rung | A person at the foot of a ladder whose lowest rungs are missing. |
+| 3,1 | `08/missing-rung` | Ch. 8: The Missing First Rung | A child reaches up toward a ladder whose lowest rungs are missing. |
 | 3,2 | `08/handing-keys` | Ch. 8: What May You Hand Over? | A person holds out a ring of keys to a robot, keeping one key back. |
 | 3,3 | `08/empty-dock` | Ch. 8: Who Answers in Court? | A small robot in a courtroom dock while a person in a suit tiptoes away. |
-| 3,4 | `08/poisoned-letter` | Ch. 8: Agents Can Be Tricked | A robot reads a letter with a fishhook hidden behind it. |
-| 3,5 | `08/refund-agent` | Ch. 8: You Be the Judge: The Refund Agent | A robot at a shop counter hands out coins to a long line of people. |
+| 3,4 | `08/poisoned-letter` | Ch. 8: Agents Can Be Tricked | A robot reads a letter that hangs from a fishhook. |
+| 3,5 | `08/refund-agent` | Ch. 8: You Be the Judge: The Refund Agent | A robot at a counter hands out coins to a line of people with full sacks while a manager leans back in a chair. |
 | 4,1 | `03/radio-reply` | Ch. 3: Case Study: Red Lion v. FCC (1969) | Two people share one microphone in front of a radio tower. |
 | 4,2 | `05/hollow-tower` | Ch. 5: Case Study: The FTX Collapse | A shiny tower of coins that is hollow inside, with a hand taking coins from the back. |
-| 4,3 | `09/service-window` | Ch. 9: Efficiency vs. Legitimacy | A fast conveyor of stamped papers beside a person with a raised hand waiting to be heard. |
+| 4,3 | `09/service-window` | Ch. 9: Efficiency vs. Legitimacy | Papers pass quickly under a stamp on a conveyor belt; beside it an older person with a cane waves at an empty service window. |
 | 4,4 | `10/human-hand-lever` | Ch. 10: Scharre: Army of None | A hand on a lever, with a second identical lever that nobody is holding. |
 | 4,5 | `10/bridge-check` | Ch. 10: The Precautionary Principle | A person tests the first plank of a rope bridge with one foot. |
 | 5,1 | `11/phone-companion` | Ch. 11: Companions: Not a Fringe Phenomenon | A teenager in bed at night, face lit by a phone showing a small robot. |
-| 5,2 | `11/mirror-voice` | Ch. 11: Case Study: The LaMDA Affair (2022) | A robot speaks, and its words come from a tall pile of books behind it. |
-| 5,3 | `12/tangled-controller` | Ch. 12: Gaming Disorder: When Gaming Becomes a Problem | A figure absorbed in a game while a meal, a friend and a window wait. |
-| 5,4 | `12/farm-and-game` | Ch. 12: Final Discussion: A Life of Games? | Two people grow the same plant: one in a field, one on a screen. |
+| 5,2 | `11/mirror-voice` | Ch. 11: Case Study: The LaMDA Affair (2022) | A robot speaks a heart; a tube connects it to a tall pile of books. |
+| 5,3 | `12/tangled-controller` | Ch. 12: Gaming Disorder: When Gaming Becomes a Problem | A figure absorbed in a game, wrapped in the controller cable, while a meal goes uneaten and a friend waits at the door. |
+| 5,4 | `12/farm-and-game` | Ch. 12: Final Discussion: A Life of Games? | Two people beside matching potted flowers: one waters a plant, the other plays a handheld game. |
 | 5,5 | `10/loop-robots` | Ch. 10: Spare: a human in, on and out of the loop (Lecture 10) | Three identical drones: one held by a person on a string, one watched by a person, one with no person. |

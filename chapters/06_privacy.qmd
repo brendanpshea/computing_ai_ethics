@@ -1031,6 +1031,8 @@ Section 702 of the Foreign Intelligence Surveillance Act dates from 2008 and is 
 
 ## Cameras That Read Your Plate {.build}
 
+![](../images/gen/06/plate-camera.png){.illus fig-alt="A camera on a roadside pole pointed at a passing car."}
+
 ::: {.box .case}
 ### Flock Safety
 
@@ -1057,6 +1059,8 @@ The Supreme Court cases are *Carpenter* (2018) and *Chatrie* (2026). Some states
 :::
 
 ## Watching You Take the Exam {.build}
+
+![](../images/gen/06/two-camera-exam.png){.illus fig-alt="A student writes at a laptop while a phone on a stand points its camera at them."}
 
 You know this case from the inside. In this course, exams and essays are recorded by **your webcam** and by a **second camera** on your desk.
 
@@ -1175,6 +1179,8 @@ Every protection discussed so far depends on software that works. Much of what w
 
 ## Three Hackers, One Skill {.build}
 
+![](../images/gen/06/three-hackers.png){.illus fig-alt="Three figures at one locked door: one with a crowbar, one with a clipboard, one holding up a lantern."}
+
 All three got into a hospital's patient records.
 
 ::::: {.cards}
@@ -1254,6 +1260,8 @@ It is a federal crime to access a computer **without authorization**, or to exce
 
 ## You Be the Judge: The Student Who Found the Hole {.build}
 
+![](../images/gen/06/open-side-door.png){.illus fig-alt="A student with a sealed envelope stands beside a wall of filing drawers, one of them open."}
+
 ::: {.box .case}
 ### On the dean's desk
 
@@ -1315,5 +1323,5 @@ Where do you draw the line? What surveillance, if any, is acceptable in a free s
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/06/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the phone permissions list, the glass house, the jigsaw figure, the telephoto lens, the sweet and the padlock, the telephone tap, the erased footprints, the data broker's folder, the puppet strings, the spyware bug, the balance scales, the frosted speech bubble, the face-scraping net, the four doors, the hotspot loop, and the desk webcam) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 06-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the phone permissions list, the glass house, the jigsaw figure, the telephoto lens, the sweet and the padlock, the telephone tap, the erased footprints, the data broker's folder, the puppet strings, the spyware bug, the balance scales, the frosted speech bubble, the face-scraping net, the four doors, the hotspot loop, and the desk webcam) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheets 06-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

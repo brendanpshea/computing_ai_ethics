@@ -597,6 +597,8 @@ Human Rights Watch argues that fully autonomous weapons cannot reliably apply th
 
 ## Scharre: Army of None {.build}
 
+![](../images/gen/10/human-hand-lever.png){.illus fig-alt="A hand on a lever, with a second identical lever that nobody is holding."}
+
 ::: {.box .quote}
 ### Paul Scharre, *Army of None* (2018)
 
@@ -908,6 +910,8 @@ Here *N* means the expected number of future humans if we survive, and the prior
 
 ## The Precautionary Principle {.build}
 
+![](../images/gen/10/bridge-check.png){.illus fig-alt="A person tests the first plank of a rope bridge with one foot."}
+
 ::: {.box .concept}
 ### The Precautionary Principle (Wingspread Statement, 1998)
 
@@ -1097,5 +1101,5 @@ The existential risk debate is partly *empirical* (will AI become catastrophical
 
 **Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course. The Clock history and the risk chart are drawn from the sources in `chapters/diagrams/10/`, using the *Bulletin*'s published settings and Toby Ord's estimates.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheets 10-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

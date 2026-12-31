@@ -679,6 +679,8 @@ Automation in welfare and child-protection systems often disciplines the poor ra
 
 ## Efficiency vs. Legitimacy
 
+![](../images/gen/09/service-window.png){.illus fig-alt="Papers pass quickly under a stamp on a conveyor belt; beside it an older person with a cane waves at an empty service window."}
+
 :::: {.columns}
 ::: {.column width="48%"}
 **Efficiency logic**
@@ -1043,5 +1045,5 @@ If AI can simultaneously improve medicine, intensify resource use, and deepen in
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/09/`. The supply-chain and value-flow rows are built from the course's step component.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the cloud-pointing figure, the data-center building, the query drops, the cooling tower, the bonfire and candles, the queue of cars, the balance scale, the green billboard, the triage queue, the hospital choice, the sieve, the farmer with a phone, the tethered house, the language gap, the crossroads, and the moving poverty line) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheet 09-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the cloud-pointing figure, the data-center building, the query drops, the cooling tower, the bonfire and candles, the queue of cars, the balance scale, the green billboard, the triage queue, the hospital choice, the sieve, the farmer with a phone, the tethered house, the language gap, the crossroads, and the moving poverty line) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheets 09-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

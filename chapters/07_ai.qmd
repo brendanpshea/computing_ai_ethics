@@ -501,6 +501,8 @@ Describe one moment when one of these systems seemed to **understand** you. What
 
 ## Two Changes Worth Naming {.build}
 
+![](../images/gen/07/two-front-runners.png){.illus fig-alt="Two identical robots: one walks through an open gate, the other stands behind a locked one."}
+
 ::: {.prose}
 Toby Ord pointed out in 2025 that charts showcasing inference scaling almost always put compute on a *logarithmic* x-axis [@ord_inference_scaling_2025]. A line that looks reassuringly straight on such a chart is not linear growth: compute — and therefore cost, and therefore electricity — must rise *exponentially* to buy each constant increment of capability.
 
@@ -1089,6 +1091,8 @@ Whatever we decide about machine minds, machines already help decide who gets a 
 
 ## Same Résumé, Different Name {.build}
 
+![](../images/gen/07/same-resume.png){.illus fig-alt="Two identical résumés: a robot claw lifts one up, and an arrow pushes the other down."}
+
 Two résumés are identical. Only the **name** at the top differs. An AI system ranks how well each one fits a job.
 
 **Hands up**: will the name change the ranking?
@@ -1226,6 +1230,8 @@ These invented numbers are easy to check. In Group A, 50 of 100 people will be r
 
 ## What Makes a Decision Discriminatory? {.build}
 
+![](../images/gen/07/fence-boxes.png){.illus fig-alt="Two people reach for a bell on a high counter: one standing, one in a wheelchair who cannot quite reach it."}
+
 :::: {.columns}
 ::: {.column width="48%"}
 ::: {.box .concept}
@@ -1256,6 +1262,8 @@ Algorithms rarely *intend* anything, so most cases against them rest on disparat
 
 ## Health Care: The Wrong Target {.build}
 
+![](../images/gen/07/wrong-target.png){.illus fig-alt="An arrow in the center of the wrong target, with the right target untouched."}
+
 ::: {.box .case}
 ### A program for the sickest patients
 
@@ -1277,6 +1285,8 @@ The error was not in the math. It was in the **question** the math was asked.
 :::
 
 ## Hiring: *Mobley v. Workday* {.build}
+
+![](../images/gen/07/hiring-gate.png){.illus fig-alt="A line of applicants at a turnstile run by a robot, which turns one away."}
 
 ::: {.box .case}
 ### Can you sue the software?
@@ -1311,6 +1321,8 @@ Colorado's first AI law, passed in 2024, would have required companies to guard 
 :::
 
 ## You Be the Judge: The County's Risk Tool {.build}
+
+![](../images/gen/07/county-scale.png){.illus fig-alt="A judge at a bench looks at a dial that sits between two neighborhoods."}
 
 Your county wants a tool to advise judges on bail. The rearrest rates of two neighborhoods differ. **You must choose one:**
 
@@ -1408,5 +1420,5 @@ A college uses a program to flag students “at risk of failing.” It is equall
 
 **Diagrams.** Drawn for this course from the sources in `chapters/diagrams/07/`.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheet 07-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the six cold-open tiles, the moving goalposts, the automaton, the tunnel of thumbnails, the Chinese Room, the paired figures, King Midas, the off-switch, the dishwasher, the warehouse robot, and the judges' bench) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheets 07-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

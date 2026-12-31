@@ -581,6 +581,8 @@ Three developments since roughly 2015 have shifted expert opinion toward Ferguso
 
 ## Gaming Disorder: When Gaming Becomes a Problem
 
+![](../images/gen/12/tangled-controller.png){.illus fig-alt="A figure absorbed in a game, wrapped in the controller cable, while a meal goes uneaten and a friend waits at the door."}
+
 ::: {.box .concept}
 ### WHO Gaming Disorder — @who_gaming_disorder_2019
 
@@ -1039,6 +1041,8 @@ Not just **“what will we do?”** but **“what kind of people will we become?
 
 ## Final Discussion: A Life of Games?
 
+![](../images/gen/12/farm-and-game.png){.illus fig-alt="Two people beside matching potted flowers: one waters a plant, the other plays a handheld game."}
+
 ::: {.box .discussion}
 ### Discussion
 
@@ -1088,5 +1092,5 @@ This is the last chapter, and its questions are the ones the whole book has been
 
 **Diagrams.** The process strip and the three response cards are built from slide components; no separate diagram files are used in this chapter.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 12-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the button, the dice and stone board, the magic circle, the golf shortcut, the four kinds of play, the idle game, the comic-book hearing, the loot crate, the slot machine, the three lecterns, the worn path, the cooperative kitchen, the folding ribbon, the grasshopper and the ants, the hammock utopia, and the extra hurdle) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheets 12-A and S27-A. They depict no real person and no existing game, and are decorative: nothing in them is needed to follow the argument.
 :::

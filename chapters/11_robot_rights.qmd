@@ -611,6 +611,8 @@ After a regulator raised concerns about minors and vulnerable users, Replika str
 
 ## Companions: Not a Fringe Phenomenon {.build}
 
+![](../images/gen/11/phone-companion.png){.illus fig-alt="A teenager in bed at night, face lit by a phone showing a small robot."}
+
 **72%** of US teens report having used an AI companion and about half use one regularly; roughly **a third** say the conversations are as satisfying as talking to a real friend [@commonsense_ai_companions_2025].
 
 ::: {.prose}
@@ -677,6 +679,8 @@ Is sidestepping the philosophical question a dodge—or exactly the right move f
 :::
 
 ## Case Study: The LaMDA Affair (2022) {.build}
+
+![](../images/gen/11/mirror-voice.png){.illus fig-alt="A robot speaks a heart; a tube connects it to a tall pile of books."}
 
 ::: {.box .case}
 ### Blake Lemoine and Google's LaMDA
@@ -991,5 +995,5 @@ Reasoned **skepticism** about present systems (which have good architectural rea
 
 **Diagrams.** The moral circle is drawn from the source in `chapters/diagrams/11/`; the tables are built from the page's own components.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the late-night chat, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 11-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (including the late-night chat, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheets 11-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::
