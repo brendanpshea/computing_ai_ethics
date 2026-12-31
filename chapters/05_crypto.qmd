@@ -275,9 +275,9 @@ Genesis block message: “The Times 03/Jan/2009 Chancellor on brink of second ba
 
 - Maximum supply: 21 million BTC ever; “halving” every ≈4 years slows new supply
 - Emerged during the 2008 financial crisis—not coincidental
-- Market cap: peaked above \$2 trillion (Oct. 2025), fell to about \$1.2 trillion (June 2026), back near \$1.7 trillion by September
+- Market cap: peaked above \$2 trillion (Oct. 2025), about \$1.2 trillion in June 2026, near \$1.7 trillion in September, under \$1 trillion by late December
 
-Treat that last figure as a snapshot: the asset shed about a third of its value in six months. The *volatility* is the ethically interesting property—a currency that swings 30% in half a year is hard to use as a unit of account.
+Treat that last figure as a snapshot: the asset lost more than half its value in little over a year, with a large rally on the way down. The *volatility* is the ethically interesting property—a currency that swings that far is hard to use as a unit of account.
 
 ::: {.box .alert}
 ### The Mystery
@@ -350,7 +350,7 @@ Privacy advocates, cryptographers, and libertarians who believed: “Privacy is 
 
 **Satoshi's breakthrough**: Solved the “double-spending problem” without a trusted third party using blockchain and proof of work.
 
-**The mystery**: Satoshi communicated only via email/forums, disappeared in 2011, holds ≈\$100+ billion in BTC that has never moved.
+**The mystery**: Satoshi communicated only via email/forums, disappeared in 2011, is thought to hold ≈1.1 million BTC (roughly \$50 billion in December 2026) that has never moved.
 
 ::: {.box .discussion}
 ### Discussion

@@ -220,15 +220,15 @@
       "type": "multiple",
       "question": "Which of the following are accurately described in the chapter as high-stakes domains where AI algorithmic decision-making raises ethical concerns? Select all that apply.",
       "options": [
-        "Criminal sentencing (COMPAS recidivism risk scores)",
-        "Hiring and résumé screening (Amazon's discontinued system)",
-        "Healthcare resource allocation (racially biased care-need prediction)",
+        "Criminal justice (COMPAS recidivism risk scores)",
+        "Employment (résumé screeners that predict job fit)",
+        "Healthcare (diagnostic AI that predicts disease probability)",
         "Highway speed-limit optimization (traffic management algorithms)",
-        "Credit and loan decisioning"
+        "Finance (credit scoring and loan-default risk)"
       ],
       "correct": [0, 1, 2, 4],
-      "explanation": "The chapter discusses criminal sentencing (COMPAS), hiring (Amazon's résumé screener), healthcare (a system that underestimated Black patients' care needs using historical spending as a proxy), and credit decisions as high-stakes domains raising bias and due-process concerns. Highway traffic management is not one of the chapter's case studies.",
-      "section": "why-definitions-matter"
+      "explanation": "The chapter's table of prediction and classification systems lists criminal justice (COMPAS), finance (credit scoring), employment (résumé screeners), healthcare (diagnostic AI), insurance, and social services. It names four common concerns: bias, opacity, feedback loops, and due process. Highway speed-limit optimization is not one of the chapter's examples.",
+      "section": "modern-views"
     },
     {
       "id": "ch07-q18",

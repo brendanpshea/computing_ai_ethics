@@ -213,7 +213,7 @@
 | **Warren & Brandeis** | Authors of seminal 1890 article "The Right to Privacy"; response to photographs and tabloid journalism. |
 | **Fourth Amendment** | U.S. constitutional protection against unreasonable searches; foundational to privacy rights. |
 | **Reasonable Expectation of Privacy** | Katz v. United States (1967) standard: person has privacy right where they reasonably expect privacy. |
-| **Third-Party Doctrine** | Legal principle that information shared with third parties loses privacy protection; problematic in digital age. |
+| **Third-Party Doctrine** | US legal principle that information shared with third parties loses Fourth Amendment protection; limited for phone location data by *Carpenter* (2018) and *Chatrie* (2026). |
 | **HIPAA** | Health Insurance Portability and Accountability Act; regulates health information privacy in U.S. |
 | **GLBA (Gramm-Leach-Bliley Act)** | Regulates financial privacy and information security of financial institutions. |
 | **COPPA** | Children's Online Privacy Protection Act; restricts data collection from children under 13. |

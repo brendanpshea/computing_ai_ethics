@@ -179,7 +179,7 @@ An American philosopher at the University of Alabama at Birmingham, best known f
 - **4th Amendment**: Protection against unreasonable searches
 - **Griswold v. Connecticut** (1965): Privacy implied by “penumbras”
 - **Katz v. United States** (1967): “Reasonable expectation of privacy”
-- **Third-party doctrine**: Info shared with third parties loses protection
+- **Third-party doctrine**: Info shared with third parties loses protection—but *not* phone location history (*Carpenter*, 2018; *Chatrie*, 2026)
 :::
 
 **Sectoral approach**: HIPAA (health), GLBA (finance), COPPA (children), FERPA (education)
@@ -1078,7 +1078,7 @@ These tensions cannot be fully “resolved”—they must be navigated case by c
 :   surveillance changes behavior even when no one is being watched. The mere possibility of observation inhibits speech, association, and political dissent.
 
 **The third-party doctrine**
-:   (US law): information voluntarily shared with a third party (bank, phone company) loses Fourth Amendment protection. Digital life makes this doctrine cover almost everything.
+:   (US law): information voluntarily shared with a third party (bank, phone company) loses Fourth Amendment protection. Applied literally to digital life, it would cover almost everything, and the Supreme Court has begun to limit it: *Carpenter v. United States* (2018) required a warrant for historical cell-site records, and *Chatrie v. United States* (2026) held that obtaining a user's Google Location History is a search [@carpenter_v_united_states; @chatrie_v_united_states].
 
 ## Key Concepts (3 of 3)
 

@@ -98,7 +98,7 @@
     },
     {
       "id": "ch10-q08",
-      "question": "A 2022 experiment in which researchers computationally modeled a VX nerve agent analog was designed to demonstrate:",
+      "question": "In 2022, researchers inverted a drug-discovery AI so that it sought toxic molecules, and it proposed about 40,000 candidates, many predicted to be more toxic than VX. What does the chapter use this case to illustrate?",
       "options": [
         "AI's promise for accelerating antidote development for chemical weapons exposure",
         "The dual-use danger of AI in chemistry — the same tools that accelerate drug discovery can be used to design weapons",
@@ -106,7 +106,7 @@
         "The feasibility of a classified DARPA program for AI-assisted chemical defense"
       ],
       "correct": 1,
-      "explanation": "The researchers — intending to demonstrate the dual-use problem publicly — used a drug-discovery AI to model a VX analog within hours, with no actual synthesis. They published with enough detail to be credible but withheld specific synthesis routes. The experiment was cited in U.S. Congressional testimony, referenced in President Biden's 2023 Executive Order on AI, and contributed to new Nucleic Acid Synthesis Screening guidelines. It remains the sharpest available illustration of AI's bioweapons risk.",
+      "explanation": "Researchers at Collaborations Pharmaceuticals reversed a model designed to avoid toxic compounds. In under 6 hours it generated about 40,000 candidate molecules. They halted the experiment and published a warning paper; nothing was synthesized. The chapter adds a caution: the main barrier to misuse is biological and logistical, not computational.",
       "section": "bioweapons"
     },
     {
@@ -235,14 +235,14 @@
       "type": "multiple",
       "question": "Which of the following are accurate about the 2022 VX analog experiment as described in the chapter? Select all that apply.",
       "options": [
-        "Researchers used an AI drug-discovery tool to computationally model a VX nerve agent analog — no actual synthesis occurred",
-        "The experiment was designed to demonstrate AI's dual-use danger in chemistry and the life sciences",
-        "The results were cited in U.S. Congressional testimony and referenced in Biden's 2023 Executive Order on AI",
+        "The researchers inverted a drug-discovery AI built to avoid toxic compounds so that it maximized toxicity",
+        "The model generated about 40,000 candidate molecules in under 6 hours",
+        "The researchers halted the experiment and published a warning paper",
         "The researchers were prosecuted for violating the Chemical Weapons Convention",
-        "The experiment contributed to new Nucleic Acid Synthesis Screening guidelines"
+        "The chapter concludes that computation is now the main barrier to building such weapons"
       ],
-      "correct": [0, 1, 2, 4],
-      "explanation": "The first three and last statements are accurate. The experiment was computational (no chemical was made), intentionally designed to demonstrate risk, and had real policy consequences. The researchers were not prosecuted — they published with the explicit goal of informing policy, and their credibility-establishing disclosure was itself a form of responsible dual-use communication.",
+      "correct": [0, 1, 2],
+      "explanation": "The first three statements match the chapter. No one was prosecuted. The last statement reverses the chapter's key point: the barrier to misuse is not primarily computational but biological and logistical, because synthesizing and weaponizing such compounds still takes significant expertise and infrastructure.",
       "section": "bioweapons"
     },
     {

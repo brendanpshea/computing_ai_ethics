@@ -98,28 +98,28 @@
     },
     {
       "id": "ch08-q08",
-      "question": "Amazon's résumé-screening AI, shut down in 2018, learned to penalize female applicants because:",
+      "question": "According to the chapter's table of deskilling examples, what does a programmer risk losing when the job shifts from architecting solutions to prompting and debugging AI?",
       "options": [
-        "Female applicants were statistically less likely to have required certifications in Amazon's data",
-        "It was trained on a decade of male-dominated engineering hiring data and learned to replicate those patterns, penalizing résumés mentioning 'women's' and downgrading all-women's college graduates",
-        "It misclassified résumé formatting common among recent graduates",
-        "Amazon engineers deliberately programmed it to favor certain demographic profiles"
+        "Their legal rights in the code they write",
+        "The craft of problem-solving",
+        "The chance to work with other programmers",
+        "Their protection from automated dismissal"
       ],
       "correct": 1,
-      "explanation": "Amazon's system was trained on a decade of the company's own hiring decisions — which reflected a male-dominated industry. It learned that men were hired more often and reverse-engineered that pattern: it penalized résumés containing the word 'women's' (as in 'women's chess club') and downgraded graduates of all-women's colleges. This is a textbook example of how historical bias in training data becomes algorithmic discrimination.",
+      "explanation": "The table pairs each profession with what is lost: the radiologist's diagnostic skill, the writer's voice and creative process, the designer's artistic vision, and the programmer's problem-solving craft. In each case the worker may still have a job, but the meaningful work has been hollowed out. That is what separates deskilling from outright replacement.",
       "section": "ai-transform-work"
     },
     {
       "id": "ch08-q09",
-      "question": "In Amazon fulfillment centers, according to the chapter, the algorithmic management system can do what without any human review?",
+      "question": "In the chapter's case study of Amazon warehouses, what sets the pace of work?",
       "options": [
-        "Promote workers to supervisory roles based on sustained performance",
-        "Generate automatic termination notices for workers who deviate from expected package-scan rates",
-        "Set workers' hourly wages dynamically based on daily output metrics",
-        "Reassign workers to different warehouse zones to optimize overall throughput"
+        "Negotiation between workers and their shift supervisors",
+        "An algorithm, with no human judgment about workflow",
+        "The workers themselves, within a weekly target",
+        "Government safety regulators"
       ],
       "correct": 1,
-      "explanation": "Amazon's fulfillment center systems track workers' every move via wristbands, monitor packages scanned per hour, and — critically — can generate automatic termination notices when workers fall below expected rates, without any human supervisor reviewing the decision. The chapter uses this as an example of work stripped of all three SDT needs: minimal autonomy (algorithm sets the pace), minimal competence development (repetitive tasks), and minimal relatedness (interchangeable roles).",
+      "explanation": "The case study describes an algorithmically determined pace with no human judgment about workflow. Workers describe feeling like “robots” or “appendages to machines.” The chapter uses it to show that people can keep their jobs while losing autonomy, competence, and relatedness, the three needs identified by Self-Determination Theory.",
       "section": "ai-transform-work"
     },
     {
@@ -263,10 +263,10 @@
       "type": "matching",
       "question": "Match each worker category or workplace to the AI-related scenario the chapter associates with it.",
       "pairs": [
-        { "left": "U.S. truck drivers (3.5 million)",     "right": "Replacement — autonomous vehicles could eliminate most trucking jobs within a decade or two" },
-        { "left": "Radiologists",                         "right": "Deskilling — diagnostic craft reduced to confirming or overriding AI recommendations" },
-        { "left": "Amazon fulfillment center workers",    "right": "Algorithmic labor management — every movement monitored; automatic termination possible without human review" },
-        { "left": "Writers and journalists",              "right": "Deskilling — creative authority potentially replaced by prompting, editing, and fact-checking AI content" }
+        { "left": "U.S. truck drivers (3.5 million)", "right": "Replacement — autonomous vehicles could eliminate most trucking jobs within a decade or two" },
+        { "left": "Radiologists", "right": "Deskilling — diagnostic craft reduced to confirming or overriding AI recommendations" },
+        { "left": "Amazon fulfillment center workers", "right": "Algorithmic management — the pace of work is set by software, with no human judgment about workflow" },
+        { "left": "Writers and journalists", "right": "Deskilling — creative authority potentially replaced by prompting, editing, and fact-checking AI content" }
       ],
       "explanation": "The chapter uses these four examples to illustrate different facets of AI's impact on work. Trucking illustrates outright replacement. Radiology illustrates high-skill deskilling. Amazon warehouses illustrate the human cost of algorithmic management even without full automation. Writing and journalism illustrate how knowledge work — not just physical labor — can be deskilled by generative AI.",
       "section": "ai-transform-work"

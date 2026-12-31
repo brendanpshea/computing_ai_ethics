@@ -874,13 +874,13 @@ Artificial intelligence creates two clusters of IP problems that existing law is
 
 **The claims**: Training without a license; models reproducing protected content; and—separately—*how the training data was obtained*.
 
-**Where things stand** (September 2026):
+**Where things stand** (December 2026):
 
 - A dozen-plus suits against OpenAI/Microsoft form an **MDL** in S.D.N.Y.; summary-judgment motions filed Sept. 2026, with the **Justice Department** backing fair use
 - Anthropic's **\$1.5 billion** settlement—largest in US copyright history—approved July 2026
-- **No appeals court has yet ruled**; the first, *Thomson Reuters v. Ross* (3d Cir., argued June 2026), involves a *non-generative* tool
+- **First appeals ruling**: *Thomson Reuters v. Ross* (3d Cir., Sept. 2026) found **no fair use**, but for a *non-generative* tool [@thomson_reuters_v_ross_3d_cir]
 
-Almost nothing here is binding precedent yet. Expect the ground to shift during this semester.
+No appeals court has yet ruled on *generative* AI. Expect the ground to shift this semester.
 
 ## You Be the Judge: The Authors v. the Model {.build}
 
@@ -932,7 +932,7 @@ The fight is turning less on *what models learn* than on **how the corpus was ac
 
 **Kadrey v. Meta (2025).** Judge Vince Chhabria granted Meta summary judgment on thirteen authors' training claim, and coverage read this as a second blessing for AI training. What he wrote was narrower: these plaintiffs lost on this record, having shown no evidence that Meta's models diluted the market for their books. He called market dilution a legitimate way of arguing the fourth fair-use factor, on which a better-prepared plaintiff could win.
 
-**Getty Images v. Stability AI (England and Wales High Court, 2025).** Getty largely lost: it abandoned the training and copyright claims mid-trial, because the training happened outside the UK, and its secondary-infringement claim failed because a model's weights are not an "infringing copy," since they do not store the images. The case settled nothing about training.
+**Getty Images v. Stability AI (England and Wales High Court, 2025).** Getty largely lost: it abandoned the training and copyright claims mid-trial, because the training happened outside the UK, and its secondary-infringement claim failed because a model's weights are not an "infringing copy," since they do not store the images. The Court of Appeal dismissed Getty's appeal on that point in December 2026 [@getty_v_stability_ewca]. Neither ruling settled anything about training.
 :::
 :::
 

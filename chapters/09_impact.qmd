@@ -787,9 +787,9 @@ Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody
 
 ![](../images/gen/09/moving-line.png){.illus fig-alt="A hand pushing the crossbar of a measuring pole upward past a row of figures."}
 
-- In 2025 the World Bank raised the extreme-poverty line to \$3.00 per day; on that line about **800 million people** (**roughly 10%** of the global population) live in extreme poverty [@worldbank_poverty_update_2025].
-- On the World Bank's older lines, about **3.5 billion people** (**44%** of the world) lived on less than \$6.85 per day [@worldbank_poverty_planet_2024].
-- In 2024, **Sub-Saharan Africa contained 67%** of the world's extreme poor despite having only 16% of the global population [@worldbank_poverty_planet_2024].
+- In 2025 the World Bank raised the extreme-poverty line to \$3.00 per day; on that line **811 million people** (**about 1 in 10**) live in extreme poverty in 2026, a rate unchanged since 2019 [@worldbank_poverty_planet_2026].
+- **Nearly half** of humanity, about **3.7 billion people**, lives on less than \$8.30 per day [@worldbank_poverty_planet_2026].
+- **Sub-Saharan Africa** is home to **roughly 7 in 10** of the world's extreme poor, though only about 1 in 6 people live there [@worldbank_poverty_planet_2026].
 
 ::: {.box .alert}
 ### Implication

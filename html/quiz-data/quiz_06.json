@@ -132,7 +132,7 @@
         "€2.5 billion"
       ],
       "correct": 2,
-      "explanation": "Ireland's Data Protection Commission fined Meta €1.2 billion in May 2023 for illegally transferring European users' personal data to U.S. servers without adequate protections. This exceeded the previous record GDPR fine of €746 million (also Meta/Facebook, 2021). GDPR allows fines of up to 4% of global annual revenue, meaning Meta's fine could theoretically have been several times larger.",
+      "explanation": "Ireland's Data Protection Commission fined Meta €1.2 billion in May 2023 for illegally transferring European users' personal data to U.S. servers without adequate protections. This exceeded the previous record GDPR fine of €746 million (Amazon, Luxembourg, 2021). GDPR allows fines of up to 4% of global annual revenue, meaning Meta's fine could theoretically have been several times larger.",
       "section": "history-privacy"
     },
     {
