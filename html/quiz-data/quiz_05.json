@@ -93,7 +93,7 @@
         "Eric Hughes"
       ],
       "correct": 1,
-      "explanation": "Hal Finney — a cryptographer and one of the original cypherpunks — received ten Bitcoin from Satoshi Nakamoto in the network's first transaction. Finney had been an early collaborator on PGP and was deeply engaged with the Bitcoin whitepaper before launch. He died in 2014 from ALS; at the time of his death, his Bitcoin holdings were cryogenically preserved with his body.",
+      "explanation": "Hal Finney — a cryptographer and one of the original cypherpunks — received ten Bitcoin from Satoshi Nakamoto in the network's first transaction. Finney had been an early collaborator on PGP and was deeply engaged with the Bitcoin whitepaper before launch. He died in 2014 from ALS; his body was cryogenically preserved.",
       "section": "money"
     },
     {
@@ -141,11 +141,11 @@
       "options": [
         "$1–2 billion",
         "$8–10 billion",
-        "$40–60 billion",
+        "$40 billion",
         "$200 billion"
       ],
       "correct": 2,
-      "explanation": "The Terra/Luna collapse in May 2022 destroyed approximately $40–60 billion in market value in less than a week. UST was designed to maintain a $1 peg through a mint-and-burn relationship with LUNA, but when confidence broke, a 'death spiral' ensued: falling UST triggered LUNA issuance, which crashed LUNA's price, which undermined UST's peg further. Do Kwon was sentenced to 15 years in prison in December 2025.",
+      "explanation": "The Terra/Luna collapse in May 2022 destroyed approximately $40 billion in market value in less than a week. UST was designed to maintain a $1 peg through a mint-and-burn relationship with LUNA, but when confidence broke, a 'death spiral' ensued: falling UST triggered LUNA issuance, which crashed LUNA's price, which undermined UST's peg further. Do Kwon was sentenced to 15 years in prison in December 2025.",
       "section": "critiques-pro"
     },
     {
@@ -264,7 +264,7 @@
       "question": "Match each cryptocurrency collapse or fraud to its approximate financial damage.",
       "pairs": [
         { "left": "BitConnect Ponzi scheme (2018)",             "right": "~$2.5 billion defrauded from investors" },
-        { "left": "Terra/Luna algorithmic stablecoin (May 2022)", "right": "~$40–60 billion in market value destroyed" },
+        { "left": "Terra/Luna algorithmic stablecoin (May 2022)", "right": "~$40 billion in market value destroyed" },
         { "left": "FTX exchange collapse (November 2022)",      "right": "$8 billion+ in customer funds misappropriated" },
         { "left": "Lazarus Group theft (cumulative to 2025)",   "right": "~$6.75 billion stolen across multiple heists" }
       ],

@@ -189,15 +189,15 @@
     },
     {
       "id": "ch03-q16",
-      "question": "According to the chapter, women journalists and politicians receive approximately how many more abusive tweets than their male counterparts?",
+      "question": "Amnesty International's 2018 study of 778 women journalists and politicians on Twitter found that Black women were how much more likely than white women to be mentioned in abusive or problematic tweets?",
       "options": [
-        "3 times more",
-        "10 times more",
-        "27 times more",
-        "50 times more"
+        "No more likely",
+        "About 20% more likely",
+        "84% more likely",
+        "Ten times as likely"
       ],
       "correct": 2,
-      "explanation": "Research cited in the chapter found that women journalists and politicians receive approximately 27 times more abusive tweets than their male counterparts. This harassment differential is directly relevant to the silencing argument: formal equality of speech rights does not produce actual equality of participation when targeted groups face disproportionate abuse.",
+      "explanation": "Volunteers labeled 288,000 tweets, and machine learning extended the result to 14.5 million: an estimated 7.1% were abusive or problematic, and Black women were 84% more likely than white women to be mentioned in them. The chapter uses this in the silencing argument: an equal right to speak does not mean an equal chance of being heard.",
       "section": "threats"
     },
     {

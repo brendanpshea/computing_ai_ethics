@@ -40,10 +40,12 @@ Say your two numbers out loud. Whoever guessed the **longest** term for question
 ::: {.box .alert}
 ### The question this course asks about that
 
-Copyright is justified as an **incentive to create**. Notice what a *retroactive* extension can and cannot do: it cannot cause 1928 to be more creative. So what is it for, and who asked for it?
+Copyright is justified as an **incentive to create**. A *retroactive* extension cannot make 1928 more creative. So what is it for, and who asked for it?
 :::
 
-We will come back to this — along with the catch, which is that Disney still holds trademarks on Mickey and copyrights on every later version of him.
+::: {.prose}
+We will come back to this, along with the catch: Disney still holds trademarks on Mickey and copyrights on every later version of him.
+:::
 
 ## Central Questions
 
@@ -250,15 +252,24 @@ Is it ethical to reverse-engineer a competitor's trade secret?
 The striking feature of IP history is the relentless expansion of rights. Each extension was justified as "encouraging creativity," which applies awkwardly to retroactive ones: extending copyright on an existing work cannot incentivize its creation.
 :::
 
+An author writes a book at 35 and dies at 75. **How long is it protected?**
+
+![](diagrams/04/copyright-terms.svg){.diagram width="88%" fig-alt="Bars showing the length of copyright under four laws, for an author who writes at 35 and dies at 75. 1710 and 1790: up to 28 years. 1976: 90 years, which is 40 years of life plus 50. 1998: 110 years, which is 40 years of life plus 70."}
+
+**Also**: the Berne Convention (1886) and TRIPS (1994) spread these rules around the world.
+
+::: {.book-only}
 | **Year** | **Development** |
 |----------|--------------------------------------------------|
 | 1710 | Statute of Anne (first copyright law)—14 years, renewable once |
-| 1790 | US Copyright Act—14 years |
+| 1790 | US Copyright Act—14 years, renewable once |
 | 1886 | Berne Convention—international copyright harmonization |
 | 1976 | US Copyright Act—life + 50 years |
 | 1994 | TRIPS Agreement—links IP to global trade |
 | 1998 | DMCA + Sonny Bono Act—life + 70 years |
 | 2020s | AI and streaming reshape everything |
+
+:::
 
 **Key observation**: IP terms have **consistently expanded**, always justified by “encouraging creativity”—but is that what's actually happening?
 
@@ -389,13 +400,13 @@ In 1975 ABC broadcast *Monty Python's Flying Circus* with roughly a quarter of t
 :::
 :::
 
-## The Social Contract of IP {.smaller}
+## The Social Contract of IP
 
 ::: {.prose}
-The bargain is explicit in patent law, which requires disclosure for the monopoly, and implicit in copyright, which expires. Working properly it balances incentive against access: neither so weak that creators cannot recoup their investment, nor so strong as to be a permanent monopoly on knowledge.
+Society grants a temporary monopoly, the creator gets compensation, and the public eventually gets access. The bargain is explicit in patent law, which requires disclosure for the monopoly, and implicit in copyright, which expires. Working properly it balances incentive against access: neither so weak that creators cannot recoup their investment, nor so strong as to be a permanent monopoly on knowledge.
 :::
 
-**The bargain**: Society grants **temporary monopoly**; creator gets **compensation**; public eventually gets access.
+**The bargain**: a **temporary monopoly** now, public access later.
 
 ::: {.steps .across}
 1. **Creator** Invests effort
@@ -484,7 +495,7 @@ Digital technology severed content from carrier. A music file is not an object b
 ## Case Study: Napster and the P2P Revolution {.build}
 
 ::: {.prose}
-Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, with the value in platforms rather than labels or artists.
+Shawn Fanning wrote Napster as a student at Northeastern University, and at its peak it claimed about 80 million registered users. Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, with the value in platforms rather than labels or artists.
 :::
 
 ![](../images/gen/04/peer-to-peer.png){.illus fig-alt="Six laptops linked in a ring, with a musical note travelling along one of the links."}
@@ -507,7 +518,7 @@ Napster killed not piracy but the CD business model: the iTunes Music Store (200
 Did Napster “kill” the music industry—or force it to innovate?
 :::
 
-## The DMCA and Digital Locks {.smaller}
+## The DMCA and Digital Locks
 
 ::: {.prose}
 The EFF and others argue the law shifted power from content owners to manufacturers: you can own a DVD but not legally back it up. Copyright Office exemptions, renewed every three years, give limited relief.
@@ -515,20 +526,26 @@ The EFF and others argue the law shifted power from content owners to manufactur
 
 ![](../images/gen/04/digital-lock.png){.illus fig-alt="An optical disc fastened with a large padlock, an unused screwdriver beside it."}
 
-**The Digital Millennium Copyright Act (1998)**:
+**The Digital Millennium Copyright Act (1998)**
 
+:::: {.columns}
+::: {.column width="48%"}
 **Key provisions**:
 
-- **Anti-circumvention**: Illegal to break digital locks (DRM), even for legal purposes
-- **Safe harbors**: Platforms not liable if they respond to takedown notices
-- **Notice and takedown**: Copyright holders can demand removal
+- **Anti-circumvention**: illegal to break digital locks (DRM), even for legal purposes
+- **Safe harbors**: platforms not liable if they respond to takedown notices
+- **Notice and takedown**: copyright holders can demand removal
+:::
 
-**The problem with anti-circumvention**:
+::: {.column width="48%"}
+**Problems with anti-circumvention**:
 
 - Can't rip your own DVDs for backup
 - Can't unlock your own phone (until exemptions granted)
 - Security researchers criminalized
 - **Right to repair** blocked
+:::
+::::
 
 **Key insight**: DMCA shifted power from **owners** to **manufacturers**.
 
@@ -584,27 +601,33 @@ The mechanism was leverage: IP protection was bundled with access to wealthy-cou
 
 **Key insight**: IP expansion is about **market control**, not innovation.
 
-## Cory Doctorow: Chokepoint Capitalism {.smaller}
+## Cory Doctorow: Chokepoint Capitalism
 
 ![](../images/gen/04/chokepoint.png){.illus fig-alt="An hourglass whose narrow waist lets only a few boxes pass from the wide top to the bottom."}
 
 **Key work**: *Chokepoint Capitalism* [@doctorow_chokepoint]
 
+:::: {.columns}
+::: {.column width="52%"}
 **Core argument**:
 
-- Big Tech and Big Content have created “**chokepoints**”—bottlenecks they control
-- IP law helps **maintain** these chokepoints
+- Big Tech and Big Content built “**chokepoints**”: bottlenecks they control
+- IP law helps **maintain** them
 - Creators are squeezed between powerful buyers and sellers
-- The problem isn't piracy—it's **monopsony** (buyer power)
+- The problem isn't piracy but **monopsony** (buyer power)
+:::
 
-**Examples of chokepoints**:
+::: {.column width="44%"}
+**Chokepoints**:
 
-- **Amazon** controls book/ebook market
-- **Spotify** controls streaming
-- **Google/Apple** control app distribution
-- **Audible** controls audiobooks (with DRM lock-in)
+- **Amazon**: books and ebooks
+- **Spotify**: streaming
+- **Google/Apple**: app distribution
+- **Audible**: audiobooks (DRM lock-in)
+:::
+::::
 
-**The solution**: Not stronger IP, but **competition policy** and **interoperability mandates**.
+**The solution**: not stronger IP, but **competition policy** and **interoperability mandates**.
 
 ## Tim Wu: IP and the Attention Economy
 
@@ -652,17 +675,23 @@ Should corporations be able to own characters indefinitely through trademark?
 ::: {.box .case}
 ### The Pharma IP Problem
 
-Drug development is expensive (\$1–2B per approved drug). Patents grant **20-year monopoly pricing**. Result: Life-saving drugs priced beyond reach of many.
+Each approved drug costs \$1–2B to develop. Patents grant **20-year monopoly pricing**, so many can't afford life-saving drugs.
 :::
 
-**Examples**: HIV/AIDS drugs initially \$10,000+/year, generics \$100/year. US insulin list prices run about 9x those in other rich countries (RAND, 2022 data). EpiPen list price rose about 550% (2007–2016).
+::: {.answer}
+### AIDS drugs cost \$10,000+ a year. And generics?
+
+About \$100 a year.
+:::
+
+**Also**: US insulin list prices are about 9x other rich countries' (RAND, 2022 data); EpiPen's list price rose about 550% (2007–2016).
 
 **The tension**:
 
 - Without patents, less incentive for R&D (utilitarian argument)
 - With patents, people die from lack of access (harm)
 
-**The global dimension**: TRIPS agreement forces developing countries to respect pharma patents.
+**Globally**: TRIPS forces developing countries to respect pharma patents.
 
 ## Case Study: Patent Trolls and Strategic Litigation
 
@@ -763,14 +792,18 @@ Have you ever read a Terms of Service agreement? Should they be regulated?
 
 **The facts**: Google used Java API declarations in Android. Oracle sued for copyright infringement. 10+ years of litigation.
 
-**The ruling**: Supreme Court ruled 6–2 for Google—API use was **fair use**. But the Court **did not decide** whether APIs are copyrightable at all.
+:::
+
+::: {.answer}
+### How did the Supreme Court rule?
+
+**6–2 for Google**: the API use was **fair use**, stressing **transformative use** and programmer investment. It **did not decide** whether APIs are copyrightable at all.
 :::
 
 **Why it matters**:
 
 - APIs enable **interoperability**
 - If APIs copyrightable without fair use: Incumbents can lock out competitors
-- Court emphasized **transformative use** and programmer investment
 
 **The stakes**: Foundational question for software industry competition.
 
@@ -823,7 +856,7 @@ Why do people contribute to open source for free?
 
 ## Creative Commons and Alternative Licensing
 
-**Creative Commons** (founded 2001):
+**Creative Commons** (founded 2001 by Lawrence Lessig and others):
 
 - **Standardized licenses** for non-software content
 - Allows creators to grant permissions **in advance**
@@ -864,23 +897,26 @@ Artificial intelligence creates two clusters of IP problems that existing law is
 
 **The stakes**: If training requires licensing, **only large companies** can afford it.
 
-## Case Study: The AI Copyright Wars
+## Case Study: The AI Copyright Wars {.build}
 
-::: {.box .case}
-### Major AI Copyright Lawsuits (2023–Present)
-
-**Key cases**: *NYT v. OpenAI/Microsoft*, *Getty v. Stability AI*, *Kadrey v. Meta*, *Bartz v. Anthropic*, *Thomson Reuters v. Ross*.
+::: {.prose}
+The suits claim training without a license, models reproducing protected content, and, separately, *how the training data was obtained*. An “MDL” (multidistrict litigation) gathers related federal suits before one court. Expect the ground to shift this semester.
 :::
 
-**The claims**: Training without a license; models reproducing protected content; and—separately—*how the training data was obtained*.
+**Major lawsuits (2023–present)**: *NYT v. OpenAI/Microsoft*, *Getty v. Stability AI*, *Kadrey v. Meta*, *Bartz v. Anthropic*, *Thomson Reuters v. Ross*
 
 **Where things stand** (December 2026):
 
-- A dozen-plus suits against OpenAI/Microsoft form an **MDL** in S.D.N.Y.; summary-judgment motions filed Sept. 2026, with the **Justice Department** backing fair use
-- Anthropic's **\$1.5 billion** settlement—largest in US copyright history—approved July 2026
-- **First appeals ruling**: *Thomson Reuters v. Ross* (3d Cir., Sept. 2026) found **no fair use**, but for a *non-generative* tool [@thomson_reuters_v_ross_3d_cir]
+- A dozen-plus OpenAI/Microsoft suits form an **MDL** (S.D.N.Y.); summary-judgment motions filed Sept. 2026, **Justice Department** backing fair use
+- Anthropic's **\$1.5 billion** settlement, largest in US copyright history, approved July 2026
 
-No appeals court has yet ruled on *generative* AI. Expect the ground to shift this semester.
+::: {.answer}
+### The first appeals ruling: fair use or not?
+
+*Thomson Reuters v. Ross* (3d Cir., Sept. 2026) found **no fair use**, but for a *non-generative* tool [@thomson_reuters_v_ross_3d_cir].
+:::
+
+No appeals court has yet ruled on *generative* AI.
 
 ## You Be the Judge: The Authors v. the Model {.build}
 
@@ -889,7 +925,7 @@ No appeals court has yet ruled on *generative* AI. Expect the ground to shift th
 ::: {.box .case}
 ### The facts, stipulated
 
-An AI company trained a language model on books. It bought and scanned some of them. It also downloaded and kept a permanent library of **millions of pirated books**. Authors sued.
+An AI company trained a language model on books. It bought and scanned some. It also downloaded and permanently kept **millions of pirated books**. Authors sued.
 :::
 
 **Three benches.** Rule on each act *separately* — fair use or not — and say why:
@@ -901,16 +937,16 @@ An AI company trained a language model on books. It bought and scanned some of t
 ::: {.box .discussion}
 ### Before you see the real holding
 
-Did your three answers come out the same? If they did not, name the **principle** that separates them — that principle is the whole case.
+Did your three answers come out the same? If not, name the **principle** that separates them: that is the whole case.
 :::
 
 ## What the Courts Have Actually Held {.build}
 
 ::: {.prose}
-Judge William Alsup pulled the conduct apart into three distinct acts and evaluated each separately. Anthropic settled the third claim rather than take it to trial: not for training a model, already held fair use, but for downloading and keeping the books in the first place.
+Judge William Alsup pulled the conduct apart into three distinct acts and evaluated each separately. Anthropic settled the third claim rather than take it to trial: not for training a model, already held fair use, but for downloading and keeping the books in the first place. A separate theory, **market dilution**, asks whether a flood of AI output can harm the market for human work even when no passage is copied.
 :::
 
-It is often said that “courts ruled AI training is fair use.” That is too coarse. *Bartz v. Anthropic* (N.D. Cal. 2025) split the conduct apart:
+“Courts ruled AI training is fair use” is too coarse. *Bartz v. Anthropic* (N.D. Cal. 2025) split the conduct apart:
 
 | **Conduct** | **Holding** |
 |------------------------------|------------------------------|
@@ -918,12 +954,16 @@ It is often said that “courts ruled AI training is fair use.” That is too co
 | Scanning *lawfully purchased* print books | **Fair use** (format shift) |
 | Keeping a permanent library of **7M+ pirated books** | **Not fair use** |
 
-Anthropic then paid \$1.5 billion—roughly \$3,000 per work across some 482,000 titles—over precisely that last row.
+::: {.answer}
+### Anthropic paid \$1.5 billion. How much per book?
+
+Roughly \$3,000 per work across some 482,000 titles, over precisely that last row.
+:::
 
 ::: {.box .concept}
 ### The distinction worth remembering
 
-The fight is turning less on *what models learn* than on **how the corpus was acquired**. A separate theory, **market dilution**, asks whether a flood of AI output can harm the market for human work even when no passage is copied.
+The fight is turning less on *what models learn* than on **how the corpus was acquired**.
 :::
 
 ::: {.book-only}
@@ -936,26 +976,29 @@ The fight is turning less on *what models learn* than on **how the corpus was ac
 :::
 :::
 
-## AI-Generated Content: Who Owns It? {.build .smaller}
+## AI-Generated Content: Who Owns It? {.build}
 
 ::: {.prose}
-Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough."
+Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough." Open questions include how curation and selection count, and different countries may reach different conclusions.
 :::
 
 ![](../images/gen/04/robot-easel.png){.illus fig-alt="A robot at an easel with an empty canvas, a human hand with a pencil at the edge, and an empty picture frame floating between them."}
 
-**The question**: If AI creates something, who owns the copyright?
+**The question**: if AI creates something, who owns the copyright?
 
 **Current US position**:
 
-- Copyright requires **human authorship**—now settled, after the Supreme Court declined to review *Thaler v. Perlmutter* in March 2026
+- Copyright requires **human authorship**: settled when the Supreme Court declined to review *Thaler v. Perlmutter* (March 2026)
 - Purely AI-generated works are **not copyrightable**
-- Human-AI collaboration: human contributions **may be** copyrightable, case by case
-- **Prompts alone—however detailed—do not make you an author**
+- Human contributions **may be**, case by case
 
-**The complications**: How much human input is **enough**? What about curation and selection? Different countries may reach different conclusions.
+::: {.answer}
+### Does a detailed prompt make you the author?
 
-**Implications**: AI art may be **public domain by default**; creates incentive to **hide AI involvement**.
+**No.** Prompts alone, however detailed, do not make you an author.
+:::
+
+**Implication**: AI art may be **public domain by default**.
 
 ::: {.box .discussion}
 ### Discussion
@@ -1027,7 +1070,7 @@ If you could redesign IP law from scratch, what would you prioritize: creator in
 ::: {.credits}
 **Photographs.** Thomas A. Edison, c. 1877–1880: public domain. Plato (428–348 BCE), Roman marble copy, Musei Capitolini, Rome: public domain. Title background: generated for this course.
 
-**Diagrams.** The two diagrams in this chapter (property types and the IP social contract) are built from page components in `chapters/04_intellectual_property.qmd`.
+**Diagrams.** The copyright-terms chart is drawn from the source in `chapters/diagrams/04/`; the author in it is imaginary. Property types and the IP social contract are built from page components.
 
 **AI-generated illustrations.** The spot illustrations in this chapter (the riverboat, the two candles, the sandwich and light bulbs, the patent bargain, the genericide objects, the fenced meadow, the copying machine, the peer-to-peer ring, the padlocked disc, the locked tractor, the patent troll, the pill in its case, the hourglass chokepoint, the book scanner, the robot at the easel, and the shared workbench) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 04-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

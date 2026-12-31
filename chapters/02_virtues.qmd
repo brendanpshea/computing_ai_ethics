@@ -28,13 +28,17 @@ Now look them up — iPhone: *Settings → Screen Time*; Android: *Settings → 
 ::: {.box .alert}
 ### Why we are starting here
 
-Aristotle's central claim is that you become what you repeatedly do. If he is right, those two numbers are not a report about your phone. They are a report about **your character** — and about the person the next four years are building.
+Aristotle's central claim: you become what you repeatedly do. If he is right, those two numbers report on **your character**, not your phone.
 :::
 
 ::: {.box .discussion}
 ### Commit before we go on
 
-Was your guess high or low? **Which direction did the class miss in**, and what would Aristotle make of the fact that we miss in that direction?
+Was your guess high or low? **Which way did the class miss**, and what would Aristotle make of that?
+:::
+
+::: {.prose}
+On Aristotle's view, the numbers also describe the person the next four years are building.
 :::
 
 ## Central Questions
@@ -74,7 +78,7 @@ Chapter 1 traced a recurring pattern: each technology reshapes not just what peo
 - **Lectures 4–6 (IP, Crypto, Privacy)**: Platform design choices affect users' character—who is responsible?
 - **Lectures 7–8 (AI, Work)**: AI systems that learn from human behavior may reinforce vices at scale.
 
-## Who Was Aristotle? {.smaller}
+## Who Was Aristotle?
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -305,7 +309,7 @@ Plato's ethics flows from ideal Forms; Aristotle's from observing how virtuous p
 
 ::::
 
-## Modern Revival: Alasdair MacIntyre {.build .smaller}
+## Modern Revival: Alasdair MacIntyre {.build}
 
 ::: {.prose}
 MacIntyre argued that modern moral philosophy had collapsed into fragmented, incommensurable viewpoints. His diagnosis hits close to home: moral discourse on platforms optimized for engagement rather than truth becomes a clash of incompatible emotional reactions, amplified by algorithms that reward outrage.
@@ -374,7 +378,7 @@ Virtue ethics *is* action-guiding!
 Which of these capabilities might technology enhance? Which might it diminish?
 :::
 
-## Shannon Vallor: Technology and the Virtues {.smaller}
+## Shannon Vallor: Technology and the Virtues
 
 ::: {.prose}
 Vallor's *Technology and the Virtues* is the most systematic application of Aristotelian ethics to digital technologies. Character is still shaped by habituation, but our habituating environment now includes billions of hours with systems designed for profit rather than flourishing.
@@ -479,7 +483,7 @@ Intellectual virtue requires **effortful practice**:
 “The faculty of voluntarily bringing back a wandering attention, over and over again, is the very root of judgment, character, and will.”
 :::
 
-## Premise 2a: The Attention Crisis {.build .smaller}
+## Premise 2a: The Attention Crisis {.build}
 
 ![](../images/gen/02/slot-machine.png){.illus fig-alt="A slot machine whose coin slot is a smartphone."}
 
@@ -490,11 +494,17 @@ Intellectual virtue requires **effortful practice**:
 - “**Continuous partial attention**” replaces deep focus
 - Estimates of daily phone checks vary widely across studies (~60–150+)—treat any precise number with caution
 
-| **Metric** | **2004** | **Late 2010s–2020s** |
-|--------------------------------------|-----------|----------|
-| Avg. time on one screen before switching | 2.5 minutes | 47 seconds |
+::: {.answer}
+### How long did people stay on one screen before switching?
 
-[Gloria Mark's workplace-observation studies (*Attention Span*, 2023). Note: this measures **screen-switching**, not “attention span”—the headline version of this stat overstates the finding.]{.credit}
+**2004**: 2.5 minutes. **Late 2010s–2020s**: 47 seconds.
+:::
+
+[Gloria Mark's workplace observations (*Attention Span*, 2023). This measures **screen-switching**, not “attention span.”]{.credit}
+
+::: {.prose}
+The headline version of this statistic, as a fall in “attention span,” overstates the finding.
+:::
 
 ::: {.box .discussion}
 ### Discussion
@@ -508,10 +518,16 @@ When was the last time you read for 30+ minutes without checking your phone?
 
 **Cognitive offloading**: Using technology as external memory
 
-- The **“Google Effects on Memory”** (Sparrow et al., 2011) shows we remember *where* to find information rather than the information itself
+- **“Google Effects on Memory”** (Sparrow et al., 2011): what happens when we expect information to be saved?
 - **GPS navigation** reduces spatial reasoning and mental mapping
 - **AI writing tools** outsource composition and critical thinking
 - **Calculators and now AI** deepen the deskilling concern beyond simple math
+
+::: {.answer}
+### What did Sparrow's team find?
+
+We remember *where* to find information rather than the information itself.
+:::
 
 ::: {.box .alert}
 ### The Concern
@@ -529,7 +545,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 :::
 :::
 
-## Premise 2c: Epistemic Bubbles and Echo Chambers {.build .smaller}
+## Premise 2c: Epistemic Bubbles and Echo Chambers {.build}
 
 **C. Thi Nguyen's** important distinction:
 
@@ -669,7 +685,7 @@ The study pooled seventy-two samples of American college students who took the I
 
 [Illustrative sketch of the trend reported by Konrath et al.—not plotted from the actual data.]{.credit}
 
-## Premise 2b: Online Disinhibition and Cruelty {.smaller}
+## Premise 2b: Online Disinhibition and Cruelty
 
 ::: {.prose}
 Suler's list is not a list of excuses but of the ordinary restraints in-person life supplies and online environments remove. Online disinhibition is therefore a moral habituation problem, not a content-moderation problem: every time a person says something cruel online that they would not say to a face, they practice cruelty.
@@ -703,7 +719,7 @@ What makes the case philosophically interesting is not the tweet but the pile-on
 :::
 :::
 
-## Premise 2c: Outrage as Business Model {.build .smaller}
+## Premise 2c: Outrage as Business Model {.build}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -821,7 +837,11 @@ Public health authorities have taken the worry seriously without endorsing the c
 - Rival explanations for the post-2012 rise: economic anxiety, academic pressure, better screening and reporting
 :::
 
-**Haidt's reply**: deactivation *experiments* show effects too, and the timing replicates across many countries at once.
+::: {.answer}
+### How does Haidt reply?
+
+Deactivation *experiments* show effects too, and the timing replicates across many countries at once.
+:::
 
 ::: {.box .alert}
 ### The Methodological Lesson
@@ -851,7 +871,7 @@ A **live scientific debate**, not settled fact—hold the hypothesis seriously, 
 How many of your online “friends” would you call in a genuine crisis?
 :::
 
-## Premise 2c: Distorted Self-Understanding {.build .smaller}
+## Premise 2c: Distorted Self-Understanding {.build}
 
 :::: {.columns}
 ::: {.column width="55%"}
@@ -909,7 +929,7 @@ The justification is the same for all of these proposals: we are entitled to des
 ::: {.box .note}
 ### Australia's Social Media Minimum Age Law
 
-Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; we now have real data on how it went (next slide).
+Minimum age of **16** for social media accounts, in force **10 December 2025**. The duty falls on *platforms* to take “reasonable steps”—no penalty attaches to children or parents. Ten services are covered; results on the next slide.
 :::
 
 | Policy Type | Virtue Ethics Rationale |
@@ -926,43 +946,29 @@ Minimum age of **16** for social media accounts, in force **10 December 2025**. 
 Should governments regulate social media to protect flourishing, or is this overreach?
 :::
 
-## Did It Work? Australia as a Natural Experiment {.build .dense}
+## Did It Work? Australia as a Natural Experiment {.build}
 
 ![](../images/gen/02/border-fence.png){.illus fig-alt="A fence with many figures walking around its open end; one waits at the gate."}
 
-Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
+Early evidence on the first under-16 ban (regulator, July 2026):
 
-:::: {.columns}
-::: {.column width="48%"}
+- **About 5 million** under-16 accounts removed or restricted
+- Adult support stayed **high**: 82% (Pew, Oct. 2026)
 
-::: {.box .pro}
-### What happened
+::: {.answer}
+### How far did under-16 use actually fall?
 
-- **About 5 million** under-16 accounts removed or restricted (platform-reported)
-- Public support stayed **high**: 82% of adults (Pew, Oct. 2026)
-- The UK and others copied it; France's court **struck down** its version (2026)
-:::
+![](diagrams/02/australia-ban.svg){.diagram width="86%" fig-alt="Two before-and-after pairs of bars. Under-16s using social media: 85.9% before, 81.5% after. Under-16s with their own account: 52% before, 42% after."}
 :::
 
-::: {.column width="48%"}
-
-::: {.box .objection}
-### What didn't
-
-- Usage fell only from **85.9% to 81.5%**; accounts from **52% to 42%**
-- A UK charity's poll: **70%** found circumvention “easy”
-- **One penalty** so far: TikTok, A\$364,000 (Dec. 2026), for allegedly withholding documents, not for breaking the age rule [@esafety_tiktok_notice_2026]
+::: {.prose}
+The count of 5 million accounts comes from the platforms themselves. In a UK charity's poll, 70% found getting around the ban “easy.” Those who *did* comply reported more boredom and more trouble keeping up with friends. There has been one penalty so far, and it was not for breaking the age rule. The UK and others copied the law; France's court **struck down** its version (2026). The one penalty was a fine on TikTok of A\$364,000 (December 2026), for allegedly withholding documents [@esafety_tiktok_notice_2026]. The workaround was *social*, not technical: only 4–5% used a VPN, and most used a parent's ID or an existing login. Economists found teens need about **two of three peers to comply before they will**.
 :::
-:::
-
-::::
-
-The workaround was *social*, not technical—only 4–5% used a VPN; most used a parent's ID or an existing login. Economists found teens need about **two of three peers to comply before they will**, and that those who *did* comply reported more boredom and more trouble keeping up with friends.
 
 ::: {.box .discussion}
 ### Discussion
 
-Does a law count as working if it is popular but unenforced? If partial compliance mainly costs the students who obeyed, is that fair?
+Is a law working if it is popular but unenforced? Is it fair if those who **obeyed** lost touch with their friends?
 :::
 
 ::: {.book-only}
@@ -980,7 +986,7 @@ The law took effect on 10 December 2025 [@au_social_media_minimum_age_2024], and
 ::: {.box .case}
 ### The brief
 
-You are on the product team shipping a phone aimed at **13–15 year olds**. The ship date is fixed and the hardware is done. You may remove exactly **three** software features. Nothing else is on the table.
+Your team is shipping a phone for **13–15 year olds**. The date is fixed and the hardware is done. You may remove exactly **three** software features, nothing else.
 :::
 
 **The menu**: infinite scroll • autoplay • streaks • push notifications • public like counts • beauty filters • the algorithmic feed • in-app purchases • disappearing messages
@@ -988,7 +994,7 @@ You are on the product team shipping a phone aimed at **13–15 year olds**. The
 ::: {.box .discussion}
 ### Defend your three
 
-Not “which is worst” — Aristotle's question. Each feature trains a **habit**. Name the habit yours would have built, and say what habit you are leaving in place because you ran out of cuts.
+Not “which is worst” — Aristotle asks what **habit** each feature trains. Name the habits you cut, and one you left because you ran out of cuts.
 :::
 
 ## Vallor's Vision: Cultivating Technomoral Wisdom
@@ -1032,7 +1038,7 @@ The objection has two ancestors. John Stuart Mill's *On Liberty* [@mill1859liber
 Positive liberty, freedom as **self-mastery**, can be turned against people: rulers who claim to know their “real” selves coerce them in its name. Berlin saw this in the twentieth century's tyrannies.
 :::
 
-## Responses to the Liberty Objection {.smaller}
+## Responses to the Liberty Objection
 
 1. **Children vs. adults**: Age-based restrictions less controversial
 2. **Addiction and autonomy**: Can you freely choose what undermines your capacity to choose?

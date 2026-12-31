@@ -37,11 +37,11 @@
       "options": [
         "A bronze tablet hung in the palace throne room",
         "Papyrus scrolls copied and distributed to provincial courts",
-        "An eight-foot basalt stele displayed publicly in Babylon",
+        "A seven-foot basalt stele displayed publicly in Babylon",
         "Clay tablets sealed in temple vaults for priestly use"
       ],
       "correct": 2,
-      "explanation": "Hammurabi's Code was inscribed on an eight-foot basalt stele and publicly displayed so that anyone who could read could check whether a judge's ruling conformed to written law. The chapter uses this as an example of writing's double-edged nature: the same technology that constrained arbitrary royal power also enabled the bureaucratic record-keeping that sustained a vast empire.",
+      "explanation": "Hammurabi's Code was inscribed on a basalt stele more than seven feet tall and publicly displayed so that anyone who could read could check whether a judge's ruling conformed to written law. The chapter uses this as an example of writing's double-edged nature: the same technology that constrained arbitrary royal power also enabled the bureaucratic record-keeping that sustained a vast empire.",
       "section": "writing"
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "id": "ch01-q07",
-      "question": "John Stuart Mill's 1859 book On Liberty introduced the 'harm principle' and coined the phrase 'marketplace of ideas.' Mill argued that even false opinions must be allowed expression because:",
+      "question": "John Stuart Mill's 1859 book On Liberty introduced the 'harm principle' and gave the argument later summed up as the 'marketplace of ideas.' Mill argued that even false opinions must be allowed expression because:",
       "options": [
         "Suppressing any opinion violates a natural right to self-expression",
         "Governments are incapable of reliably identifying which opinions are false",
@@ -249,7 +249,7 @@
       "pairs": [
         { "left": "Plato",             "right": "Phaedrus — critique of writing as mere 'reminding'" },
         { "left": "Johannes Gutenberg", "right": "Movable type printing press (~1440 CE)" },
-        { "left": "John Stuart Mill",  "right": "On Liberty (1859) — the 'marketplace of ideas'" },
+        { "left": "John Stuart Mill",  "right": "On Liberty (1859) — the harm principle" },
         { "left": "Hannah Arendt",     "right": "The 'banality of evil' and Origins of Totalitarianism" },
         { "left": "Tim Berners-Lee",   "right": "The World Wide Web — released as an open standard" }
       ],
@@ -269,7 +269,7 @@
         "Big Brother"
       ],
       "correct": [0, 2, 4, 5],
-      "explanation": "Doublethink, Newspeak, memory hole, and Big Brother all appear in Nineteen Eighty-Four and have since entered general English usage. 'The marketplace of ideas' was John Stuart Mill's phrase from On Liberty (1859). 'The banality of evil' was Hannah Arendt's concept, coined in her coverage of Adolf Eichmann's 1961 trial in Jerusalem.",
+      "explanation": "Doublethink, Newspeak, memory hole, and Big Brother all appear in Nineteen Eighty-Four and have since entered general English usage. 'The marketplace of ideas' is a later label for John Stuart Mill's argument in On Liberty (1859). 'The banality of evil' was Hannah Arendt's concept, coined in her coverage of Adolf Eichmann's 1961 trial in Jerusalem.",
       "section": "mass-media"
     }
   ]

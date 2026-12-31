@@ -20,20 +20,20 @@ This lecture examines artificial intelligence not merely as software but as a ma
 
 ![](../images/gen/09/cloud-pointing.png){.illus fig-alt="A faceless figure seen from behind points one arm up at a cloud."}
 
-Everyone point — right now, with an actual finger — in the direction of **the cloud**.
+Everyone point, with an actual finger, at **the cloud**.
 
 Nobody points at the same thing, and most people point up.
 
-::: {.box .alert}
-### Where it actually is
+::: {.answer}
+### Where is it, really?
 
-It is a building. It has a street address, a parking lot, and a fence. It draws power from a substation, keeps diesel generators for when the substation fails, and has a water bill — because the heat has to go somewhere. Somebody's county council voted on it.
+In a building with a street address, a parking lot, and a fence. It draws power from a substation, keeps diesel generators for backup, and pays a water bill, because the heat has to go somewhere. Somebody's county council voted on it.
 :::
 
 ::: {.box .discussion}
 ### Commit before we go on
 
-Name one **physical thing** that had to exist for you to send your last message. Now name a second one, further upstream. Keep going until the class runs out — and notice where you stopped.
+Name one **physical thing** your last message needed. Then one further upstream. Keep going, and notice where you stop.
 :::
 
 ## Central Questions
@@ -52,13 +52,13 @@ AI should be judged not only by whether it works, but by how it redistributes be
 
 ## Connections to Previous Lectures {.build}
 
-**Lecture 1 (History)**: Every information revolution promised liberation while concentrating new forms of power. AI extends that pattern into energy systems, logistics, medicine, and administration.
+**Lecture 1 (History)**: Information revolutions promised liberation and concentrated power. AI extends that into energy, logistics, medicine, and government.
 
-**Lecture 6 (Privacy)**: Medical and civic AI rely on large-scale data collection. Benefits often depend on surveillance capacities that are unevenly regulated and unequally distributed.
+**Lecture 6 (Privacy)**: Medical and civic AI rely on mass data collection, unevenly regulated and unequally distributed.
 
-**Lecture 7 (AI)**: After defining AI, the next question is not just what it *is* but what sort of world it helps build.
+**Lecture 7 (AI)**: Not just what AI *is*, but what world it helps build.
 
-**Lecture 8 (Work)**: AI affects labor directly, but also reshapes poverty, dependency, and global bargaining power.
+**Lecture 8 (Work)**: Beyond jobs, AI reshapes poverty, dependency, and global bargaining power.
 
 ::: {.box .discussion}
 ### Discussion
@@ -71,11 +71,11 @@ Is AI best understood as a set of tools, or as a new social infrastructure?
 Most discussions of AI treat it as pure information: weightless, placeless, detached from the physical world. That framing is not just imprecise; it is ethically dangerous. It invites us to evaluate AI purely on what it produces while ignoring everything required to make that output possible.
 :::
 
-## Against the Myth of Immaterial Intelligence {.smaller .build}
+## Against the Myth of Immaterial Intelligence {.build}
 
 ![](../images/gen/09/data-center-building.png){.illus fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
 
-Many discussions of AI treat it as if it were pure information: weightless, placeless, and detached from material constraints.
+AI is often treated as pure information: weightless and placeless.
 
 **But AI depends on:**
 
@@ -90,7 +90,7 @@ Many discussions of AI treat it as if it were pure information: weightless, plac
 ::: {.box .discussion}
 ### Discussion Question
 
-Why do you think people so often talk about "the cloud" as if digital systems had no physical location or environmental cost?
+Why do we talk about "the cloud" as if it had no location and no environmental cost?
 :::
 
 ::::: {.book-only}
@@ -210,22 +210,24 @@ No single metric like carbon emissions captures AI's environmental impact, and e
 
 The key mistake is to think of AI as only a question of software efficiency. It is also a question of **infrastructure politics**.
 
-## Current Environmental Statistics
+## Current Environmental Statistics {.build}
 
 ::: {.prose}
-The International Energy Agency (IEA) is the standard reference here. A projection is not a prediction: it says what would happen if a trend met no obstacles, and here the obstacles are visible.
+The International Energy Agency (IEA) is the standard reference here. A projection is not a prediction: it says what would happen if a trend met no obstacles, and here the obstacles are visible: over 2,500 GW of projects are stalled in grid queues worldwide [@iea_electricity_2026]. The fastest growth is in AI-focused data centers, whose use rose about 50% in 2025 alone [@iea_key_questions_ai_2026].
 :::
 
-- Data centers used roughly **415 TWh in 2024** (about **1.5%** of world electricity), rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_key_questions_ai_2026].
-- The IEA projects a rough **doubling to ~950 TWh by 2030**, about **3%** of global electricity. Use by **AI-focused** data centers grew about **50% in 2025** alone [@iea_key_questions_ai_2026].
-- In the **United States**, data centers account for close to **half** of all projected electricity demand growth through 2030 [@iea_electricity_2026].
-- More than **2,500 GW** of projects sit stalled in grid connection queues worldwide [@iea_electricity_2026].
+::: {.answer}
+### What share of the world's electricity do data centers use?
 
-::: {.box .alert}
-### Interpretive Point
-
-AI's footprint is not apocalyptic by itself, but it is politically significant because it compounds other pressures on already-stressed energy and water systems.
+About **1.5%**: roughly **415 TWh in 2024**, rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_key_questions_ai_2026].
 :::
+
+![](diagrams/09/datacenter-power.svg){.diagram width="50%" fig-alt="Bars of data center electricity use worldwide in terawatt-hours. 2024, about 415. 2025, about 485. 2030, about 950, a projection."}
+
+- By 2030, roughly double: **3%** of the world's electricity [@iea_key_questions_ai_2026]
+- **United States**: data centers are close to **half** of projected growth in demand [@iea_electricity_2026]
+
+**The point**: not apocalyptic by itself, but it adds pressure to stressed energy and water systems.
 
 ::::: {.book-only}
 ::: {.box .case}
@@ -262,9 +264,15 @@ Technologies can become more efficient while total resource use still rises if d
 
 This is why "smaller and cheaper models" can be environmentally ambiguous: lower unit cost may increase total use.
 
-## Training vs. Inference
+## Training vs. Inference {.build}
 
-Early public discussion focused on the cost of **training** frontier models. But recent evidence suggests that **inference** can be the larger long-run burden.
+Early public discussion focused on the cost of **training** frontier models.
+
+::: {.answer}
+### Over the long run, which can cost more: training or everyday use?
+
+Recent evidence suggests that **inference**, the everyday use, can be the larger long-run burden.
+:::
 
 :::: {.columns}
 ::: {.column width="76%"}
@@ -509,11 +517,11 @@ Medical AI is often discussed as if it were one thing. In practice, its ethical 
 
 The strongest arguments for medical AI usually concern **augmentation**. The strongest objections concern replacing professional judgment or hiding institutional scarcity behind algorithms.
 
-## Case Study: Scarcity and Triage {.smaller .build}
+## Case Study: Scarcity and Triage {.build}
 
 ![](../images/gen/09/triage-queue.png){.illus fig-alt="A line of figures waiting at a counter that has only two open slots."}
 
-Suppose a hospital uses AI to prioritize appointments, flag likely no-shows, and rank patients by risk.
+A hospital uses AI to prioritize appointments, flag likely no-shows, and rank patients by risk.
 
 **Possible benefit:**
 
@@ -524,12 +532,16 @@ Suppose a hospital uses AI to prioritize appointments, flag likely no-shows, and
 
 - The model may treat past under-treatment as evidence of lower need
 - Social disadvantage can become encoded as "lower compliance" or "higher cost"
-- Scarcity itself may be depoliticized: the algorithm seems objective, so no one asks why resources are insufficient
+- The algorithm seems objective, so no one asks why resources are scarce
 
 ::: {.box .alert}
 ### Key distinction
 
 AI may allocate scarce care more efficiently. That is not the same thing as making the system more just.
+:::
+
+::: {.prose}
+In that last case scarcity itself has been depoliticized.
 :::
 
 ## You Be the Judge: The Hospital Board {.build}
@@ -539,17 +551,17 @@ AI may allocate scarce care more efficiently. That is not the same thing as maki
 ::: {.box .case}
 ### One budget line, two proposals
 
-Your rural hospital can fund **one**: a diagnostic imaging system that reads scans in seconds and never gets tired, or **two more radiologists**. The system is measurably good. It also fails differently than people do — and the vendor will not say exactly how.
+Your rural hospital can fund **one**: an imaging system that reads scans in seconds and never tires, or **two more radiologists**. The system is measurably good. It also fails differently from people, and the vendor will not say exactly how.
 :::
 
-- The system covers **every** patient, immediately, including at 3 a.m.
-- The radiologists cover **fewer** patients, but can be asked why
-- Your patients are, on average, not much like the population the system was trained on
+- System: **every** patient, at once, even at 3 a.m.
+- Radiologists: **fewer** patients, but you can ask them why
+- Your patients are, on average, unlike the training population
 
 ::: {.box .discussion}
 ### Vote, then justify
 
-Whichever you chose — name the **person** who is worse off because of it, and say what you owe them. “Nobody” is not available as an answer.
+Name the **person** your choice leaves worse off, and what you owe them. “Nobody” is not an answer.
 :::
 
 ## Thought Question: What Should Count as Success in Medical AI? {.build}
@@ -779,7 +791,7 @@ A mobile agricultural assistant that gives farmers localized weather alerts and 
 If a country gains better AI services but loses control over its data, public institutions, and technical infrastructure, has it really become more developed?
 :::
 
-## Current Poverty and Inequality Statistics
+## Current Poverty and Inequality Statistics {.build}
 
 ::: {.prose}
 Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody became poorer the day the poverty line moved; the count changed because the definition did. That is not a reason to dismiss poverty statistics, but a reason to ask of any headline figure who drew the line, in what currency, and for what year.
@@ -787,7 +799,12 @@ Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody
 
 ![](../images/gen/09/moving-line.png){.illus fig-alt="A hand pushing the crossbar of a measuring pole upward past a row of figures."}
 
-- In 2025 the World Bank raised the extreme-poverty line to \$3.00 per day; on that line **811 million people** (**about 1 in 10**) live in extreme poverty in 2026, a rate unchanged since 2019 [@worldbank_poverty_planet_2026].
+::: {.answer}
+### How many people live on less than \$3.00 a day?
+
+In 2026, **811 million people** (**about 1 in 10**), a rate unchanged since 2019. The World Bank raised its extreme-poverty line to \$3.00 in 2025 [@worldbank_poverty_planet_2026].
+:::
+
 - **Nearly half** of humanity, about **3.7 billion people**, lives on less than \$8.30 per day [@worldbank_poverty_planet_2026].
 - **Sub-Saharan Africa** is home to **more than 7 in 10** of the world's extreme poor [@worldbank_poverty_update_2025].
 

@@ -72,16 +72,16 @@
     },
     {
       "id": "ch06-q06",
-      "question": "The EU's General Data Protection Regulation (GDPR) took effect in which month and year?",
+      "question": "In coordinated disclosure, what does a researcher do after finding a security flaw?",
       "options": [
-        "May 2014",
-        "January 2016",
-        "May 2018",
-        "January 2020"
+        "Posts the details online at once so that everyone is warned",
+        "Tells the company privately and sets a deadline, after which the flaw is made public",
+        "Sells the flaw to the highest bidder",
+        "Says nothing unless the company asks"
       ],
-      "correct": 2,
-      "explanation": "GDPR was adopted in April 2016 and took effect on May 25, 2018, giving organizations two years to prepare. It introduced rights including erasure, portability, and data minimization, and set maximum penalties of 4% of global annual revenue. In 2023, Meta was fined €1.2 billion — the largest GDPR penalty to date — for transferring European users' data to U.S. servers.",
-      "section": "history-privacy"
+      "correct": 1,
+      "explanation": "A private report gives the company time to fix the problem. The deadline keeps it from ignoring the report. Afterward the flaw is published so that users and other developers can learn from it. The chapter compares who is protected and who is at risk under each choice.",
+      "section": "ethical-hacking"
     },
     {
       "id": "ch06-q07",
@@ -124,29 +124,29 @@
     },
     {
       "id": "ch06-q10",
-      "question": "In 2023, Meta (Facebook's parent company) received the largest GDPR fine in history. The penalty was:",
+      "question": "Since 2022, Justice Department policy has told prosecutors to decline to charge good-faith security research. Why might an uninvited 'helper' who breaks into a system still be at risk?",
       "options": [
-        "€500 million",
-        "€750 million",
-        "€1.2 billion",
-        "€2.5 billion"
+        "The Computer Fraud and Abuse Act was repealed in 2021",
+        "The policy covers only government employees",
+        "It is a policy and not a law: it can change, it does not bind state prosecutors, and the company can still sue",
+        "The policy requires researchers to pay a fee"
       ],
       "correct": 2,
-      "explanation": "Ireland's Data Protection Commission fined Meta €1.2 billion in May 2023 for illegally transferring European users' personal data to U.S. servers without adequate protections. This exceeded the previous record GDPR fine of €746 million (Amazon, Luxembourg, 2021). GDPR allows fines of up to 4% of global annual revenue, meaning Meta's fine could theoretically have been several times larger.",
-      "section": "history-privacy"
+      "explanation": "The Computer Fraud and Abuse Act (1986) still makes it a crime to access a computer without authorization. The 2022 policy tells federal prosecutors how to use their discretion. It does not change the statute, and it does not stop state charges or private lawsuits.",
+      "section": "ethical-hacking"
     },
     {
       "id": "ch06-q11",
-      "question": "The USA PATRIOT Act — which dramatically expanded domestic surveillance authorities, including bulk collection of all Americans' phone metadata — was passed approximately how long after the September 11, 2001 attacks?",
+      "question": "What is the main dispute about Section 702 of the Foreign Intelligence Surveillance Act?",
       "options": [
-        "Two days",
-        "Six weeks",
-        "Six months",
-        "One year"
+        "Whether the FBI should need a warrant to search the collected messages for an American's name",
+        "Whether the US may ever collect messages of foreigners abroad",
+        "Whether phone companies should charge the government for records",
+        "Whether the law should also cover state police"
       ],
-      "correct": 1,
-      "explanation": "The PATRIOT Act was signed into law on October 26, 2001 — just 45 days after the September 11 attacks. Critics argued the rapid passage left little time for deliberation or civil liberties review. Section 215, which authorized bulk phone metadata collection, was the provision Snowden revealed in 2013; it was curtailed by the USA FREEDOM Act in 2015.",
-      "section": "history-privacy"
+      "correct": 0,
+      "explanation": "Section 702 targets foreigners outside the US, but Americans who write to them are swept in, and the FBI can search the collection for Americans without a warrant. A court found that in 2020 and 2021 it made more than 278,000 improper searches. In December 2026 Congress extended the law to June 2027 without adding a warrant rule.",
+      "section": "democratic-debates"
     },
     {
       "id": "ch06-q12",
@@ -189,15 +189,15 @@
     },
     {
       "id": "ch06-q15",
-      "question": "Facial recognition company Clearview AI has built its database by scraping roughly how many photos from social media and public websites?",
+      "question": "A 2022 study examined which students were flagged by automated exam-proctoring software. What did it find?",
       "options": [
-        "500 million",
-        "3 billion",
-        "50 billion",
-        "500 billion"
+        "Students of all skin tones were flagged at the same rate",
+        "Students with darker skin were flagged more often, and they also cheated more often",
+        "The software caught almost every student who cheated",
+        "Students with darker skin were flagged more often, although the researchers found no difference in actual cheating"
       ],
-      "correct": 2,
-      "explanation": "Clearview AI's database was reported at about 3 billion images when the company was first exposed in 2020, and by 2025–26 the company was describing roughly 50 billion — all scraped without consent. Its software has been used by 2,400+ U.S. law enforcement agencies. European regulators have fined it repeatedly (Netherlands €30.5 million; France, Italy and Greece €20 million each; UK £7.5 million), but Clearview has largely not paid and does not engage with those regulators — which raises the harder question of what a privacy right is worth when the enforcing state cannot reach the company. A U.S. class settlement that would have given claimants a 23% equity stake in the company rather than cash was approved in 2025 and then vacated on appeal in July 2026, reopening the case.",
+      "correct": 3,
+      "explanation": "Students with darker skin averaged about 6 flags per exam, compared with about 2 and 1 for the other groups, while the researchers found no difference in cheating on the recordings. The study covered one university in 2020, and the software may have changed since. A person reviews every flag, but the software decides whom that person looks at first.",
       "section": "democratic-debates"
     },
     {

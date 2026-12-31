@@ -46,15 +46,15 @@
     },
     {
       "id": "ch02-q04",
-      "question": "Which of the following is the source of the quote: \"We are what we repeatedly do. Excellence, then, is not an act, but a habit\"?",
+      "question": "\"We are what we repeatedly do. Excellence, then, is not an act, but a habit.\" This line is almost always credited to Aristotle. Whose words are they?",
       "options": [
-        "Alasdair MacIntyre",
-        "Martha Nussbaum",
-        "Aristotle",
-        "Shannon Vallor"
+        "Alasdair MacIntyre's, in After Virtue",
+        "Martha Nussbaum's, in The Fragility of Goodness",
+        "Will Durant's, summarizing Aristotle in 1926",
+        "Shannon Vallor's, in Technology and the Virtues"
       ],
       "correct": 2,
-      "explanation": "This quote is attributed to Aristotle and captures the core insight of virtue ethics: that moral character is not formed by single decisions but by the repeated patterns of action, feeling, and perception that constitute a person's habits over time.",
+      "explanation": "Durant wrote the sentence to sum up Aristotle's account of habituation in Book II of the Nicomachean Ethics. The summary is faithful: for Aristotle, character is formed by what we do repeatedly. But the words are not his, and noticing the difference is a small exercise in intellectual virtue.",
       "section": "framework"
     },
     {

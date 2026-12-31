@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648.9pt" height="284.4pt" viewBox="0 0 648.9 284.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 284.4 
+L 648.9 284.4 
+L 648.9 0 
+L 0 0 
+L 0 284.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 266.391429 277.9125 
+C 334.46376 277.9125 399.75719 263.612975 447.891597 238.163229 
+C 496.026005 212.713483 523.071429 178.191376 523.071429 142.2 
+C 523.071429 106.208624 496.026005 71.686517 447.891597 46.236771 
+C 399.75719 20.787025 334.46376 6.4875 266.391429 6.4875 
+C 198.319097 6.4875 133.025667 20.787025 84.89126 46.236771 
+C 36.756853 71.686517 9.711429 106.208624 9.711429 142.2 
+C 9.711429 178.191376 36.756853 212.713483 84.89126 238.163229 
+C 133.025667 263.612975 198.319097 277.9125 266.391429 277.9125 
+z
+" clip-path="url(#p04b180d7e5)" style="fill: #e2ede2; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2e7d32; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 266.391429 277.9125 
+C 319.066447 277.9125 369.591125 267.111795 406.837988 247.889114 
+C 444.08485 228.666434 465.012857 202.591225 465.012857 175.40625 
+C 465.012857 148.221275 444.08485 122.146066 406.837988 102.923386 
+C 369.591125 83.700705 319.066447 72.9 266.391429 72.9 
+C 213.71641 72.9 163.191732 83.700705 125.94487 102.923386 
+C 88.698007 122.146066 67.77 148.221275 67.77 175.40625 
+C 67.77 202.591225 88.698007 228.666434 125.94487 247.889114 
+C 163.191732 267.111795 213.71641 277.9125 266.391429 277.9125 
+z
+" clip-path="url(#p04b180d7e5)" style="fill: #f1e9dc; stroke: #9a6408; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 266.391429 277.9125 
+C 303.669134 277.9125 339.42506 270.610615 365.784378 257.615 
+C 392.143696 244.619385 406.954286 226.991075 406.954286 208.6125 
+C 406.954286 190.233925 392.143696 172.605615 365.784378 159.61 
+C 339.42506 146.614385 303.669134 139.3125 266.391429 139.3125 
+C 229.113723 139.3125 193.357797 146.614385 166.998479 159.61 
+C 140.639161 172.605615 125.828571 190.233925 125.828571 208.6125 
+C 125.828571 226.991075 140.639161 244.619385 166.998479 257.615 
+C 193.357797 270.610615 229.113723 277.9125 266.391429 277.9125 
+z
+" clip-path="url(#p04b180d7e5)" style="fill: #dfe6ec; stroke: #1a4a7a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 266.391429 277.9125 
+C 288.677013 277.9125 310.052838 274.261557 325.811127 267.76375 
+C 341.569415 261.265943 350.423571 252.451787 350.423571 243.2625 
+C 350.423571 234.073213 341.569415 225.259057 325.811127 218.76125 
+C 310.052838 212.263443 288.677013 208.6125 266.391429 208.6125 
+C 244.105844 208.6125 222.730019 212.263443 206.971731 218.76125 
+C 191.213442 225.259057 182.359286 234.073213 182.359286 243.2625 
+C 182.359286 252.451787 191.213442 261.265943 206.971731 267.76375 
+C 222.730019 274.261557 244.105844 277.9125 266.391429 277.9125 
+z
+" clip-path="url(#p04b180d7e5)" style="fill: #1e3a5f; stroke: #1e3a5f; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #2e7d32" transform="translate(237.116468 37.581211)">Animals?</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #2e7d32" transform="translate(212.041272 50.42625)">late 20th century</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #9a6408" transform="translate(196.57639 95.933789)">Women, enslaved and</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #9a6408" transform="translate(209.36764 109.812422)">colonized peoples</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #9a6408" transform="translate(207.154905 123.92625)">19th–20th century</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #1a4a7a" transform="translate(204.535061 171.849961)">All rational humans</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #1a4a7a" transform="translate(219.737327 184.674961)">Enlightenment</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #ffffff" transform="translate(205.576038 238.2675)">Adult male citizens</text>
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'IBM Plex Sans'; fill: #ffffff" transform="translate(218.792327 255.8175)">ancient Athens</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #6a3093" x="608.631429" y="130.3875" transform="rotate(-0 608.631429 130.3875)">AI?</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 579.170381 125.264841 
+Q 552.101883 130.649767 527.445787 135.554778 
+" style="fill: none; stroke-dasharray: 8.14,3.52; stroke-dashoffset: 0; stroke: #6a3093; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 533.053142 137.090217 
+L 527.445787 135.554778 
+L 532.038551 131.990158 
+" style="fill: none; stroke-dasharray: 8.14,3.52; stroke-dashoffset: 0; stroke: #6a3093; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p04b180d7e5">
+   <rect x="3.6" y="3.6" width="641.7" height="277.2"/>
+  </clipPath>
+ </defs>
+</svg>

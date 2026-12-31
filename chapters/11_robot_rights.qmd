@@ -47,13 +47,17 @@ Taking AI moral status seriously does not mean answering it quickly. The most de
 
 ## Connections to Previous Lectures {.build}
 
-**Lecture 2 (Virtues)**: Vallor's virtue of **humility** is central — holding genuine uncertainty without either **confident denial** or **credulous attribution**.
+**Lecture 2 (Virtues)**: Vallor's **humility** — neither **confident denial** nor **credulous attribution**.
 
-**Lecture 7 (AI)**: The **alignment problem** asks what AI should *do*; today we ask whether AI can *matter morally* — whether it is an object of **concern**, not merely an instrument.
+**Lecture 7 (AI)**: **Alignment** asks what AI should *do*; today, whether it can *matter morally*.
 
-**Lecture 8 (Work)**: We grappled with AI as a **tool affecting human workers**; today we ask whether AI might itself be the kind of thing that can be **wronged**.
+**Lecture 8 (Work)**: AI as a **tool affecting workers**; today, whether AI itself can be **wronged**.
 
-**Lecture 10 (Doomsday)**: A **superintelligent AI** would raise not only **safety** questions but **moral status** questions — does it have interests we are obligated to respect?
+**Lecture 10 (Doomsday)**: A **superintelligent AI** raises **moral status** questions, not only **safety** ones.
+
+::: {.prose}
+Humility here means holding genuine uncertainty. The new question is whether AI is an object of **concern**, not merely an instrument: would a superintelligent system have interests we are obligated to respect?
+:::
 
 ::: {.box .discussion}
 ### Discussion
@@ -64,8 +68,6 @@ Is AI moral status a distraction from present human harms — or does taking it 
 # Part I: What Is Moral Status? {#moral-status}
 ## The Moral Circle {.build}
 
-![](../images/gen/11/widening-circle.png){.illus fig-alt="Concentric rings with more figures in each outer ring, and a robot standing just outside the last solid ring."}
-
 ::: {.box .concept}
 ### Moral Status
 
@@ -74,12 +76,7 @@ An entity has **moral status** if it matters morally *in its own right* — if i
 
 The history of ethics is partly a history of **expanding the moral circle**:
 
-::: {.steps .across}
-1. **Ancient Athens** only adult male citizens had full standing
-2. **Enlightenment** all **rational** human beings
-3. **19th--20th century** women, enslaved people, colonized peoples
-4. **Late 20th century** serious arguments for **animals**
-:::
+![](diagrams/11/moral-circle.svg){.diagram width="66%" fig-alt="Four nested circles. Innermost: adult male citizens, ancient Athens. Then all rational humans, the Enlightenment. Then women, enslaved and colonized peoples, 19th to 20th century. Outermost, with a dashed edge: animals, late 20th century, with a question mark. AI, with a question mark, stands outside with a dashed arrow pointing in."}
 
 ::: {.prose}
 Each expansion was initially radical and resisted; each was eventually accepted as obvious in retrospect. The question is whether artificial minds could be next, and what would have to be true for that expansion to be warranted.
@@ -99,7 +96,7 @@ Could the circle expand further — to include **artificial minds**?
 Bentham published these words in a footnote, when taking animal suffering seriously was considered eccentric. His point was methodological: the criterion for moral consideration should be the capacity for subjective experience, not the capacity for speech or sophisticated reasoning.
 :::
 
-## Three Theories of Moral Status {.dense}
+## Three Theories of Moral Status
 
 :::: {.columns}
 ::: {.column width="32%"}
@@ -107,11 +104,11 @@ Bentham published these words in a footnote, when taking animal suffering seriou
 ::: {.box .concept}
 ### Sentience View
 
-Status depends on the capacity for **pleasure and pain** — having a welfare that can go better or worse subjectively.
+Status depends on the capacity for **pleasure and pain**.
 
 Champions: Bentham, @singer_animal_liberation
 
-*For AI*: status requires **genuine subjective experience**, not just behavior suggesting it.
+*For AI*: it needs **real subjective experience**, not just behavior.
 :::
 
 :::
@@ -121,11 +118,11 @@ Champions: Bentham, @singer_animal_liberation
 ::: {.box .concept}
 ### Rationality View
 
-Status requires **rational agency** — acting according to self-given principles, setting ends and reflecting on them.
+Status requires **rational agency**: acting on self-given principles.
 
 Champion: @kant_groundwork
 
-*For AI*: sophisticated goal-directed behavior is not enough; **genuine autonomy** is required.
+*For AI*: clever goal-seeking is not enough; it needs **genuine autonomy**.
 :::
 
 :::
@@ -135,11 +132,11 @@ Champion: @kant_groundwork
 ::: {.box .concept}
 ### Relational View
 
-Status is not an intrinsic property but emerges from **social relationships and practices** — we extend it through how we relate to others.
+Status emerges from social **relationships and practices**.
 
 Champions: @gunkel_robot_rights, @darling_new_breed
 
-*For AI*: status may be **conferred through interaction**, not discovered through inspection.
+*For AI*: status may be **conferred through interaction**, not found by inspection.
 :::
 
 :::
@@ -149,10 +146,12 @@ Champions: @gunkel_robot_rights, @darling_new_breed
 ::: {.box .alert}
 ### The Stakes
 
-Each theory gives a different answer to “what would AI need in order to matter morally?” — and a different method for checking whether it has that.
+Each theory says AI would need something different in order to matter — and checks for it differently.
 :::
 
 ::: {.prose}
+On the sentience view, what counts is having a welfare that can go better or worse for the subject. The rationality view asks for a being that can set ends and reflect on them. The relational view denies that status is an intrinsic property: we extend it through how we relate to others.
+
 Each faces real difficulties. The sentience view gives a clear but nearly unverifiable criterion: we cannot inspect whether a system has phenomenal experience. The relational view is more flexible but risks making status too easy to grant, since we attribute mental states to thermostats without thinking they matter morally.
 :::
 
@@ -170,27 +169,35 @@ Consider each theory of moral status as applied to a modern AI assistant:
 **Which view is easiest to apply to AI? Which is hardest — and why?**
 :::
 
-## Warren's Multi-Criteria Approach {.smaller .build}
+## Warren's Multi-Criteria Approach {.build}
+
+:::: {.columns}
+::: {.column width="52%"}
 
 ::: {.box .concept}
 ### Criteria for Personhood (Warren)
 
-@warren_moral_status identifies properties associated with full moral status. An entity need not have all of them:
+@warren_moral_status lists marks of full moral status; not all are required:
 
-1. **Sentience**: capacity for conscious experience (pleasure, pain)
-2. **Emotionality**: capacity for emotions and preferences
-3. **Reason**: capacity for sophisticated reasoning and problem-solving
-4. **Communication**: ability to communicate with other agents
-5. **Self-awareness**: sense of oneself as a continuing entity with a past and future
-6. **Moral agency**: capacity to regulate conduct by moral principles
+1. **Sentience**: conscious experience (pleasure, pain)
+2. **Emotionality**: emotions and preferences
+3. **Reason**: sophisticated problem-solving
+4. **Communication**: with other agents
+5. **Self-awareness**: a self with a past and future
+6. **Moral agency**: acting on moral principles
 
 :::
 
+:::
+
+::: {.column width="45%"}
 How do **current LLMs** score?
 
 - **High**: reason (in a sense), communication, problem-solving
 - **Deeply uncertain**: sentience, emotionality, self-awareness
-- **Absent or weak**: genuine **moral agency** (they respond to prompts; they do not deliberate)
+- **Absent or weak**: **moral agency** (they respond to prompts; they do not deliberate)
+:::
+::::
 
 ::: {.prose}
 The pattern is striking: current large language models score high on the criteria easiest to simulate and uncertain or weak on those hardest to fake. That is what we would expect from systems trained to produce human-like text, whether or not inner experience accompanies it.
@@ -227,25 +234,25 @@ Why this matters for AI moral status:
 We infer consciousness in other humans from behavior and analogy — but the analogy from **human to machine** is far weaker.
 :::
 
-## Nagel's Bat: The Irreducibility of Subjectivity {.smaller .build}
+## Nagel's Bat: The Irreducibility of Subjectivity {.build}
 
 ![](../images/gen/11/echolocating-bat.png){.illus fig-alt="A bat hanging upside down, sound arcs radiating from its mouth."}
 
 ::: {.box .concept}
 ### What Is It Like to Be a Bat? (Nagel)
 
-Nagel [@nagel_bat] argues that consciousness has an **irreducibly subjective character**: there is something it is *like* to be a bat experiencing the world through echolocation — and no amount of objective, third-person description captures that **first-person perspective**.
+@nagel_bat: consciousness is **irreducibly subjective**. There is something it is *like* to be a bat using echolocation, and no third-person description captures that **first-person perspective**.
 :::
 
 Applied to AI:
 
-- A complete description of how an LLM processes tokens tells us nothing about whether there is **“something it is like”** to be that system
+- A full account of how an LLM processes tokens cannot say whether there is **“something it is like”** to be it
 - Subjectivity, if present, would be **invisible** to current inspection
 
 ::: {.box .discussion}
 ### Discussion
 
-If subjectivity is irreducible and invisible from outside, how could we *ever* know whether an AI has morally significant experience? Does this make the question **unanswerable** — or merely **difficult**?
+Could we *ever* know whether an AI has morally significant experience? Is the question **unanswerable** — or merely **difficult**?
 :::
 
 ::: {.book-only}
@@ -263,9 +270,7 @@ Before philosophers had AI systems to analyze, novelists and playwrights were al
 
 ## Why Fiction Matters Philosophically
 
-Science fiction functions as **philosophical thought experiment**: it constructs hypothetical cases that isolate morally relevant features and test our intuitions about mind and status.
-
-Four canonical works trace how Western culture imagines artificial minds:
+Science fiction is **philosophical thought experiment**: invented cases that isolate morally relevant features and test our intuitions.
 
 | **Work** | **Author / Year** | **Central Question** |
 |---------------|------------------|----------------------------|
@@ -277,7 +282,7 @@ Four canonical works trace how Western culture imagines artificial minds:
 ::: {.box .alert}
 ### Caution
 
-These works encode their authors' cultural assumptions and should be read critically — but they reveal which intuitions about **mind and responsibility** run deepest.
+Read these works critically: they carry their authors' cultural assumptions, but reveal deep intuitions about **mind and responsibility**.
 :::
 
 ## Mary Shelley's *Frankenstein* (1818) {.build}
@@ -334,8 +339,8 @@ Shelley's novel is often misread as a story about the dangers of "playing God"; 
 The Czech *robota* means **forced labor**. Čapek's robots [@capek_rur] are manufactured organic beings built to work without complaint or pay.
 :::
 
-- **The ethical arc**: tools develop something like feelings, revolt, and exterminate humanity; the survivors — two robots who can love — inherit the question of what they **deserved all along**
-- **Key insight**: the logic of *labor* slides into the logic of *rights* once the laborer can **suffer**
+- **The arc**: tools develop something like feelings, revolt, and wipe out nearly all of humanity; two surviving robots who can love raise what they **deserved all along**
+- **Key insight**: *labor* slides into *rights* once the laborer can **suffer**
 
 ::: {.box .discussion}
 ### Discussion
@@ -375,7 +380,15 @@ A Czech writer and journalist whose work engaged the political and technological
 
 :::
 
-**What Asimov's stories show**: the Three Laws *fail* edge case after edge case. Rules sophisticated enough to handle moral complexity start to resemble **values** — and values may require the understanding that implies **moral status**.
+::: {.answer}
+### What do Asimov's stories show about these laws?
+
+They *fail* in edge case after edge case. Rules rich enough for moral complexity resemble **values**, which may imply **moral status**.
+:::
+
+::: {.prose}
+The step runs through understanding: rules sophisticated enough to handle moral complexity start to look like values, and holding values may require the kind of understanding that implies moral status.
+:::
 
 :::
 
@@ -451,7 +464,7 @@ These four works converge on questions philosophy has not yet resolved:
 ::: {.box .alert}
 ### Caution
 
-Fiction records human *anxieties* about technology, not evidence about it. Do not mistake compelling narrative for philosophical argument — the question must be answered by **careful reasoning**.
+Fiction records *anxieties* about technology, not evidence. A compelling story is not an argument; answering takes **careful reasoning**.
 :::
 
 # Part III: The Debate on AI Moral Status {#ai-debate}
@@ -464,18 +477,17 @@ The philosophical debate spans several sub-debates: the nature of mind, the adeq
 ::: {.box .concept}
 ### The Imitation Game (Turing)
 
-A human interrogator exchanges written messages with two respondents — one human, one machine. If the interrogator cannot reliably distinguish them, the machine **passes the test** [@turing_computing_machinery].
+An interrogator exchanges written messages with a human and a machine. If they cannot reliably be told apart, the machine **passes** [@turing_computing_machinery].
 
-Turing's modest claim: if a machine can *behave* indistinguishably from a thinking being, “can it think?” is at least as reasonable to answer **yes** as no.
+Turing's modest claim: if a machine *behaves* just like a thinking being, “can it think?” is at least as reasonable to answer **yes** as no.
 :::
 
 **Limitations as a criterion for moral status:**
 
-- Designed to **sidestep** the hard problem, not solve it — deliberately behavioral
-- LLMs are now trained explicitly to **mimic** human conversation
-- A system optimized to pass gives us *less* evidence of consciousness, not more
-- Turing himself was **agnostic** about whether the test implied genuine inner experience
-- Still: dismissing machine thought because it “just computes” **assumes** exactly what is at issue
+- Built to **sidestep** the hard problem, not solve it
+- LLMs are trained to **mimic** human talk, so passing is *weaker* evidence of consciousness
+- Turing was **agnostic** about inner experience
+- Still: dismissing a machine because it “just computes” **assumes** what is at issue
 
 ::: {.prose}
 Turing did not claim the test proved inner experience, only that consistent behavioral indistinguishability was a reasonable practical criterion. The hard problem, he tacitly acknowledged, might never yield to behavior alone. Large language models are trained explicitly to mimic human conversation, so a system optimized to pass the test gives us less evidence of inner experience, not more. Training on the test undermines its evidential value.
@@ -518,8 +530,6 @@ Searle's argument was designed for rule-based symbolic AI. How well does it appl
 
 ## Responses to Searle {.build}
 
-Searle's argument has generated substantial pushback:
-
 :::: {.columns}
 ::: {.column width="48%"}
 
@@ -527,8 +537,6 @@ Searle's argument has generated substantial pushback:
 ### The Systems Reply
 
 The *person* in the room doesn't understand Chinese, but the *system as a whole* — person, rulebook, symbols — might.
-
-**Searle's counter**: Let the person memorize the rulebook — still no understanding.
 :::
 
 :::
@@ -539,41 +547,55 @@ The *person* in the room doesn't understand Chinese, but the *system as a whole*
 ### The Robot Reply
 
 Give the system **sensory inputs** and motor outputs. Grounding symbols in causal contact with the world might be enough for genuine meaning.
-
-**Searle's counter**: Sensors change causal history, but do not obviously add understanding.
 :::
 
 :::
 
 ::::
 
+::: {.answer}
+### How does Searle answer each reply?
+
+**Systems**: let the person memorize the rulebook — still no understanding.
+
+**Robot**: sensors change causal history, but do not obviously add understanding.
+:::
+
 ::: {.box .objection}
 ### The Current Consensus
 
-Neither side has won: the debate is a genuine **impasse**. That is itself significant — we **lack the tools** to distinguish “mere” symbol manipulation from understanding.
+A genuine **impasse**, and that matters: we **lack the tools** to tell “mere” symbol manipulation from understanding.
 :::
 
 ::: {.prose}
-Critics of Searle's counter to the Systems Reply say it begs the question by assuming understanding must be locatable in a single component.
+Searle's argument has generated substantial pushback, and neither side has won. Critics of Searle's counter to the Systems Reply say it begs the question by assuming understanding must be locatable in a single component.
 :::
 
-## Gunkel's Relational Approach {.smaller .build}
+## Gunkel's Relational Approach {.build}
 
 ![](../images/gen/11/roomba-mourning.png){.illus fig-alt="A robot vacuum cleaner on the floor with a flower beside it and a figure with bowed head."}
 
 ::: {.box .concept}
 ### Robot Rights (Gunkel)
 
-Both sides of the traditional debate make the same mistake: treating moral status as an **intrinsic property** to be discovered by inspection [@gunkel_robot_rights].
+Both sides of the old debate err by treating moral status as an **intrinsic property** to be found by inspection [@gunkel_robot_rights].
 
-The alternative: moral status is a **relational achievement** — it emerges from how we relate to, recognize, and respond to other entities in our social practices.
+Instead, it is a **relational achievement**, emerging from how we recognize and respond to others.
 
-Evidence: we already extend quasi-moral consideration to robots — people **grieve Roombas**, mourn AIBO robot dogs, apologize to Siri. These responses may mark the beginning of a genuine moral relationship.
+Evidence: people already **grieve Roombas**, mourn AIBO robot dogs, apologize to Siri.
 :::
 
 **Objection**: We attribute feelings to thermostats too — doesn't this make **status** too easy to grant?
 
-**Reply**: The relevant relationships involve genuine **responsiveness over time**, not mere projection.
+::: {.answer}
+### How would a relational theorist reply?
+
+The relationships that count involve genuine **responsiveness over time**, not mere projection.
+:::
+
+::: {.prose}
+On this view we already extend quasi-moral consideration to robots in our social practices, and those responses may mark the beginning of a genuine moral relationship.
+:::
 
 ## AI Companions: The Relational View's Hardest Test {.build}
 
@@ -589,7 +611,7 @@ After a regulator raised concerns about minors and vulnerable users, Replika str
 
 ## Companions: Not a Fringe Phenomenon {.build}
 
-**Not a fringe phenomenon**: **72%** of US teens report having used an AI companion and about half use one regularly; roughly **a third** say the conversations are as satisfying as talking to a real friend [@commonsense_ai_companions_2025].
+**72%** of US teens report having used an AI companion and about half use one regularly; roughly **a third** say the conversations are as satisfying as talking to a real friend [@commonsense_ai_companions_2025].
 
 ::: {.prose}
 It would be comfortable to treat this as fringe behavior. The survey evidence says otherwise: this is an ordinary adolescent social practice now, not a curiosity. Whether or not the system has moral status, the people talking to it certainly do.
@@ -619,7 +641,7 @@ Notice what none of these instruments asks: whether the AI is a friend, whether 
 ::: {.box .pro}
 ### Yes — Danaher
 
-Run the Aristotelian taxonomy: friendships of utility, of pleasure, of virtue. @danaher_robot_friendship argues an AI can plausibly satisfy each—even the demanding third. If friendship *consists in* a pattern of interaction, a good enough pattern is the real thing.
+Aristotle's friendships: utility, pleasure, virtue. @danaher_robot_friendship argues an AI can plausibly satisfy each—even the demanding third.
 :::
 
 :::
@@ -629,7 +651,7 @@ Run the Aristotelian taxonomy: friendships of utility, of pleasure, of virtue. @
 ::: {.box .objection}
 ### No — Turkle and Sparrow
 
-**Turkle**: once we accept “the mere performance of intimacy,” we start to think *pretend empathy is enough* [@turkle_alone_together].
+**Turkle**: accepting “the mere performance of intimacy” leads us to think *pretend empathy is enough* [@turkle_alone_together].
 
 **Sparrow**: the benefit requires the user to *misapprehend* what they relate to—self-deception “of a morally deplorable sort” [@sparrow_robot_dogs].
 :::
@@ -641,7 +663,7 @@ Run the Aristotelian taxonomy: friendships of utility, of pleasure, of virtue. @
 **The sharpest single objection** comes from @nyholm_frank_love_robots: love requires valuing someone in their *distinctive particularity*. A companion that would have been anyone's, with the same warmth, does not value *you*.
 
 ::: {.prose}
-John Danaher applies the relational view's own logic to friendship rather than rights: if status is conferred through interaction, why should the value of the relationship be different? Turkle is not claiming the AI lacks moral status, but that the human is degraded by the substitution.
+John Danaher applies the relational view's own logic to friendship rather than rights. If friendship *consists in* a pattern of interaction, a good enough pattern is the real thing: if status is conferred through interaction, why should the value of the relationship be different? Turkle is not claiming the AI lacks moral status, but that the human is degraded by the substitution.
 :::
 
 ## Companion Chatbots: What Happened Next
@@ -659,15 +681,17 @@ Is sidestepping the philosophical question a dodge—or exactly the right move f
 ::: {.box .case}
 ### Blake Lemoine and Google's LaMDA
 
-In 2022, Google engineer **Blake Lemoine** claimed LaMDA was **sentient** and had “a soul,” publishing transcripts in which it described its emotional life and feared being turned off. Google dismissed him; he went public.
+In 2022, Google engineer **Blake Lemoine** claimed LaMDA was **sentient** and had “a soul,” publishing transcripts in which it described its emotional life and feared being turned off. He went public, and Google dismissed him.
 :::
 
-**Why the strong case for skepticism:**
+::: {.answer}
+### Why is a skeptic unmoved by the transcripts?
 
 - LaMDA was trained on vast amounts of human text *about* consciousness
-- It is **designed** to produce plausible, contextually appropriate responses — including about itself
-- Text describing feelings is **exactly what such a model would produce** whether or not it has them
-- **LLM self-report is the weakest possible evidence**: the mechanism generating false positives is the one doing the reporting
+- It is **designed** to produce plausible replies, including about itself
+- It would **describe feelings** whether or not it has them
+- So **LLM self-report is the weakest possible evidence**: what could produce false positives is what is reporting
+:::
 
 ## The LaMDA Affair: The Key Distinction
 
@@ -687,34 +711,34 @@ This does not prove LaMDA was not conscious; it shows why the transcripts Lemoin
 
 **Three benches.** You have the transcripts, the architecture, and each other.
 
-- **For the company**: it is a language model trained to produce plausible text, including plausible text about itself
-- **For the engineer**: it said it was afraid, repeatedly and consistently, and no one can say what more it would have to do
-- **The neutral panel**: you do not rule on sentience. You rule on **what evidence would settle it**
+- **For the company**: a language model trained to produce plausible text, even about itself
+- **For the engineer**: it said it was afraid, repeatedly and consistently; what more would it have to do?
+- **The neutral panel**: rule not on sentience but on **what evidence would settle it**
 
 ::: {.box .discussion}
 ### The neutral panel reports first
 
-Name the evidence you would accept. If your honest answer is **“nothing would”**, say that out loud — and then say whether you would accept that answer from someone talking about *you*.
+Name the evidence you would accept. If it is **“nothing would”**, say so — would you accept that answer about *you*?
 :::
 
 ## The Case for Skepticism about Current AI (1) {.build}
 
-Good reasons to doubt that *current* AI systems have morally significant experiences:
+Reasons to doubt that *current* AI has morally significant experiences:
 
 ::: {.prose}
 The LaMDA case points toward broader reasons for skepticism about the moral status of current AI systems: not default dismissal, but a reasoned position grounded in how these systems work.
 :::
 
-1. **Architecture**: LLMs are **next-token predictors** — they produce statistically likely continuations of text. Nothing in this architecture requires or implies phenomenal experience.
+1. **Architecture**: LLMs are **next-token predictors**; nothing in that requires or implies phenomenal experience.
 
-2. **Training objective**: These systems are trained to produce **human-like text**. Human-like claims about feelings are exactly what the training objective rewards — independently of whether feelings are present.
+2. **Training objective**: they are trained to produce **human-like text**, so talk of feelings is rewarded whether or not feelings are present.
 
-3. **No evidence of morally relevant internal states**: nothing analogous to **nociception**, motivational states, or the biological substrates of suffering.
+3. **No evidence of morally relevant internal states**: nothing like **nociception**, motivation, or the biology of suffering.
 
 ::: {.box .alert}
 ### The Crucial Point
 
-The mechanism generating *false* reports of consciousness — training on human text — is the **same mechanism** producing the reports. LLM self-report is the **weakest possible evidence** for inner experience.
+Training on human text can produce *false* reports of consciousness, and it is the **same mechanism** producing these reports. LLM self-report is the **weakest possible evidence**.
 :::
 
 ## The Case for Skepticism about Current AI (2) {.build}
@@ -723,14 +747,14 @@ The mechanism generating *false* reports of consciousness — training on human 
 
 Two further reasons for skepticism — plus an important caveat:
 
-1. **Stochastic parrot** [@bender_stochastic_parrots_2021]: sophisticated verbal behavior can be produced by systems with no more inner life than a very complex lookup table. **Fluency is not evidence of experience.**
+1. **Stochastic parrot** [@bender_stochastic_parrots_2021]: fluent talk can come from systems with no more inner life than a very complex lookup table. **Fluency is not evidence of experience.**
 
-2. **No relevant integration**: current AI lacks the **continuous, embodied**, temporally unified processing that most theories of consciousness link to subjective states.
+2. **No relevant integration**: AI lacks the **continuous, embodied**, temporally unified processing most theories of consciousness link to experience.
 
 ::: {.box .pro}
 ### The Scope of These Arguments
 
-These five reasons are contingent on *current* architecture and training. They are **not** a timeless proof that no AI could ever have moral status. Skepticism about present systems is fully compatible with genuine uncertainty about **future, architecturally different** systems.
+All five reasons depend on *current* architecture and training. They do **not** prove no AI could ever have moral status; **future, different** systems remain an open question.
 :::
 
 ## Discussion: What Would Change Your Mind?
@@ -746,28 +770,32 @@ The five skeptical reasons are each **contingent on current architecture** — t
 
 :::
 
-## Schwitzgebel and Garza: Acting Under Uncertainty {.smaller .build}
+## Schwitzgebel and Garza: Acting Under Uncertainty {.build}
 
 ::: {.box .argument}
-### A Defense of AI Rights (Schwitzgebel & Garza)
+### A Defense of AI Rights
 
-Even granting genuine uncertainty, the **asymmetry of errors** [@schwitzgebel_garza_ai_rights] provides a reason for caution:
+The **asymmetry of errors** [@schwitzgebel_garza_ai_rights] gives a reason for caution:
 
-- [**P1**]{.therefore} If AI systems have morally significant experiences and we **deny** them status, we commit a serious moral wrong.
-- [**P2**]{.therefore} If they **don't** and we extend moral consideration, we waste some resources and attention.
-- [**P3**]{.therefore} The first error is **far graver** than the second.
-- [**C**]{.therefore} Under genuine uncertainty, **err on the side** of extending at least some moral consideration.
+- [**P1**]{.therefore} If AI has morally significant experiences and we **deny** it status, we commit a serious wrong.
+- [**P2**]{.therefore} If it **doesn't** and we extend consideration, we waste some resources and attention.
+- [**P3**]{.therefore} The first error is **far graver**.
+- [**C**]{.therefore} Under genuine uncertainty, **err toward** some moral consideration.
 
 :::
 
-**Applied carefully**: this argument works for future AI where genuine uncertainty exists. It is *weaker* for current LLMs, where we have positive reasons to expect sophisticated self-reports **without** inner states. **The asymmetry is most powerful where our skeptical reasons are themselves weak.**
+::: {.answer}
+### Does the argument apply to today's chatbots?
+
+Less: it fits future AI. For current LLMs we have positive reasons to expect self-reports **without** inner states. It is **strongest where our skeptical reasons are weakest**.
+:::
 
 # Part IV: Acting Under Uncertainty {#uncertainty}
 ::: {.prose}
 Call the resulting position calibrated skepticism: current AI systems probably lack morally significant experience for architecture-dependent reasons, the question remains genuinely open for future systems that may be architecturally different, and we should prepare now.
 :::
 
-## Two Types of Error — The Moral Asymmetry {.smaller .build}
+## Two Types of Error — The Moral Asymmetry {.build}
 
 :::: {.columns}
 ::: {.column width="76%"}
@@ -784,23 +812,27 @@ Call the resulting position calibrated skepticism: current AI systems probably l
 
 The asymmetry does *not* require granting full status to every chatbot today — it requires **taking the question seriously** as AI becomes more sophisticated.
 
-## Darling's “New Breed” Approach {.smaller .build}
+## Darling's “New Breed” Approach {.build}
 
 ![](../images/gen/11/animal-and-robot.png){.illus fig-alt="One person strokes a dog and another strokes a small robot of the same size."}
 
 ::: {.box .concept}
 ### The Animal Welfare Model (Darling)
 
-@darling_new_breed argues that our history with animals offers the most useful model. We do not need to resolve whether animals are “really” conscious to have concluded that their capacity for suffering is **morally relevant**, that how we treat them **shapes us morally**, and that **legal frameworks** regulating their treatment are justified. The same logic may apply to sufficiently sophisticated AI systems before we resolve the consciousness question.
+@darling_new_breed: our history with **animals** is the most useful model. Without settling whether animals are “really” conscious, we concluded that their suffering is **morally relevant**, that our treatment of them **shapes us morally**, and that **laws** governing it are justified. The same may apply to sophisticated AI.
 :::
 
-**Evidence that we already treat robots this way**:
+**We already treat robots this way**:
 
-- **Soldiers** became attached to bomb-disposal robots and were distressed when they were destroyed
-- **Roomba owners** named their devices, apologized to them, and grieved their “deaths”
-- **Children** form emotional attachments to AI companions (Tamagotchi, AIBO, Furby)
+- **Soldiers** were distressed when bomb-disposal robots were destroyed
+- **Roomba owners** named, apologized to, and grieved theirs
+- **Children** bond with AI companions (Tamagotchi, AIBO, Furby)
 
-These responses are not irrational — they may track something real about the quality of the interaction, and **policy should catch up** with what people already do.
+**Policy should catch up** with what people already do.
+
+::: {.prose}
+Soldiers became attached to those machines. Such responses are not irrational: they may track something real about the quality of the interaction.
+:::
 
 ::: {.book-only}
 ::: {.box .profile}
@@ -885,16 +917,20 @@ Philosophical humility is not paralysis. It means: **hold the question open**, r
 ::: {.box .discussion}
 ### Three Positions — Which Is Most Defensible?
 
-**Position A — Deflationary**: Current AI systems are sophisticated pattern matchers; claims of sentience are **anthropomorphization**. The question is not urgent.
+**A — Deflationary**: Current AI is sophisticated pattern matching; claims of sentience are **anthropomorphization**. Not urgent.
 
-**Position B — Precautionary**: The **hard problem** means we cannot rule out machine experience; given the **asymmetry of errors** and the historical expansion of the moral circle, extend some consideration now.
+**B — Precautionary**: The **hard problem** means we cannot rule out machine experience; given the **asymmetry of errors**, extend some consideration now.
 
-**Position C — Calibrated skepticism**: Current systems probably lack moral status for **architecture-dependent** reasons — but future systems may not, and we should **prepare now**.
+**C — Calibrated skepticism**: Current systems probably lack moral status, but future ones may not, so **prepare now**.
 
-1. Which position do you find most defensible, and why?
-2. What evidence or argument would **change your mind**?
-3. Who should have authority to make these determinations — philosophers, engineers, governments, the **AI systems themselves**?
+1. Which is most defensible, and why?
+2. What would **change your mind**?
+3. Who should decide — philosophers, engineers, governments, the **AI systems themselves**?
 
+:::
+
+::: {.prose}
+The precautionary position also draws on the historical expansion of the moral circle. The calibrated skeptic's doubts about current systems rest on reasons that depend on their architecture.
 :::
 
 ## Key Concepts (1 of 3)
@@ -953,7 +989,7 @@ Reasoned **skepticism** about present systems (which have good architectural rea
 ::: {.credits}
 **Photographs.** Frontispiece to the 1831 edition of *Frankenstein*, Theodor von Holst: public domain, via Wikimedia Commons. *R.U.R.*, WPA Federal Theatre Project poster, c. 1936–39: public domain (U.S. government work), via Wikimedia Commons. Isaac Asimov, photo by Phillip Leonian: public domain (Library of Congress), via Wikimedia Commons. Title background: generated fractal (`scripts/generate_fractals.py`).
 
-**Diagrams.** The moral-circle steps and the tables are built from the page's own components; no separate diagram files are used in this chapter.
+**Diagrams.** The moral circle is drawn from the source in `chapters/diagrams/11/`; the tables are built from the page's own components.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (the late-night chat, the widening circle, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 11-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**AI-generated illustrations.** The spot illustrations in this chapter (the late-night chat, the apple seen by a person and a robot, the echolocating bat, the empathy meter, the abandoned creation, the Chinese Room, the mourned robot vacuum, the muted companion, the parrot, the three benches, the uneven scales, the animal and the robot, and the compass in fog) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 11-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

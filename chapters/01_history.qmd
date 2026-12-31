@@ -30,14 +30,14 @@ Every information revolution promised liberation, and every one enabled new form
 ::: {.box .discussion}
 ### Commit before we go on
 
-What technology is being attacked here? Who is speaking, and **what year**? Write down your guess — no consulting your phone.
+What technology is under attack? Who is speaking, and **what year**? Write down your guess — no phones.
 :::
 
 ## The Answer: Socrates, About Writing, c. 370 BCE {.build}
 
 ![](../images/gen/01/theuth-thamus.png){.illus fig-alt="A tall bird-headed god holds out a rolled scroll to a seated crowned king, who raises one hand in refusal."}
 
-**Plato**, *Phaedrus* 275a--b. Socrates relays King Thamus's verdict on the god Theuth, who has just invented **writing** and is proud of it.
+**Plato**, *Phaedrus* 275a--b. Socrates relays King Thamus's verdict on the god Theuth, proud inventor of **writing**.
 
 ::: {.box .alert}
 ### Why start a course on AI ethics here
@@ -45,7 +45,11 @@ What technology is being attacked here? Who is speaking, and **what year**? Writ
 Every charge we now level at phones, social media, and chatbots — that they rot memory, counterfeit understanding, and substitute the **appearance** of knowing for the real thing — was leveled first at the alphabet, and then at printing, the telegraph, radio, and television.
 :::
 
-That is not a reason to dismiss the charge. Sometimes the critics were right. The point is that we have **2,400 years of data** on how this argument goes, and we would be foolish not to look at it.
+Don't dismiss the charge: sometimes the critics were right. We have **2,400 years of data** on this argument.
+
+::: {.prose}
+With that much evidence about how the argument goes, we would be foolish not to look at it.
+:::
 
 ## Central Questions
 
@@ -67,15 +71,19 @@ Can you think of a recent technology that promised freedom but has been used for
 
 # Introduction: Information Technology and Ethics
 
-## Why Start with History? {.smaller .build}
+## Why Start with History? {.build}
+
+::: {.prose}
+The lesson about power and control runs through every revolution in this chapter, and it helps us think critically about AI.
+:::
 
 This course moves from **history** → **ethical frameworks** → **contemporary issues**.
 
 Understanding IT history matters because:
 
-- **Patterns repeat**: The “concerns” about social media echo Orwell's and Arendt's warnings about TV
-- **Power matters**: Technology serves whoever controls it—this lesson runs through every revolution
-- **Speed of change**: Digital tech disrupted IP law, surveillance systems, and labor—understanding this helps us think critically about AI
+- **Patterns repeat**: “Concerns” about social media echo Orwell's and Arendt's warnings about TV
+- **Power matters**: Technology serves whoever controls it
+- **Speed of change**: Digital tech disrupted IP law, surveillance, and labor—useful for thinking about AI
 
 ::: {.box .example}
 ### Key Insight
@@ -86,7 +94,7 @@ When debates about technology seem new, they're often ancient questions in moder
 ::: {.box .discussion}
 ### Discussion
 
-Looking ahead to our study of virtues, free speech, IP, and AI—what historical lessons might apply?
+What historical lessons might apply to virtues, free speech, IP, and AI?
 :::
 
 ## What is Information Technology? {.build}
@@ -262,7 +270,11 @@ The oldest surviving literary work—the *Epic of Gilgamesh*—was recorded on c
 Socrates distrusted writing—but we only know this **because Plato wrote it down**. Would Socrates have approved of Plato's project?
 :::
 
-## Socrates and Plato's Worries About Writing {.smaller}
+## Socrates and Plato's Worries About Writing
+
+::: {.prose}
+The myth is not an Egyptian tradition that Plato inherited. He wrote a story against writing, and it survives because he wrote it.
+:::
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -270,7 +282,7 @@ Socrates distrusted writing—but we only know this **because Plato wrote it dow
 ::: {.box .note}
 ### The Irony
 
-**Socrates** never wrote anything down—yet we know his views through **Plato's** written dialogues. The myth itself is almost certainly **Plato's own invention**, not an Egyptian tradition he inherited: he wrote a story against writing, and it survives because he wrote it.
+**Socrates** never wrote; we know his views through **Plato's** dialogues. The myth is almost certainly **Plato's own invention**.
 :::
 
 ::: {.box .example}
@@ -306,7 +318,7 @@ Judge (Skeptic): *judges* writing
 
 ::::
 
-## Quote: Plato's *Phaedrus* on Writing {.smaller .build}
+## Quote: Plato's *Phaedrus* on Writing {.build}
 
 ::: {.prose}
 Thamus draws a precise distinction between memory, actively held and internalized knowledge, and reminding, the passive retrieval of stored information. His worry is not that a written text is false, but that readers will mistake looking something up for understanding it. The same objection has since been raised about Google, Wikipedia, calculators, and AI chatbots.
@@ -314,6 +326,17 @@ Thamus draws a precise distinction between memory, actively held and internalize
 
 ![](../images/gen/01/elixir-bottle.png){.illus fig-alt="A corked glass bottle of amber liquid with a tiny rolled scroll floating inside it."}
 
+::: {.slide-only}
+::: {.box .example}
+### Plato, *Phaedrus*, 275a-b (Fowler trans.)
+
+*“For this invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory. …*
+
+*You have invented an elixir not of **memory**, but of **reminding**; and you offer your pupils the **appearance of wisdom**, not true wisdom …”*
+:::
+:::
+
+::: {.book-only}
 ::: {.box .example}
 ### Plato, *Phaedrus*, 275a-b (Fowler trans.)
 
@@ -322,6 +345,7 @@ Thamus draws a precise distinction between memory, actively held and internalize
 *“For this invention will produce **forgetfulness** in the minds of those who learn to use it, because they will not practice their memory. Their trust in writing, produced by external characters which are no part of themselves, will discourage the use of their own memory within them.*
 
 *You have invented an elixir not of **memory**, but of **reminding**; and you offer your pupils the **appearance of wisdom**, not true wisdom, for they will read many things without instruction and will therefore seem to know many things, when they are for the most part ignorant and hard to get along with, since they are not wise, but only **appear** wise.”*
+:::
 :::
 
 ::: {.box .note}
@@ -478,7 +502,11 @@ By 1500: perhaps 10–20 million books printed (vs. a few million manuscripts in
 
 ::::
 
-## The Gutenberg Bible (1455)
+## The Gutenberg Bible (1455) {.build}
+
+::: {.prose}
+The work filled two folio volumes, about 1,288 pages.
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -487,15 +515,19 @@ By 1500: perhaps 10–20 million books printed (vs. a few million manuscripts in
 ### The First Major Printed Book
 
 - About 160–185 copies printed; 49 survive
-- Two folio volumes, about 1,288 pages
 - Quality rivaled the finest hand-copied manuscripts
-- Some copies sold for **30 florins**—about 3 years' wages for a clerk
+:::
+
+::: {.answer}
+### What did a copy cost?
+
+Some copies sold for **30 florins**—about 3 years' wages for a clerk.
 :::
 
 ::: {.box .alert}
 ### Why It Matters
 
-The Bible was the era's ultimate test case: could machine printing match the quality and authority of hand-copying?
+The era's test case: could a machine match the quality and authority of hand-copying?
 :::
 
 :::
@@ -550,10 +582,27 @@ Where Luther saw a marketplace of ideas in which truth would triumph, Erasmus sa
 Same technology, different visions—who gets to decide how it's used?
 :::
 
-## Quote: Martin Luther on Printing {.dense .build}
+## Quote: Martin Luther on Printing {.build}
 
-![](../images/gen/01/burning-page.png){.illus width="15%" fig-alt="A printed page standing upright with a flame rising from its top edge."}
+![](../images/gen/01/burning-page.png){.illus fig-alt="A printed page standing upright with a flame rising from its top edge."}
 
+::: {.slide-only}
+::: {.box .example}
+### Martin Luther on the Printing Press
+
+*“The art of book printing is the **last and greatest gift** … It is the **inextinguishable flame** of the world.”*
+
+—attributed to Martin Luther, via Otto Clemen
+:::
+
+::: {.answer}
+### Can we trace these words to Luther?
+
+No. The quote circulates widely but cannot be traced to his own writings; it reaches us secondhand, as Socrates reaches us through Plato.
+:::
+:::
+
+::: {.book-only}
 ::: {.box .example}
 ### Martin Luther on the Printing Press
 
@@ -564,6 +613,7 @@ Same technology, different visions—who gets to decide how it's used?
 —attributed to Martin Luther, via Otto Clemen
 
 **A note on sources**: this famous quote circulates widely but cannot be traced to Luther's own writings—it reaches us secondhand. (Sound familiar? We only know Socrates through Plato, too.)
+:::
 :::
 
 ::: {.box .note}
@@ -760,7 +810,11 @@ Compare to claims about the internet “democratizing” information and “conn
 
 ::::
 
-## Who Were Mill and Marx? {.smaller}
+## Who Were Mill and Marx?
+
+::: {.prose}
+Mill was a child prodigy, educated by his father. Marx lived in poverty in London and studied in the British Museum library. Neither wrote a systematic philosophy of communications technology, but their ideas are useful for analyzing its social and political effects.
+:::
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -769,7 +823,6 @@ Compare to claims about the internet “democratizing” information and “conn
 ### John Stuart Mill (1806–1873)
 
 - British philosopher and economist
-- Child prodigy; educated by his father
 - Member of Parliament (1865–68)
 - Champion of **individual liberty**
 - Early advocate for **women's rights**
@@ -786,7 +839,6 @@ Compare to claims about the internet “democratizing” information and “conn
 - German philosopher and economist
 - Exiled from Germany, France, Belgium
 - Lived in poverty in **London**
-- Studied in British Museum library
 - Founded **communist theory**
 - Key works: *Communist Manifesto*, *Das Kapital*
 :::
@@ -798,12 +850,12 @@ Compare to claims about the internet “democratizing” information and “conn
 ::: {.box .example}
 ### Why Their Debate Matters
 
-Mill and Marx offer fundamentally different analyses of **technology and power** that still shape debates today: Is technology neutral, or does it serve whoever owns it?
+**Technology and power**: is technology neutral, or does it serve whoever owns it?
 :::
 
-**A caution about how we're using them**: Mill and Marx never staged a debate about the telegraph, and neither wrote a systematic philosophy of communications technology. However, their ideas provide useful lenses for analyzing the social and political implications of technology.
+**Caution**: Mill and Marx never debated the telegraph. We use their ideas as lenses.
 
-## Karl Marx: Technology, Power, and Ownership {.smaller}
+## Karl Marx: Technology, Power, and Ownership
 
 :::: {.columns}
 ::: {.column width="56%"}
@@ -813,7 +865,7 @@ Mill and Marx offer fundamentally different analyses of **technology and power**
 
 - Technology is **not neutral**: it reinforces existing power structures
 - Press and telegraph served **bourgeois** commercial interests
-- Whoever **owns** the means of communication controls discourse
+- Whoever **owns** the media controls discourse
 - “The ruling ideas of each age have ever been the ideas of its ruling class” [@marx_communist_manifesto]
 :::
 
@@ -868,12 +920,27 @@ Who owns today's media—and does that shape the message?
 [**Mill**: Technology is neutral]{.pole} [Same technology, different analyses]{.here} [**Marx**: Technology reflects power]{.pole}
 :::
 
-## Quote: John Stuart Mill, *On Liberty* (1859) {.smaller .build}
+## Quote: John Stuart Mill, *On Liberty* (1859) {.build}
 
 ::: {.prose}
 Mill's argument rests on the claim that truth tends to emerge from open debate. Suppress a right opinion and we lose the truth; suppress a wrong one and we lose the chance to understand why it is wrong. But it assumes the market in ideas operates fairly, with equal access for all voices, and Marx challenges precisely that assumption.
 :::
 
+::: {.slide-only}
+::: {.box .example}
+### John Stuart Mill, *On Liberty*, Chapter 2
+
+*“If all mankind minus one were of one opinion … mankind would be **no more justified in silencing that one person**, than he, if he had the power, would be justified in silencing mankind.”* [@mill1859liberty]
+:::
+
+::: {.answer}
+### What is lost if the silenced opinion is wrong?
+
+*“… the clearer perception and livelier impression of truth, produced by its **collision with error**.”* And if it is right, people lose *“the opportunity of exchanging error for truth.”*
+:::
+:::
+
+::: {.book-only}
 ::: {.box .example}
 ### John Stuart Mill, *On Liberty*, Chapter 2
 
@@ -882,6 +949,7 @@ Mill's argument rests on the claim that truth tends to emerge from open debate. 
 *“If all mankind minus one were of one opinion, and only one person were of the contrary opinion, mankind would be **no more justified in silencing that one person**, than he, if he had the power, would be justified in silencing mankind.*
 
 *But the **peculiar evil** of silencing the expression of an opinion is, that it is robbing the human race; posterity as well as the existing generation; those who dissent from the opinion, still more than those who hold it. If the opinion is right, they are deprived of the opportunity of exchanging error for truth: if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth, produced by its **collision with error**.”*
+:::
 :::
 
 ::: {.box .note}
@@ -990,7 +1058,7 @@ The first three revolutions moved information between individuals or small group
 - Born Eric Arthur Blair in India
 - British novelist, essayist, journalist
 - Fought in **Spanish Civil War** (1936)
-- Witnessed **Stalinist purges** firsthand
+- Saw **Stalinist repression** firsthand in Spain
 - Works: *Animal Farm*, *1984*
 - Died of tuberculosis at 46
 :::
@@ -1017,7 +1085,7 @@ The first three revolutions moved information between individuals or small group
 ::: {.box .alert}
 ### Why Their Perspective Matters
 
-Both Orwell and Arendt personally witnessed the rise of totalitarianism, and saw many of their (highly intelligent!) contemporaries fall under its sway. One key question for both concerned the *why* and *how* of this phenomenon. Mass media played a central role.
+Both witnessed totalitarianism rise and saw (highly intelligent!) contemporaries fall under its sway. *Why* and *how*? Mass media played a central role.
 :::
 
 ## George Orwell's Warning {.build}
@@ -1047,6 +1115,17 @@ Orwell wrote *1984* in 1948, having witnessed the rise of Nazi Germany and Stali
 
 ## Quote: George Orwell, *1984* {.build}
 
+::: {.slide-only}
+::: {.box .example}
+### George Orwell, *Nineteen Eighty-Four*, Book 1, Chapter 7
+
+Winston Smith, who rewrites records at the Ministry of Truth, reflects [@orwell_1984]:
+
+*“The Party told you to **reject the evidence of your eyes and ears**. It was their final, most essential command. … **The obvious, the silly, and the true had got to be defended.**”*
+:::
+:::
+
+::: {.book-only}
 ::: {.box .example}
 ### George Orwell, *Nineteen Eighty-Four*, Book 1, Chapter 7
 
@@ -1056,9 +1135,10 @@ Orwell wrote *1984* in 1948, having witnessed the rise of Nazi Germany and Stali
 
 *And yet he was in the right! They were wrong and he was right. **The obvious, the silly, and the true had got to be defended. Truisms are true, hold on to that!**”*
 :::
+:::
 
-::: {.box .note}
-### The Ultimate Goal
+::: {.answer}
+### What is the Party's ultimate goal?
 
 Not just to make you believe lies, but to **destroy your capacity to distinguish truth from falsehood**.
 :::
@@ -1311,27 +1391,27 @@ The table also frames the topics ahead. Free speech, intellectual property, priv
 - The question is always: **Who controls the technology, and for what ends?**
 :::
 
-## You Be the Judge: The Phone Ban {.smaller}
+## You Be the Judge: The Phone Ban
 
 ![](../images/gen/01/phone-basket.png){.illus fig-alt="A round basket piled with smartphones beside a small school desk, with one phone on top."}
 
 ::: {.box .case}
 ### The vote
 
-Your school board is voting tonight on a **total ban on phones**, bell to bell, K--12. You are the deciding vote. Four consultants have filed briefs — and every one of them has been dead for at least fifty years.
+Tonight your school board votes on a **total phone ban**, bell to bell, K--12. You decide. All four consultants have been dead at least fifty years.
 :::
 
-**Split into four groups.** Argue the ban from your thinker's actual position, in two minutes:
+**Four groups, two minutes.** Argue from your thinker's position:
 
-- **Socrates**: the tool counterfeits the capacity it claims to extend
+- **Socrates**: the tool counterfeits the ability it claims to extend
 - **Erasmus**: the problem is not the press but the flood of bad print — teach judgment, don't ban
-- **Marx**: ask who owns the device and who profits from the attention
-- **Arendt**: ask what happens to a public that shares no common world
+- **Marx**: who owns the device and profits from the attention?
+- **Arendt**: what happens to a public with no common world?
 
 ::: {.box .discussion}
 ### Then decide
 
-Which brief would **change its own author's mind** if you showed them the last twenty years of evidence?
+Which thinker would **change their mind** after seeing the last twenty years of evidence?
 :::
 
 ## Key Concepts (1 of 2)

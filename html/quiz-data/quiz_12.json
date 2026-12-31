@@ -111,15 +111,15 @@
     },
     {
       "id": "ch12-q09",
-      "question": "Archaeological evidence for the earliest known games includes counting-game artifacts dating to approximately 6000 BCE, discovered in 2007 in:",
+      "question": "The chapter calls play 'autotelic.' What does that mean?",
       "options": [
-        "Egypt (the Nile Delta region)",
-        "Jordan",
-        "Mesopotamia (modern Iraq)",
-        "China (the Yellow River Valley)"
+        "It is done automatically, without thinking",
+        "It is done for its own sake",
+        "It is done to train for work",
+        "It is done only by children"
       ],
       "correct": 1,
-      "explanation": "The 2007 discovery in Jordan of what appear to be counting or gaming pieces dating to approximately 6000 BCE represents among the earliest physical evidence of games. Dice carved from animal bones date to approximately 3000 BCE in Mesopotamia. The chapter cites these dates to establish that games are not a modern invention but one of the oldest documented human activities — appearing across virtually every known culture independently.",
+      "explanation": "An autotelic activity is its own goal. That is why play can look trivial, since it produces nothing outside itself, and also why it interests philosophers: it may be a clue to what we would still find worth doing if nothing had to be done.",
       "section": "what-is-play"
     },
     {

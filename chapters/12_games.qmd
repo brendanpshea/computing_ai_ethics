@@ -48,13 +48,13 @@ Games are not a retreat from the serious business of life — they may be its de
 
 ## Connections to Previous Lectures {.build}
 
-**Lecture 2 (Virtue Ethics)**: Aristotle: character is formed by **habituation** — we become what we repeatedly do. Games are what millions repeatedly do.
+**Lecture 2 (Virtue Ethics)**: **Habituation**: we become what we repeatedly do, and millions repeatedly play.
 
-**Lecture 7 (AI)**: Complex goal-directed behavior in games raises the same questions as AI: does it constitute genuine **agency**?
+**Lecture 7 (AI)**: Is goal-directed behavior in games genuine **agency**?
 
-**Lecture 8 (Work and Automation)**: If AI eliminates human labor, Suits' philosophy of games is one of the most serious answers to “what then?”
+**Lecture 8 (Work and Automation)**: If AI eliminates human labor, Suits offers a serious answer to “what then?”
 
-**Lecture 11 (Robot Rights)**: Suits argues life is already a game we are playing. Could AI systems someday participate in that game?
+**Lecture 11 (Robot Rights)**: Suits argues life is already a game. Could AI someday play it?
 
 ::: {.box .discussion}
 ### Discussion
@@ -146,7 +146,7 @@ Building on Huizinga, Roger Caillois lists the defining features of **play** [@c
 - **Separate**: enclosed in its own time and space
 - **Uncertain**: outcome not predetermined
 - **Unproductive**: creates no goods outside itself
-- **Governed by rules**: its own rules suspend ordinary ones
+- **Rule-bound**: its own rules replace ordinary ones
 - **Make-believe**: a “second reality”
 
 :::
@@ -158,11 +158,11 @@ Building on Huizinga, Roger Caillois lists the defining features of **play** [@c
 ::: {.box .objection}
 ### The Puzzle
 
-If play is **unproductive** and **separate** from real life, why does it matter so much?
+If play is **unproductive** and **separate**, why does it matter so much?
 
-And if the magic circle can be shattered by stepping outside it, how can play bear the weight of **life's meaning**?
+If stepping outside shatters the magic circle, how can play bear **life's meaning**?
 
-This is the tension Suits will try to resolve.
+Suits will try to resolve this.
 :::
 
 :::
@@ -215,7 +215,7 @@ He extended the analysis into a philosophy of human life: in a utopia where all 
 ::: {.box .concept}
 ### Playing a Game — @suits_grasshopper
 
-To play a game is to attempt to bring about a specific state of affairs (**prelusory goal**), using only means permitted by rules (**lusory means**), where the rules prohibit more efficient means (**constitutive rules**), and where such rules are accepted because they make the activity possible (**lusory attitude**).
+To play a game is to pursue a **prelusory goal** using only **lusory means**: **constitutive rules** ban more efficient ways, and we accept them because they make the activity possible (**lusory attitude**).
 :::
 
 :::: {.columns}
@@ -224,7 +224,7 @@ To play a game is to attempt to bring about a specific state of affairs (**prelu
 ::: {.box .concept}
 ### 1. Prelusory Goal
 
-The goal **describable without the game**: get the ball in the hole; reach the other side of the board.
+The goal **describable without the game**: get the ball in the hole.
 :::
 
 :::
@@ -234,7 +234,7 @@ The goal **describable without the game**: get the ball in the hole; reach the o
 ::: {.box .concept}
 ### 2. Constitutive Rules
 
-Rules that **define** the game by **prohibiting efficient means**: you must use a club; a bishop moves diagonally.
+Rules that **define** the game by **banning efficient means**: use a club; bishops move diagonally.
 :::
 
 :::
@@ -244,12 +244,16 @@ Rules that **define** the game by **prohibiting efficient means**: you must use 
 ::: {.box .concept}
 ### 3. Lusory Attitude
 
-**Voluntary acceptance** of the rules — not despite but *because* they make the game possible.
+**Voluntary acceptance** of the rules *because* they make the game possible.
 :::
 
 :::
 
 ::::
+
+::: {.prose}
+Another example of a prelusory goal is reaching the other side of a board. The point of the third element is that players accept the rules not despite the difficulty they create but because of it: without them there would be no game to play.
+:::
 
 ## The Golf Example {.build}
 
@@ -258,13 +262,13 @@ Rules that **define** the game by **prohibiting efficient means**: you must use 
 ::: {.box .case}
 ### The Simplest Example: Golf
 
-The **prelusory goal** of golf is to get a small ball into a series of holes in the ground.
+The **prelusory goal**: get a small ball into a series of holes.
 
-This is *easy* — you could just walk up and drop the ball in. Done in two minutes.
+That is *easy*: walk up and drop it in. Done in two minutes.
 
-Instead, golfers use **clubs**, start far away, and count every stroke. These rules make the goal **much harder** — and that is the point.
+Instead, golfers use **clubs**, start far away, and count strokes. The goal gets **much harder**, and that is the point.
 
-The player who carries the ball to the hole **achieved the prelusory goal** but **abandoned the game**. Cheating means you haven't really won anything.
+Carry the ball to the hole and you **reach the goal** but **abandon the game**. You haven't won anything.
 :::
 
 Suits' famous summary: playing a game is “the **voluntary attempt to overcome unnecessary obstacles**.”
@@ -329,9 +333,7 @@ Roger Caillois classified games into four types [@caillois_man_play]:
 ::: {.box .concept}
 ### Games as Agency as Art — @nguyen_games_agency
 
-C. Thi Nguyen argues that what makes games **unique as an art form** is not what they represent, but what they *do to the player's agency*. A game designer crafts a **form of striving** — a temporary set of motivations and values.
-
-When you play, you **adopt temporary goals**: to capture the king, to survive the next wave. This *borrowed agency* is the art.
+C. Thi Nguyen: games are **unique as an art form** for what they *do to the player's agency*. Designers craft a temporary set of motives; playing, you **borrow** them: capture the king, survive the next wave.
 :::
 
 :::: {.columns}
@@ -341,7 +343,7 @@ When you play, you **adopt temporary goals**: to capture the king, to survive th
 ### What This Explains
 
 - Why games feel **meaningful** even if outcomes “don't matter”
-- Why **bad game design** feels like an imposition
+- Why **bad design** feels like an imposition
 
 :::
 
@@ -352,7 +354,7 @@ When you play, you **adopt temporary goals**: to capture the king, to survive th
 ::: {.box .objection}
 ### Nguyen's Warning
 
-Games can **hijack values**. Leaderboards replace genuine goals with **gamified metrics** we then import into the rest of our lives.
+Games can **hijack values**: leaderboards swap real goals for **gamified metrics** we carry into life.
 :::
 
 :::
@@ -360,7 +362,9 @@ Games can **hijack values**. Leaderboards replace genuine goals with **gamified 
 ::::
 
 ::: {.prose}
-Nguyen calls this process *value capture*: gamification takes the rich, complex values of some activity and replaces them with a simplified, measurable score, and the simplicity of the score crowds out the complexity of what the activity was originally for. A company that gamifies customer service with points and badges invites employees to maximize the score in place of the richer values the job was meant to serve.
+What makes games an art form, on Nguyen's account, is not what they represent. The designer's medium is a form of striving, a temporary set of motivations and values that the player takes on, and this borrowed agency is the art.
+
+Nguyen calls the hijacking process *value capture*: gamification takes the rich, complex values of some activity and replaces them with a simplified, measurable score, and the simplicity of the score crowds out the complexity of what the activity was originally for. A company that gamifies customer service with points and badges invites employees to maximize the score in place of the richer values the job was meant to serve.
 :::
 
 ::: {.book-only}
@@ -402,9 +406,9 @@ Before asking whether video games actually harm players, ask a prior question: w
 ::: {.box .objection}
 ### Plato's Suspicion
 
-In the *Republic*, Plato argued that **poetry and performance** corrupted the soul by appealing to the lower, emotional parts of the psyche [@plato_republic].
+*Republic*: **poetry and performance** corrupt the soul by appealing to its lower, emotional parts [@plato_republic].
 
-The state must **control what stories are told**. The wrong spectacles form the wrong character.
+So the state must **control the stories told**.
 :::
 
 :::
@@ -414,7 +418,7 @@ The state must **control what stories are told**. The wrong spectacles form the 
 ::: {.box .pro}
 ### Aristotle's Defense
 
-Aristotle distinguished **amusement** (mere relaxation) from **leisure** (*schole*): freely chosen activity pursued for its own sake — the highest human good [@aristotle_nicomachean].
+**Amusement** (mere relaxation) differs from **leisure** (*schole*): activity freely chosen for its own sake, the highest human good [@aristotle_nicomachean].
 
 **Work exists for the sake of leisure**, not the reverse.
 :::
@@ -427,6 +431,10 @@ Aristotle distinguished **amusement** (mere relaxation) from **leisure** (*schol
 ### Discussion
 
 Is today's video game debate closer to Plato (wrong content corrupts) or Aristotle (is this the right use of leisure)?
+:::
+
+::: {.prose}
+For Plato, the wrong spectacles form the wrong character.
 :::
 
 ## The Protestant Work Ethic {.build}
@@ -561,10 +569,10 @@ Anderson et al. found that exposure to **violent video games** correlates with i
 
 :::
 
-::: {.box .pro}
-### The Empirical Picture
+::: {.answer}
+### As gaming rose sharply, what happened to youth violence?
 
-Youth violence **declined** while gaming **rose sharply**. High-gaming nations (Japan, South Korea) have very low rates of violent crime. Effects are real but likely overstated.
+It **declined**. High-gaming nations (Japan, South Korea) have very low rates of violent crime. Effects are real but likely overstated.
 :::
 
 ::: {.prose}
@@ -576,13 +584,13 @@ Three developments since roughly 2015 have shifted expert opinion toward Ferguso
 ::: {.box .concept}
 ### WHO Gaming Disorder — @who_gaming_disorder_2019
 
-WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over gaming, increasing priority over other activities, continuation despite negative consequences, and symptoms present for **12+ months**. Estimated prevalence: about 3% of gamers in a 2021 meta-analysis (about 2% in stricter samples).
+WHO added it to ICD-11 (2019): impaired control, gaming put ahead of other activities, and continuing despite harm, for **12+ months**. Prevalence: about 3% of gamers in a 2021 meta-analysis (about 2% in stricter samples).
 :::
 
 ::: {.box .concept}
 ### Self-Determination Theory — @ryan_deci_sdt
 
-**Problematic gaming is often a symptom, not a cause.** People whose needs for **autonomy, competence, and relatedness** are unmet in real life may use games as a substitute — but the game cannot solve the underlying deficit.
+**Problematic gaming is often a symptom, not a cause.** People with unmet needs for **autonomy, competence, and relatedness** may turn to games as a substitute, which cannot fix the lack.
 :::
 
 ::: {.prose}
@@ -738,7 +746,7 @@ Does practice **inside** the magic circle shape character **outside** it?
 ::: {.box .objection}
 ### The Magic Circle Reply
 
-The game frame is **known to be artificial**. In-game violence is not real violence. The lusory attitude **brackets** in-game actions from ordinary moral evaluation [@ferguson_video_game_debate].
+The frame is **known to be artificial**. In-game violence is not real. The lusory attitude **brackets** in-game actions from ordinary moral evaluation [@ferguson_video_game_debate].
 :::
 
 :::
@@ -748,7 +756,7 @@ The game frame is **known to be artificial**. In-game violence is not real viole
 ::: {.box .alert}
 ### The Balance
 
-Games likely shape **emotional dispositions and attention**, but the transfer depends heavily on the type of game, hours played, and social context.
+Games likely shape **emotions and attention**, but transfer depends heavily on game type, hours, and social context.
 :::
 
 ## Vallor's Technomoral Virtues Applied to Gaming
@@ -794,7 +802,7 @@ Professional esports is a roughly \$1.9B industry on Newzoo's narrow count. Many
 :::
 
 ::: {.prose}
-The case also raises a question about Suits' definition. When the lusory attitude, the voluntary acceptance of obstacles for the sake of playing, is replaced by economic necessity, does the activity retain its character as play?
+The money is real: the 2019 Fortnite World Cup paid out \$30 million in prizes, including \$3 million to its 16-year-old solo winner. The case also raises a question about Suits' definition. When the lusory attitude, the voluntary acceptance of obstacles for the sake of playing, is replaced by economic necessity, does the activity retain its character as play?
 :::
 
 ## Discussion: Character and the Screen
@@ -821,11 +829,15 @@ Suits' most profound contribution is not the definition of a game but the argume
 ::: {.box .case}
 ### The Grasshopper and the Ants — @suits_grasshopper
 
-Suits reimagines Aesop's fable. The Grasshopper, dying in winter while the industrious Ants are warm and fed, is **unrepentant**. He spent the summer *playing* — and this was not failure.
+Suits reimagines Aesop. The Grasshopper, dying in winter while the Ants are warm and fed, is **unrepentant**: a summer spent *playing* was not failure.
 
-His challenge to the Ants: **“What are you working *for*?”** The Ants work to survive — but what is the point of surviving? To be comfortable enough to do … what?
+He asks the Ants: **“What are you working *for*?”** To survive, and be comfortable enough to do … what?
+:::
 
-His answer: the end of work is **leisure**, and the highest form of leisure is **play** — voluntary, rule-governed striving for its own sake.
+::: {.answer}
+### What is the Grasshopper's own answer?
+
+The end of work is **leisure**, and the highest form of leisure is **play**: voluntary, rule-governed striving for its own sake.
 :::
 
 ::: {.box .quote}
@@ -834,14 +846,14 @@ His answer: the end of work is **leisure**, and the highest form of leisure is *
 *“The Grasshopper lives as if the Utopia were already here.”*
 :::
 
-## The Utopian Paradox {.build .smaller}
+## The Utopian Paradox {.build}
 
 ![](../images/gen/12/utopia-hammock.png){.illus fig-alt="A figure in a hammock while a small robot sets out food beside a chessboard."}
 
 ::: {.box .concept}
 ### Suits' Utopia
 
-Imagine a world where every material need is automatically satisfied — by perfect technology, or by AI. No one *needs* to work. What do people do?
+Perfect technology, or AI, satisfies every material need. No one *needs* to work. What do people do?
 
 Suits: they **play games**, because games are the **only rational activity remaining**.
 :::
@@ -921,11 +933,15 @@ The persistence of games across history suggests they do not distract from life'
 In 1930, Keynes predicted that by ~2030, productivity would allow **15-hour work weeks**. The real challenge, he thought, would be the **problem of leisure**: how to “live wisely and agreeably and well.”
 :::
 
-We are more productive than Keynes imagined — yet most people **work more, not less**. Why?
+We are more productive than Keynes imagined, yet most people **work more, not less**.
+
+::: {.answer}
+### Why hasn't the 15-hour week arrived?
 
 - Inequality: gains went to capital, not distributed as leisure
 - Work ethic: identity remains tied to productive labor
 - The **Suits problem**: we are not sure what we would do with leisure
+:::
 
 # Part VII: AI, Post-Work, and the Meaning of Life
 
@@ -971,7 +987,7 @@ Human-AI collaboration is itself a new kind of meaningful game.
 If games already **deliver meaning more reliably than work**, a post-work world need not be a crisis:
 
 - Lives spent in **creative games**: art, athletics, philosophy, music
-- Games as **real problem-solving**: McGonigal's *Foldit* used gamers to solve protein-folding problems that stumped automated algorithms
+- Games as **real problem-solving**: in *Foldit*, a favorite example of McGonigal's, gamers solved protein-folding problems that had stumped automated algorithms
 
 The equation **work = virtue** is a historical accident (Weber), not a metaphysical necessity.
 :::

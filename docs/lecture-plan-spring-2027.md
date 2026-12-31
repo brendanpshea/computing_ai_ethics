@@ -99,7 +99,8 @@ slide, the chapter and the quiz that week.
 ## Lecture 6: ethical hacking and surveillance now
 
 The syllabus titles this lecture "Surveillance, Security, and Ethical Hacking,"
-but no slide covers hacking.
+but no slide covered hacking. **Status: written (Dec. 31, 2026).** The exam slides
+use this course's own two-camera proctoring as the case.
 
 | # | New slide | What is on it |
 |---|---|---|
@@ -156,16 +157,15 @@ Each replaces weaker text on an existing slide, so counts do not change.
 
 ## Click to reveal, and trimming busy slides
 
-Lectures 7 and 8 now have 12 click-to-reveal answers, and their busiest slides
-are trimmed. For the other lectures, do both as each one is edited:
+**Status: done for all 12 lectures (Dec. 31, 2026).** Slides that were over 110
+words are trimmed or split between slide and chapter, and every deck has
+click-to-reveal answers. No slide overflows.
 
-| Lecture | Slides over 110 words | Start with |
-|---|---|---|
-| 10 | 18 | 2026: The Warning Shots; Biosecurity Governance; Where Do You Stand |
-| 11 | 14 | Three Theories of Moral Status; Darling's "New Breed"; Acting Under Uncertainty |
-| 1 | 8 | The long quotations (Mill, Luther, Orwell, Plato) |
-| 3, 5, 6 | 6 each | Trust and Safety Queue; Bitcoin; Attorney General's Options |
-| 2, 4, 9, 12 | 2–3 each | Australia; AI Copyright Wars; Environmental Statistics; Nguyen |
+New charts: copyright terms (4), exam flags and privacy timeline (6), COMPAS
+errors and the fairness trade-off (7), the METR perception gap (8), the
+Australian ban (2), data center electricity (9), the Doomsday Clock and Ord's
+risks (10), the moral circle (11). After each January clock announcement, add
+one line to `chapters/diagrams/10/clock-history.py` and rerun it.
 
 Good places for a reveal: how a court ruled, what a study found, and the reply
 to an argument.
@@ -189,6 +189,6 @@ Essay 2 readings: a fairness trade-off (Lecture 7) and an agent's mistake
 ## Order of work
 
 1. Lectures 7 and 8 together, since Essay 2 depends on both.
-2. Lecture 6, which is taught first (Feb 22).
+2. ~~Lecture 6, which is taught first (Feb 22).~~ Written Dec. 31, 2026.
 3. Lecture 10 after the Clock announcement, then Lecture 12.
 4. Off-slide passages and practice cases alongside each lecture.

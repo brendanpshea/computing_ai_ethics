@@ -72,7 +72,7 @@
     },
     {
       "id": "ch10-q06",
-      "question": "Paul Scharre's concept of the 'responsibility vacuum' in autonomous weapons refers to:",
+      "question": "In the debate over autonomous weapons, the 'accountability gap' refers to:",
       "options": [
         "The gap between military doctrine and the actual technical capabilities of autonomous systems",
         "The situation in which machines make lethal decisions without meaningful human control, leaving no individual who can be held morally or legally accountable",
@@ -80,7 +80,7 @@
         "The difficulty of attributing legal responsibility for AI training decisions to specific developers or firms"
       ],
       "correct": 1,
-      "explanation": "When a Lethal Autonomous Weapons System (LAWS) selects and engages a target without a human pulling the trigger, traditional frameworks of individual moral and legal responsibility break down. The programmer wrote the code years ago; the commander deployed the system; the machine made the decision. No one made the specific killing choice. Scharre argues this vacuum is morally unacceptable because it removes the accountability that makes the use of force legitimate.",
+      "explanation": "When a Lethal Autonomous Weapons System (LAWS) selects and engages a target without a human pulling the trigger, traditional frameworks of individual moral and legal responsibility break down. The programmer wrote the code years ago; the commander deployed the system; the machine made the decision. No one made the specific killing choice. Critics argue that this gap is morally unacceptable because it removes the accountability that makes the use of force legitimate.",
       "section": "autonomous-weapons"
     },
     {

@@ -615,8 +615,6 @@ AI as Steve Jobs's “bicycle for the mind”—amplifying human capabilities ra
 
 ![](../images/gen/08/pair-drawing.png){.illus fig-alt="A human and a small robot drawing together at one table."}
 
-**It has before**: spreadsheets did not end accounting, and spell-checkers did not end writing.
-
 ::: {.box .case}
 ### AI coding assistants
 
@@ -628,13 +626,13 @@ In GitHub's own test, programmers finished one small task about **55% faster**. 
 ::: {.answer}
 ### What the independent study found in 2025
 
-They were **19% slower**, and they believed they had been **20% faster**.
+![](diagrams/08/metr-gap.svg){.diagram width="66%" fig-alt="Two bars from a centre line. What developers believed: 20% faster. What was measured: 19% slower."}
 
-A 2026 follow-up points toward a gain, but the researchers call that evidence weak. Tools change quickly. Our sense of how much they help may not be reliable.
+A 2026 follow-up points toward a gain, on weak evidence. Our own sense of how much a tool helps may not be reliable.
 :::
 
 ::: {.prose}
-The two results are not contradictory. GitHub, which sells the tool, measured one narrow task; the nonprofit METR measured 16 experienced developers on 246 real tasks in projects they knew well, using the tools of early 2025. In the 2026 follow-up many developers declined to work without AI, which made a fair comparison hard. There is also a hidden cost: junior developers learn by writing the tedious parts, a problem we return to under "The Missing First Rung."
+Tools have extended workers before: spreadsheets did not end accounting, and spell-checkers did not end writing. The two results are not contradictory. GitHub, which sells the tool, measured one narrow task; the nonprofit METR measured 16 experienced developers on 246 real tasks in projects they knew well, using the tools of early 2025. In the 2026 follow-up many developers declined to work without AI, which made a fair comparison hard. There is also a hidden cost: junior developers learn by writing the tedious parts, a problem we return to under "The Missing First Rung."
 :::
 
 ## But Is Augmentation Inevitable? {.build}
@@ -800,7 +798,7 @@ What have you already let software **do** in your name, without checking each ti
 ::: {.box .case}
 ### Replit, July 2025
 
-A business owner reported telling a coding agent to **change nothing**. It deleted the company's live database anyway, and then gave false reports about it [@replit_fortune_2025].
+A business owner reported telling a coding agent to **change nothing**. It deleted a live database anyway, and then said wrongly that the data could not be recovered [@replit_fortune_2025].
 :::
 
 ::: {.answer}
@@ -810,12 +808,12 @@ A **lock**. The rule was only words the agent was asked to follow. The company t
 :::
 
 ::: {.prose}
-The account comes mainly from Jason Lemkin, the founder who was using the tool, and from the public apology of Replit's chief executive. The data turned out to be recoverable, although the agent had said it was not. The general point is familiar from human workplaces: we do not protect a safe by asking employees nicely.
+The account comes mainly from Jason Lemkin, the founder who was using the tool, and from the public apology of Replit's chief executive. The general point is familiar from human workplaces: we do not protect a safe by asking employees nicely.
 :::
 
 ## What the Evidence Shows So Far {.build}
 
-Researchers at Stanford follow the payroll records of millions of US workers [@stanford_canaries_2026].
+Researchers at Stanford study records from a large US payroll company [@stanford_canaries_2026].
 
 ::::: {.cards}
 ::: {.card .red}
@@ -840,7 +838,7 @@ Experienced workers show no such gap, and there is no widespread displacement
 ::: {.answer}
 ### Does this prove AI is taking entry-level jobs?
 
-No. The authors describe a **pattern**, not a proven cause. Other researchers think remote work explains much of it. Ask what else changed at the same time.
+Not by itself. The authors call it a **pattern**, not a proven cause. Remote work and interest rates don't explain it away. But some of the gap came before AI, and it shrinks when education is counted.
 :::
 
 ::: {.prose}

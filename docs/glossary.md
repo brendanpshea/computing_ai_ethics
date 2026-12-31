@@ -263,6 +263,10 @@
 | **DNA Databases** | Genetic information collected by law enforcement and commercial services; raises privacy and discrimination concerns. |
 | **Regime Type and Surveillance** | Surveillance scales with authoritarianism: totalitarian states use comprehensive surveillance; liberal democracies use targeted surveillance. |
 | **Right to Exit** | Ability to leave a system; constrained by technology monopolies and lacks meaningful alternative platforms. |
+| **Section 702** | Part of the Foreign Intelligence Surveillance Act (2008) allowing collection of foreigners' messages abroad without individual warrants; Americans' messages are swept in and can be searched without a warrant. Extended to June 2027. |
+| **Ethical Hacking** | Testing a system's security with the owner's permission and within agreed limits. |
+| **Coordinated Disclosure** | Telling a company privately about a security flaw, with a deadline after which it is made public. |
+| **Computer Fraud and Abuse Act (CFAA)** | The 1986 federal law against accessing a computer without authorization; narrowed by *Van Buren* (2021). Since 2022 federal prosecutors are told not to charge good-faith security research. |
 
 ## Chapter 7: Introduction to Artificial Intelligence
 

@@ -1175,10 +1175,7 @@ Usually not. Zip code, school, shopping, and even name can stand in for race. A 
 Courts used a program called COMPAS to score how likely a person was to be arrested again. ProPublica compared the scores with what happened over two years [@angwin_machine_bias_2016].
 :::
 
-| **The score was wrong about…** | **Black defendants** | **White defendants** |
-|------------------------------------|:-----------:|:-----------:|
-| People **not** rearrested, but rated higher risk | **45%** | **23%** |
-| People who **were** rearrested, but rated low risk | **28%** | **48%** |
+![](diagrams/07/compas-errors.svg){.diagram width="70%" fig-alt="Two pairs of bars. Among people not rearrested, 45% of Black defendants and 23% of white defendants had been rated higher risk. Among people who were rearrested, 28% of Black defendants and 48% of white defendants had been rated low risk."}
 
 The mistakes ran in **opposite directions**.
 
@@ -1213,14 +1210,9 @@ So a “higher risk” score means **roughly the same thing** whatever your race
 
 ## Why You Can't Have Both {.build}
 
-Imagine 100 people in each group. The score means the same thing for both.
+Imagine 100 people in each group. In **both** groups, a flag is right **60%** of the time.
 
-| **People** | **Group A** | **Group B** |
-|----------------------------------|:-----------:|:-----------:|
-| Will be rearrested | 50 | 20 |
-| Flagged as high risk | 50 | 20 |
-| Flagged, and rearrested | 30 of 50 (**60%**) | 12 of 20 (**60%**) |
-| Harmless, but flagged anyway | 20 of 50 (**40%**) | 8 of 80 (**10%**) |
+![](diagrams/07/fairness-dots.svg){.diagram width="76%" fig-alt="One hundred dots for each group. Group A: 50 people flagged, of whom 30 were rearrested and 20 were harmless; 50 not flagged, of whom 20 were rearrested and 30 were harmless. So 20 of its 50 harmless people were flagged, 40%. Group B: 20 people flagged, of whom 12 were rearrested and 8 were harmless; 80 not flagged, of whom 8 were rearrested and 72 were harmless. So 8 of its 80 harmless people were flagged, 10%."}
 
 ::: {.answer}
 ### Can better engineering fix this?
@@ -1229,7 +1221,7 @@ No. When the groups' rates differ and prediction is imperfect, no score can sati
 :::
 
 ::: {.prose}
-The invented numbers are chosen so the arithmetic is easy to check. A flag is right 60% of the time in both groups, and it catches 60% of the people who will be rearrested in both groups. Even so, a harmless person in Group A is four times as likely to be flagged. The 50 and the 20 are not facts of nature, either: they may reflect past policing, poverty, or unequal treatment.
+These invented numbers are easy to check. In Group A, 50 of 100 people will be rearrested; in Group B, 20 will. A flag is right 60% of the time in both groups (30 of 50, and 12 of 20), and it catches 60% of the people who will be rearrested in both groups. Even so, a harmless person in Group A is four times as likely to be flagged. The 50 and the 20 are not facts of nature, either: they may reflect past policing, poverty, or unequal treatment.
 :::
 
 ## What Makes a Decision Discriminatory? {.build}
@@ -1292,7 +1284,7 @@ The error was not in the math. It was in the **question** the math was asked.
 Derek Mobley reports applying for more than 100 jobs through Workday's hiring software and being turned down every time. Mobley sued **Workday**, not the employers, for discrimination by race, age, and disability [@mobley_workday_2024].
 :::
 
-- **2024**: a federal judge let the case go forward, because a company that does the employer's screening can count as its **agent**
+- **2024**: a federal judge let the case go forward: software that screens applicants for an employer can count as its **agent**
 - **Workday's answer**: its tools do not make the hiring decisions; employers do
 - **Now**: no ruling yet on whether anyone was discriminated against
 
@@ -1315,7 +1307,7 @@ If the tool is unfair, who should pay: the **maker**, the **employer**, or both?
 **In law**: from January 2027, Colorado requires notice, a reason for a bad result, and a way to correct errors and ask for human review [@colorado_sb189_2026].
 
 ::: {.prose}
-Colorado's first AI law, passed in 2024, would have required companies to guard against algorithmic discrimination. It was replaced in May 2026, before it was enforced, with a narrower law about telling people and letting them respond. The explanation must come within 30 days, and human review is owed only where it is "commercially reasonable." Litigation over the law was still being reported at the end of 2026.
+Colorado's first AI law, passed in 2024, would have required companies to guard against algorithmic discrimination. It was replaced in May 2026, before it was enforced, with a narrower law about telling people and letting them respond. The explanation must come within 30 days. The law gives people no new right to sue; the state attorney general enforces it.
 :::
 
 ## You Be the Judge: The County's Risk Tool {.build}

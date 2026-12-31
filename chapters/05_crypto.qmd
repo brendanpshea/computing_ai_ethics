@@ -22,14 +22,14 @@ This lecture examines the political philosophy underlying cryptocurrency technol
 
 A community uses the following currency:
 
-- The coins are **stone discs**, some four meters across and weighing four tonnes
-- They are far **too heavy to move**, so nobody moves them. Ownership changes by **announcement**, and everyone remembers who owns what
-- One of the coins fell off a boat and is **at the bottom of the ocean**. Its owner still owns it. Nobody disputes this. It still buys things
+- The coins are **stone discs**, some four meters across, weighing four tonnes
+- **Too heavy to move**, so ownership changes by **announcement**, and everyone remembers who owns what
+- One fell off a boat to **the bottom of the ocean**. Its owner still owns it, and it still buys things
 
 ::: {.box .discussion}
 ### Commit before we go on
 
-Is that money — or is it a group of people agreeing to *pretend* it is money? If you say it is not real money, be ready to say what the dollar in your pocket has that it lacks.
+Is that money, or people agreeing to *pretend* it is? If it is not real money, what does your dollar have that it lacks?
 :::
 
 ## Central Questions
@@ -89,8 +89,8 @@ The most fundamental problem money solves is the double coincidence of wants. In
 
 - Lydia (modern Turkey) minted the first **standardized coins**, c. 600 BCE
 - Made from **electrum**, a natural gold-silver alloy
-- State-stamped to **certify weight and purity**—early trusted authority
-- Enabled commerce between **strangers**
+- State stamp **certified weight and purity**: early trusted authority
+- Let **strangers** trade
 :::
 
 ::: {.box .example}
@@ -98,7 +98,7 @@ The most fundamental problem money solves is the double coincidence of wants. In
 
 ![](../images/gen/05/barter-mismatch.png){.illus fig-alt="Two faceless figures, one offering a fish and one offering a loaf of bread, each turning down the other's offer."}
 
-Coins solved the **double coincidence of wants**: no need to find someone who wanted exactly what you had.
+Coins solved the **double coincidence of wants**: no need to find someone wanting exactly what you had.
 :::
 
 :::
@@ -263,7 +263,7 @@ Acting under a persistent false name rather than under no name at all. A pseudon
 :::
 :::
 
-## Bitcoin—The Original Cryptocurrency {.smaller .build}
+## Bitcoin—The Original Cryptocurrency {.build}
 
 Created **January 3, 2009** by “Satoshi Nakamoto” [@nakamoto_bitcoin] (pseudonymous, identity unknown).
 
@@ -275,14 +275,16 @@ Genesis block message: “The Times 03/Jan/2009 Chancellor on brink of second ba
 
 - Maximum supply: 21 million BTC ever; “halving” every ≈4 years slows new supply
 - Emerged during the 2008 financial crisis—not coincidental
-- Market cap: peaked above \$2 trillion (Oct. 2025), about \$1.2 trillion in June 2026, near \$1.7 trillion in September, under \$1 trillion by late December
+- Market cap: peaked above \$2 trillion (Oct. 2025), under \$1 trillion by late December 2026
 
-Treat that last figure as a snapshot: the asset lost more than half its value in little over a year, with a large rally on the way down. The *volatility* is the ethically interesting property—a currency that swings that far is hard to use as a unit of account.
+::: {.prose}
+In between, the market cap was about \$1.2 trillion in June 2026 and near \$1.7 trillion in September. Treat any late figure as a snapshot: the asset lost more than half its value in little over a year, with a large rally on the way down. The *volatility* is the ethically interesting property, because a currency that swings that far is hard to use as a unit of account. The first person to receive Bitcoin from Satoshi was the cryptographer Hal Finney, one of the original cypherpunks, in January 2009. As for Satoshi's holdings, they amount to roughly 5% of all the Bitcoin that will ever exist. The estimate is inferred from early-block patterns and is not proof of ownership.
+:::
 
 ::: {.box .alert}
 ### The Mystery
 
-Satoshi disappeared in 2011. Estimated holdings: ≈1.1 million BTC—roughly **5% of all Bitcoin that will ever exist**, unmoved since 2010. (Inferred from early-block patterns, not proof of ownership.)
+Satoshi disappeared in 2011. Estimated holdings: ≈1.1 million BTC, unmoved since 2010 (an inference, not proof).
 :::
 
 ## Yap Stone Money: Trust Without Technology {.smaller}
@@ -335,7 +337,7 @@ Bitcoin's blockchain is a **digital ledger of consensus**—like the Yapese oral
 ## Case Study: Satoshi Nakamoto and the Cypherpunk Vision {.build}
 
 ::: {.prose}
-Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a loose community of cryptographers, libertarians, and privacy advocates active from the late 1980s onward. Its informal motto, "Don't trust, verify," carries the deeper claim that code can be more reliable than institutional promises.
+Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a loose community of cryptographers, libertarians, and privacy advocates active from the late 1980s onward. Its informal motto, "Don't trust, verify," carries the deeper claim that code can be more reliable than institutional promises. Satoshi communicated only by email and forum posts.
 :::
 
 ![](../images/gen/05/hooded-figure.png){.illus fig-alt="A faceless figure in a hooded cloak with an empty outlined circle where the head should be."}
@@ -343,14 +345,14 @@ Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a
 ::: {.box .case}
 ### The Cypherpunk Movement (1990s)
 
-Privacy advocates, cryptographers, and libertarians who believed: “Privacy is necessary for an open society in the electronic age” [@hughes_cypherpunk]. Key figures: Timothy May, Eric Hughes, Nick Szabo, Hal Finney.
+Cryptographers, libertarians, and privacy advocates: “Privacy is necessary for an open society in the electronic age” [@hughes_cypherpunk]. Key figures: Timothy May, Eric Hughes, Nick Szabo, Hal Finney.
 :::
 
-**Prior attempts**: DigiCash (1989) launched but went bankrupt in 1998; b-money (1998) and bit gold (2005) were never built.
+**Prior attempts**: DigiCash (1989; bankrupt 1998); b-money (1998) and bit gold (2005), never built.
 
-**Satoshi's breakthrough**: Solved the “double-spending problem” without a trusted third party using blockchain and proof of work.
+**Satoshi's breakthrough**: blockchain and proof of work solved “double-spending” with no trusted third party.
 
-**The mystery**: Satoshi communicated only via email/forums, disappeared in 2011, is thought to hold ≈1.1 million BTC (roughly \$50 billion in December 2026) that has never moved.
+**The mystery**: Satoshi vanished in 2011. Their estimated ≈1.1 million BTC (roughly \$50 billion in December 2026) has never moved.
 
 ::: {.box .discussion}
 ### Discussion
@@ -520,7 +522,7 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 
 **The argument**: Centralized institutions accumulate power and become corrupt. “Too big to fail” creates moral hazard. Decentralized systems distribute power and increase resilience.
 
-## Case Study: El Salvador's Bitcoin Experiment
+## Case Study: El Salvador's Bitcoin Experiment {.build}
 
 ::: {.box .case}
 ### Timeline
@@ -532,12 +534,14 @@ On this view cryptocurrency is a kind of constitutional design in code: just as 
 **January 2025**: Bitcoin legal tender status **revoked** as condition for \$1.4B IMF loan.
 :::
 
-**What happened?**
+::: {.answer}
+### By 2024, how many Salvadorans were using Bitcoin?
 
-- By 2024, 92% of Salvadorans did not use Bitcoin for transactions
-- Only 1.3% of remittances used cryptocurrency
+- **92%** did not use it for transactions
+- Only **1.3%** of remittances used cryptocurrency
 - Chivo wallet plagued by technical issues, fraud, identity theft
 - IMF demanded Bitcoin be made voluntary for loan approval
+:::
 
 ::: {.box .alert}
 ### Lesson
@@ -590,7 +594,7 @@ Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 - Largest single heist: ≈\$1.4–1.5 billion from Bybit (February 2025)
 - Funds weapons and missile programs
 
-## Critique: Who Actually Benefits from Crypto? {.smaller .build}
+## Critique: Who Actually Benefits from Crypto? {.build}
 
 ::: {.box .objection}
 ### Response to Financial Inclusion Argument
@@ -635,7 +639,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
 :::
 
-![](diagrams/05/bitcoin-concentration.svg){.diagram width="56%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. A note says the figures are as stated in the lecture, with no source given."}
+![](diagrams/05/bitcoin-concentration.svg){.diagram width="56%" fig-alt="Two horizontal bars. The top bar, addresses, is 2 percent red and 98 percent blue. The bottom bar, Bitcoin held, is 95 percent red and 5 percent blue, so the red 2 percent of addresses hold the red 95 percent of the coins. The figures are Glassnode's, from 2021."}
 
 **Governance question**: Who decides on protocol changes? (Bitcoin block size debate, Ethereum hard forks)
 
@@ -693,7 +697,7 @@ Does enabling criminal activity invalidate the technology, or is it a feature (l
 Mainstream economists, central bankers, and financial regulators have generally been skeptical of cryptocurrency. Understanding why sophisticated observers hold these views requires examining the strongest arguments for regulation.
 :::
 
-## You Be the Judge: Ulbricht's Sentence {.smaller .build}
+## You Be the Judge: Ulbricht's Sentence {.build}
 
 <!-- YOU BE THE JUDGE -->
 
@@ -702,19 +706,17 @@ Mainstream economists, central bankers, and financial regulators have generally 
 ::: {.box .case}
 ### The record
 
-Ross Ulbricht built and ran Silk Road. Convicted February 2015 on charges including narcotics trafficking and money laundering. Sentenced to **life without parole**, with no prior convictions. Pardoned by President Trump in **January 2025**.
+Ross Ulbricht built and ran Silk Road. Convicted February 2015 (narcotics trafficking, money laundering, and other charges). Sentenced to **life without parole**, with no prior convictions. Pardoned in **January 2025**.
 :::
-
-**Three benches**: prosecution, defense, and the judge who has to sentence him.
 
 - **Prosecution**: he built the infrastructure knowing exactly what it was for
 - **Defense**: he sold nothing; he wrote software, and adults chose what to do with it
-- **The bench**: you may impose any sentence from probation to life
+- **Judge**: you may impose any sentence from probation to life
 
 ::: {.box .discussion}
 ### The question behind the sentence
 
-Was life without parole a punishment for **what he did**, or for **what Silk Road represented**? Does the 2025 pardon change your answer — and should a pardon be able to?
+Was the sentence for **what he did**, or **what Silk Road represented**? Should the pardon change your answer?
 :::
 
 ## The Dominant View: Why Most Experts Are Skeptical
@@ -779,7 +781,7 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 
 **Historical parallel**: 2008 financial crisis began with unregulated financial instruments (CDOs, CDS).
 
-## Argument 3: Enabling Crime {.smaller .build}
+## Argument 3: Enabling Crime {.build}
 
 ::: {.box .argument}
 ### The Criminal Enablement Argument
@@ -822,7 +824,7 @@ Cryptocurrency is the preferred payment for ransomware, darknet markets, money l
 
 **The tulip analogy**: Speculative manias are nothing new (Dutch tulip mania, 1637).
 
-## Argument 5: Regulatory Arbitrage and Tax Evasion {.smaller .build}
+## Argument 5: Regulatory Arbitrage and Tax Evasion {.build}
 
 ::: {.box .argument}
 ### The Democratic Governance Argument
@@ -846,23 +848,31 @@ Is avoiding taxes through crypto different from using offshore accounts or other
 
 ## Case Study: The FTX Collapse and Sam Bankman-Fried {.build}
 
+::: {.prose}
+Before the collapse, Bankman-Fried was treated as a crypto wunderkind, and FTX's endorsers included Tom Brady and Larry David.
+:::
+
 ::: {.box .case}
 ### The Rise and Fall
 
-**Sam Bankman-Fried**: MIT physics graduate, “effective altruist,” crypto wunderkind.
+**Sam Bankman-Fried**: MIT physics graduate, “effective altruist.”
 
-**FTX**: Founded 2019, grew to \$32 billion valuation, celebrity endorsements (Tom Brady, Larry David).
+**FTX**: Founded 2019, grew to a \$32 billion valuation, with celebrity endorsements.
 :::
 
 **The collapse** (November 2022): Customer funds misappropriated to sister company Alameda Research. At least \$8 billion in customer funds stolen.
 
-**Legal outcome**:
+::: {.answer}
+### What sentence did he receive?
 
 - Convicted November 2023 on 7 counts of fraud
 - **Sentenced March 28, 2024 to 25 years in prison**
 - Ordered to forfeit \$11 billion; **upheld on appeal** (June 2026)
+:::
 
+::: {.book-only}
 Judge Kaplan: “There was a risk that this man will be in a position to do something very bad in the future, and it's not a trivial risk.”
+:::
 
 ## Case Study: Terra/Luna and Do Kwon {.build}
 
@@ -912,7 +922,11 @@ The response is not that this is wrong, but that it is a *tu quoque*. The questi
 
 **The double standard**: Why hold crypto to higher standard than traditional finance?
 
-**Counter**: Two wrongs don't make a right. “Traditional finance is bad” doesn't make crypto good.
+::: {.answer}
+### How might a supporter of regulation reply?
+
+Two wrongs don't make a right. “Traditional finance is bad” doesn't make crypto good.
+:::
 
 ::: {.box .discussion}
 ### Discussion
@@ -925,21 +939,27 @@ Should we compare crypto to an ideal financial system, or to the actual one we h
 ::: {.box .objection}
 ### Response to Precautionary Regulation
 
-- Early internet faced similar criticisms (fraud, illegal content, etc.)
+- The early internet drew similar criticisms (fraud, illegal content)
 - Premature regulation would have killed transformative technology
 - Regulators often don't understand the technology they're regulating
 - Innovation happens at the margins; regulation protects incumbents
-- Some beneficial uses only emerge through experimentation
+- Some good uses emerge only through experimentation
 :::
 
-**Historical examples**: SEC was initially hostile to money market funds, ATMs, online trading—all now mainstream.
+::: {.prose}
+The SEC was initially hostile to money market funds, ATMs, and online trading, all of which are now mainstream.
+:::
 
-**Counter**: Crypto has had 15+ years. What beneficial uses have emerged beyond speculation?
+::: {.answer}
+### How might a supporter of regulation reply?
+
+Crypto has had 15+ years. What beneficial uses have emerged beyond speculation?
+:::
 
 ::: {.box .discussion}
 ### Discussion
 
-How long should we wait before regulating a potentially harmful technology?
+How long should we wait to regulate a risky technology?
 :::
 
 ## Critique: Regulatory Capture and Incumbent Protection {.build}
@@ -964,7 +984,7 @@ How long should we wait before regulating a potentially harmful technology?
 How do we distinguish legitimate expertise from self-interested gatekeeping?
 :::
 
-## Critique: The International Coordination Problem {.smaller .build}
+## Critique: The International Coordination Problem {.build}
 
 ::: {.prose}
 When China banned Bitcoin mining in 2021, miners did not stop; they moved. Prohibiting a borderless technology has rarely worked: alcohol prohibition, drug prohibition, and attempts to regulate the internet all show the difficulty of using national law against globally accessible activity. This does not make regulation futile, since institutional investment and exchange operations are anchored in specific jurisdictions.
@@ -995,28 +1015,28 @@ Is crypto more like the internet (hard to regulate) or like banking (heavily reg
 Cryptocurrency has prompted governments to consider issuing their own digital currencies. Central Bank Digital Currencies use some of the same blockchain-derived technology, but are issued and controlled by central banks under full government authority.
 :::
 
-## Central Bank Digital Currencies (CBDCs)—A Middle Path? {.smaller .build}
+## Central Bank Digital Currencies (CBDCs)—A Middle Path? {.build}
 
 ::: {.prose}
-The same technology that could democratize finance could enable total financial surveillance: a CBDC could be programmed with expiration dates, or restrictions that make money unusable for disfavored purchases. The U.S. position rests on an executive order [@eo_14178_cbdc_2025], which binds only the executive branch and can be revoked by a later president.
+The same technology that could democratize finance could enable total financial surveillance: a CBDC could be programmed with expiration dates, or restrictions that make money unusable for disfavored purchases. The U.S. position rests on an executive order [@eo_14178_cbdc_2025], which binds only the executive branch and can be revoked by a later president. Supporters of CBDCs point to financial inclusion, payment efficiency, and new monetary policy tools. In 2026 Nigeria repositioned the eNaira as back-end infrastructure, while a *privately* issued naira stablecoin gained traction voluntarily.
 :::
 
-**CBDCs**: Digital currency issued by central banks. Adopts crypto's technology while rejecting its philosophy.
+**CBDCs**: central-bank digital currency. Crypto's technology without its philosophy.
 
 | **Country** | **Status** | **Notes** |
 |----------|--------------|------------------------------------|
-| Bahamas | Launched (2020) | Sand Dollar—first CBDC; under 1% of currency in circulation |
+| Bahamas | Launched (2020) | Sand Dollar, first CBDC; under 1% of currency |
 | Jamaica | Launched (2022) | JAM-DEX; stalled on merchant terminals |
 | Nigeria | Launched (2021) | eNaira: ≈13M wallets, **98.5% never used** |
 | China | Pilot | e-CNY: 230M personal wallets |
-| EU | In negotiation | Digital Euro: pilot 2027, issuance 2029 at the earliest |
-| **USA** | **Prohibited** | By executive order (2025); statutory ban still pending |
+| EU | In negotiation | Pilot 2027, issuance 2029 at the earliest |
+| **USA** | **Prohibited** | Executive order (2025); no statute yet |
 
 [Atlantic Council CBDC Tracker (≈146 jurisdictions exploring, mid-2026)]{.credit}
 
-**Benefits**: financial inclusion, payment efficiency, monetary policy tools. **Concerns**: **total financial surveillance**, programmable restrictions.
+**Concern**: **total financial surveillance**, programmable restrictions.
 
-**Note the pattern**: every country that launched a retail CBDC struggles with adoption. Nigeria repositioned the eNaira as back-end infrastructure in 2026, while a *privately* issued naira stablecoin gained traction voluntarily. Can adoption be mandated?
+**Pattern**: every country that launched a retail CBDC struggles with adoption. Can adoption be mandated?
 
 ## Key Concepts (1 of 2)
 

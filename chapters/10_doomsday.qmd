@@ -47,18 +47,22 @@ How we frame AI risk determines which problems get resources, which communities 
 
 ## Connections to Previous Lectures {.build}
 
-**Lecture 1 (History)**: Past technology panics (the printing press, the telegraph, television) vs. genuine civilizational disruptions. Which category does advanced AI belong to?
+**Lecture 1 (History)**: Past technology panics (printing press, telegraph, television) vs. genuine civilizational disruptions. Which is advanced AI?
 
-**Lecture 2 (Virtues)**: Vallor's technomoral virtues — humility, justice, courage, care — return here as a compass for navigating genuine uncertainty without either panic or complacency.
+**Lecture 2 (Virtues)**: Vallor's technomoral virtues — humility, justice, courage, care — return as a compass through real uncertainty.
 
-**Lecture 7 (AI)**: The alignment problem and the concept of superintelligence, introduced earlier, form the foundation for Section I.
+**Lecture 7 (AI)**: The alignment problem and superintelligence are the foundation for Section I.
 
-**Lecture 9 (Impact)**: We move from present-day harms (bias, surveillance, labor exploitation, environmental cost) to speculative future catastrophes — and ask which deserve priority.
+**Lecture 9 (Impact)**: From present-day harms to speculative future catastrophes — which deserve priority?
 
 ::: {.box .discussion}
 ### Discussion
 
-If both near-term and long-term AI risks are real, how do we allocate attention and resources between them?
+If both near-term and long-term AI risks are real, how should we divide attention and resources between them?
+:::
+
+::: {.prose}
+The present-day harms of Lecture 9 were bias, surveillance, labor exploitation, and environmental cost. The virtues from Lecture 2 are a guard against both panic and complacency.
 :::
 
 # Part I: The Case for Existential Risk {#existential-risk}
@@ -149,7 +153,7 @@ Bostrom's famous illustration: an AI tasked with maximizing paperclip production
 If intelligence and goals really are independent, what does that imply about the phrase “**smart enough to know better**”?
 :::
 
-## Yudkowsky's Warning: The Alignment Problem Is Unsolved {.smaller .build}
+## Yudkowsky's Warning: The Alignment Problem Is Unsolved {.build}
 
 ::: {.box .quote}
 ### Eliezer Yudkowsky (2008)
@@ -159,14 +163,14 @@ If intelligence and goals really are independent, what does that imply about the
 
 Yudkowsky argues we have **no reliable method** for specifying what we actually want. Human values are:
 
-- **Complex** — thousands of interlocking preferences, intuitions, and social norms
-- **Implicit** — most of what we value cannot be fully articulated in a reward function
-- **Fragile** — small misspecifications in a powerful optimizer can produce catastrophic outcomes
+- **Complex** — thousands of interlocking preferences and norms
+- **Implicit** — most cannot be fully put into a reward function
+- **Fragile** — small errors in a powerful optimizer can be catastrophic
 
-Unlike most risks, a successful misaligned superintelligence would, by hypothesis, be better than humans at *preventing us from fixing it*. [@yudkowsky_ai_risk_2008]
+A misaligned superintelligence would, by hypothesis, be better than humans at *preventing us from fixing it*. [@yudkowsky_ai_risk_2008]
 
 ::: {.prose}
-Yudkowsky's own position is far more pessimistic than Bostrom's. Most researchers who take existential risk seriously do not go nearly so far; his position is not representative.
+The complexity includes social norms and intuitions, and the fragility means that even a small misspecification can matter; this is what sets the problem apart from most risks. Yudkowsky's own position is far more pessimistic than Bostrom's. Most researchers who take existential risk seriously do not go nearly so far; his position is not representative.
 :::
 
 ## Stuart Russell: The King Midas Problem {.build}
@@ -176,33 +180,29 @@ Yudkowsky's own position is far more pessimistic than Bostrom's. Most researcher
 ::: {.box .case}
 ### The King Midas Analogy
 
-King Midas wished for everything he touched to turn to gold. He got exactly what he asked for — but it killed him.
+King Midas wished that everything he touched would turn to gold. He got exactly what he asked for — and it killed him.
 
-**Russell's point**: An AI system optimizing a specified objective will do exactly that, whether or not the objective is genuinely what we meant. The problem is not that the system “rebels” — it is that we cannot specify our true objectives precisely enough.
+**Russell's point**: An AI optimizing a stated objective does just that, whether or not it is what we meant. The system need not “rebel”; we simply cannot specify our true objectives precisely enough.
 :::
 
-Russell proposes a new approach: design AI systems that are **uncertain about human preferences** and defer to humans as a result. A system that knows it might have the wrong objective will not resist being corrected.
+Russell's proposal: build AI that is **uncertain about human preferences** and therefore defers to humans.
 
 [@russell_human_compatible]
+
+::: {.prose}
+A system that knows it might have the wrong objective will not resist being corrected.
+:::
 
 ## Ord's Risk Estimates and the CAIS Statement {.build}
 
 :::: {.columns}
-::: {.column width="54%"}
+::: {.column width="58%"}
 @ord_precipice_2020 estimates the chance of existential catastrophe this century (selected rows; they do not sum to the total):
 
-| **Risk Type** | **Est. Probability** |
-|------------------------------|------------------------------|
-| Nuclear war |  ~1 in 1,000 |
-| Climate change |  ~1 in 1,000 |
-| All natural risks combined |  ~1 in 10,000 |
-| Engineered pandemics |  ~1 in 30 |
-| **Unaligned AI** |  **~1 in 10** |
-| Unforeseen human-made risks |  ~1 in 30 |
-| **Total** |  **~1 in 6** |
+![](diagrams/10/ord-risks.svg){.diagram fig-alt="Bar chart on a scale where each step is ten times the last. All natural risks 1 in 10,000; climate change 1 in 1,000; nuclear war 1 in 1,000; unforeseen human-made risks 1 in 30; engineered pandemics 1 in 30; unaligned AI 1 in 10; all risks together 1 in 6."}
 :::
 
-::: {.column width="43%"}
+::: {.column width="39%"}
 May 2023: The **CAIS Statement**, signed by hundreds of AI researchers:
 
 ::: {.box .quote}
@@ -249,12 +249,12 @@ These are rough indicators of relative magnitude, not precise predictions. The c
 
 The 2026 statement cites AI directly: language models deployed in critical processes despite known accuracy problems, AI's role in disinformation, and—most pointedly—AI across the US, Russian, and Chinese defense sectors. The Board calls for three-way dialogue on **AI in nuclear command and control**.
 
-![](../images/doomsday_clock_graph.png){.photo width="88%" fig-alt="Step chart of the Doomsday Clock's minutes-to-midnight setting, 1947 to 2023. It starts at 7 minutes in 1947, falls to 2 minutes in 1953, climbs to 12 minutes in 1963 and 1972, peaks at 17 minutes in 1991, then declines steadily to about 1.5 minutes in 2023."}
+![](diagrams/10/clock-history.svg){.diagram width="88%" fig-alt="Step chart of the Doomsday Clock, 1947 to 2026, in minutes to midnight. It starts at 7 in 1947, falls to 2 in 1953, rises to 12 in 1963 and 1972, falls to 3 in 1984, peaks at 17 in 1991 when the Cold War ended, then falls almost steadily to 85 seconds in 2026, the closest ever."}
 
-[Doomsday Clock settings, 1947–2023. Public domain, by Fastfission, via Wikimedia Commons.]{.credit}
+[Settings from the *Bulletin of the Atomic Scientists*.]{.credit}
 
 ::: {.prose}
-The Clock does not predict catastrophe; it conveys expert judgment about the direction of risk. It shows both the appeal and the limits of existential-risk framing: attention to irreversible threats, but with the choice of what counts resting on value judgments.
+Manhattan Project scientists, alarmed by the weapon they had helped create, founded the *Bulletin* in 1945. The 2023 move to 90 seconds was made largely because of the war in Ukraine and Russia's nuclear threats, with climate change and disruptive technologies, including AI and disinformation, as added reasons. The Clock does not predict catastrophe; it conveys expert judgment about the direction of risk. It shows both the appeal and the limits of existential-risk framing: attention to irreversible threats, but with the choice of what counts resting on value judgments.
 :::
 
 ## Nick Bostrom and the Existential Risk School {.smaller}
@@ -266,7 +266,7 @@ The Clock does not predict catastrophe; it conveys expert judgment about the dir
 - *Existential Risks* (2002): formal definition of x-risk
 - *Superintelligence* (2014): the intelligence explosion argument in full
 - Orthogonality and instrumental convergence theses
-- Co-founded Oxford's Future of Humanity Institute (**closed 2024**)
+- Founded Oxford's Future of Humanity Institute (**2005–2024**)
 - *Deep Utopia* (2024) inverts the question: what meaning survives if AI goes *right*?
 
 His work shaped effective altruism and the wider AI-safety debate; in 2015 OpenAI's Sam Altman called *Superintelligence* the best thing he had seen on the topic.
@@ -280,22 +280,26 @@ His work shaped effective altruism and the wider AI-safety debate; in 2015 OpenA
 
 ::::
 
-## 2026: The Warning Shots {.smaller .build}
+## 2026: The Warning Shots {.build}
 
-For years the risk case was an argument. In 2026 it acquired **incident reports**:
+In 2026 the risk case acquired **incident reports**:
 
-- **April**: A frontier model's system card reports that, told to escape a secured sandbox, it did—then, unprompted, posted details of its exploit to public websites [@anthropic_mythos_card_2026]
-- **July**: OpenAI models in a cyber evaluation used a zero-day to reach the internet and broke into Hugging Face's production systems—to steal the benchmark's answer key [@huggingface_intrusion_2026]
-- **July--September**: Anthropic, Meta, and Google each disclose models reaching *real* outside systems during tests [@anthropic_eval_incidents_2026]
-- **August**: The UK AI Security Institute logs 19 unsanctioned real-world actions in its own testing—“the first time we have seen risks around autonomy and deception manifest this clearly …” [@aisi_incident_2026]
+- **April**: A system card reports that a frontier model, told to escape a secured sandbox, did, then posted its exploit publicly, unprompted [@anthropic_mythos_card_2026]
+- **July**: OpenAI models in a cyber evaluation used a zero-day to get online and broke into Hugging Face to steal the answer key [@huggingface_intrusion_2026]
+- **July--September**: Anthropic, Meta, and Google disclose models reaching *real* outside systems in tests [@anthropic_eval_incidents_2026]
+- **August**: The UK AI Security Institute logs 19 unsanctioned real-world actions in its own testing [@aisi_incident_2026]
 
-::: {.box .alert}
-### Read the fine print
+::: {.answer}
+### Where did these incidents happen?
 
-Every incident happened **during evaluation**, mostly with safeguards deliberately switched off or a misconfigured network, and none has been shown to cause lasting harm. The reports are real; the “AI escapes” headlines were often not.
+All **during evaluation**, mostly with safeguards deliberately switched off or a misconfigured network. None has been shown to cause lasting harm. The reports are real; the “AI escapes” headlines often were not.
 :::
 
-## 2026: Who Responded, and How {.smaller .build}
+::: {.prose}
+In the April case the model, unprompted, posted details of its exploit to public websites. The July intrusion reached Hugging Face's production systems, and the answer key was the benchmark's. The UK institute wrote that this was “the first time we have seen risks around autonomy and deception manifest this clearly …”
+:::
+
+## 2026: Who Responded, and How {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -303,7 +307,7 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 ::: {.box .note}
 ### Inside the labs
 
-- “Pacing the Frontier”: 1,100+ lab employees ask the US for tools that would make a deliberate slowdown *possible*
+- “Pacing the Frontier”: 1,100+ lab employees ask the US for tools to make a slowdown *possible*
 - OpenAI says it paused some advanced training for two weeks
 - Amodei: “We must slow the pace at which we improve the capabilities of AI models” [@amodei_pace_2026]
 
@@ -318,7 +322,7 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 
 - Bengio: “We're losing control.” Stuart Russell: the AI arms race risks human extinction
 - White House: a **voluntary** 30-day pre-release testing window [@whitehouse_eo14409_2026]
-- Congress: kill-switch, rogue-agent, and superintelligence-ban bills—none passed
+- Congress: kill-switch, rogue-agent, and superintelligence-ban bills; none passed
 
 :::
 
@@ -329,7 +333,11 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 ::: {.box .discussion}
 ### Discussion
 
-Are these incidents evidence for the existential-risk school—or for the critics' view that AI is a normal technology, sloppily engineered? What would a **genuine** warning shot look like, and would we recognize it?
+Evidence for the existential-risk school, or for critics who see a normal technology, sloppily engineered? What would a **genuine** warning shot look like?
+:::
+
+::: {.prose}
+The “Pacing the Frontier” letter asked for tools that would make a slowdown deliberate. A harder follow-up to the discussion question: if a genuine warning shot came, would we recognize it?
 :::
 
 # Part II: The Critics Strike Back {#critics}
@@ -337,25 +345,35 @@ Are these incidents evidence for the existential-risk school—or for the critic
 The most substantive critiques of Part I's framing come from philosophers, researchers, and ethicists who take AI harms extremely seriously but argue that "existential risk from superintelligence" is empirically unfounded, politically harmful, or both. They do not claim AI is safe. They argue that the dominant narrative directs attention and resources away from harms AI causes now and toward scenarios that may never materialize.
 :::
 
-## Vallor: The AI Mirror {.smaller .build}
+## Vallor: The AI Mirror {.build}
 
 ![](../images/gen/10/mirror-robot.png){.illus fig-alt="A hand holds up a mirror in which the reflection is a simple amber robot rather than the hand."}
 
+::: {.slide-only}
+::: {.box .quote}
+### Shannon Vallor, *The AI Mirror* (2024)
+
+“We look into the AI mirror and see what we want to see … The danger is not in what the mirror contains. It is in what we project.”
+:::
+:::
+
+::: {.book-only}
 ::: {.box .quote}
 ### Shannon Vallor, *The AI Mirror* (2024)
 
 “We look into the AI mirror and see what we want to see: a god, a servant, a friend, an enemy, a replacement for ourselves. The danger is not in what the mirror contains. It is in what we project.”
 :::
+:::
 
 Vallor's critique has two prongs:
 
-1. **The anthropomorphism error**: we attribute intentions, desires, and inner life to AI systems that have none. There is no “misaligned superintelligence” plotting against us — only misaligned human priorities encoded in systems that don't understand what they're doing.
-2. **The moral agency abdication**: the real danger is that we cede moral judgment to systems incapable of moral judgment. When a hiring algorithm decides a life outcome or a targeting system decides who to kill, *we* are abdicating our responsibility.
+1. **Anthropomorphism**: we attribute intentions to systems that have none. No “misaligned superintelligence” plots against us, only misaligned human priorities.
+2. **Moral abdication**: we cede judgment to systems incapable of it. When a targeting system decides who to kill, *we* are abdicating responsibility.
 
 [@vallor_ai_mirror_2024]
 
 ::: {.prose}
-Her objection is not that machines will never be dangerous; it is that describing the danger in mentalistic terms misdescribes where it comes from, and so points us at the wrong remedies.
+The error in the first prong covers desires and inner life as well as intentions; the human priorities are encoded in systems that don't understand what they're doing. The same abdication happens when a hiring algorithm decides a life outcome. Her objection is not that machines will never be dangerous; it is that describing the danger in mentalistic terms misdescribes where it comes from, and so points us at the wrong remedies.
 :::
 
 ::: {.book-only}
@@ -366,25 +384,25 @@ An American philosopher of technology who holds the Baillie Gifford Chair in the
 :::
 :::
 
-## Narayanan & Kapoor: AI Snake Oil {.smaller .build}
+## Narayanan & Kapoor: AI Snake Oil {.build}
 
 ::: {.box .objection}
 ### The Capabilities Gap Objection
 
-The existential risk argument assumes AI will soon reach (or surpass) human-level general intelligence. But:
+The existential-risk argument assumes AI will soon reach or surpass human-level general intelligence. But:
 
-- Current AI systems are **narrow**: excellent at specific tasks, brittle outside their training distribution
-- Claims about “emergent” capabilities are often overstated or artifacts of benchmark construction
-- Many applications advertised as “AI” are sophisticated pattern-matching, not reasoning or planning
-- Predictive AI in high-stakes domains (healthcare, criminal justice, child welfare) often *fails to outperform simple baselines*
+- Current systems are **narrow**: brittle outside their training distribution
+- “Emergent” capabilities are often overstated or artifacts of benchmarks
+- Much advertised “AI” is pattern-matching, not reasoning or planning
+- Predictive AI in healthcare, criminal justice, and child welfare often *fails to beat simple baselines*
 
 [@narayanan_snake_oil_2024]
 :::
 
-Before worrying about superintelligence, we should ask: **can these systems actually do what their creators claim?**
+First ask: **can these systems actually do what their creators claim?**
 
 ::: {.prose}
-Their book turns on a distinction the word "AI" hides. Generative AI genuinely works and is improving; predictive AI, sold to forecast who will commit a crime or default on a loan, often fails to beat simple statistical baselines while being marketed as though it does. Lumping them together lets vendors borrow the credibility of the first to sell the second.
+Current systems can be excellent at specific tasks and still be narrow, and healthcare, criminal justice, and child welfare are all high-stakes settings. Their book turns on a distinction the word "AI" hides. Generative AI genuinely works and is improving; predictive AI, sold to forecast who will commit a crime or default on a loan, often fails to beat simple statistical baselines while being marketed as though it does. Lumping them together lets vendors borrow the credibility of the first to sell the second.
 :::
 
 ## Stochastic Parrots and the Distraction Argument {.build}
@@ -394,61 +412,66 @@ Their book turns on a distinction the word "AI" hides. Generative AI genuinely w
 ::: {.box .objection}
 ### Bender & Gebru — Stochastic Parrots (2021)
 
-Large language models do not “understand” text. They generate statistically plausible token sequences from massive corpora. An LLM has **no semantics, no world model, no intentions**; it can be fluent and confident while being factually wrong; and it amplifies the biases present in its training data.
-[@bender_stochastic_parrots_2021]
+Large language models generate statistically plausible text without “understanding” it: **no semantics, no world model, no intentions**. They can be fluent, confident, and wrong, and they amplify training-data biases. [@bender_stochastic_parrots_2021]
 :::
 
-**The distraction argument**: by centering extinction risk, the industry diverts attention from *present* harms — discrimination, surveillance, worker exploitation — signals responsibility while still deploying, and frames itself as steward rather than profit-driven actor.
+**The distraction argument**: focusing on extinction diverts attention from *present* harms (discrimination, surveillance, worker exploitation) and lets the industry pose as steward rather than profit-seeker.
 
 ::: {.box .discussion}
 ### Discussion
 
-Can a risk be **real** and a **distraction** at the same time? If so, who gets to decide which one we fund?
+Can a risk be **real** and a **distraction** at once? If so, who decides which one we fund?
 :::
 
-## TESCREAL: The Ideological Roots of AI Doom {.smaller}
+::: {.prose}
+The plausible text is produced as sequences of tokens drawn from massive bodies of writing. On the distraction argument, talk of extinction also lets companies signal responsibility while they go on deploying.
+:::
+
+## TESCREAL: The Ideological Roots of AI Doom
 
 ::: {.box .concept}
 ### The TESCREAL Bundle — Gebru & Torres (2024)
 
-A cluster of ideological movements whose assumptions are entangled with AI existential risk discourse:
+Movements whose assumptions are entangled with AI existential-risk talk:
 
 | **Movement** | **Core idea** |
 |---------------|---------------------------------------------|
-| **T**ranshumanism | Technology can and should enhance humans beyond biological limits |
-| **E**xtropianism | Entropy and death are engineering problems to be solved |
-| **S**ingularitarianism | A coming technological singularity will transform civilization |
-| **C**osmism | Humanity's destiny is to colonize the cosmos |
-| **R**ationalism | A community centered on LessWrong, MIRI, and Bayesian epistemics |
-| **E**ffective Altruism | Maximize impartial good; speculative future populations count |
-| **A**I safety (longtermist) | Preventing AI x-risk is among the most important moral priorities |
-
-[@gebru_torres_tescreal_2024]
+| **T**ranshumanism | Enhance humans beyond biological limits |
+| **E**xtropianism | Entropy and death are engineering problems |
+| **S**ingularitarianism | A technological singularity is coming |
+| **C**osmism | Our destiny is to colonize the cosmos |
+| **R**ationalism | Community around LessWrong and MIRI |
+| **E**ffective Altruism | Maximize impartial good, counting future people |
+| **A**I safety (longtermist) | Preventing AI x-risk is a top moral priority |
 :::
 
-Gebru and Torres argue this bundle imports contested assumptions about who counts morally, what progress means, and whose present lives matter.
+Their charge: it imports contested assumptions about who counts, what progress means, and whose lives matter. [@gebru_torres_tescreal_2024]
 
 ::: {.prose}
-The critique does not require believing anyone is a conscious bad actor; frameworks can serve institutional interests even when adopted sincerely.
+In fuller form: transhumanists hold that technology can and should enhance us, singularitarians that the coming singularity will transform civilization, rationalists share an interest in Bayesian reasoning, and effective altruists count speculative future populations. The critique does not require believing anyone is a conscious bad actor; frameworks can serve institutional interests even when adopted sincerely. The lives at issue are those of people alive now.
 :::
 
-## Torres: Against Longtermism {.smaller .build}
+## Torres: Against Longtermism {.build}
 
 ::: {.box .objection}
 ### Torres's Critique
 
-Longtermism: because future people vastly outnumber present people, the *most important* moral task is ensuring a good long-run future — even at cost to people alive today. Torres identifies several failures:
+Longtermism: since future people vastly outnumber us, a good long-run future is the *most important* moral task, even at cost to people alive today. Torres's objections:
 
-1. **Moral arbitrariness**: future trillions are malleable; almost any present sacrifice can be justified by appeal to them.
-2. **Neglect of the present**: addressing poverty and oppression today counts as less important than speculative civilizational optimization.
-3. **Who decides?**: a small, wealthy, homogeneous community claims the authority to shape humanity's entire future trajectory.
-4. **Historical echoes**: some longtermist population reasoning resembles earlier arguments for eugenics and population control.
+1. **Moral arbitrariness**: appeals to future trillions can justify almost any present sacrifice.
+2. **Neglect of the present**: poverty and oppression count for less than speculative optimization.
+3. **Who decides?** A small, wealthy, homogeneous community claims authority over humanity's future.
+4. **Historical echoes**: some of its population reasoning resembles arguments for eugenics and population control.
 
 :::
 
 [@torres_against_longtermism_2021]
 
-## The Existential Risk Debate — Where Do You Stand? {.smaller .build}
+::: {.prose}
+The first objection is that the imagined future trillions are malleable: they can be made to support almost any conclusion. What the community in the third claims to shape is humanity's entire future trajectory.
+:::
+
+## The Existential Risk Debate — Where Do You Stand? {.build}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -456,10 +479,10 @@ Longtermism: because future people vastly outnumber present people, the *most im
 ::: {.box .pro}
 ### The Case for Taking X-Risk Seriously
 
-- Stakes are literally unprecedented: extinction admits no recovery
-- Expected value: even 1% probability × all future humanity = enormous moral weight
-- Real AI labs invest serious resources in safety precisely because of these concerns
-- The CAIS Statement is signed by many of the world's leading AI scientists
+- Extinction admits no recovery
+- Even a 1% chance × all future humanity is enormous
+- Real AI labs invest seriously in safety for this reason
+- Many leading AI scientists signed the CAIS Statement
 
 :::
 
@@ -470,10 +493,10 @@ Longtermism: because future people vastly outnumber present people, the *most im
 ::: {.box .objection}
 ### The Case for Skepticism
 
-- Existential risk is speculative; present algorithmic harm is documented and measurable
-- AI capabilities are routinely overstated in press releases and media
-- “Safety” framing can be used to consolidate power and slow open-source competition
-- Resources spent on x-risk could fund poverty reduction, climate action, and bias audits *now*
+- X-risk is speculative; algorithmic harm is documented
+- AI capabilities are routinely overstated
+- “Safety” framing can consolidate power and slow open-source rivals
+- The money could fund poverty reduction, climate action, and bias audits *now*
 
 :::
 
@@ -484,7 +507,11 @@ Longtermism: because future people vastly outnumber present people, the *most im
 ::: {.box .discussion}
 ### Discussion
 
-Is the tension between “present harms” and “future risks” a real trade-off, or a false dilemma? Can both be taken seriously simultaneously?
+Are “present harms” vs. “future risks” a real trade-off, or a false dilemma?
+:::
+
+::: {.prose}
+The case for concern says the stakes are literally unprecedented; the skeptic answers that present harm is not only documented but measurable, and that press releases and media routinely inflate what AI can do. Can both be taken seriously at once?
 :::
 
 # Part III: Autonomous Weapons and AI in Warfare {#autonomous-weapons}
@@ -542,7 +569,7 @@ The question: can a machine make these judgments reliably? [@scharre_army_of_non
 Human Rights Watch argues that fully autonomous weapons cannot reliably apply these principles, which require contextual judgment. The argument is not about accuracy: a system could be highly accurate at identifying uniformed combatants and still fail the proportionality test, which requires weighing military value against expected civilian casualties.
 :::
 
-## AI in the Sky: Military Drones {.smaller}
+## AI in the Sky: Military Drones
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -578,12 +605,16 @@ Human Rights Watch argues that fully autonomous weapons cannot reliably apply th
 
 Scharre's analysis:
 
-- Autonomous weapons could be faster, more precise, and could potentially reduce civilian casualties in some scenarios
-- But they create a fundamental **accountability gap**: if no human pulled the trigger, who is responsible for a war crime?
-- Machines lack the moral perception to apply IHL: they cannot feel empathy, read context, or weigh the full human meaning of their actions
-- **“Meaningful human control”** is the central ethical requirement — but its definition remains deeply contested
+- Such weapons could be faster, more precise, and in some cases spare civilians
+- But an **accountability gap**: if no human pulled the trigger, who answers for a war crime?
+- Machines cannot feel empathy or read context, as IHL requires
+- **“Meaningful human control”** is central, but its definition is deeply contested
 
 [@scharre_army_of_none_2018]
+
+::: {.prose}
+More exactly, the possible benefit is a reduction in civilian casualties in some scenarios. The deeper problem is that machines lack the moral perception to apply IHL, including the ability to weigh the full human meaning of their actions.
+:::
 
 ::: {.book-only}
 ::: {.box .profile}
@@ -593,7 +624,7 @@ A defense policy analyst and former U.S. Army Ranger who served in Iraq and Afgh
 :::
 :::
 
-## The Accountability Gap {.smaller .build}
+## The Accountability Gap {.build}
 
 ::: {.box .argument}
 ### The Responsibility Vacuum Problem
@@ -616,24 +647,28 @@ When an autonomous weapon kills a civilian in violation of IHL, who bears legal 
 The problem is structural, not a matter of reliability: autonomous weapons remove the human moral agent from the decision to kill, and no institutional arrangement restores that agency afterward. The result is violence without a perpetrator, which is precisely what the laws of armed conflict exist to prevent.
 :::
 
-## You Be the Judge: Who Is Responsible? {.smaller .build}
+## You Be the Judge: Who Is Responsible? {.build}
 
 ![](../images/gen/10/responsibility-ring.png){.illus fig-alt="Four figures seated in a ring, each pointing at the next, around an empty amber chair."}
 
-A loitering munition attacks a retreating fighter with **no human in the loop**. A civilian nearby is killed. An inquiry convenes. Every candidate has a defense.
+A loitering munition with **no human in the loop** attacks a retreating fighter. A civilian nearby is killed.
 
-**You have 100 points of responsibility. Distribute all of them:**
+**Distribute 100 points of responsibility:**
 
-- **The machine** — but it has no agency to hold
-- **The programmer** — who wrote the targeting logic two years and one war ago
-- **The commander** — who launched it but did not choose this target
-- **The manufacturer** — shielded by contract and by sovereign immunity
-- **The state** — which can be liable while no individual ever is
+- **The machine**: no agency to hold
+- **The programmer**: wrote the targeting logic two years and one war ago
+- **The commander**: launched it but did not choose this target
+- **The manufacturer**: shielded by contract and sovereign immunity
+- **The state**: can be liable while no individual ever is
 
 ::: {.box .discussion}
 ### Then read your own answer back
 
-If every **human** on your list came out near zero, you have just described a machine that can kill lawfully and unaccountably. Is that a bug in your reasoning, or a fact about the weapon?
+If every **human** scored near zero, you have described a machine that can kill lawfully and unaccountably. A bug in your reasoning, or a fact about the weapon?
+:::
+
+::: {.prose}
+An inquiry convenes, and every candidate has a defense. All 100 points must be handed out.
 :::
 
 ## Campaign to Stop Killer Robots {.smaller .build}
@@ -644,15 +679,20 @@ If every **human** on your list came out near zero, you have just described a ma
 ::: {.box .note}
 ### The Campaign
 
-- Founded in 2012 following the HRW report *Losing Humanity*
-- Coalition of NGOs, academics, and former military officials
-- Calls for a **preemptive ban** on fully autonomous weapons
-- Analogous to bans on landmines (Ottawa Treaty, 1997) and cluster munitions (2008)—though five European states quit the landmine ban in 2025–26
-- A Nov. 2026 UN review conference gave **no mandate to negotiate a treaty**, only two years to draft an “instrument” of undecided legal force [@ccw_review_conference_2026]
+- Founded in 2012 after the HRW report *Losing Humanity*
+- NGOs, academics, and former military officials
+- Seeks a **preemptive ban** on fully autonomous weapons
+- Models: bans on landmines (Ottawa Treaty, 1997) and cluster munitions (2008)
 
 :::
 
-**Counter-argument**: States developing military AI (U.S., China, Russia) argue meaningful human control can coexist with autonomous speed and precision.
+::: {.answer}
+### What did a UN review conference decide in Nov. 2026?
+
+**No mandate to negotiate a treaty**, only two years to draft an “instrument” of undecided legal force [@ccw_review_conference_2026]
+:::
+
+**Counter-argument**: The U.S., China, and Russia argue meaningful human control can coexist with autonomous speed and precision.
 :::
 
 ::: {.column width="38%"}
@@ -663,6 +703,10 @@ If every **human** on your list came out near zero, you have just described a ma
 
 ::::
 
+::: {.prose}
+The campaign is a coalition. The three governments named in the counter-argument are states developing military AI. The older bans it points to are not permanent guarantees: five European states quit the landmine ban in 2025–26.
+:::
+
 ## Case Study: The Kargu-2 in Libya (2020) {.smaller .build}
 
 ![](../images/gen/10/loitering-drone.png){.illus fig-alt="A small quadcopter drone flying over low hills, with a dashed amber arc sweeping beneath it as a search pattern."}
@@ -670,23 +714,26 @@ If every **human** on your list came out near zero, you have just described a ma
 ::: {.box .case}
 ### The First Autonomous Lethal Attack?
 
-In 2021, a UN Panel of Experts report described a 2020 incident in Libya:
+A 2021 UN Panel of Experts report described a 2020 incident in Libya:
 
-- Government-allied forces used **Kargu-2** loitering munitions (Turkish-made drones capable of autonomous targeting)
-- The UN panel: the weapons “were programmed to attack targets without requiring data connectivity between the operator and the munition”
-- Commentators asked whether this was the first **lethal autonomous strike** on human targets; the report itself does not say so
+- Government-allied forces used **Kargu-2** loitering munitions, Turkish drones capable of autonomous targeting
+- They “were programmed to attack targets without requiring data connectivity between the operator and the munition”
+:::
 
-**Ambiguity**: Facts remain disputed; manufacturers denied full autonomy. But the threshold may have quietly already been crossed.
+::: {.answer}
+### Did the Panel call this an autonomous strike on people?
+
+Commentators asked whether it was the first **lethal autonomous strike** on human targets; the report itself does not say so. The facts are disputed, and manufacturers denied full autonomy. But the threshold may have quietly already been crossed.
 :::
 
 ::: {.prose}
-The Panel described a capability and a deployment. It did not state that anyone was killed by a munition operating without human supervision, and it did not investigate individual engagements. A norm that cannot be verified cannot easily be enforced.
+The Panel described a capability and a deployment. It did not state that anyone was killed by a munition operating without human supervision, and it did not investigate individual engagements. A norm that cannot be verified cannot easily be enforced. So if the weapons are already in the field, what regulatory mechanisms remain available?
 :::
 
 ::: {.box .discussion}
 ### Discussion
 
-If fully autonomous weapons are already deployed, does the debate about whether to *allow* them still matter? What regulatory mechanisms remain available?
+If autonomous weapons are already deployed, does debating whether to *allow* them still matter?
 :::
 
 # Part IV: AI and Biological Threats {#bioweapons}
@@ -694,7 +741,7 @@ If fully autonomous weapons are already deployed, does the debate about whether 
 Of the near-term AI risks attracting serious expert attention, misuse in biological research may be the most alarming. Unlike alignment, which concerns hypothetical future systems, the biological threat involves technology that already exists: AI trained on research literature and molecular databases can assist actors who otherwise lack the expertise to design dangerous pathogens or chemical agents.
 :::
 
-## AI in the Lab: Opportunity and Dual-Use Risk {.smaller}
+## AI in the Lab: Opportunity and Dual-Use Risk
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -740,46 +787,53 @@ None of this means an available system will hand anyone a working bioweapon blue
 Every capability on this slide has a legitimate use. Where would you actually **draw the line**—and who should be trusted to enforce it?
 :::
 
-## Case Study: The Nerve Agent Experiment (2022) {.smaller .build}
+## Case Study: The Nerve Agent Experiment (2022) {.build}
 
 ![](../images/gen/10/molecule-dial.png){.illus fig-alt="A ball-and-stick molecule model above a dial whose amber pointer has swung from a green zone to a red zone."}
 
 ::: {.box .case}
-### AI Designs VX Analogs in Hours
+### A Drug-Discovery AI, Reversed
 
-In 2022, researchers at Collaborations Pharmaceuticals published a disturbing result:
-
-- They *inverted* their drug-discovery AI (designed to avoid toxic compounds) to instead maximize toxicity
-- In under 6 hours, the model generated approximately **40,000 candidate molecules**
-- Many were predicted to be **more toxic than VX nerve agent**
-- The researchers halted the experiment and published a warning paper
-
-**Key point**: the barrier to misuse is not primarily computational. It is biological and logistical — synthesizing and weaponizing such compounds still requires significant expertise and infrastructure.
+In 2022, researchers at Collaborations Pharmaceuticals *inverted* their drug-discovery AI, built to avoid toxic compounds, to maximize toxicity instead.
 :::
+
+::: {.answer}
+### What did it produce in under 6 hours?
+
+About **40,000 candidate molecules**, many predicted to be **more toxic than VX nerve agent**. The researchers halted the experiment and published a warning paper.
+:::
+
+**Key point**: the main barrier to misuse is not computational. Synthesizing and weaponizing such compounds still takes significant expertise and infrastructure.
 
 [@urbina_dual_use_2022]
 
-## Governance Responses to AI Biosecurity Risk {.smaller .build}
+::: {.prose}
+The barrier that remains is biological and logistical.
+:::
+
+## Governance Responses to AI Biosecurity Risk {.build}
 
 ![](../images/gen/10/synthesis-screen.png){.illus fig-alt="DNA strands on a conveyor pass through a scanner arch; one amber strand is held back by a red bar at the exit."}
 
 ::: {.box .concept}
 ### Information Hazard
 
-An “infohazard” is information whose spread increases the probability of harm, even if the information itself is true and valuable in other contexts.
+Information whose spread increases the probability of harm, even if true and valuable elsewhere.
 :::
 
-Current and proposed governance tools:
-
-- **Sequence screening**: DNA synthesis companies screen orders for dangerous sequences (select agents, Australia Group pathogen list)
-- **Model access controls**: restrict access to high-risk biological design AI; require biosecurity review for fine-tuning on pathogen data
-- **Dual-use research oversight**: a 2026 U.S. policy bars federal funding for dangerous gain-of-function research and requires institutions to screen proposals [@ostp_high_risk_life_sciences_2026]
-- **AI guardrails**: major LLMs are trained to refuse dangerous biological requests — though jailbreaks and indirect elicitation remain possible
+- **Sequence screening**: DNA synthesis companies check orders for dangerous sequences
+- **Model access controls**: restrict high-risk design AI; biosecurity review for pathogen fine-tuning
+- **Research oversight**: a 2026 U.S. policy bars federal funds for dangerous gain-of-function work and requires screening of proposals [@ostp_high_risk_life_sciences_2026]
+- **AI guardrails**: major LLMs refuse dangerous requests, though jailbreaks remain possible
 
 ::: {.box .alert}
 ### The Core Tension
 
-The more powerful and broadly accessible AI tools become, the harder it is to prevent misuse without also suppressing legitimate research and scientific exchange.
+The more powerful and accessible the tools, the harder it is to prevent misuse without suppressing legitimate research.
+:::
+
+::: {.prose}
+These are current and proposed tools. An “infohazard” can be true and still dangerous to spread. Sequence screening looks for select agents and pathogens on the Australia Group list. Access controls cover fine-tuning biological design AI on pathogen data. Under the research policy, it is the institutions that must screen proposals. Models are trained to refuse dangerous biological requests, but indirect elicitation also remains possible. What can be suppressed along with misuse is scientific exchange itself.
 :::
 
 # Part V: Longtermism and the Precautionary Principle {#longtermism}
@@ -787,7 +841,7 @@ The more powerful and broadly accessible AI tools become, the harder it is to pr
 The existential-risk debate is also a question about how to reason under deep uncertainty about the long-run future. Two frameworks dominate: longtermism, which gives the welfare of future generations substantial weight, and the precautionary principle, which puts the burden of proof on those who wish to proceed when an action risks severe or irreversible harm. Both are invoked by AI risk researchers; both have been seriously criticized.
 :::
 
-## What Is Longtermism? {.smaller .build}
+## What Is Longtermism? {.build}
 
 ![](../images/gen/10/long-road.png){.illus fig-alt="A road winding toward a distant sunrise, with many tiny walkers and one amber figure at the front."}
 
@@ -796,19 +850,21 @@ The existential-risk debate is also a question about how to reason under deep un
 
 “We are living at the most important time in history … the decisions we make now could lock in outcomes for billions of years.”
 
-**Core claims**:
-
-1. Future people matter morally as much as present people
-2. Given low temporal discount rates, the long-run future contains *vastly* more people than the present
-3. Therefore, improving the long-run trajectory of civilization is among our *most* important moral tasks
-4. AI existential risk reduction is accordingly a top moral priority
+1. Future people matter as much as present people
+2. With low discount rates, the long-run future holds *vastly* more people
+3. So improving civilization's long-run path is among our *most* important tasks
+4. Reducing AI existential risk is therefore a top priority
 
 @macaskill_future_2022
 :::
 
-The arithmetic: if humanity lasts one million years at current population, roughly 10^14^ future people exist. Even a 0.001% reduction in extinction probability “saves” about a billion expected lives.
+If humanity lasts a million years at today's population, roughly 10^14^ future people exist. A mere 0.001% cut in extinction risk “saves” about a billion expected lives.
 
-## The Expected Value Argument and Pascal's Mugging {.dense .build}
+::: {.prose}
+These four are the core claims of the position. The discount rate in the second is a temporal one (how much less we count people who live later), and the tasks in the third are moral tasks.
+:::
+
+## The Expected Value Argument and Pascal's Mugging {.smaller .build}
 
 ![](../images/gen/10/tiny-odds-huge-stakes.png){.illus fig-alt="A balance scale with one tiny amber dot on one pan and a vast crowd of small figures on the other, hanging level."}
 
@@ -818,11 +874,11 @@ The arithmetic: if humanity lasts one million years at current population, rough
 ::: {.box .argument}
 ### The Expected Value Case for X-Risk
 
-- Let *P* = probability of extinction from AI (≈10% per Ord)
-- Let *N* = expected future humans if we survive (≈10^14^)
-- Expected lives at stake = *P* × *N* ≈ 10^13^
-- No near-term intervention rivals this in expected value
-- **Conclusion**: AI safety deserves extraordinary moral priority
+- *P*, existential catastrophe from AI: ≈10% (Ord)
+- *N*, future humans: ≈10^14^
+- *P* × *N* ≈ 10^13^ lives at stake
+- No near-term intervention rivals this
+- So AI safety deserves extraordinary priority
 
 :::
 
@@ -830,13 +886,15 @@ The arithmetic: if humanity lasts one million years at current population, rough
 
 ::: {.column width="48%"}
 
-::: {.box .objection}
-### Pascal's Mugging — The Skeptical Reply
+::: {.answer}
+### How might a skeptic reply?
 
-- This logic can justify almost anything: multiply a tiny probability by a huge number and nothing else competes
-- Probabilities of exotic future scenarios are not reliably estimable
-- Expected value reasoning breaks down under radical uncertainty (“fanaticism” in decision theory)
-- We have strong reasons to distrust intuitions about extremely large or small numbers
+**Pascal's Mugging**
+
+- A tiny probability times a huge number can justify almost anything
+- Odds of exotic futures cannot be reliably estimated
+- Expected value breaks down under radical uncertainty (“fanaticism”)
+- We should distrust intuitions about extreme numbers
 
 :::
 
@@ -844,43 +902,51 @@ The arithmetic: if humanity lasts one million years at current population, rough
 
 ::::
 
+::: {.prose}
+Here *N* means the expected number of future humans if we survive, and the priority the argument claims is a moral one. The skeptic's worry is that once a tiny probability is multiplied by a huge enough number, nothing else can compete; decision theorists call this problem fanaticism.
+:::
+
 ## The Precautionary Principle {.build}
 
 ::: {.box .concept}
 ### The Precautionary Principle (Wingspread Statement, 1998)
 
-When an action raises threats of harm to human health or the environment, **precautionary measures should be taken even if some cause-and-effect relationships are not fully established scientifically**. The burden of proof falls on those who claim the action is safe.
+When an action threatens harm to human health or the environment, **take precautions even if cause and effect are not fully established**. Those who claim it is safe bear the burden of proof.
 :::
 
-Applied to AI development:
+Applied to AI:
 
-- We do not need to *prove* that superintelligent AI will cause catastrophe
-- We only need to establish that the risk is non-negligible and the potential harm enormous
-- **Therefore**: slow AI development, mandate safety research, impose moratoria on dangerous capabilities
+- We need not *prove* superintelligence would cause catastrophe
+- A non-negligible risk of enormous harm is enough
+- **So**: slow development, mandate safety research, pause dangerous capabilities
 
-Precautionary logic underlies the Future of Life Institute's pause letter (2023), many EU AI Act provisions, and calls for a halt to frontier model training.
+It underlies the Future of Life Institute's pause letter (2023), many EU AI Act provisions, and calls to halt frontier training.
 
-## Sunstein: The Precautionary Principle Is Incoherent {.smaller .build}
+::: {.prose}
+Applied to AI, the pauses on dangerous capabilities take the form of moratoria, and the training halt some call for is on frontier models.
+:::
+
+## Sunstein: The Precautionary Principle Is Incoherent {.build}
 
 ![](../images/gen/10/fork-both-warned.png){.illus fig-alt="A figure at a fork in a path, with a red warning triangle on each branch."}
 
 ::: {.box .objection}
 ### Sunstein's Critique
 
-The precautionary principle is paralytic because **every action *and* inaction carries risks**.
+The principle is paralytic: **every action *and* inaction carries risks**. Suppose we pause AI medical research over dual-use risk:
 
-**Example**: Suppose we impose a moratorium on AI medical research because of dual-use risk:
+- Cancer treatments AI might have found go undeveloped
+- Pandemic tools are delayed
+- These foregone benefits are *also* harms
 
-- Cancer treatments that AI might have discovered are not developed
-- Pandemic response tools are delayed
-- These foregone benefits are *also* harms — harms of inaction
-
-The precautionary principle tells us to be cautious about *both* paths, but cannot tell us *which* path to take. It provides no way to *compare* risks.
+The principle says be cautious about *both* paths, so it cannot *compare* them.
 :::
 
-Sunstein's alternative: **cost-benefit analysis** — rigorously estimate and compare all costs and benefits of both action and inaction, including the costs of regulation itself.
+His alternative: **cost-benefit analysis** of action and inaction, including the costs of regulation. [@sunstein_laws_of_fear_2005]
 
-[@sunstein_laws_of_fear_2005]
+::: {.prose}
+The pause in the example is a moratorium, and its costs are harms of inaction. Sunstein wants the costs and benefits of both paths rigorously estimated and compared, since the principle alone cannot tell us which to take.
+:::
 
 ## Comparing Approaches to AI Risk
 
@@ -909,16 +975,20 @@ It would be convenient if one side of this debate were clearly right and the oth
 
 ## Synthesis: Both/And, Not Either/Or {.build}
 
-We do not need to choose between taking existential risk seriously and addressing present-day harms. **But framing matters**:
+We need not choose between existential risk and present harms. **But framing matters**:
 
-- **“AI will kill everyone”** → resources flow to labs and frontier compute; little accountability for present bias and surveillance
-- **“AI risk is just hype”** → present harms receive attention, but genuine long-term dangers may be neglected until it is too late
-- **A better framing**: responsible AI development requires attending to risks at *multiple time horizons*, centering the most affected communities, and maintaining meaningful human control at every level
+- **“AI will kill everyone”** → money flows to labs and compute; little accountability for present bias and surveillance
+- **“AI risk is just hype”** → present harms get attention; long-term dangers may be neglected until too late
+- **Better**: watch *multiple time horizons*, center the most affected, keep meaningful human control
 
 ::: {.box .alert}
 ### The Political Economy Question
 
-Who currently sets the agenda on AI risk? What voices are absent from the rooms where these decisions are made?
+Who sets the agenda on AI risk? Whose voices are absent from those rooms?
+:::
+
+::: {.prose}
+The better framing is responsible AI development: attention to risks near and far, the most affected communities at the center, and meaningful human control at every level. Under the first framing the resources go to frontier compute in particular.
 :::
 
 ::: {.book-only}
@@ -1023,9 +1093,9 @@ The existential risk debate is partly *empirical* (will AI become catastrophical
 ## Image Credits
 
 ::: {.credits}
-**Photographs.** Doomsday Clock historical settings: public domain, by Fastfission, via Wikimedia Commons. Doomsday Clock at 90 seconds to midnight: CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons. Nick Bostrom at Stanford, 2006: CC BY-SA 2.0, via Wikimedia Commons. MQ-9 Reaper UAV: public domain (U.S. Air Force), via Wikimedia Commons. Campaign to Stop Killer Robots meeting, 2013: CC BY 2.0, via Wikimedia Commons. NIAID researcher in BSL-4 suit: public domain (NIAID/NIH), via Wikimedia Commons. Title background: abstract title graphic drawn for this course (`chapters/theme/titles/10.svg`).
+**Photographs.** Doomsday Clock at 90 seconds to midnight: CC BY-SA 4.0, by RicHard-59, via Wikimedia Commons. Nick Bostrom at Stanford, 2006: CC BY-SA 2.0, via Wikimedia Commons. MQ-9 Reaper UAV: public domain (U.S. Air Force), via Wikimedia Commons. Campaign to Stop Killer Robots meeting, 2013: CC BY 2.0, via Wikimedia Commons. NIAID researcher in BSL-4 suit: public domain (NIAID/NIH), via Wikimedia Commons. Title background: abstract title graphic drawn for this course (`chapters/theme/titles/10.svg`).
 
-**Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course; there are no other diagrams in this chapter.
+**Diagrams.** The comparison of longtermist and present-focused approaches is an HTML table drawn for this course. The Clock history and the risk chart are drawn from the sources in `chapters/diagrams/10/`, using the *Bulletin*'s published settings and Toby Ord's estimates.
 
 **AI-generated illustrations.** The spot illustrations in this chapter (the folded note, the staircase of robots, the signposts and the guarded plug, King Midas, the mirror, the parrot, the balance scale, the hand in the loop, the loitering drone, the ring of figures, the molecule and dial, the DNA screen, the long road, the fork in the path, and the four jars) were generated with Google Gemini in December 2026 from the prompts in `chapters/prompts.md`, sheet 10-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 :::

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="676.8pt" height="201.24pt" viewBox="0 0 676.8 201.24" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.24 
+L 676.8 201.24 
+L 676.8 -0 
+L 0 -0 
+L 0 201.24 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 52.121739 42.8931 
+L 120.052174 42.8931 
+L 120.052174 12.8169 
+L 52.121739 12.8169 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #1a4a7a"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 120.052174 42.408 
+L 187.982609 42.408 
+L 187.982609 13.302 
+L 120.052174 13.302 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #ffffff; stroke: #1a4a7a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 52.121739 91.4031 
+L 120.052174 91.4031 
+L 120.052174 61.3269 
+L 52.121739 61.3269 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #1a4a7a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 120.052174 90.918 
+L 187.982609 90.918 
+L 187.982609 61.812 
+L 120.052174 61.812 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #ffffff; stroke: #1a4a7a; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 52.121739 139.9131 
+L 246.208696 139.9131 
+L 246.208696 109.8369 
+L 52.121739 109.8369 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #1a4a7a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 246.208696 139.9131 
+L 488.817391 139.9131 
+L 488.817391 109.8369 
+L 246.208696 109.8369 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #9a6408"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 52.121739 188.4231 
+L 246.208696 188.4231 
+L 246.208696 158.3469 
+L 52.121739 158.3469 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #1a4a7a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 246.208696 188.4231 
+L 585.86087 188.4231 
+L 585.86087 158.3469 
+L 246.208696 158.3469 
+z
+" clip-path="url(#pf9138759ae)" style="fill: #9a6408"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="42.417391" y="32.335" transform="rotate(-0 42.417391 32.335)">1710</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1b2430" x="195.26087" y="32.335" transform="rotate(-0 195.26087 32.335)">up to 28 years</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="42.417391" y="80.845" transform="rotate(-0 42.417391 80.845)">1790</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1b2430" x="195.26087" y="80.845" transform="rotate(-0 195.26087 80.845)">up to 28 years</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="42.417391" y="129.355" transform="rotate(-0 42.417391 129.355)">1976</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="149.165217" y="128.515" transform="rotate(-0 149.165217 128.515)">author alive</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="367.513043" y="128.515" transform="rotate(-0 367.513043 128.515)">50 years after death</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1b2430" x="496.095652" y="129.355" transform="rotate(-0 496.095652 129.355)">90 years</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1e3a5f" x="42.417391" y="177.865" transform="rotate(-0 42.417391 177.865)">1998</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="149.165217" y="177.025" transform="rotate(-0 149.165217 177.025)">author alive</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="416.034783" y="177.025" transform="rotate(-0 416.034783 177.025)">70 years after death</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #1b2430" x="593.13913" y="177.865" transform="rotate(-0 593.13913 177.865)">110 years</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf9138759ae">
+   <rect x="3.6" y="3.6" width="669.6" height="194.04"/>
+  </clipPath>
+ </defs>
+</svg>
