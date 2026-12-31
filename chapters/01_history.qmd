@@ -471,7 +471,7 @@ After printing: Books become affordable to the middle class.
 ::: {.box .example}
 ### The Impact
 
-By 1500: \~20 million books printed in Europe (vs. a few million manuscripts in the century before)
+By 1500: perhaps 10–20 million books printed (vs. a few million manuscripts in the century before)
 :::
 
 :::
@@ -486,10 +486,10 @@ By 1500: \~20 million books printed in Europe (vs. a few million manuscripts in 
 ::: {.box .note}
 ### The First Major Printed Book
 
-- Approximately 180 copies printed; about 49 survive
-- Two folio volumes, 1,282 pages in total
+- About 160–185 copies printed; 49 survive
+- Two folio volumes, about 1,288 pages
 - Quality rivaled the finest hand-copied manuscripts
-- Each copy cost roughly **30 florins**—about 3 years' wages for a clerk
+- Some copies sold for **30 florins**—about 3 years' wages for a clerk
 :::
 
 ::: {.box .alert}
@@ -650,7 +650,7 @@ Does the printing press bear **responsibility** for the witch trials—or is it 
 
 ## The Pattern Repeats {.build}
 
-|  | **Writing** | **Printing** |
+| **Feature** | **Writing** | **Printing** |
 |--------------|-----------------------|-----------------------|
 | **Promise** | Preserve knowledge | Democratize knowledge |
 | **Optimist** | Theuth | Luther |
@@ -720,9 +720,9 @@ Many believed these technologies would **unite humanity** and **end war** throug
 ::: {.box .alert}
 ### The Hype
 
-*“The telegraph will unite all nations... Wars will cease to exist... The reign of peace will begin.”*
+*The telegraph will unite all nations, wars will cease, and a reign of peace will begin.*
 
-—Common 19th-century predictions
+—Typical 19th-century predictions, paraphrased
 :::
 
 ::: {.box .note}
@@ -744,7 +744,7 @@ Compare to claims about the internet “democratizing” information and “conn
 ### Samuel Morse (1791–1872)
 
 - Began his career as a **portrait painter**—not an engineer
-- Inspired to build the telegraph after his wife died while he was away on commission
+- Conceived the telegraph on a ship home from Europe in 1832, after talking electromagnetism with a fellow passenger
 - Developed **Morse code** in the 1830s: letters as electrical dots and dashes
 - First message (1844): “*What hath God wrought!*”
 - Became one of the wealthiest men in America
@@ -843,7 +843,7 @@ Who owns today's media—and does that shape the message?
 
 - Technology enables **individual liberty**
 - Open contest of ideas (later called the “marketplace of ideas”)
-- Truth wins through **free competition**
+- Truth emerges, slowly, from **free discussion**
 - Technology is a **neutral tool**
 :::
 

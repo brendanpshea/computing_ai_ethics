@@ -499,7 +499,7 @@ The 400–800 million range is not a measurement; it is the spread between a slo
 ::: {.box .case}
 ### Case Study: Trucking
 
-3.5 million U.S. truck drivers face potential displacement from autonomous vehicles. Trucking provides middle-class income without college degree. Communities built around truck stops and logistics. What happens to these workers and communities?
+About 2.2 million U.S. heavy-truck drivers (3.5 million on the industry's broader count) face potential displacement from autonomous vehicles. Trucking provides middle-class income without college degree. Communities built around truck stops and logistics. What happens to these workers and communities?
 :::
 
 ## The Power Loom: Automation's First Wave
@@ -583,7 +583,7 @@ Deskilled workers may keep jobs but lose:
 ::: {.box .case}
 ### Case Study: Amazon Warehouses
 
-Workers tracked by wristbands monitoring movements. Algorithmically determined pace—no human judgment about workflow. Bathroom breaks timed and penalized. Workers describe feeling like “robots” or “appendages to machines.” Jobs exist, but are they meaningful work?
+Workers' pace tracked by handheld scanners and software (Amazon patented a tracking wristband in 2018; no confirmed rollout). Algorithmically determined pace—no human judgment about workflow. Bathroom breaks timed and penalized. Workers describe feeling like “robots” or “appendages to machines.” Jobs exist, but are they meaningful work?
 :::
 
 ## Deskilling: Ethical Analysis {.build}

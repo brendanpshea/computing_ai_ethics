@@ -646,7 +646,7 @@ John Danaher applies the relational view's own logic to friendship rather than r
 
 ## Companion Chatbots: What Happened Next
 
-**What happened next**: New York and California passed companion-chatbot laws in 2025; by late 2026 more than a dozen states had followed, and the FTC's 2025 inquiry into seven companies was still pending. **None of it asks whether the AI is a friend**—it regulates disclosure, break reminders, and crisis protocols.
+**What happened next**: New York and California passed companion-chatbot laws in 2025; by late 2026 trackers counted about a dozen states with such laws, and the FTC's 2025 inquiry into seven companies was still pending. **None of it asks whether the AI is a friend**—it regulates disclosure, break reminders, and crisis protocols.
 
 ::: {.box .discussion}
 ### Discussion
@@ -771,7 +771,7 @@ Call the resulting position calibrated skepticism: current AI systems probably l
 
 :::: {.columns}
 ::: {.column width="76%"}
-|  | **AI has no moral status** | **AI has moral status** |
+| **Our choice** | **AI has no moral status** | **AI has moral status** |
 |------------|------------------------|------------------------|
 | **Grant status** | **Type I Error**: extend consideration unnecessarily. Cost: modest — wasted resources, legal complexity. | Correct: recognize genuine moral patients. We avoid a serious wrong. |
 | **Deny status** | Correct: no unnecessary moral obligations incurred. | **Type II Error**: deny status to genuine moral patients. Cost: **potentially catastrophic** — systematic harm to sentient beings. |

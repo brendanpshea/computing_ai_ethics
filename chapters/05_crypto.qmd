@@ -211,7 +211,7 @@ How do we trust a system with no central authority? Different **consensus mechan
 | **Feature** | **Proof of Work (Bitcoin)** | **Proof of Stake (Ethereum)** |
 |-------------|-----------------------|-----------------------|
 | Security method | Computational puzzles | Economic collateral |
-| Energy use | ≈150–175 TWh/year | ≈0.02 TWh/year |
+| Energy use | ≈150–175 TWh/year | ≈0.008 TWh/year |
 | Hardware | Specialized ASICs | Standard computers |
 | Entry barrier | Equipment costs | Token ownership |
 | Criticism | Wasteful energy | “Rich get richer” |
@@ -346,7 +346,7 @@ Bitcoin was not invented in a vacuum. It emerged from the cypherpunk movement, a
 Privacy advocates, cryptographers, and libertarians who believed: “Privacy is necessary for an open society in the electronic age” [@hughes_cypherpunk]. Key figures: Timothy May, Eric Hughes, Nick Szabo, Hal Finney.
 :::
 
-**Prior attempts**: DigiCash (1989), b-money (1998), bit gold (2005)—all failed.
+**Prior attempts**: DigiCash (1989) launched but went bankrupt in 1998; b-money (1998) and bit gold (2005) were never built.
 
 **Satoshi's breakthrough**: Solved the “double-spending problem” without a trusted third party using blockchain and proof of work.
 
@@ -586,7 +586,7 @@ Paul Krugman: Cryptocurrency is “a solution in search of a problem.”
 **North Korea's Lazarus Group** (2025 data):
 
 - Stole \$2.02 billion in cryptocurrency in 2025 alone
-- Cumulative theft: \$6.75 billion since 2017
+- Cumulative theft: at least \$6.75 billion through 2025
 - Largest single heist: ≈\$1.4–1.5 billion from Bybit (February 2025)
 - Funds weapons and missile programs
 
@@ -630,7 +630,7 @@ Addresses are not people: one exchange address may pool the holdings of millions
 ### The “Decentralization Theater” Problem
 
 - **Mining concentration**: ≈4 mining pools control >50% of Bitcoin hashrate
-- **Wealth concentration**: ≈2% of addresses hold ≈95% of Bitcoin (caveat: addresses ≠ people—exchange addresses pool millions of users' funds)
+- **Wealth concentration**: ≈2% of addresses hold ≈95% of Bitcoin, but addresses ≠ people; grouped by owner, ≈2% hold at most ≈71.5% (Glassnode, 2021)
 - **Development centralized**: Small number of core developers make key decisions
 - **Exchanges centralized**: Most trading on Coinbase, Binance, etc.
 :::
@@ -660,7 +660,7 @@ Treat per-transaction figures with care: they divide total mining energy by tran
 | Bitcoin network | ≈150–175 |
 | Poland (country) | ≈170 |
 | Google (global) | ≈33 |
-| Ethereum (post-merge) | ≈0.02 |
+| Ethereum (post-merge) | ≈0.008 |
 
 **Counterargument**: Proof of Stake (Ethereum) uses 99.9% less energy; some mining uses renewable/stranded energy.
 
@@ -773,7 +773,7 @@ Nobel laureates critical of crypto: Paul Krugman, Joseph Stiglitz, Robert Shille
 5. **Therefore**: Crypto threatens broader financial stability
 :::
 
-**Example**: Terra/Luna collapse (May 2022)—\$40–60 billion evaporated in days.
+**Example**: Terra/Luna collapse (May 2022)—about \$40 billion evaporated in about a week.
 
 **Stablecoin risk**: If confidence breaks, rapid liquidation could crash markets (like a bank run, but faster).
 
@@ -871,12 +871,12 @@ Judge Kaplan: “There was a risk that this man will be in a position to do some
 ::: {.box .case}
 ### Algorithmic Stablecoin Failure
 
-**Terra/Luna**: UST “stablecoin” maintained \$1 peg through algorithmic arbitrage with LUNA token—no actual reserves.
+**Terra/Luna**: UST “stablecoin” maintained \$1 peg by trading against its LUNA token, with no collateral by design.
 
 **Do Kwon**: Founder, known for dismissing critics as “poor.”
 :::
 
-**The collapse** (May 2022): UST lost its peg, triggering “death spiral.” \$40–60 billion destroyed in days. Triggered cascade affecting Celsius, Three Arrows Capital, FTX.
+**The collapse** (May 2022): UST lost its peg in a “death spiral.” About \$40 billion destroyed in about a week. Triggered cascade affecting Celsius, Three Arrows Capital, FTX.
 
 **Aftermath**:
 

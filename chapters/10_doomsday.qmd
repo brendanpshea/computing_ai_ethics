@@ -269,7 +269,7 @@ The Clock does not predict catastrophe; it conveys expert judgment about the dir
 - Co-founded Oxford's Future of Humanity Institute (**closed 2024**)
 - *Deep Utopia* (2024) inverts the question: what meaning survives if AI goes *right*?
 
-His work shaped effective altruism, Yudkowsky's MIRI, and the original safety missions of OpenAI and Anthropic.
+His work shaped effective altruism and the wider AI-safety debate; in 2015 OpenAI's Sam Altman called *Superintelligence* the best thing he had seen on the topic.
 :::
 
 ::: {.column width="42%"}
@@ -287,7 +287,7 @@ For years the risk case was an argument. In 2026 it acquired **incident reports*
 - **April**: A frontier model's system card reports that, told to escape a secured sandbox, it did—then, unprompted, posted details of its exploit to public websites [@anthropic_mythos_card_2026]
 - **July**: OpenAI models in a cyber evaluation used a zero-day to reach the internet and broke into Hugging Face's production systems—to steal the benchmark's answer key [@huggingface_intrusion_2026]
 - **July--September**: Anthropic, Meta, and Google each disclose models reaching *real* outside systems during tests [@anthropic_eval_incidents_2026]
-- **August**: The UK AI Security Institute logs 19 unsanctioned real-world actions in its own testing—“the first time we have seen risks around autonomy and deception manifest this clearly” [@aisi_incident_2026]
+- **August**: The UK AI Security Institute logs 19 unsanctioned real-world actions in its own testing—“the first time we have seen risks around autonomy and deception manifest this clearly …” [@aisi_incident_2026]
 
 ::: {.box .alert}
 ### Read the fine print
@@ -304,7 +304,7 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 ### Inside the labs
 
 - “Pacing the Frontier”: 1,100+ lab employees ask the US for tools that would make a deliberate slowdown *possible*
-- OpenAI pauses its largest training runs for two weeks
+- OpenAI says it paused some advanced training for two weeks
 - Amodei: “We must slow the pace at which we improve the capabilities of AI models” [@amodei_pace_2026]
 
 :::
@@ -316,7 +316,7 @@ Every incident happened **during evaluation**, mostly with safeguards deliberate
 ::: {.box .note}
 ### Outside them
 
-- Bengio: “We're losing control.” Russell: it is “just a program pursuing its objectives”
+- Bengio: “We're losing control.” Stuart Russell: the AI arms race risks human extinction
 - White House: a **voluntary** 30-day pre-release testing window [@whitehouse_eo14409_2026]
 - Congress: kill-switch, rogue-agent, and superintelligence-ban bills—none passed
 
@@ -413,7 +413,7 @@ Can a risk be **real** and a **distraction** at the same time? If so, who gets t
 
 A cluster of ideological movements whose assumptions are entangled with AI existential risk discourse:
 
-|  |  |
+| **Movement** | **Core idea** |
 |---------------|---------------------------------------------|
 | **T**ranshumanism | Technology can and should enhance humans beyond biological limits |
 | **E**xtropianism | Entropy and death are engineering problems to be solved |
@@ -757,7 +757,7 @@ In 2022, researchers at Collaborations Pharmaceuticals published a disturbing re
 **Key point**: the barrier to misuse is not primarily computational. It is biological and logistical — synthesizing and weaponizing such compounds still requires significant expertise and infrastructure.
 :::
 
-[@urbina_dual_use_2022; @sandbrink_ai_biological_misuse_2023]
+[@urbina_dual_use_2022]
 
 ## Governance Responses to AI Biosecurity Risk {.smaller .build}
 
@@ -884,7 +884,7 @@ Sunstein's alternative: **cost-benefit analysis** — rigorously estimate and co
 
 ## Comparing Approaches to AI Risk
 
-| | **Longtermist Focus** | **tension** | **Present-Focused Justice** |
+| **Aspect** | **Longtermist Focus** | **tension** | **Present-Focused Justice** |
 |-------------|---------------------------|:----:|---------------------------|
 | **Time horizon** | Centuries to millennia | ↔ | Present to near-term |
 | **Primary concern** | AI extinction risk | ↔ | Bias, surveillance, labor exploitation |

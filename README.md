@@ -22,7 +22,7 @@ Every chapter comes as a web chapter, a slide deck, and an auto-graded quiz. The
 | 4 | Intellectual Property | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/04_intellectual_property.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/04_intellectual_property-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_04.html) |
 | 5 | Cryptography, Security, and Digital Money | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/05_crypto.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/05_crypto-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_05.html) |
 | 6 | Privacy in the Information Age | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/06_privacy.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/06_privacy-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_06.html) |
-| 7 | AI Ethics: Bias, Fairness, and Accountability | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_07.html) |
+| 7 | Introduction to Artificial Intelligence | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/07_ai-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_07.html) |
 | 8 | Work, Automation, and Economic Justice | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/08_work.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/08_work-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_08.html) |
 | 9 | Technology and Social Impact | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/09_impact.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/09_impact-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_09.html) |
 | 10 | Existential Risk and AI Safety | [Read](https://brendanpshea.github.io/computing_ai_ethics/chapters/10_doomsday.html) | [Slides](https://brendanpshea.github.io/computing_ai_ethics/chapters/10_doomsday-slides.html) | [Quiz](https://brendanpshea.github.io/computing_ai_ethics/html/quiz_10.html) |
@@ -31,7 +31,7 @@ Every chapter comes as a web chapter, a slide deck, and an auto-graded quiz. The
 
 **Chapters** follow the lectures closely: the slide content plus short connecting prose, key-thinker profiles and a few extra cases. **Slides** are reveal.js decks that run in any browser (`S` for speaker notes, `E` then print for a PDF). **Quizzes** are auto-graded in the browser — 20 questions per chapter, mixing multiple choice, select-all-that-apply, and matching; progress is saved locally.
 
-Course documents — syllabus, final project, final exam, and a glossary — are in [`docs/`](docs/).
+The current syllabus is [Spring 2027](syllabi/ai_ethics_syllabus_sp27.md); every term's syllabus is in [`syllabi/`](syllabi/). A glossary is in [`docs/`](docs/).
 
 The **Fall 2026 edition** (Beamer slides in LaTeX, longer HTML readings, Word downloads, and their build tooling) is kept in [`archive/fall-2026/`](archive/fall-2026/).
 
@@ -45,7 +45,8 @@ chapters/   One .qmd per chapter (the source for both views), theme, diagrams,
 html/       Quizzes and their CSS/JS; quiz banks in quiz-data/
 images/     Figures and portraits (public domain or openly licensed);
             generated spot illustrations in images/gen/
-docs/       Syllabus, assignments, glossary; fact-check notes in docs/fact-check/
+syllabi/    One syllabus per term (Markdown source and built HTML)
+docs/       Glossary; fact-check notes in docs/fact-check/
 scripts/    Build and check tooling
 refs.bib    One bibliography for every chapter
 index.html  Landing page for the published site

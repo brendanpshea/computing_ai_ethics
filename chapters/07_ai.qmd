@@ -21,17 +21,17 @@ format:
 Hands up, yes or no, for each. **Commit** — no “it depends” yet.
 
 ::: {.tiles}
-![A chess engine that beats every human alive](../images/gen/07/chess-engine.png)
+![A chess engine that beats every human alive](../images/gen/07/chess-engine.png){fig-alt="A chess knight with circuit lines on its base, standing on a board."}
 
-![The spam filter that cleaned out your inbox this morning](../images/gen/07/spam-filter.png)
+![The spam filter that cleaned out your inbox this morning](../images/gen/07/spam-filter.png){fig-alt="Envelopes fall into a funnel; one passes through and red ones are thrown aside."}
 
-![A thermostat that learns your schedule](../images/gen/07/thermostat.png)
+![A thermostat that learns your schedule](../images/gen/07/thermostat.png){fig-alt="A dial with a pointer beside a small clock."}
 
-![The autocomplete finishing your sentences as you text](../images/gen/07/autocomplete.png)
+![The autocomplete finishing your sentences as you text](../images/gen/07/autocomplete.png){fig-alt="A phone showing a text conversation with a dashed, not-yet-sent reply."}
 
-![ChatGPT](../images/gen/07/chatbot.png)
+![ChatGPT](../images/gen/07/chatbot.png){fig-alt="Two overlapping speech bubbles, one marked with a sparkle."}
 
-![The system choosing which video you see next](../images/gen/07/video-feed.png)
+![The system choosing which video you see next](../images/gen/07/video-feed.png){fig-alt="A column of three video thumbnails with an arrow from the first to the next."}
 :::
 
 ::: {.box .discussion}

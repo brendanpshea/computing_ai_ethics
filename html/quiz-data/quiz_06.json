@@ -111,7 +111,7 @@
     },
     {
       "id": "ch06-q09",
-      "question": "The Pegasus Project (July 2021) revealed that NSO Group's Pegasus spyware had infected phones linked to over 50,000 targets. NSO Group is based in:",
+      "question": "The Pegasus Project (July 2021) revealed that NSO Group's Pegasus spyware had been used against journalists, and examined a leaked list of more than 50,000 phone numbers. NSO Group is based in:",
       "options": [
         "Russia",
         "United States",
@@ -119,7 +119,7 @@
         "China"
       ],
       "correct": 2,
-      "explanation": "NSO Group is an Israeli cybersecurity company that marketed Pegasus as a counter-terrorism tool for governments. The Pegasus Project — a consortium of 17 media organizations — found the spyware was used against 180 journalists in 20 countries, multiple heads of state (including French President Macron), activists, lawyers, and opposition politicians. The U.S. Commerce Department added NSO to its export blacklist in November 2021.",
+      "explanation": "NSO Group is an Israeli cybersecurity company that marketed Pegasus as a counter-terrorism tool for governments. The Pegasus Project — a consortium of 17 media organizations — reported that at least 180 journalists in 20 countries had been selected as targets, along with activists, lawyers, and opposition politicians. Fourteen heads of state or government, including French President Macron, were on the list as potential targets; being listed does not prove a phone was hacked. The U.S. Commerce Department added NSO to its export blacklist in November 2021.",
       "section": "democratic-debates"
     },
     {

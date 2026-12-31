@@ -521,14 +521,14 @@ A brief history:
 - **1993–94**: Mortal Kombat triggers Senate hearings; ESRB ratings created
 - **2004**: *World of Warcraft*; MMO era
 - **2008**: iPhone App Store; mobile explosion
-- **2026**: ~3.7 billion players; ~\$214B/year revenue
+- **2026 (forecast)**: ~3.7 billion players; ~\$214B/year revenue
 
 :::
 
 ::::
 
 ::: {.prose}
-Video games are now among the largest entertainment industries in the world. The revenue and player figures are commercial market research rather than official statistics, so they are good estimates rather than exact counts [@newzoo_games_market_2025]. Questions about games' effects on attention, aggression, social skills, and moral character therefore matter for policy, for parenting, and for understanding what much of humanity is doing with much of its time.
+Video games are now among the largest entertainment industries in the world. The revenue and player figures are commercial market research rather than official statistics, so they are good estimates rather than exact counts [@newzoo_games_market_2026]. Questions about games' effects on attention, aggression, social skills, and moral character therefore matter for policy, for parenting, and for understanding what much of humanity is doing with much of its time.
 :::
 
 # Part IV: Video Games — Harm or Benefit? {#video-games}
@@ -576,7 +576,7 @@ Three developments since roughly 2015 have shifted expert opinion toward Ferguso
 ::: {.box .concept}
 ### WHO Gaming Disorder — @who_gaming_disorder_2019
 
-WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over gaming, increasing priority over other activities, continuation despite negative consequences, and symptoms present for **12+ months**. Estimated prevalence: ~3–4% of gamers.
+WHO added **Gaming Disorder** to ICD-11 (2019). Criteria: impaired control over gaming, increasing priority over other activities, continuation despite negative consequences, and symptoms present for **12+ months**. Estimated prevalence: about 3% of gamers in a 2021 meta-analysis (about 2% in stricter samples).
 :::
 
 ::: {.box .concept}
@@ -602,7 +602,7 @@ A **loot box** is a purchasable randomized in-game reward. Key features:
 - **Disguised cost**: “coins” or “gems” obscure real money spent
 - **Child targeting**: prevalent in games with large young audiences
 
-Belgium banned loot boxes as gambling (2018); a similar Dutch ruling was overturned on appeal in 2022.
+Belgium's Gaming Commission ruled paid loot boxes illegal gambling (2018); a Dutch fine against EA on the same view was overturned in 2022.
 :::
 
 ::: {.box .alert}
@@ -622,7 +622,7 @@ It is a common error to say that both countries banned loot boxes: only Belgium'
 ::: {.box .case}
 ### The split decision
 
-Belgium banned loot boxes as gambling in **2018**. A Dutch ruling went the same way and was then **overturned on appeal in 2022**. Same mechanic, same continent, opposite answers.
+Belgium's regulator ruled paid loot boxes illegal gambling in **2018**. A Dutch regulator took the same view, but its fine against EA was **overturned on appeal in 2022**. Same mechanic, same continent, opposite answers.
 :::
 
 **Three benches**: the studio, a parents' group, and the gaming commission that has to write the rule.
@@ -790,7 +790,7 @@ These games **require others to succeed** — they are not practice for solipsis
 ::: {.box .case}
 ### Esports: Achievement or Exploitation?
 
-Professional gaming is a \$1.8B industry. Esports athletes train 10–14 hours/day but face **burnout, injury, and short careers**. Genuine sport, or exploitation?
+Professional esports is a roughly \$1.9B industry on Newzoo's narrow count. Many players train long hours but face **burnout, injury, and short careers**. Genuine sport, or exploitation?
 :::
 
 ::: {.prose}

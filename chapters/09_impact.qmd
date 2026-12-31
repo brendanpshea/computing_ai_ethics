@@ -216,8 +216,8 @@ The key mistake is to think of AI as only a question of software efficiency. It 
 The International Energy Agency (IEA) is the standard reference here. A projection is not a prediction: it says what would happen if a trend met no obstacles, and here the obstacles are visible.
 :::
 
-- Data centers used roughly **415 TWh in 2024** (about **1.5%** of world electricity), rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_electricity_2026].
-- The IEA projects a rough **doubling to ~950 TWh by 2030**, about **3%** of global electricity. **AI-specific** use grew about **50% in 2025** alone [@iea_electricity_2026].
+- Data centers used roughly **415 TWh in 2024** (about **1.5%** of world electricity), rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_key_questions_ai_2026].
+- The IEA projects a rough **doubling to ~950 TWh by 2030**, about **3%** of global electricity. Use by **AI-focused** data centers grew about **50% in 2025** alone [@iea_key_questions_ai_2026].
 - In the **United States**, data centers account for close to **half** of all projected electricity demand growth through 2030 [@iea_electricity_2026].
 - More than **2,500 GW** of projects sit stalled in grid connection queues worldwide [@iea_electricity_2026].
 
@@ -416,20 +416,20 @@ Asking how a statistic was constructed, not merely how large it is, is among thi
 :::
 
 - Stanford HAI reports that the FDA approved **223 AI-enabled medical devices in 2023**, up from just **6 in 2015** [@stanford_ai_index_2025].
-- The FDA's public list passed **1,600 AI-enabled devices** in 2026 and is updated several times a year [@fda_ai_medical_devices_2026]. Roughly **three-quarters are radiology** devices—the adoption is real but highly concentrated.
+- The FDA's public list reached about **1,700 AI-enabled devices** by late 2026 and is updated several times a year [@fda_ai_medical_devices_2026]. Roughly **three-quarters are radiology** devices—the adoption is real but highly concentrated.
 - Read that list carefully: the FDA itself cautions it is **not a comprehensive inventory**, but a keyword-derived sample drawn from public authorization summaries. Even our regulatory statistics are constructed artifacts.
 
 ## Current Medical AI Statistics: Where the Devices Are
 
-- Of those, **radiology dominates** the field: 1,104 devices (early-2026 list), followed by cardiovascular and neurology applications.
+- Of those, **radiology dominates** the field: 1,295 devices (December 2026 list), followed by cardiovascular and neurology applications.
 
 | **FDA panel (lead)** | **Count** |
 |--------------------------------------------|----------------|
-| Radiology | 1104 |
-| Cardiovascular | 141 |
-| Neurology | 67 |
-| Anesthesiology | 27 |
-| Gastroenterology–Urology | 26 |
+| Radiology | 1295 |
+| Cardiovascular | 164 |
+| Neurology | 76 |
+| Anesthesiology | 34 |
+| Gastroenterology–Urology | 31 |
 
 ## AI in Research: The AlphaFold Example
 
@@ -789,7 +789,7 @@ Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody
 
 - In 2025 the World Bank raised the extreme-poverty line to \$3.00 per day; on that line **811 million people** (**about 1 in 10**) live in extreme poverty in 2026, a rate unchanged since 2019 [@worldbank_poverty_planet_2026].
 - **Nearly half** of humanity, about **3.7 billion people**, lives on less than \$8.30 per day [@worldbank_poverty_planet_2026].
-- **Sub-Saharan Africa** is home to **roughly 7 in 10** of the world's extreme poor, though only about 1 in 6 people live there [@worldbank_poverty_planet_2026].
+- **Sub-Saharan Africa** is home to **more than 7 in 10** of the world's extreme poor [@worldbank_poverty_update_2025].
 
 ::: {.box .alert}
 ### Implication

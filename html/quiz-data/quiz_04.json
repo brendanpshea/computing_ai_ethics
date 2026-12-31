@@ -158,7 +158,7 @@
         "$0.0001–$0.0003 per stream"
       ],
       "correct": 2,
-      "explanation": "Spotify's per-stream rate is approximately $0.003–$0.005, meaning an artist needs roughly 200–330 streams to earn one dollar. A track must reach 1,000 streams per year just to qualify for payment at all. The chapter uses these numbers to illustrate Cory Doctorow's 'chokepoint capitalism': platforms have enormous leverage over creators who depend on their distribution.",
+      "explanation": "Spotify's per-stream rate is approximately $0.003–$0.005, meaning an artist needs roughly 200–330 streams to earn one dollar. A track must reach 1,000 streams in 12 months just to qualify for payment at all. The chapter uses these numbers to illustrate Cory Doctorow's 'chokepoint capitalism': platforms have enormous leverage over creators who depend on their distribution.",
       "section": "digital"
     },
     {
@@ -171,7 +171,7 @@
         "Copyleft contributors"
       ],
       "correct": 1,
-      "explanation": "Non-Practicing Entities (NPEs) — widely called 'patent trolls' — hold patents purely as litigation weapons. Because defending a patent lawsuit through trial costs $2–5 million, many companies settle for $100,000–$500,000 rather than fight. Billions of dollars annually flow to NPE shareholders and their lawyers rather than to the inventors the patent system was designed to reward.",
+      "explanation": "Non-Practicing Entities (NPEs) — widely called 'patent trolls' — hold patents purely as litigation weapons. Because defending a patent lawsuit typically costs $0.6–3 million, many companies settle for $100,000–$500,000 rather than fight. Billions of dollars annually flow to NPE shareholders and their lawyers rather than to the inventors the patent system was designed to reward.",
       "section": "bigtech"
     },
     {

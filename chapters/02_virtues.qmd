@@ -161,7 +161,7 @@ Eudaimonia is neither the pleasant emotional state of a good day nor the life sa
 - *Not* “happiness” in the modern hedonic sense (feeling good)
 - Activity of soul in accordance with virtue over a **complete life**
 
-|  | **Eudaimonia** | **Hedonic Happiness** | **Life Satisfaction** |
+| **Feature** | **Eudaimonia** | **Hedonic Happiness** | **Life Satisfaction** |
 |---------|------------|----------------------|-----------------|
 | Focus | Living virtuously | Feeling pleasure | Judging life positively |
 | Timeframe | Complete life | Momentary | Retrospective |
@@ -342,7 +342,7 @@ Virtue ethics *is* action-guiding!
 - Act as a **virtuous person** would act in the circumstances
 - Virtue ethics handles **moral dilemmas** and “moral residue”
 
-|  | **Deontological Rules** | **V-Rules** |
+| **Feature** | **Deontological Rules** | **V-Rules** |
 |------------|-------------------------|------------------------|
 | Form | “Don't lie” | “Be honest” |
 | Focus | Prohibited actions | Character & motivation |
@@ -490,7 +490,7 @@ Intellectual virtue requires **effortful practice**:
 - “**Continuous partial attention**” replaces deep focus
 - Estimates of daily phone checks vary widely across studies (~60–150+)—treat any precise number with caution
 
-| **Metric** | **2004** | **2020s** |
+| **Metric** | **2004** | **Late 2010s–2020s** |
 |--------------------------------------|-----------|----------|
 | Avg. time on one screen before switching | 2.5 minutes | 47 seconds |
 
@@ -535,7 +535,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 
 :::: {.columns}
 ::: {.column width="72%"}
-|  | **Epistemic Bubble** | **Echo Chamber** |
+| **Feature** | **Epistemic Bubble** | **Echo Chamber** |
 |--------|---------------------|------------------------------|
 | Mechanism | Other voices not heard | Other voices actively discredited |
 | Result | Missing information | Distrust of outside sources |
@@ -888,7 +888,7 @@ If the virtue ethics diagnosis is correct, what follows?
 - **Structural responses**: Regulation, design mandates, education
 - Virtue ethics case for regulation: Creating environments **conducive to flourishing**
 
-|  | **Individual** | **Structural** |
+| **Aspect** | **Individual** | **Structural** |
 |----------|------------------------------|--------------------|
 | Advantages | Personal agency, immediate | Addresses root causes |
 | Limits | Willpower exhaustion, inequality | Paternalism concerns |
@@ -938,8 +938,8 @@ Early evidence (regulator's July 2026 evaluation) on the first under-16 ban:
 ::: {.box .pro}
 ### What happened
 
-- **5 million+** under-16 accounts removed or restricted
-- Public support **rose** to roughly 77% of adults
+- **About 5 million** under-16 accounts removed or restricted (platform-reported)
+- Public support stayed **high**: 82% of adults (Pew, Oct. 2026)
 - The UK and others copied it; France's court **struck down** its version (2026)
 :::
 :::

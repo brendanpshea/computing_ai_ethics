@@ -141,3 +141,10 @@ $presentation-block-margin: 0.5em;
 @media print {
   .reveal .slides section { page-break-inside: avoid; }
 }
+
+// Accessibility: links are underlined, not marked by color alone (WCAG 1.4.1),
+// and the slide number stays readable on the dark section slides (WCAG 1.4.3).
+.reveal .slides section a { text-decoration: underline; text-underline-offset: 0.12em; }
+.reveal.has-dark-background .slide-number,
+.reveal.has-dark-background .slide-number a,
+.reveal .pdf-page:has(section.has-dark-background) .slide-number-pdf { color: #fff; }

@@ -546,7 +546,7 @@ Streaming reveals a gap between formal IP rights and economic power. An independ
 |------------------------|------------------------------------|
 | Spotify pay per stream | \$0.003–\$0.005 (varies by country) |
 | Streams needed for \$1 | 200–330 streams |
-| Minimum threshold (2024) | 1,000 streams/year to earn anything |
+| Minimum threshold (since 2024) | 1,000 streams per track per year to earn royalties |
 
 **Who won?** Platforms and major labels, not necessarily artists or consumers.
 
@@ -655,7 +655,7 @@ Should corporations be able to own characters indefinitely through trademark?
 Drug development is expensive (\$1–2B per approved drug). Patents grant **20-year monopoly pricing**. Result: Life-saving drugs priced beyond reach of many.
 :::
 
-**Examples**: HIV/AIDS drugs initially \$10,000+/year, generics \$100/year. Insulin prices in US often 10x higher than other countries. EpiPen price increases 600%+ over time.
+**Examples**: HIV/AIDS drugs initially \$10,000+/year, generics \$100/year. US insulin list prices run about 9x those in other rich countries (RAND, 2022 data). EpiPen list price rose about 550% (2007–2016).
 
 **The tension**:
 
@@ -680,7 +680,7 @@ Drug development is expensive (\$1–2B per approved drug). Patents grant **20-y
 
 **The economics**:
 
-- Average patent lawsuit costs \$2–5 million to defend
+- A patent suit typically costs \$0.6–3 million to defend, more as stakes rise (AIPLA, 2025)
 - Settling for \$100K–500K is “rational” even if you'd win
 - Trolls acquire vague patents cheaply, extract settlements
 

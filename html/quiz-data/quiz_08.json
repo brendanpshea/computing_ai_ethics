@@ -163,7 +163,7 @@
     },
     {
       "id": "ch08-q13",
-      "question": "Approximately how many truck drivers are there in the United States — a workforce whose livelihoods could be threatened by autonomous vehicle technology?",
+      "question": "By the trucking industry's broad count, approximately how many truck drivers are there in the United States?",
       "options": [
         "500,000",
         "1.5 million",
@@ -171,7 +171,7 @@
         "8 million"
       ],
       "correct": 2,
-      "explanation": "The U.S. has approximately 3.5 million truck drivers, with median wages around $48,000/year. The chapter emphasizes that trucking is not just a job: it offers autonomy (being alone on the road), competence development (navigation, logistics, vehicle management), and a path to middle-class income without a four-year degree. Autonomous vehicles could eliminate most of these positions within a decade or two, representing a large-scale deskilling and displacement scenario.",
+      "explanation": "The industry counts about 3.5 million truck drivers; government figures put heavy-truck drivers, the group most exposed to autonomous trucks, at about 2.2 million. The chapter emphasizes that trucking is not just a job: it offers autonomy (being alone on the road), competence development (navigation, logistics, vehicle management), and a path to middle-class income without a four-year degree. The chapter uses trucking as its main example of possible job replacement.",
       "section": "ai-transform-work"
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "id": "ch08-q15",
-      "question": "According to Self-Determination Theory, which of the three core needs is most directly frustrated by algorithmic workplace management systems that micromanage workers through wristband tracking and automatic termination notices?",
+      "question": "According to Self-Determination Theory, which of the three core needs is most directly frustrated by algorithmic workplace management systems that micromanage workers through constant tracking and an algorithm-set pace?",
       "options": [
         "Competence — because constant monitoring prevents skill development",
         "Autonomy — because micromanagement and algorithmic surveillance remove the worker's genuine agency and self-direction",
@@ -263,7 +263,7 @@
       "type": "matching",
       "question": "Match each worker category or workplace to the AI-related scenario the chapter associates with it.",
       "pairs": [
-        { "left": "U.S. truck drivers (3.5 million)", "right": "Replacement — autonomous vehicles could eliminate most trucking jobs within a decade or two" },
+        { "left": "U.S. truck drivers", "right": "Replacement — autonomous vehicles could displace drivers entirely" },
         { "left": "Radiologists", "right": "Deskilling — diagnostic craft reduced to confirming or overriding AI recommendations" },
         { "left": "Amazon fulfillment center workers", "right": "Algorithmic management — the pace of work is set by software, with no human judgment about workflow" },
         { "left": "Writers and journalists", "right": "Deskilling — creative authority potentially replaced by prompting, editing, and fact-checking AI content" }

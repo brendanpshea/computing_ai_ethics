@@ -72,15 +72,15 @@
     },
     {
       "id": "ch09-q06",
-      "question": "In 2026, the FDA's public list of AI-enabled medical devices passed which milestone?",
+      "question": "In 2026, the FDA's public list of AI-enabled medical devices reached about how many entries?",
       "options": [
         "223",
         "650",
-        "1,600",
+        "1,700",
         "4,200"
       ],
       "correct": 2,
-      "explanation": "The FDA approved 6 AI-enabled medical devices in 2015 and 223 in 2023 alone, and its public list passed 1,600 devices in 2026. The FDA itself cautions that the list is not a comprehensive inventory but a keyword-derived sample drawn from public authorization summaries, so even the official count is a constructed artifact. Roughly three-quarters are radiology devices: adoption is real but highly concentrated.",
+      "explanation": "The FDA approved 6 AI-enabled medical devices in 2015 and 223 in 2023 alone, and its public list reached about 1,700 devices by late 2026. The FDA itself cautions that the list is not a comprehensive inventory but a keyword-derived sample drawn from public authorization summaries, so even the official count is a constructed artifact. Roughly three-quarters are radiology devices: adoption is real but highly concentrated.",
       "section": "medicine"
     },
     {
@@ -171,7 +171,7 @@
         "3.7 billion (nearly half of humanity)"
       ],
       "correct": 1,
-      "explanation": "The World Bank counts 811 million people, about 1 in 10, in 2026, and roughly 7 in 10 of them live in Sub-Saharan Africa. About 3.7 billion people live on less than $8.30 per day, a different and higher line. The World Bank raised the extreme-poverty line to $3.00 in 2025; nobody became poorer that day, but the count changed because the definition did.",
+      "explanation": "The World Bank counts 811 million people, about 1 in 10, in 2026, and more than 7 in 10 of them live in Sub-Saharan Africa. About 3.7 billion people live on less than $8.30 per day, a different and higher line. The World Bank raised the extreme-poverty line to $3.00 in 2025; nobody became poorer that day, but the count changed because the definition did.",
       "section": "inequality"
     },
     {

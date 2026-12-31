@@ -19,13 +19,13 @@ Few topics sit closer to the center of democratic life than freedom of speech. E
 Hands up for each one. **Commit** — no hedging, no phones.
 
 ::: {.tiles .two}
-![Burning an American flag at a political protest](../images/gen/03/flag-burning.png)
+![Burning an American flag at a political protest](../images/gen/03/flag-burning.png){fig-alt="An American flag on a pole with a flame at its lower edge."}
 
-![Telling one specific person you are going to kill them, and meaning it](../images/gen/03/threatening-note.png)
+![Telling one specific person you are going to kill them, and meaning it](../images/gen/03/threatening-note.png){fig-alt="A hand holds out a scrawled note while a small figure recoils."}
 
-![Falsely claiming, out loud and in public, that you won the Medal of Honor](../images/gen/03/medal-claim.png)
+![Falsely claiming, out loud and in public, that you won the Medal of Honor](../images/gen/03/medal-claim.png){fig-alt="A star medal on a ribbon beside a figure speaking at a podium."}
 
-![Falsely shouting “fire!” in a crowded theater](../images/gen/03/crowded-theater.png)
+![Falsely shouting “fire!” in a crowded theater](../images/gen/03/crowded-theater.png){fig-alt="A person stands with arms raised in the middle of a seated theater audience."}
 :::
 
 ::: {.box .discussion}
@@ -84,7 +84,7 @@ Liberalism here is a broad family of philosophies, not an American partisan labe
 - **The liberal presumption**: Freedom is the default; restrictions require justification
 - **Negative freedom**: Freedom *from* interference
 
-|  | **Left-Liberalism** | **Libertarianism** |
+| **Question** | **Left-Liberalism** | **Libertarianism** |
 |---------|----------------------------|----------------------|
 | Main threat | Corporate power, monopolies, inequality | Government overreach |
 | Property | Wealth dominating others | Government taking/regulating it |
@@ -319,7 +319,7 @@ Just as economic markets let goods compete so that the best tend, over time and 
 
 - Bad ideas are best defeated by **better ideas**, not suppression
 - Suppression drives ideas underground; open debate exposes weaknesses
-- Truth has a **natural advantage** in fair competition
+- Truth's **real advantage** (Mill): suppressed, it tends to be rediscovered until it takes hold
 
 ![](diagrams/03/marketplace-of-ideas.svg){.diagram width="62%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Best Idea Wins."}
 
@@ -614,7 +614,7 @@ Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,
 
 ::: {.book-only}
 ::: {.box .quote}
-### Justice Brandeis, *Whitney v. California* (1927) [@whitney_1927]
+### Justice Brandeis, concurring, *Whitney v. California* (1927) [@whitney_1927]
 
 “If there be time to expose through discussion the falsehood and fallacies, to avert the evil by the processes of education, the remedy to be applied is more speech, not enforced silence.”
 :::

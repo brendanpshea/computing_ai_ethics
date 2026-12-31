@@ -1,0 +1,20 @@
+<script>
+// Reveal.js ships a viewport that blocks pinch-zoom, an icon-only menu link and
+// a scrolling menu panel that the keyboard cannot reach. Repair all three.
+(function () {
+  function fix() {
+    document.querySelectorAll('meta[name="viewport"]').forEach(function (m) {
+      m.setAttribute("content", "width=device-width, initial-scale=1.0");
+    });
+    document.querySelectorAll(".slide-menu-button a").forEach(function (a) {
+      a.setAttribute("aria-label", "Open slide menu");
+      a.setAttribute("role", "button");
+    });
+    document.querySelectorAll(".slide-menu-panel").forEach(function (p) {
+      p.setAttribute("tabindex", "0");
+    });
+  }
+  fix();
+  window.addEventListener("load", function () { fix(); setTimeout(fix, 500); });
+})();
+</script>

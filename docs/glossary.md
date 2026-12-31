@@ -366,8 +366,8 @@
 | **Luddites** | 1811 textile workers; smashed machines that deskilled craft; concerned with *quality* of work, not just employment. |
 | **Charlie Chaplin** | Filmmaker; *Modern Times* (1936) depicts worker as literal machine cog; captures deskilling anxiety. |
 | **McKinsey Report** | Estimates 400–800 million workers could be displaced globally by 2030. |
-| **Truck Drivers** | 3.5 million U.S. truck drivers facing potential displacement from autonomous vehicles; middle-class income without college degree. |
-| **Amazon Warehouse Workers** | Low-wage workers tracked by wristbands; algorithmically determined pace; constrained bathroom breaks; case study of deskilling. |
+| **Truck Drivers** | About 2.2 million U.S. heavy-truck drivers (3.5 million on the industry's broader count) facing potential displacement from autonomous vehicles; middle-class income without college degree. |
+| **Amazon Warehouse Workers** | Low-wage workers tracked by handheld scanners and software; algorithmically determined pace; constrained bathroom breaks; case study of deskilling. |
 | **Algorithmic Management** | AI systems making decisions about worker pace, assignment, and behavior; undermines autonomy. |
 | **Internal Goods** | (MacIntyre) excellences intrinsic to practice; good at arithmetic is external; understanding is internal. |
 | **External Goods** | (MacIntyre) benefits extrinsic to practice; money, status, power; important but don't constitute practice. |

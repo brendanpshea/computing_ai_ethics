@@ -59,15 +59,15 @@
     },
     {
       "id": "ch01-q05",
-      "question": "In 1450, there were approximately 30,000 books in all of Europe. By 1500 — fifty years after Gutenberg's press began operating — how many were there?",
+      "question": "By 1500, about fifty years after Gutenberg's press began operating, roughly how many printed books had been produced in Europe?",
       "options": [
-        "Approximately 300,000",
-        "Approximately 1 million",
-        "Approximately 10 million",
-        "Approximately 50 million"
+        "About 30,000",
+        "About 500,000",
+        "Perhaps 10–20 million",
+        "More than 200 million"
       ],
       "correct": 2,
-      "explanation": "By 1500, there were approximately ten million books in Europe — a 330-fold increase in fifty years. The cost of a book had fallen by ninety percent. This is one of the starkest statistics in the chapter: it illustrates how the printing press did not just make books cheaper but fundamentally transformed who could access, produce, and challenge written knowledge.",
+      "explanation": "Estimates run from about 10 to 20 million printed books by 1500, compared with a few million manuscripts copied by hand in the century before. This illustrates how the printing press did not just make books cheaper but fundamentally transformed who could access, produce, and challenge written knowledge.",
       "section": "printing"
     },
     {
@@ -218,14 +218,14 @@
       "type": "multiple",
       "question": "Which of the following facts about the Gutenberg Bible (c. 1455) are stated in the chapter? Select all that apply.",
       "options": [
-        "Approximately 180 copies were printed",
+        "About 160–185 copies were printed",
         "It was printed in German rather than Latin",
-        "Approximately 49 copies survive today",
+        "About 49 copies survive in substantial part",
         "It was the very first document ever produced with movable type",
         "The quality of its printing rivaled the finest hand-copied manuscripts"
       ],
       "correct": [0, 2, 4],
-      "explanation": "The chapter states that approximately 180 copies of the Gutenberg Bible were printed, that about 49 survive today, and that 'the quality of the printing rivaled the finest hand-copied manuscripts.' It was printed in Latin, not German — Luther's German Bible translation came about sixty years later. And while the Gutenberg Bible is the first major book printed in Europe using movable type, it was not the very first document ever printed that way.",
+      "explanation": "The chapter states that about 160–185 copies of the Gutenberg Bible were printed, that 49 survive in substantial part, and that 'the quality of the printing rivaled the finest hand-copied manuscripts.' It was printed in Latin, not German — Luther's German Bible translation came about sixty years later. And while the Gutenberg Bible is the first major book printed in Europe using movable type, it was not the very first document ever printed that way.",
       "section": "printing"
     },
     {

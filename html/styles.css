@@ -67,6 +67,15 @@ a {
 }
 a:hover { text-decoration: underline; }
 
+/* Links inside running text must not rely on color alone (WCAG 1.4.1). */
+.chapter-content p a, .chapter-content li a, .chapter-content td a,
+.chapter-footer-meta a { text-decoration: underline; }
+
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000;
+  background: #002855; color: #fff; padding: .6em 1em; }
+.skip-link:focus { left: 0; }
+
+
 img { max-width: 100%; height: auto; display: block; }
 
 ul, ol { padding-left: 1.6em; }

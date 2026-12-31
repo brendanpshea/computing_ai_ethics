@@ -528,11 +528,11 @@ Within a decade, most Americans carried a device that tracked their location con
 
 ## The Data Broker Economy {.smaller .build}
 
-| **Data Broker Stats** |  |
+| **Data Broker Stats** | **Count** |
 |-----------------------------------------------|-------------|
 | Market size (est., 2026) | \$300B+ |
-| Registered in California | 581 |
-| Identified across 5 states |  750 |
+| Registered in California (June 2026) | 581 |
+| Unique brokers in state registries (Apr. 2025) |  750 |
 | Attributes per US consumer | 1,500+ |
 
 Treat the market-size figure carefully: it comes from commercial research reports that disagree with each other by about 20% and define “data broker” loosely. That an industry this large cannot be measured to better than a fifth is itself part of the problem.
@@ -629,7 +629,7 @@ The corrective is not reassurance: the frightening part is the cameras, the data
 
 **Xinjiang Uyghur Autonomous Region**: 12 million Uyghur Muslims
 
-**Mass detention**: 1+ million detained in “re-education camps” (2017--present); 500,000 currently in prisons/detention (2025 estimate)
+**Mass detention**: 1+ million detained in “re-education camps” (2017--present); about 500,000 still imprisoned or interned (2025 US Holocaust Memorial Museum estimate; China restricts access)
 :::
 
 **Surveillance intensity**:
@@ -692,7 +692,7 @@ Russia's system is less comprehensive than China's but highly targeted:
 - **50,000+ phone numbers** on leaked target list
 - 180+ journalists in 20+ countries targeted
 - Jamal Khashoggi's fiancée's phone infected *after* his murder
-- 14+ heads of state targeted (including Macron)
+- 14 heads of state or government (incl. Macron) “selected as potential targets”
 
 **Customers**: Mexico, Saudi Arabia, UAE, Hungary, India, Morocco, others
 
@@ -1022,7 +1022,7 @@ Both face a fundamental problem: sending more police to predicted hotspots produ
 - Amazon “time off task”
 - Remote work: Webcam, mouse tracking
 
-**Stats**: 80% of major companies monitor employees
+**Stats**: Gartner projected about 70% of large employers would monitor staff by 2025
 :::
 
 ::: {.column width="48%"}
@@ -1055,7 +1055,7 @@ Both face a fundamental problem: sending more police to predicted hotspots produ
 
 ## Privacy in the Balance—Key Tensions
 
-| **Pole** |  | **Pole** |
+| **Pole** | **vs.** | **Pole** |
 |:---------------|:--:|:---------------|
 | **Individual** | ⇄ | **Collective** |
 | **Present** | ⇄ | **Future** |

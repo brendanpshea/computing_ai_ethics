@@ -80,7 +80,7 @@
         "Denmark (~35 TWh)"
       ],
       "correct": 1,
-      "explanation": "Bitcoin consumes roughly 150–175 TWh per year (2025), comparable to Poland's ~170 TWh. For context, Google's entire global operations consume about 33 TWh — less than one-fifth of Bitcoin's usage. Ethereum, by contrast, reduced its energy consumption by 99.9% when it switched from Proof of Work to Proof of Stake in 2022, falling to ~0.02 TWh/year.",
+      "explanation": "Bitcoin consumes roughly 150–175 TWh per year (2025), comparable to Poland's ~170 TWh. For context, Google's entire global operations consume about 33 TWh — less than one-fifth of Bitcoin's usage. Ethereum, by contrast, reduced its energy consumption by 99.9% when it switched from Proof of Work to Proof of Stake in 2022, falling to ~0.008 TWh/year.",
       "section": "critiques-pro"
     },
     {
