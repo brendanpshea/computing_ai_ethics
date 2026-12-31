@@ -98,16 +98,16 @@
     },
     {
       "id": "ch02-q08",
-      "question": "Shannon Vallor coined the term 'pharmakon' to describe technology. What does this Greek term mean in her usage?",
+      "question": "Which of these is the strongest Nietzschean objection to Vallor's list of twelve technomoral virtues?",
       "options": [
-        "A tool that is morally neutral and takes on the character of its user",
-        "A substance or thing that is simultaneously poison and cure",
-        "A craft or technical skill that can be taught",
-        "An artificial extension of natural human capacities"
+        "Technology is always good for people, so no virtues are needed",
+        "Only governments may decide what counts as a virtue",
+        "People differ, so no single list of virtues is good for everyone",
+        "Virtues are formed by habit, so they cannot be chosen"
       ],
-      "correct": 1,
-      "explanation": "Vallor borrows the ancient Greek term pharmakon, which denotes something that is simultaneously a poison and a cure. Applied to technology, the concept captures the double-edged nature of digital tools: the same smartphone that enables connection and learning can also undermine attention, empathy, and moral character.",
-      "section": "moral"
+      "correct": 2,
+      "explanation": "Nietzsche compared moralities to diets: what suits one person can harm another. The objection does not claim that scrolling is good for you. It claims that nobody has shown there is one answer to what is good for everyone. Its cost is that Nietzsche also denied that people are morally equal.",
+      "section": "objections"
     },
     {
       "id": "ch02-q09",

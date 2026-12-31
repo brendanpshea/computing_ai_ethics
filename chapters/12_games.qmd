@@ -763,7 +763,7 @@ Games likely shape **emotions and attention**, but transfer depends heavily on g
 
 ## Vallor's Technomoral Virtues Applied to Gaming
 
-Does gaming **cultivate or erode** the virtues we need to flourish? [@vallor_technology_virtues]
+Does gaming **cultivate or erode** virtue? [@vallor_technology_virtues] (Lecture 2: not everyone accepts her list.)
 
 | **Virtue** | **Games Can Cultivate** | **Games Can Erode** |
 |---------------|----------------------|-----------------------|

@@ -44,7 +44,7 @@
 | **Function Argument (Ergon)** | Aristotle's claim that ethics requires understanding humans' distinctive function—rationality—and excellence therein. |
 | **Habituation** | Process of becoming virtuous through repeated practice; character is not innate but gradually formed through action. |
 | **Lyceum** | School founded by Aristotle in Athens; emphasized empirical observation and systematic inquiry. |
-| **Alasdair MacIntyre** | Contemporary philosopher (1929–) who revived virtue ethics; argues virtue requires social practices and narrative coherence. |
+| **Alasdair MacIntyre** | Philosopher (1929–2025) who revived virtue ethics; argues virtue requires social practices and narrative coherence. |
 | **After Virtue** | MacIntyre's influential 1981 critique diagnosing modern moral fragmentation and loss of virtue traditions. |
 | **Emotivism** | Metaethical view that moral claims express only personal preferences; lacks shared framework—MacIntyre's diagnosis of modernity. |
 | **Narrative Unity** | Integration of life into a coherent story; MacIntyre argues we need narrative framework to understand what we ought to do. |
@@ -52,7 +52,7 @@
 | **V-Rules** | Virtue ethics action guidance focusing on character and motivation rather than prohibitions ("be generous" vs. "don't be stingy"). |
 | **Martha Nussbaum** | Contemporary philosopher combining virtue ethics with capabilities approach; identifies central human capabilities necessary for flourishing. |
 | **Capabilities Approach** | Framework identifying basic human capabilities (life, health, bodily integrity, practical reason, affiliation, play) necessary for dignity. |
-| **Shannon Vallor** | Contemporary technophilosopher; extends virtue ethics to digital age through framework of "technomoral virtues." |
+| **Shannon Vallor** | Contemporary philosopher of technology; draws on Aristotle, Confucius, and Buddhism for a list of twelve "technomoral virtues." |
 | **Technomoral Virtues** | Twelve virtues for 21st-century flourishing with technology: honesty, self-control, humility, justice, courage, empathy, care, civility, flexibility, perspective, magnanimity, and technomoral wisdom. |
 | **Intellectual Virtues** | Character traits enabling good thinking: curiosity, intellectual humility, love of truth, open-mindedness, intellectual courage, autonomy. |
 | **Moral Virtue** | Character trait enabling right action and feeling: courage, temperance, justice, generosity, honesty, friendliness. |
@@ -65,6 +65,9 @@
 | **Echo Chamber** | Situation where other voices are actively discredited; distrust of outside sources; harder to escape than epistemic bubbles. |
 | **Moral Deskilling** | Process where automation and delegation remove opportunities to develop moral and practical virtues through practice. |
 | **William James** | American psychologist and philosopher (1842–1910) who emphasized voluntary attention as "root of judgment, character, and will." |
+| **Moral Upskilling** | Gaining moral skills through new practices, including technological ones; Vallor's counterpart to moral deskilling. |
+| **Nietzschean Objection** | The argument that people differ, so no single list of virtues is good for everyone. |
+| **Passive Nihilism** | Numbing or distracting ourselves so as not to face a loss of meaning; Nolen Gertz argues that our devices encourage it. |
 
 ## Chapter 3: Freedom of Speech in the Digital Age
 

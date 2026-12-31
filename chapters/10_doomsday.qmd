@@ -349,20 +349,10 @@ The most substantive critiques of Part I's framing come from philosophers, resea
 
 ![](../images/gen/10/mirror-robot.png){.illus fig-alt="A hand holds up a mirror in which the reflection is a simple amber robot rather than the hand."}
 
-::: {.slide-only}
-::: {.box .quote}
-### Shannon Vallor, *The AI Mirror* (2024)
+::: {.box .note}
+### *The AI Mirror* (2024): the idea, paraphrased
 
-“We look into the AI mirror and see what we want to see … The danger is not in what the mirror contains. It is in what we project.”
-:::
-:::
-
-::: {.book-only}
-::: {.box .quote}
-### Shannon Vallor, *The AI Mirror* (2024)
-
-“We look into the AI mirror and see what we want to see: a god, a servant, a friend, an enemy, a replacement for ourselves. The danger is not in what the mirror contains. It is in what we project.”
-:::
+AI is trained on what people have already written and made. So it works like a **mirror**: it reflects us back, and it is easy to mistake the reflection for another mind.
 :::
 
 Vallor's critique has two prongs:
@@ -1009,7 +999,7 @@ Almost everything in this chapter has concerned the bad tail. Bostrom's *Deep Ut
 Instead of asking "which side is right?", a question that assumes a possibly false binary, Vallor's virtue ethics asks what habits of character should guide those building, deploying, and governing AI.
 :::
 
-Vallor's technomoral virtues from Lecture 2 offer a compass for navigating genuine uncertainty:
+Vallor's virtues from Lecture 2 offer *one* compass. Her critics doubt that **one list** fits everyone.
 
 | **Virtue** | **Applied to AI Risk** |
 |------------|------------------------------------------------|

@@ -11,7 +11,7 @@ format:
 ---
 
 ::: {.prose}
-Most ethical debates about technology focus on actions: should platforms remove harmful content, should companies collect data on children? A different tradition asks something more fundamental: not "What should I do?" but "What kind of person am I becoming?" That is the central question of virtue ethics, rooted in Aristotle [@aristotle_nicomachean] and applied to digital technology by @vallor_technology_virtues. If character is formed by what we repeatedly do, the habits built by hours of daily screen time are not ethically neutral. This chapter develops three arguments (that social media and AI may undermine intellectual virtues, erode moral virtues, and threaten eudaimonia), then surveys policy responses and the strongest objections.
+Most ethical debates about technology focus on actions: should platforms remove harmful content, should companies collect data on children? A different tradition asks something more fundamental: not "What should I do?" but "What kind of person am I becoming?" That is the central question of virtue ethics, rooted in Aristotle [@aristotle_nicomachean] and applied to digital technology by @vallor_technology_virtues. If character is formed by what we repeatedly do, the habits built by hours of daily screen time are not ethically neutral. This chapter develops three arguments (that social media and AI may undermine intellectual virtues, erode moral virtues, and threaten eudaimonia), sets a fourth against them, and then turns to policy and to two objections to the whole approach, from liberty and from Nietzsche.
 :::
 
 ## Before We Begin: Take Out Your Phone {.build}
@@ -281,7 +281,7 @@ Phronesis *cannot be reduced to rules or algorithms*—it requires human judgmen
 :::
 ::::
 
-## Plato and Aristotle: The School of Athens
+## Plato and Aristotle: The School of Athens {.book-only}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -381,14 +381,14 @@ Which of these capabilities might technology enhance? Which might it diminish?
 ## Shannon Vallor: Technology and the Virtues
 
 ::: {.prose}
-Vallor's *Technology and the Virtues* is the most systematic application of Aristotelian ethics to digital technologies. Character is still shaped by habituation, but our habituating environment now includes billions of hours with systems designed for profit rather than flourishing.
+Vallor's *Technology and the Virtues* [@vallor_technology_virtues] draws on three ancient traditions, the Aristotelian, the Confucian, and the Buddhist. They disagree about what a good life looks like, so she looks for what they share: how people train their own character. The list of virtues below is her proposal, and we return to its critics at the end of the chapter. Character is still shaped by habituation, but our habituating environment now includes billions of hours with systems designed for profit rather than flourishing.
 :::
 
 **Technomoral Virtues** for 21st-century flourishing:
 
 - We habituate ourselves *through* our technological practices
 - Technology can cultivate virtue *or* vice
-- Need a new framework for the digital age
+- Draws on **Aristotle, Confucius, and Buddhism**
 
 ::: {.box .note}
 ### Vallor's Twelve Technomoral Virtues
@@ -465,7 +465,7 @@ Are social media and AI systematically undermining our capacity to develop and e
 - [**C.**]{.therefore} **Therefore, social media and AI tend to undermine intellectual virtue.**
 :::
 
-**Our task**: Examine the evidence for each premise.
+**Our task**: This argument is *ours*, not Vallor's. Test each premise.
 
 ## Premise 1: How Intellectual Virtues Are Cultivated {.build}
 
@@ -571,7 +571,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 
 ![](../images/gen/02/two-climbers.png){.illus fig-alt="One figure climbs stairs while another rides an escalator beside them."}
 
-**Shannon Vallor** on “moral deskilling” through automation:
+**Vallor** warns of “moral deskilling.” Does *thinking* work the same way?
 
 - ChatGPT and the **outsourcing of thinking itself**
 - Parallel to calculator debates—but *much deeper*
@@ -579,9 +579,9 @@ Two cautions: the effects were modest, and later replication work has been mixed
 - AI provides answers without cultivating **understanding**
 
 ::: {.box .quote}
-### Vallor, *Technology and the Virtues* [@vallor_technology_virtues]
+### Vallor on losing the chance to practice [@vallor_deskilling_2015]
 
-“Technologies that remove the need for us to develop or exercise our own practical skills and judgment … can weaken or even eliminate our opportunities to cultivate virtue.”
+“\[P\]rofound technological shifts in human practices … can interrupt the path by which these moral skills are developed, habituated, and expressed.”
 :::
 
 ::: {.box .discussion}
@@ -590,7 +590,7 @@ Two cautions: the effects were modest, and later replication work has been mixed
 When is it appropriate to use AI for help vs. when does it become intellectual “cheating”?
 :::
 
-## Synthesis: Intellectual Virtue Undermined
+## Synthesis: Intellectual Virtue Undermined {.book-only}
 
 ![](diagrams/02/intellectual-synthesis.svg){.diagram width="85%" fig-alt="Four boxes (attention crisis, memory outsourcing, echo chambers, AI dependency) each with an arrow down to one highlighted conclusion: we practice intellectual laziness, not intellectual virtue."}
 
@@ -895,6 +895,33 @@ How many of your online “friends” would you call in a genuine crisis?
 Does your “For You” page reflect who you really are—or who the algorithm wants you to be?
 :::
 
+## Argument 4: The Other Side {.build}
+
+::: {.box .argument}
+### The Argument in Standard Form
+
+1. Virtue grows through **practice**, wherever the practice happens.
+2. Some technology gives us **more** practice: calling a lonely relative, getting patient help with math.
+3. Tools can remove **dull work** and leave time for what matters.
+- [**C.**]{.therefore} **Therefore, technology can also build virtue.**
+:::
+
+::: {.answer}
+### Which side is Vallor on?
+
+Both. She calls the effect on character **ambiguous**: we can lose moral skills or gain them. Her worry is that **the market** isn't pushing toward the good side. [@vallor_deskilling_2015]
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Name one thing online that has made you a **better** person.
+:::
+
+::: {.prose}
+The three arguments before this one all point the same way. They are this chapter's arguments, built from Aristotle's ideas, Vallor's, and recent research, and none of them is a quotation from Vallor. Her own 2015 paper pairs “moral deskilling” with “an equally powerful potential for moral reskilling or upskilling” [@vallor_deskilling_2015]. Notice also that the two sides can both be right. “Tends to undermine” and “can build” are compatible claims. The dispute is about which effect is larger, for whom, and what would tip the balance.
+:::
+
 # Policy Responses {#policy}
 ## From Diagnosis to Policy
 
@@ -923,7 +950,7 @@ Is changing individual behavior enough, or do we need systemic/policy changes?
 ## Policy Proposals
 
 ::: {.prose}
-The justification is the same for all of these proposals: we are entitled to design our shared environment to be more conducive to flourishing.
+All of these proposals rest on the same claim: that a society may shape its shared environment to help people flourish. That claim is disputed. It assumes we can agree about what flourishing is, and that government may act on the answer. The two objections at the end of the chapter challenge each half.
 :::
 
 ::: {.box .note}
@@ -999,14 +1026,14 @@ Not “which is worst” — Aristotle asks what **habit** each feature trains. 
 
 ## Vallor's Vision: Cultivating Technomoral Wisdom
 
-Technology as **pharmakon** (Greek: both poison and cure):
+Technology as **pharmakon**: Plato's word for writing, both *poison* and *cure*
 
-- Technology can cultivate virtue *or* vice—depends on design and use
+- It can cultivate virtue *or* vice, depending on design and use
 - Need **intentional design** for virtue cultivation
 - Need **individual practices** that build character
 
 ::: {.box .note}
-### Practical Recommendations
+### Habits a virtue ethicist might suggest
 
 - **Digital sabbaths**: Regular disconnection for reflection
 - **Attention training**: Meditation, deep reading practices
@@ -1015,7 +1042,7 @@ Technology as **pharmakon** (Greek: both poison and cure):
 - **Moral “operating systems”**: Explicit frameworks for tech use
 :::
 
-# Objections and Responses
+# Objections and Responses {#objections}
 
 ## Objection 1: The Positive Liberty Problem
 
@@ -1052,17 +1079,35 @@ Positive liberty, freedom as **self-mastery**, can be turned against people: rul
 Is it “freedom” to be manipulated by algorithms designed to maximize engagement at the expense of your wellbeing?
 :::
 
-## Objection 2: The Nietzschean Worry {.build .smaller}
+## Objection 2: One Diet for Everyone? {.build}
 
 ![](../images/gen/02/herd-sheep.png){.illus fig-alt="A flock of sheep walking one way and a single sheep going the other way."}
 
 ::: {.box .objection}
-### Nietzsche: Who Decides What Virtue Is?
+### A Nietzschean argument
 
-1. Virtue ethics assumes we can reliably identify virtue vs. vice.
-2. But historical “virtues” often reflected **power structures** or “**herd mentality**.”
-3. Some “vices” (pride, aggression) may be **necessary for excellence**.
-- [**C.**]{.therefore} The virtue critique of technology may reflect **conservative bias**.
+1. Vallor offers **one list** of virtues for everyone.
+2. But people differ. What helps one person flourish can **harm** another.
+3. So no single list of virtues is good for everyone.
+- [**C.**]{.therefore} Her twelve virtues may **hold some people back**.
+:::
+
+::: {.box .quote}
+### Nietzsche, *Beyond Good and Evil*, §30 [@nietzsche_beyond_zimmern]
+
+“The virtues of the common man would perhaps mean vice and weakness in a philosopher.”
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Pick one of Vallor's twelve. Is there anyone who would be better off **without** it?
+:::
+
+::: {.prose}
+Nietzsche compares moralities to diets. He discusses a writer who lived to a great age on very little food and then recommended the same diet to everybody. The writer's mistake, Nietzsche thought, was to assume that what suited his body would suit all bodies. Moralities work the same way: a code that protects one kind of person can stunt another [@sep_nietzsche_moral]. Humility and civility are plausible examples. They make shared life easier, and they can also teach an unusual person to be quiet.
+
+This is a stronger objection than “older people always dislike new technology.” It does not say that scrolling is good for you. It says that nobody has shown there is one answer to what is good for *you*.
 :::
 
 ::: {.book-only}
@@ -1073,16 +1118,48 @@ A third objection is empirical [@odgers_anxious_review; @orben_przybylski], and 
 :::
 :::
 
-::: {.box .quote}
-### Nietzsche, Beyond Good and Evil
+## Who Gets to Pick the Virtues? {.build}
 
-“What is called virtue in the herd-man would be vice for the higher man. … The virtues of the common man would perhaps signify vices and weaknesses in a philosopher.”
+::: {.cards}
+::: {.card .blue}
+**Vallor**
+
+We share problems, so we need **shared virtues**. Her twelve draw on Aristotle, Confucius, and Buddhism. [@vallor_technology_virtues]
+:::
+::: {.card .green}
+**Swanton**
+
+Virtue ethics **does not have to follow Aristotle**. Nietzsche had virtues too. [@swanton_hume_nietzsche_2015]
+:::
+::: {.card .gold}
+**Gertz**
+
+Our apps **numb** us. Before we ask how to be “better,” ask what **“better”** means. [@gertz_nihilism_2018]
+:::
+:::
+
+**The cost of following Nietzsche**: he denied that all people are **morally equal**.
+
+::: {.answer}
+### How could Vallor reply?
+
+She asks a Nietzschean question herself. Enthusiasts tell us what technology will free us **from**. What will it free us ***for***? You cannot answer without some idea of a good life.
 :::
 
 ::: {.box .discussion}
 ### Discussion
 
-Could “doom-scrolling” ever be reframed as a virtue? What would that require?
+Should a school teach **one list** of virtues? Who should write it?
+:::
+
+::: {.prose}
+Followers of Nietzsche do not all agree. Christine Swanton finds a positive virtue ethics in him, one that does not depend on Aristotle's picture of human nature. Others answer that if real virtues are specific to each individual, as Nietzsche sometimes says, there is little for a general theory of virtue to say [@sep_nietzsche_moral].
+
+Nolen Gertz uses Nietzsche *against* our technology, not in its defense. Nietzsche described ways that people distract themselves from a loss of meaning, and Gertz finds each of them on a phone: hypnosis in binge-watching, mechanical activity in step counts, the herd in social networks. On this view more self-control is not the cure. A person could keep a perfect “digital sabbath” and still never ask what they want their life to be for. (The sabbath example is ours, not Gertz's.) One reviewer found his dismissal of Vallor and others too quick, and noticed how close she comes to his point when she presses enthusiasts for human enhancement to say what they want to free us *for* [@sullins_gertz_2019].
+
+Vallor's list has gentler critics too. Benjamin Huff admires the book and still doubts that the world will agree on one set of virtues any time soon. He also points out that some items, such as flexibility and perspective, look less like separate virtues than like parts of every virtue [@huff_vallor_2017]. Her best defense may be that the list was meant to be loose. It gives people who disagree a shared vocabulary, and it does not claim to settle the argument.
+
+Nietzsche's view has a price. If there is no common standard, and some people matter more than others, it becomes hard to say what is wrong with a platform that serves a gifted few at the expense of everyone else. Lectures on bias, privacy, and AI risk all rely on the moral equality he rejected.
 :::
 
 ## Key Concepts (1 of 2)
@@ -1099,13 +1176,13 @@ Could “doom-scrolling” ever be reframed as a virtue? What would that require
 ## Key Concepts (2 of 2)
 
 **Shannon Vallor**
-:   applies Aristotle to technology, arguing that social media and AI can habituate users into intellectual and moral vices that undermine flourishing.
+:   argues that technology trains our character, for better or worse. Her twelve *technomoral virtues* draw on Aristotle, Confucius, and Buddhism. **Moral deskilling** is losing moral skills because we no longer practice them.
 
 **Negative liberty**
 :   (Isaiah Berlin) is freedom *from* interference; **positive liberty** is self-mastery, freedom *to* govern oneself. The key objection to virtue-ethics regulation is that positive liberty arguments have historically justified paternalism and tyranny.
 
 **Nietzsche's challenge**
-:   who decides what counts as virtue? Historical “virtues” often reflected power structures; calling doom-scrolling a vice may simply reflect conservative bias.
+:   people differ, so no one list of virtues is good for everyone. Its cost: Nietzsche also denied that people are morally equal.
 
 ::: {.box .discussion}
 ### Discussion
