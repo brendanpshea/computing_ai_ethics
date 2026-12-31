@@ -85,16 +85,16 @@
     },
     {
       "id": "ch08-q07",
-      "question": "A 2017 McKinsey Global Institute report estimated that automation could globally displace how many jobs by 2030?",
+      "question": "What makes an AI system an agent rather than a chatbot, as the chapter uses the word?",
       "options": [
-        "50–100 million",
-        "200–300 million",
-        "400–800 million",
-        "1.5–2 billion"
+        "It is given a goal, chooses its own steps, and uses tools to carry them out",
+        "It is conscious of what it is doing",
+        "It answers questions more accurately",
+        "It works without any human having set it up"
       ],
-      "correct": 2,
-      "explanation": "The 2017 McKinsey report estimated that 400–800 million jobs globally could be displaced by automation by 2030, with the most affected categories being predictable physical work (warehouse picking, truck driving) and routine data processing. However, the report also noted that new jobs would be created — the harder question is whether displaced workers can transition to them, and whether the new jobs will be as meaningful as the old ones.",
-      "section": "ai-transform-work"
+      "correct": 0,
+      "explanation": "An agent acts: it can book, send, buy, and delete. A chatbot gives you an answer, so you stand between its mistake and the world. With an agent, the mistake may already have happened by the time you see it.",
+      "section": "ai-agents"
     },
     {
       "id": "ch08-q08",
@@ -124,16 +124,16 @@
     },
     {
       "id": "ch08-q10",
-      "question": "The Jacquard loom — a 19th-century mechanized loom controlled by punched cards — is historically significant in this chapter because:",
+      "question": "In Moffatt v. Air Canada (2024), the airline argued that its chatbot was responsible for its own actions. What did the tribunal decide?",
       "options": [
-        "It was the first machine to use electricity in industrial production",
-        "It directly inspired Charles Babbage's Analytical Engine, making the technology that displaced skilled weavers the ancestor of the computers now threatening knowledge workers",
-        "It was invented by the Luddites as a compromise technology preserving some artisanal skill",
-        "It demonstrated that automation was harmless because displaced weavers quickly found equivalent new employment"
+        "The chatbot was at fault, so no one had to pay",
+        "The customer should have checked the rest of the website",
+        "The airline was responsible for what its chatbot said",
+        "The company that built the chatbot had to pay"
       ],
-      "correct": 1,
-      "explanation": "The Jacquard loom's punched-card control mechanism inspired Babbage's Analytical Engine, which in turn inspired Ada Lovelace's notes on computation. The chapter notes the irony: the technology that destroyed skilled weaving became the conceptual ancestor of the computers now threatening knowledge work. The Luddites who smashed Jacquard looms could not have imagined their grandchildren's descendants would face the same displacement from the cognitive descendants of those same machines.",
-      "section": "what-is-work"
+      "correct": 2,
+      "explanation": "The tribunal treated the chatbot as part of the airline's website and held the airline responsible for it. California has since barred a similar defense: someone who built, changed, or used an AI that caused harm cannot argue that the AI did it on its own.",
+      "section": "ai-agents"
     },
     {
       "id": "ch08-q11",
@@ -150,29 +150,29 @@
     },
     {
       "id": "ch08-q12",
-      "question": "Hannah Arendt (1906–1975) was stateless for 18 years before receiving U.S. citizenship in 1951 — a consequence of fleeing which regime?",
+      "question": "The 'responsibility gap' is offered as an objection to the claim that whoever puts an agent to work answers for what it does. What is the objection?",
       "options": [
-        "Stalinist Soviet Union",
-        "Nazi Germany",
-        "Fascist Italy",
-        "Maoist China"
+        "Agents never cause serious harm",
+        "Blame requires control and foresight, and sometimes no person had either",
+        "Agents should be punished in place of people",
+        "Only governments can be held responsible for machines"
       ],
       "correct": 1,
-      "explanation": "Arendt fled Nazi Germany in 1933, was briefly interned in France, and spent years as a stateless person — an experience that shaped her later theoretical work on totalitarianism, the public realm, and the 'right to have rights.' Her condition as a stateless person put her in the same category as millions of Jewish refugees, giving her concrete experience of what it means to be excluded from the political community that defines human dignity.",
-      "section": "meaningful-work-ethics"
+      "explanation": "If nobody chose the act and nobody could have predicted it, blaming someone seems unfair. The chapter's reply is that someone did choose to release a system they could not predict. A further question is whether paying for a harm is the same as being to blame for it.",
+      "section": "ai-agents"
     },
     {
       "id": "ch08-q13",
-      "question": "By the trucking industry's broad count, approximately how many truck drivers are there in the United States?",
+      "question": "A 2026 Stanford study found that employment among workers aged 22–25 in the most AI-exposed jobs was about 19% below where it would otherwise be. Which statement describes this finding accurately?",
       "options": [
-        "500,000",
-        "1.5 million",
-        "3.5 million",
-        "8 million"
+        "It proves that AI caused mass layoffs of young workers",
+        "It shows that experienced workers were hit hardest",
+        "It shows that AI has shrunk employment across the whole economy",
+        "It is a pattern that comes mostly from reduced hiring, and the authors do not claim it proves cause"
       ],
-      "correct": 2,
-      "explanation": "The industry counts about 3.5 million truck drivers; government figures put heavy-truck drivers, the group most exposed to autonomous trucks, at about 2.2 million. The chapter emphasizes that trucking is not just a job: it offers autonomy (being alone on the road), competence development (navigation, logistics, vehicle management), and a path to middle-class income without a four-year degree. The chapter uses trucking as its main example of possible job replacement.",
-      "section": "ai-transform-work"
+      "correct": 3,
+      "explanation": "The gap reflects fewer young people being hired more than people being laid off. Experienced workers show no comparable gap, there is no widespread displacement, and the authors call the evidence descriptive. The chapter's worry is the missing first rung: if no one hires beginners, no one trains the next experts.",
+      "section": "ai-agents"
     },
     {
       "id": "ch08-q14",

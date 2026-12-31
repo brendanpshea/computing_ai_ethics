@@ -1,6 +1,6 @@
 # Computing & AI Ethics
 
-**PHIL 1150 | Spring 2027**
+**PHIL 1150-71 | Spring 2027**
 
 ## Course Information
 
@@ -139,7 +139,7 @@ All four graded assessments (Exams 1 & 2 and Essays 1 & 2) are completed in D2L 
 - **Respondus Monitor (Primary Camera):** Records video and audio via your computer's webcam throughout the testing session.
 - **Dual Camera (Secondary Device):** Your smartphone or tablet running the free Respondus Monitor app, positioned to display your desk workspace. Step-by-step setup prompts are provided before each assessment starts.
 
-**System Requirements:** A computer (Windows or Mac) with webcam and microphone, secondary mobile device, stable internet connection, and a quiet, well-lit private space for 70 uninterrupted minutes. If you do not have a suitable second device or private space, contact me during Week 1 so we can make arrangements before the first assessment.
+**System Requirements:** A computer (Windows or Mac) with webcam and microphone, a second device with a camera (such as a phone or tablet), stable internet connection, and a quiet, well-lit private space for 70 uninterrupted minutes. **The second device is required:** you cannot take the essays or exams without it. Make sure you have one, and that it works, before the practice run in Week 1.
 
 **Testing Accommodations:** If you have an approved accommodation plan through Disability Support Services (such as extended time, screen reader compatibility, alternative testing environments, or assistive hardware), please contact me during Week 1 so accommodation settings can be configured in D2L prior to the first assessment.
 
@@ -193,11 +193,11 @@ Email is the primary and fastest method of communication:
 **Recommended Email Template:**
 
 ```text
-Subject: PHIL 1150: [Brief topic, e.g., Question on Week 3 Reading]
+Subject: PHIL 1150-71: [Brief topic, e.g., Question on Week 3 Reading]
 
 Hello Dr. Shea,
 
-My name is [Your Name] and I am in your PHIL 1150 Online class.
+My name is [Your Name] and I am in your PHIL 1150-71 Online class.
 
 I have a question regarding [specific assignment, reading, or concept]. I have reviewed [relevant course section / syllabus page], and wanted to clarify [your specific question].
 

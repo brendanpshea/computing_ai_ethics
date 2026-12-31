@@ -14,6 +14,28 @@
       p.setAttribute("tabindex", "0");
     });
   }
+  // Click-to-reveal answers: advancing the slide opens them, stepping back closes
+  // them, and Space/Enter on the bar toggles it instead of changing slides.
+  function answers() {
+    var all = document.querySelectorAll("details.answer");
+    all.forEach(function (d) {
+      d.querySelector("summary").addEventListener("keydown", function (e) {
+        if (e.key === " " || e.key === "Enter") e.stopPropagation();
+      });
+      if (/print-pdf/i.test(location.search)) d.open = true;
+    });
+    if (!window.Reveal || !all.length) return;
+    function set(open) {
+      return function (e) {
+        (e.fragments || [e.fragment]).forEach(function (f) {
+          if (f.matches("details.answer")) f.open = open;
+        });
+      };
+    }
+    Reveal.on("fragmentshown", set(true));
+    Reveal.on("fragmenthidden", set(false));
+  }
+  window.addEventListener("load", answers);
   fix();
   window.addEventListener("load", function () { fix(); setTimeout(fix, 500); });
 })();

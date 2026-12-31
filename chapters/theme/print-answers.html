@@ -1,0 +1,6 @@
+<script>
+// Print click-to-reveal answers open.
+window.addEventListener("beforeprint", function () {
+  document.querySelectorAll("details.answer").forEach(function (d) { d.open = true; });
+});
+</script>

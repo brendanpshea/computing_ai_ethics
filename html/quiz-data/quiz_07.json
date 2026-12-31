@@ -33,16 +33,16 @@
     },
     {
       "id": "ch07-q03",
-      "question": "The Dartmouth Conference of 1956 — which founded the academic field of artificial intelligence — was organized by four researchers. Which of the following was NOT one of them?",
+      "question": "A hospital algorithm chose patients for extra care by predicting each patient's future cost. Why did this disadvantage Black patients?",
       "options": [
-        "John McCarthy",
-        "Marvin Minsky",
-        "Claude Shannon",
-        "John von Neumann"
+        "The algorithm used race as one of its inputs",
+        "Less money was spent on Black patients with the same illnesses, so they looked healthier than they were",
+        "The algorithm was bad at predicting cost",
+        "Black patients were left out of the data"
       ],
-      "correct": 3,
-      "explanation": "The Dartmouth Conference was organized by John McCarthy, Marvin Minsky, Claude Shannon, and Nathaniel Rochester. John von Neumann was a towering figure in early computing but was not among the four Dartmouth organizers. The conference proposed 'a 2 month, 10 man study of artificial intelligence' — a proposal whose optimism was characteristic of the field's early years.",
-      "section": "history-ai"
+      "correct": 1,
+      "explanation": "The algorithm never looked at race, and it predicted cost well. The trouble was the target. Cost stood in for sickness, and because less was spent on Black patients with the same illnesses, the stand-in misled. The error was in the question the math was asked, not in the math.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q04",
@@ -98,16 +98,16 @@
     },
     {
       "id": "ch07-q08",
-      "question": "The MYCIN expert system, developed in the 1980s, demonstrated early AI's potential in a commercial domain by:",
+      "question": "Why does deleting race from the data usually fail to remove racial bias from a prediction system?",
       "options": [
-        "Defeating a world chess champion for the first time",
-        "Diagnosing blood infections with physician-level accuracy, representing the expert systems boom",
-        "Processing natural language commands about objects in the 'blocks world' (SHRDLU)",
-        "Proving 38 theorems in Russell and Whitehead's Principia Mathematica"
+        "Because the law requires race to be recorded",
+        "Because the system cannot run with a missing column",
+        "Because other information, such as zip code or school, can act as a proxy for race",
+        "Because race is always the most accurate predictor"
       ],
-      "correct": 1,
-      "explanation": "MYCIN diagnosed blood infections with physician-level accuracy, and XCON saved Digital Equipment Corporation millions by configuring computer orders. These successes powered the 1980s expert systems boom. But expert systems were brittle — MYCIN could diagnose blood infections but couldn't answer a simple question outside its domain. This brittleness triggered the second AI winter when the limitations became clear.",
-      "section": "history-ai"
+      "correct": 2,
+      "explanation": "A proxy is a measurement that stands in for something else. Zip code, school, shopping habits, and even a name can carry much of the same information as race, so the pattern survives after the race column is gone.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q09",
@@ -163,16 +163,16 @@
     },
     {
       "id": "ch07-q13",
-      "question": "During both AI winters (1974–1980 and 1987–1993), research funding dried up primarily because:",
+      "question": "Reporters said COMPAS was unfair because harmless Black defendants were wrongly flagged more often. The company said it was fair because a high score meant roughly the same risk for everyone. What does the chapter conclude?",
       "options": [
-        "AI researchers were found to have falsified experimental results",
-        "AI systems repeatedly failed to generalize beyond narrow domains and could not scale to deliver on their promised capabilities",
-        "Governments redirected funding to nuclear research and the Space Race",
-        "The computing hardware required for AI was still decades away from being feasible"
+        "The reporters made an arithmetic mistake",
+        "The company falsified its data",
+        "Better programming could satisfy both ideas of fairness",
+        "Both sets of numbers are correct; the two sides disagree about what 'fair' means"
       ],
-      "correct": 1,
-      "explanation": "The first AI winter followed the Lighthill Report (1974), which concluded that AI had failed to live up to its grand promises. Expert systems — the success story of the 1980s — were brittle and expensive to maintain, unable to handle situations outside their narrow domains. When Lisp machine hardware collapsed commercially in the late 1980s, the second winter set in. In both cases, the core problem was that success in narrow tasks did not scale to general intelligence.",
-      "section": "history-ai"
+      "correct": 3,
+      "explanation": "Both claims come from the same data. When the groups' rearrest rates differ and prediction is imperfect, no score can give equal mistakes and equal meaning at once. Choosing between them is an ethical decision, not a technical one.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q14",
@@ -248,15 +248,15 @@
     {
       "id": "ch07-q19",
       "type": "matching",
-      "question": "Match each AI milestone to the year it occurred.",
+      "question": "Match each term to its description.",
       "pairs": [
-        { "left": "Alan Turing proposes the Imitation Game ('Computing Machinery and Intelligence')", "right": "1950" },
-        { "left": "Dartmouth Conference coins the term 'artificial intelligence'",                   "right": "1956" },
-        { "left": "John Searle publishes the Chinese Room argument",                               "right": "1980" },
-        { "left": "Transformer architecture introduced in 'Attention Is All You Need'",            "right": "2017" }
+        { "left": "Disparate treatment", "right": "Treating someone worse because of their group" },
+        { "left": "Disparate impact", "right": "A neutral-looking rule that falls harder on one group without good reason" },
+        { "left": "Statistical bias", "right": "Being off target in a consistent direction" },
+        { "left": "Feedback loop", "right": "Today's decisions shape the data used for tomorrow's" }
       ],
-      "explanation": "These four dates span the arc of AI's intellectual history: Turing's behavioral test (1950), the founding conference and the term itself (1956), the most influential philosophical challenge to AI (1980), and the architectural breakthrough underlying all current large language models (2017).",
-      "section": "classical-debates"
+      "explanation": "Disparate treatment depends on intent; disparate impact does not. Statistical bias is a consistent error, which is different from being unfair. A feedback loop is why sending more patrols to one neighborhood produces more recorded arrests there, which then seems to justify more patrols.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q20",

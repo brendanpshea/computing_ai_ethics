@@ -74,6 +74,30 @@ $box-kinds: (
 }
 .therefore { font-weight: 700; color: $blue; }
 
+// ---- Click to reveal ---------------------------------------------------------
+//   ::: {.answer}
+//   ### Prompt shown on the closed bar
+//   hidden content
+//   :::
+details.answer {
+  border: 1.5px dashed $blue;
+  border-radius: 0.3em;
+  margin: 0.55em 0;
+  text-align: left;
+  display: flow-root;
+  > summary {
+    cursor: pointer;
+    padding: 0.4em 0.8em;
+    color: $blue;
+    font-weight: 700;
+    font-size: 0.9em;
+  }
+  > summary:focus-visible { outline: 3px solid $amber; outline-offset: 2px; }
+  > .answer-body { padding: 0 0.8em 0.4em; }
+  > .answer-body > :last-child { margin-bottom: 0; }
+}
+details.answer[open] { border-style: solid; background: color-mix(in srgb, $blue 5%, white); }
+
 // ---- Tables ----------------------------------------------------------------
 table, .reveal table {
   border-collapse: collapse;

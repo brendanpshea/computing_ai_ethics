@@ -1,6 +1,6 @@
 ---
 title: "Introduction to Artificial Intelligence"
-subtitle: "Definitions, Debates, and Implications"
+subtitle: "Definitions, Debates, and Fair Decisions"
 lecture: 7
 title-slide-attributes:
   data-background-image: theme/titles/07.svg
@@ -44,30 +44,28 @@ Count your yes votes. Then say what **rule** you were applying — there is one,
 
 ![](../images/gen/07/moving-goalposts.png){.illus fig-alt="A goal on wheels rolling away from a ball left behind."}
 
-Every item on that list was called **artificial intelligence** by serious researchers when it was new. Most stopped being called AI at the moment they started working reliably.
+Serious researchers called every item on that list **artificial intelligence** when it was new. Most lost the name once they worked reliably.
 
 ::: {.box .alert}
 ### The pattern you just reproduced
 
-Almost every class votes **no** on the chess engine and the spam filter and **yes** on ChatGPT. But Deep Blue beating Kasparov in 1997 was the AI story of the decade. What changed was not the chess engine. What changed was that we got used to it.
+Most classes vote **no** on the chess engine and **yes** on ChatGPT. But when a computer beat chess champion Garry Kasparov in 1997, it was the AI story of the decade. The machine didn't change. **We got used to it.**
 :::
 
-This has a name — **Tesler's Theorem**, which we will meet in a moment — and it is a serious problem, not a joke. If “AI” names whatever we have not gotten used to yet, then every claim about what AI can or cannot do has a moving subject.
+If “AI” means whatever we aren't used to yet, then every claim about what AI can't do has a moving target.
 
 ## Central Questions
 
-- What *is* artificial intelligence, and why is a stable definition so hard to pin down?
-- How has AI evolved from logic-based systems to neural networks—and what does that history reveal?
-- What do Lovelace, Turing, and Searle argue about machine intelligence, and who has the better case?
-- What is the difference between narrow and general AI, and between weak and strong AI?
-- How do definitional choices shape AI ethics, policy, and our understanding of our own intelligence?
+- What *is* artificial intelligence, and why is it so hard to define?
+- What do Lovelace, Turing, and Searle say about machine intelligence, and who has the better case?
+- Can a system **act** well without understanding anything?
+- When AI helps decide about people, what makes a decision **fair**?
 
 ::: {.box .alert}
 ### The Challenge
 
-“Artificial intelligence” means different things to different people—and these differences have real consequences.
+“Artificial intelligence” means different things to different people, and the differences have real consequences.
 :::
-
 
 # Defining AI: Definitional Challenges {#defining-ai}
 ::: {.prose}
@@ -77,13 +75,13 @@ The difficulty is not merely semantic. How we define AI shapes what we build, wh
 
 ## Connections to Previous Lectures {.build}
 
-**Lecture 1 (History)**: AI is the newest in our series of IT revolutions. It promises liberation (tool for productivity, creativity) and raises concerns about control (surveillance, job loss, autonomous weapons).
+**Lecture 2 (Virtues)**: How do we stay careful thinkers when a machine *sounds* as if it understands?
 
-**Lecture 2 (Virtues)**: How do we develop intellectual virtues in interaction with AI systems that simulate understanding but may lack genuine comprehension?
+**Lecture 3 (Free Speech)**: Whose speech do AI systems amplify, and whose do they bury?
 
-**Lecture 3 (Free Speech)**: AI systems trained on vast data raise questions about whose speech is amplified, whose is silenced, and how definitions of “intelligence” affect content moderation.
+**Lecture 4 (IP)**: Whose work trained them, and who owns what they make?
 
-**Lecture 4 (IP)**: Who owns AI-generated content? Can AI systems themselves be copyrighted? Training data and copyright battles.
+**Lecture 6 (Privacy)**: The data we gave away is now used to make decisions about us.
 
 ::: {.box .discussion}
 ### Discussion
@@ -137,7 +135,7 @@ The paradox: When AI succeeds, we reclassify it as “not really AI.” This mak
 
 These distinctions will recur throughout our discussion. Most current AI is narrow, weak, connectionist, and increasingly agent-like.
 
-## Meet the Key Figures: The Founders
+## Meet the Key Figures: The Founders {.book-only}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -174,7 +172,7 @@ Co-founder of MIT AI Lab. Worked on neural networks, then symbolic AI. Developed
 
 ::::
 
-## Meet the Key Figures: Philosophers & Modern Theorists
+## Meet the Key Figures: Philosophers & Modern Theorists {.book-only}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -298,7 +296,7 @@ This objection—that machines merely follow instructions—remains central to d
 ## The Dartmouth Conference and Early AI (1956–1970s) {.build}
 
 ::: {.prose}
-The confidence is remarkable: a two-month effort was expected to make serious progress on machine learning, natural language processing, and artificial neural networks. The timelines proved wildly optimistic; the research agenda proved remarkably durable. The early symbolic approach was later nicknamed "Good Old-Fashioned AI" by the philosopher John Haugeland [@haugeland_ai_very_idea].
+The early programs included the Logic Theorist (1956), which proved mathematical theorems; the General Problem Solver (1959), an attempt at reasoning about anything; and SHRDLU (1970), which followed typed English commands about a world of toy blocks. The confidence is remarkable: a two-month effort was expected to make serious progress on machine learning, natural language processing, and artificial neural networks. The timelines proved wildly optimistic; the research agenda proved remarkably durable. The early symbolic approach was later nicknamed "Good Old-Fashioned AI" by the philosopher John Haugeland [@haugeland_ai_very_idea].
 :::
 
 
@@ -310,39 +308,35 @@ The confidence is remarkable: a two-month effort was expected to make serious pr
 
 McCarthy, Minsky, Shannon, and Rochester coin “artificial intelligence” and predict rapid progress.
 
-**Early symbolic AI programs**:
+Early programs proved theorems and followed orders about toy blocks.
 
-- **Logic Theorist** (1956): Proved mathematical theorems
-- **General Problem Solver** (1959): Attempted domain-general reasoning
-- **SHRDLU** (1970): Natural language understanding in a blocks world
+**Core idea**: intelligence = manipulating symbols by rules. This is **symbolic AI**, later nicknamed “Good Old-Fashioned AI” (GOFAI).
 
-**Core idea**: Intelligence = manipulating symbols according to rules. This approach became known as “Good Old-Fashioned AI” (GOFAI) or Symbolic AI.
-
-## The AI Winters and Expert Systems {.smaller .build}
+## The AI Winters and Expert Systems {.build}
 
 ::: {.prose}
-Both "AI winters" — periods of funding collapse and disillusionment — followed the same pattern: narrow successes generated overconfident predictions about general capability; the predictions failed; funders withdrew. Every expert-system rule had to be hand-coded by extracting expertise from domain specialists, and the result was brittle — a rule base assembled from adult cases had no way of knowing it should not be applied to a six-year-old. The deeper problem is that human expertise is largely *tacit*: experts cannot fully articulate what they know.
+Both "AI winters" — periods of funding collapse and disillusionment — followed the same pattern: narrow successes generated overconfident predictions about general capability; the predictions failed; funders withdrew. The systems of the 1980s, such as MYCIN (medical diagnosis) and DENDRAL (chemistry), stored human expertise as if-then rules. Every rule had to be hand-coded by questioning specialists, and the result was brittle — a rule base assembled from adult cases had no way of knowing it should not be applied to a six-year-old. The deeper problem is that human expertise is largely *tacit*: experts cannot fully articulate what they know.
 :::
 
+![](diagrams/07/ai-winters.svg){.diagram width="84%" fig-alt="Timeline from 1956 to the present. Early optimism, 1956 to 1974, is followed by the first AI winter, 1974 to 1980. Expert systems boom from 1980 to 1987, followed by the second winter, 1987 to 1993. The machine learning era runs from 1993 onward. Landmarks: Dartmouth 1956, Deep Blue 1997, AlexNet 2012, ChatGPT 2022."}
 
-![](diagrams/07/ai-winters.svg){.diagram fig-alt="Timeline from 1956 to the present. Early optimism, 1956 to 1974, is followed by the first AI winter, 1974 to 1980. Expert systems boom from 1980 to 1987, followed by the second winter, 1987 to 1993. The machine learning era runs from 1993 onward. Landmarks: Dartmouth 1956, Deep Blue 1997, AlexNet 2012, ChatGPT 2022."}
+**Expert systems** (1980s) stored specialists’ knowledge as if-then rules, and failed wherever the rules ran out.
 
-**Expert Systems** (1980s): MYCIN (medical diagnosis), DENDRAL (chemistry). Encode human expertise as if-then rules.
+::: {.box .case}
+### It happened again: Watson for Oncology
 
-**Why they failed**: The “knowledge bottleneck”—extracting and encoding expertise proved impossibly labor-intensive. Systems were brittle and couldn't handle edge cases.
-
-**Lesson**: Narrow successes don't generalize. Overpromising leads to funding collapse.
+IBM's cancer adviser was trained on a few doctors' **made-up cases**, not real patients. Internal documents called some of its advice “unsafe and incorrect.” Hospitals dropped it [@ross_swetlitz_watson_2018].
+:::
 
 ::: {.book-only}
 ::: {.box .case}
-### Case Study: IBM Watson for Oncology (2012–2022)
+### More on Watson for Oncology (2012–2022)
 
-After Watson beat two human champions at *Jeopardy!* in 2011, IBM announced that the same technology would be turned on cancer. A University of Texas audit released in February 2017 found that MD Anderson had spent roughly \$62 million on its Watson project, that the system had never been integrated with the hospital's medical records, and that it had never been used on a patient. In July 2018, STAT News obtained internal IBM presentations showing that Watson for Oncology had produced "unsafe and incorrect" treatment recommendations [@ross_swetlitz_watson_2018]. The cause was instructive: it had been trained not on real patient records but on a small number of *hypothetical* cases written by a handful of specialists, so it reproduced their preferences and blind spots with the authority of a machine. IBM sold Watson Health in 2022.
+After Watson beat two human champions at *Jeopardy!* in 2011, IBM announced that the same technology would be turned on cancer. A University of Texas audit released in February 2017 found that MD Anderson had spent roughly \$62 million on its Watson project, that the system had never been integrated with the hospital's medical records, and that it had never been used on a patient. In July 2018, STAT News obtained the internal IBM presentations describing "unsafe and incorrect" recommendations. The cause was instructive: the hypothetical cases had been written by a handful of specialists, so the system reproduced their preferences and blind spots with the authority of a machine. IBM sold Watson Health in 2022.
 
 Watson for Oncology was not an expert system in the 1980s sense — it used modern statistical methods — but it failed in the 1980s way. What got encoded was not "all of oncology" but the tacit judgments of a few people in a few rooms. The knowledge bottleneck had been obscured, not overcome.
 :::
 :::
-
 
 ## Machine Learning—A Different Approach {.build}
 
@@ -445,74 +439,72 @@ A network of simple units ("neurons") in layers. Each unit adds up the numbers c
 ## Prediction and Classification Systems
 
 ::: {.prose}
-In 2016 ProPublica analyzed COMPAS, a commercial risk tool used in US pretrial and parole decisions, and reported that among defendants who did not go on to reoffend, Black defendants were labeled high risk at roughly twice the rate of white defendants (about 45% versus 23%) [@angwin_machine_bias_2016]. The vendor replied that COMPAS was equally *calibrated* for both groups, and later work showed that, given unequal base rates, no classifier can satisfy both criteria at once. The disagreement is about which definition of fairness a court should use.
+These systems raise worries that go together: bias (repeating historical discrimination), opacity ("black box" decisions), feedback loops (predictions that make themselves come true), and due process (how do you appeal an algorithm?). The part "When AI Decides About People," later in this chapter, takes them up in detail.
 :::
-
 
 AI systems increasingly make consequential decisions about people's lives.
 
-| **Domain** | **System** | **What It Predicts/Classifies** |
+| **Domain** | **System** | **What It Predicts** |
 |------------|---------------|---------------------------------|
-| Criminal justice | COMPAS | Recidivism risk (will they reoffend?) |
-| Finance | Credit scoring | Creditworthiness, loan default risk |
-| Employment | Résumé screeners | Job fit, interview likelihood |
-| Healthcare | Diagnostic AI | Disease probability, treatment recommendations |
-| Insurance | Risk models | Claim likelihood, premium pricing |
-| Social services | Eligibility systems | Benefit eligibility, fraud risk |
+| Criminal justice | COMPAS | Will this person be arrested again? |
+| Finance | Credit scoring | Will they repay a loan? |
+| Employment | Résumé screeners | Will they fit the job? |
+| Health care | Diagnostic AI | Do they have this disease? |
+| Insurance | Risk models | Will they file a claim? |
+| Social services | Eligibility systems | Do they qualify? Is it fraud? |
 
-**Common concerns**: Bias (reflecting historical discrimination), opacity (“black box” decisions), feedback loops (predictions become self-fulfilling), due process (how do you appeal an algorithm?).
+**Common concerns**: bias, “black box” decisions, predictions that make themselves come true, and no clear way to appeal.
 
 ## Recommendation Systems and Algorithmic Curation {.build}
 
 ![](../images/gen/07/rabbit-hole.png){.illus fig-alt="A figure at the mouth of a tunnel of video thumbnails spiralling away."}
 
-Systems that predict what you'll want to see, buy, or do.
+::: {.prose}
+Most real systems combine both methods with other signals. YouTube alone serves more than a billion hours of video a day, and its algorithm selects most of it.
+:::
 
-**Examples**: Netflix, YouTube, Amazon, Spotify, TikTok, social media feeds.
+Systems that predict what you'll want to see, buy, or do: Netflix, YouTube, Spotify, TikTok.
 
 **How they work**:
 
-- **Collaborative filtering**: People like you liked X, so you might too.
-- **Content-based filtering**: You liked X, so you might like similar Y.
-- **Hybrid approaches**: Combine multiple signals.
+- **Collaborative filtering**: people like you liked X, so you might too
+- **Content-based filtering**: you liked X, so you might like similar Y
 
-**Scale**: YouTube serves 1 billion+ hours of video daily; the algorithm selects most of it.
-
-**Concerns**: Filter bubbles and echo chambers, radicalization pipelines (“rabbit holes”), optimizing for engagement rather than well-being.
-
-**Key question**: Who is the algorithm serving—users or platforms?
-
-## Large Language Models and Generative AI {.dense}
-
-::: {.prose}
-The 2017 transformer architecture made training language models at previously impossible scales practical [@vaswani_attention]. Its central trick, *attention*, lets the network decide, for every word it processes, how much weight to give every other word in the passage. The model is then trained on one simple task — predict the next chunk of text — and everything else it appears to do is a side effect of getting very good at that.
-:::
-
-
-| **Year** | **Milestone** |
-|----------|--------------------------------------------------|
-| 2017 | Transformer architecture introduced (“Attention Is All You Need”) |
-| 2018 | GPT-1, BERT demonstrate transfer learning for language |
-| 2020 | GPT-3 shows emergent capabilities at scale |
-| 2022 | ChatGPT launches; DALL-E 2, Stable Diffusion for images |
-| 2023–24 | GPT-4, Claude, Gemini; multimodal models become standard |
-| 2025 | **Reasoning models**: capability starts scaling with thinking time at the moment of use, not just with training. Open-weight models close to within months of closed ones at a fraction of the cost |
-| 2026 | **Agents**: systems that operate software and act, rather than only answer. Release cycles compress to weeks; the most capable models ship in gated tiers |
-
-**Capabilities**: Conversation, coding, reasoning, creative writing, multimodal understanding, tool use.
-
-**Open question**: Are these systems intelligent, or are they sophisticated pattern matchers? Do they “understand” anything, or merely predict plausible next tokens?
+**Concerns**: filter bubbles, “rabbit holes,” and chasing engagement rather than well-being.
 
 ::: {.box .discussion}
 ### Discussion
 
-You have used one of these systems. Describe one moment it seemed to **understand** you—and then say what else could explain that moment.
+Who is the algorithm serving: **users** or **platforms**?
 :::
 
-## Two Changes Worth Naming {.smaller .build}
+## Large Language Models and Generative AI
+
+::: {.prose}
+The 2017 transformer architecture made training language models at previously impossible scales practical [@vaswani_attention]. Its central trick, *attention*, lets the network decide, for every word it processes, how much weight to give every other word in the passage. The model is then trained on one simple task — predict the next chunk of text — and everything else it appears to do is a side effect of getting very good at that. Since 2025, capability has also grown with *thinking time* at the moment of use, not just with training.
+:::
+
+| **Year** | **Milestone** |
+|----------|--------------------------------------------------|
+| 2017 | Transformer architecture (“Attention Is All You Need”) |
+| 2020 | GPT-3 writes convincing paragraphs |
+| 2022 | ChatGPT launches; image generators go public |
+| 2023–24 | GPT-4, Claude, Gemini; text, images, and sound together |
+| 2025 | **Reasoning models**: more thinking time, better answers |
+| 2026 | **Agents**: systems that act, rather than only answer |
+
+::: {.box .discussion}
+### Discussion
+
+Describe one moment when one of these systems seemed to **understand** you. What else could explain that moment?
+:::
+
+## Two Changes Worth Naming {.build}
 
 ::: {.prose}
 Toby Ord pointed out in 2025 that charts showcasing inference scaling almost always put compute on a *logarithmic* x-axis [@ord_inference_scaling_2025]. A line that looks reassuringly straight on such a chart is not linear growth: compute — and therefore cost, and therefore electricity — must rise *exponentially* to buy each constant increment of capability.
+
+The two changes below are easy to miss in the rush of product news. After the January 2025 release, Nvidia lost about \$600 billion in market value in a single trading day, the largest one-day loss in market history. In 2026 one lab kept a model to vetted partners because of its skill at finding software flaws, the White House asked another to release first to approved partners, and a federal export-control order briefly took a third model offline worldwide.
 :::
 
 ::: {.book-only}
@@ -529,47 +521,32 @@ Toby Ord pointed out in 2025 that charts showcasing inference scaling almost alw
 ::: {.box .note}
 ### 1. Capability stopped staying put
 
-In January 2025 a capable **open-weight** model—free to download and run—matched the leading closed systems at a small fraction of their cost. Nvidia lost roughly **\$600 billion** in market value in a single trading day, the largest one-day loss in market history. The assumption that frontier capability stays locked inside a few well-resourced labs no longer holds.
+In January 2025 a model **anyone could download** matched the leading closed systems at a small fraction of the cost. A few rich labs no longer hold the frontier alone.
 :::
 :::
 
 ::: {.column width="49%"}
 ::: {.box .alert}
-### 2. Capability started constraining release
+### 2. Capability started limiting release
 
-In 2026, holding systems back *because of what they could do* became routine. One lab kept a model to vetted partners over its ability to find and exploit software flaws; the White House asked another to release first to approved partners; a federal export-control order briefly forced a third model offline worldwide. By September, the leading labs were all shipping cyber-capable models in **two tiers**: a safeguarded public version and a gated one.
+In 2026, holding models back **because of what they could do** became routine. Leading labs now ship two versions: a guarded public one and a gated one.
 :::
 :::
 ::::
 
-These two pull in opposite directions—one disperses capability, the other tries to contain it. Both will matter when we reach questions of governance and risk.
+One change spreads capability. The other tries to contain it.
 
 ::: {.box .discussion}
 ### Discussion
 
-One of these forces disperses capability and the other tries to contain it. **Which one is winning right now**—and what would you look at to tell?
+**Which one is winning right now**, and what would you look at to tell?
 :::
-
 
 # Can Machines Think? Classical Philosophical Debates {#classical-debates}
 ::: {.prose}
 We have surveyed what AI systems *do*. Now a deeper question: what would it *mean* for a machine to be intelligent? The answer shapes whether current AI has achieved something remarkable or merely elaborate pattern matching, and whether AI systems could deserve moral consideration.
 :::
 
-
-## Transition: From History to Philosophy {.build}
-
-We've surveyed what AI systems *do*—from chess to self-driving cars to chatbots.
-
-Now: What would it *mean* for a machine to be intelligent?
-
-**Three major debates**:
-
-1. **Turing vs. Lovelace**: Can machines think at all?
-2. **Searle vs. Dennett**: Is behavioral equivalence enough for understanding?
-3. **Chalmers**: Can machines be conscious?
-
-These debates from the 20th century remain remarkably relevant as we grapple with increasingly capable AI systems.
 
 ## Turing's Proposal—The Imitation Game (1950)
 
@@ -637,7 +614,7 @@ Is behavioral equivalence sufficient for attributing thought?
 **Modern relevance**: Do LLMs “originate” anything, or do they merely recombine patterns from their training data in sophisticated ways?
 
 
-## Ada Lovelace: The First Computer Programmer
+## Ada Lovelace: The First Computer Programmer {.book-only}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -775,29 +752,28 @@ A thought experiment against “Strong AI”—the claim that a computer running
 
 **Modern application**: ChatGPT exhibits remarkably intelligent behavior. But does it *understand* anything? Searle would say no—it's manipulating symbols without grasping their meaning.
 
-## The Systems Reply (Dennett and Others) {.build}
+## Two Replies to Searle {.build}
 
 ::: {.box .pro}
 ### The Systems Reply
 
-1. The person in the room doesn't understand Chinese—granted.
-2. But the *system* (person + room + rulebook) might understand Chinese.
-3. Understanding is a property of the whole system, not its parts.
-4. Therefore, Searle's argument doesn't show that systems can't understand.
-
+1. The person in the room doesn't understand Chinese. Granted.
+2. But the *system* (person + room + rulebook) might.
+3. Understanding belongs to the whole system, not its parts.
+4. Therefore, Searle hasn't shown that systems can't understand.
 :::
 
-**Analogy**: Individual neurons don't understand anything either. Understanding emerges from the system.
+**Searle's counter**: let the person memorize the rules and do it all in their head. Still no understanding.
 
-**Searle's counter**: Let the person memorize the rules and do it all in their head — still no understanding.
+**Dennett's functionalism**: if something *functions* like a mind, it *is* a mind. Neurons don't understand anything either, and what it is made of (carbon or silicon) doesn't matter.
 
 ::: {.box .discussion}
 ### Discussion
 
-Where does understanding reside? In parts, or in systems? Can it “emerge”?
+Where does understanding live: in the parts, or in the whole?
 :::
 
-## Dennett's Functionalism {.build}
+## Dennett's Functionalism {.book-only}
 
 ::: {.box .pro}
 ### The Functionalist Argument
@@ -829,7 +805,7 @@ Read across the rows of the table and the disagreement turns out to be one disag
 
 **Unresolved question**: What *is* the relationship between syntax, semantics, and understanding? Neither side has conclusively established their position.
 
-## David Chalmers and Consciousness {.build}
+## David Chalmers and Consciousness {.book-only}
 
 ![](../images/gen/07/zombie-twins.png){.illus fig-alt="Two identical figures; one has a light glowing in its head, the other does not."}
 
@@ -845,7 +821,7 @@ Even a complete neuroscience of information processing wouldn't explain why ther
 
 **The zombie thought experiment**: We can conceive of a being physically and functionally identical to us—but with no inner experience. If this is conceivable, consciousness isn't reducible to function.
 
-## The Hard Problem and AI {.build}
+## The Hard Problem and AI {.book-only}
 
 ::: {.box .objection}
 ### The Zombie Argument (Simplified)
@@ -870,20 +846,6 @@ Does consciousness matter for AI ethics? If an AI acts as if it's suffering, doe
 The classical debates remain unresolved, but AI researchers and ethicists still need working definitions. Two contemporary approaches — Russell's rational agency view and Floridi's information-theoretic reframing — have proved especially influential.
 :::
 
-
-## Transition: From Philosophy to Practice {.build}
-
-The classical debates remain unresolved. Philosophers still disagree about:
-
-- Whether behavioral tests are sufficient for attributing thought
-- Whether syntax can give rise to semantics
-- Whether consciousness is functional or something more
-
-Meanwhile, AI researchers need *working definitions* to guide their work.
-
-**Shift in focus**: From “Can machines think?” to “What should we build, and how should we evaluate it?”
-
-Two influential modern approaches: Stuart Russell's agent-based view and Luciano Floridi's information-theoretic view.
 
 ## Russell & Norvig: AI as Rational Agency
 
@@ -934,26 +896,21 @@ The “standard model” builds machines that optimize fixed objectives. @russel
 You get exactly what you ask for, not what you want. “Maximize happiness” → stimulate pleasure centers. “Cure cancer” → eliminate humans.
 :::
 
-## Russell's Solution: Human Compatible AI {.smaller .build}
+## Russell's Solution: Human Compatible AI {.build}
 
 ![](../images/gen/07/off-switch.png){.illus fig-alt="A robot calmly hands a person its own power switch."}
 
 ::: {.box .pro}
 ### Three Principles for Beneficial Machines [@russell_human_compatible]
 
-1. **Altruism**: The machine's only objective is to maximize human preferences.
-2. **Humility**: The machine is initially uncertain about what those preferences are.
-3. **Learning**: The machine learns preferences by observing human behavior.
-
+1. **Altruism**: the machine's only goal is to satisfy human preferences.
+2. **Humility**: it starts out unsure what those preferences are.
+3. **Learning**: it learns them by watching what people do.
 :::
 
-**Key insight**: Uncertainty is a feature, not a bug. A machine that *knows* it doesn't fully understand human values will:
+**Key insight**: uncertainty is a feature, not a bug. A machine that knows it might be wrong will ask first, accept correction, and let itself be switched off.
 
-- Ask for clarification rather than act unilaterally
-- Allow itself to be corrected or switched off
-- Defer to humans in cases of uncertainty
-
-**Contrast**: A machine *certain* of its objective will resist shutdown—that would prevent goal achievement!
+**Contrast**: a machine *certain* of its goal will resist shutdown, because being off prevents success.
 
 ## The Value Alignment Problem {.build}
 
@@ -985,19 +942,19 @@ Can we ever fully specify human values? If not, what follows for AI development?
 ::: {.box .concept}
 ### A Provocative Reframing [@floridi_ethics_ai]
 
-AI systems aren't *intelligent* in the human sense—they are *successful agents* that achieve goals through different means than biological cognition.
+AI systems aren't *intelligent* in the human sense. They are *successful agents*: they get things done by other means.
 :::
 
-**Key distinction**:
+- **Intelligence**: understanding, meaning, consciousness
+- **Agency**: performing tasks, achieving goals, changing the world
 
-- **Intelligence** (human sense): Understanding, consciousness, meaning, semantic grasp.
-- **Agency**: Capacity to perform tasks, achieve goals, affect environments.
+**Analogy**: a dishwasher cleans dishes without “understanding” cleanliness.
 
-**Analogy**: A dishwasher cleans dishes without “understanding” cleanliness. A calculator does arithmetic without “understanding” mathematics. AI systems achieve agency through pattern matching, not comprehension.
+**Enveloping**: often we don't make the machine smarter. We reshape the world to suit it: barcodes, lane markings, scripted chats.
 
-**Implication**: Stop asking whether AI is “intelligent.” Ask what it can *do* and what that means for us.
+**So** stop asking whether AI is “intelligent.” Ask what it can *do*, and what that means for us.
 
-## Floridi: Enveloping—Adapting the World to AI {.smaller .build}
+## Floridi: Enveloping—Adapting the World to AI {.book-only}
 
 ![](../images/gen/07/warehouse-robot.png){.illus fig-alt="A wheeled robot follows a painted line between warehouse shelves."}
 
@@ -1018,7 +975,7 @@ Rather than making AI smarter, we often make the environment simpler and more pr
 
 **Implication**: “AI can do X” sometimes means “AI can do X in environments we've carefully prepared.”
 
-## Floridi: How AI Succeeds Differently Than Humans {.build}
+## Floridi: How AI Succeeds Differently Than Humans {.book-only}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1075,7 +1032,7 @@ Rather than making AI smarter, we often make the environment simpler and more pr
 
 **Key question**: If AI has agency but not intelligence, who is morally responsible for what it does?
 
-## Other Modern Views
+## Other Modern Views {.book-only}
 
 | **Theorist** | **Core Definition** | **Key Insight** |
 |----------|--------------------|------------------------------|
@@ -1091,21 +1048,21 @@ No consensus exists, but there's a movement away from human-likeness as the prim
 
 ## You Be the Judge: Does It Understand? {.build}
 
-A system holds a forty-minute conversation about a novel it was never explicitly taught. It picks up a joke, corrects itself, and asks a question nobody asked it to ask.
+A system talks with you for forty minutes about a novel. It gets a joke, corrects itself, and asks a question nobody told it to ask.
 
 ![](../images/gen/07/four-benches.png){.illus fig-alt="A judges' bench with four chairs and a gavel."}
 
-**Four benches. Each must rule, and each must state its test:**
+**Four judges. Each must rule:**
 
-- **Turing**: is there any behavioral question left that would separate it from a person?
-- **Searle**: is there anything here but symbol manipulation, and does the room understand Chinese?
-- **Dennett**: if it does everything understanding does, what is the leftover thing you are asking about?
-- **Floridi**: why assume it needs to understand at all in order to **act** on the world?
+- **Turing**: could any question still tell it apart from a person?
+- **Searle**: is there anything here but symbol shuffling?
+- **Dennett**: if it does all that understanding does, what is missing?
+- **Floridi**: why must it understand in order to **act**?
 
 ::: {.box .discussion}
 ### The tiebreaker
 
-Which bench's test could you **actually run** on a system in front of you tomorrow? A criterion nobody can apply is not doing the work you think it is.
+Whose test could you **actually run** on a system tomorrow?
 :::
 
 ## Comparing Definitions—What Counts as AI? {.build}
@@ -1124,13 +1081,264 @@ Which bench's test could you **actually run** on a system in front of you tomorr
 By the Turing Test, most current systems aren't AI. By agent-based definitions, almost all of them are. This matters for how we think about risks, benefits, and regulation.
 
 
+# When AI Decides About People {#fair-decisions}
+
+::: {.prose}
+Whatever we decide about machine minds, machines already help decide who gets a job interview, a loan, a hospital program, or bail. This part asks what it means for such a decision to be *biased*, why two careful people can look at the same numbers and disagree, and what anyone can do about it.
+:::
+
+## Same Résumé, Different Name {.build}
+
+Two résumés are identical. Only the **name** at the top differs. An AI system ranks how well each one fits a job.
+
+**Hands up**: will the name change the ranking?
+
+::: {.answer}
+### What researchers found in 2024
+
+- **White-associated names** were preferred in **85%** of tests
+- **Women's names** were preferred in only **11%**
+- Black men did worst: at a disadvantage in **up to 100%** of comparisons
+
+[@wilson_caliskan_2024]
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Nobody told the system to care about names. **Where did it learn to?**
+:::
+
+::: {.prose}
+Kyra Wilson and Aylin Caliskan ran more than 500 real résumés against 500 job descriptions in nine occupations, using openly available language models and changing only the names. The "up to" matters: the result varied by model and occupation. This was a laboratory audit, not a test of any particular company's product, but it reproduced a pattern that field studies of human recruiters have found for decades.
+:::
+
+## Three Things “Bias” Can Mean
+
+::::: {.cards}
+::: {.card}
+**Statistical bias**
+
+Off target in a consistent direction.
+
+*A scale that always reads two pounds heavy.*
+:::
+
+::: {.card .gold}
+**Social bias**
+
+Repeats an unfair pattern from the past.
+
+*A hiring tool trained on years of hiring mostly men.*
+:::
+
+::: {.card .red}
+**Moral bias**
+
+Treats someone unfairly, whether or not it is accurate.
+
+*Charging people more because it correctly predicts they are desperate.*
+:::
+:::::
+
+People often argue past each other because each has a **different one** in mind.
+
+::: {.box .discussion}
+### Discussion
+
+Can a system be perfectly **accurate** and still **unfair**? Give an example.
+:::
+
+## Where Bias Gets In {.build}
+
+::: {.steps .across}
+1. **Goal** We predict what is easy to measure, not what we care about
+2. **Data** The past is recorded, unfairness included
+3. **Design** One rule is applied to very different people
+4. **Use** Staff trust the score over their own eyes
+5. **Feedback** Today's decisions become tomorrow's data
+:::
+
+**Example**: police patrol one neighborhood more, so they record more arrests there, so the system sends more patrols there.
+
+::: {.answer}
+### Would deleting race from the data fix this?
+
+Usually not. Zip code, school, shopping, and even name can stand in for race. A stand-in like this is called a **proxy**.
+:::
+
+## COMPAS: What Reporters Found {.build}
+
+::: {.box .case}
+### Broward County, Florida
+
+Courts used a program called COMPAS to score how likely a person was to be arrested again. ProPublica compared the scores with what happened over two years [@angwin_machine_bias_2016].
+:::
+
+| **The score was wrong about…** | **Black defendants** | **White defendants** |
+|------------------------------------|:-----------:|:-----------:|
+| People **not** rearrested, but rated higher risk | **45%** | **23%** |
+| People who **were** rearrested, but rated low risk | **28%** | **48%** |
+
+The mistakes ran in **opposite directions**.
+
+::: {.box .discussion}
+### Discussion
+
+Which mistake is worse: jailing someone harmless, or releasing someone who is not? **Worse for whom?**
+:::
+
+::: {.prose}
+These percentages can be recomputed from the data ProPublica released, which covers just over 7,000 people. "Higher risk" means a score of medium or high. Notice what is really being predicted: not crime but *re-arrest*, which depends partly on where police look.
+:::
+
+## COMPAS: What the Company Answered {.build}
+
+Take only the people rated **higher risk**. How many were in fact rearrested?
+
+| **The score was right about…** | **Black defendants** | **White defendants** |
+|------------------------------------|:-----------:|:-----------:|
+| People rated higher risk who **were** rearrested | **63%** | **59%** |
+
+So a “higher risk” score means **roughly the same thing** whatever your race. The company says that is what fairness requires.
+
+::: {.answer}
+### So who is right about the numbers?
+
+**Both.** Every figure on these two slides comes from the same data. They disagree about what *fair* means:
+
+- **Equal mistakes**: harmless people of every race face the same chance of being wrongly flagged
+- **Equal meaning**: the same score signals the same risk for everyone
+:::
+
+## Why You Can't Have Both {.build}
+
+Imagine 100 people in each group. The score means the same thing for both.
+
+| **People** | **Group A** | **Group B** |
+|----------------------------------|:-----------:|:-----------:|
+| Will be rearrested | 50 | 20 |
+| Flagged as high risk | 50 | 20 |
+| Flagged, and rearrested | 30 of 50 (**60%**) | 12 of 20 (**60%**) |
+| Harmless, but flagged anyway | 20 of 50 (**40%**) | 8 of 80 (**10%**) |
+
+::: {.answer}
+### Can better engineering fix this?
+
+No. When the groups' rates differ and prediction is imperfect, no score can satisfy both ideas of fairness [@kleinberg_tradeoffs_2016; @chouldechova_fair_2017]. Someone has to choose, and that is an **ethical** choice.
+:::
+
+::: {.prose}
+The invented numbers are chosen so the arithmetic is easy to check. A flag is right 60% of the time in both groups, and it catches 60% of the people who will be rearrested in both groups. Even so, a harmless person in Group A is four times as likely to be flagged. The 50 and the 20 are not facts of nature, either: they may reflect past policing, poverty, or unequal treatment.
+:::
+
+## What Makes a Decision Discriminatory? {.build}
+
+:::: {.columns}
+::: {.column width="48%"}
+::: {.box .concept}
+### Disparate treatment
+
+Treating someone worse **because of** their group. Intent matters.
+:::
+:::
+
+::: {.column width="48%"}
+::: {.box .concept}
+### Disparate impact
+
+A neutral-looking rule that hits one group **harder**, without good reason [@griggs_1971]. Intent does not matter.
+:::
+:::
+::::
+
+**Why is it wrong?** Three answers:
+
+- **Consequences**: add up the harm the mistakes do, and who suffers it
+- **Kant**: a person deserves to be judged as an individual, with reasons they can question
+- **Rawls**: would you accept this rule if you did not know which group you would be in?
+
+::: {.prose}
+Algorithms rarely *intend* anything, so most cases against them rest on disparate impact. The Supreme Court recognized that idea in *Griggs v. Duke Power* (1971), and Congress wrote it into employment law in 1991. In April 2025 an executive order told federal agencies to stop pursuing such cases where they could. That changed who enforces the law, not the law itself: people can still sue.
+:::
+
+## Health Care: The Wrong Target {.build}
+
+::: {.box .case}
+### A program for the sickest patients
+
+A widely used hospital algorithm chose patients for extra care. It was told to predict each patient's future **cost** [@obermeyer_racial_bias_2019].
+:::
+
+It never looked at race, and it predicted cost well.
+
+::: {.answer}
+### What went wrong?
+
+Less money was being spent on Black patients with the **same illnesses**, so they looked healthier than they were. Choosing by *sickness* instead of cost would raise the Black share of those helped from **18% to 47%**.
+:::
+
+::: {.box .alert}
+### The lesson
+
+The error was not in the math. It was in the **question** the math was asked.
+:::
+
+## Hiring: *Mobley v. Workday* {.build}
+
+::: {.box .case}
+### Can you sue the software?
+
+Derek Mobley reports applying for more than 100 jobs through Workday's hiring software and being turned down every time. Mobley sued **Workday**, not the employers, for discrimination by race, age, and disability [@mobley_workday_2024].
+:::
+
+- **2024**: a federal judge let the case go forward, because a company that does the employer's screening can count as its **agent**
+- **Workday's answer**: its tools do not make the hiring decisions; employers do
+- **Now**: no ruling yet on whether anyone was discriminated against
+
+::: {.box .discussion}
+### Discussion
+
+If the tool is unfair, who should pay: the **maker**, the **employer**, or both?
+:::
+
+## What Can Be Done? {.build}
+
+| **Fix** | **What it helps** | **Where it falls short** |
+|-------------------|--------------------------|--------------------------------|
+| Delete race from the data | Little | Proxies remain |
+| Pick a better target | The hospital case | Someone has to notice |
+| Check results by group | Reveals the gap | Which kind of fairness? |
+| Explain and allow appeals | Catches single errors | Puts the work on the person harmed |
+| Don't use the tool | Avoids its errors | Human judges are biased too |
+
+**In law**: from January 2027, Colorado requires notice, a reason for a bad result, and a way to correct errors and ask for human review [@colorado_sb189_2026].
+
+::: {.prose}
+Colorado's first AI law, passed in 2024, would have required companies to guard against algorithmic discrimination. It was replaced in May 2026, before it was enforced, with a narrower law about telling people and letting them respond. The explanation must come within 30 days, and human review is owed only where it is "commercially reasonable." Litigation over the law was still being reported at the end of 2026.
+:::
+
+## You Be the Judge: The County's Risk Tool {.build}
+
+Your county wants a tool to advise judges on bail. The rearrest rates of two neighborhoods differ. **You must choose one:**
+
+- **Equal mistakes**: harmless people everywhere face the same risk of being held, but a score means different things by neighborhood
+- **Equal meaning**: a score means the same thing everywhere, but more harmless people from one neighborhood are held
+- **No tool**: judges decide alone, as they do now
+
+::: {.box .discussion}
+### Now explain it
+
+Someone was held and did nothing wrong. They come from the group your choice **disadvantages**. What do you say to them?
+:::
+
 # Why AI Definitions Matter: Implications and Ethics {#why-definitions-matter}
 ::: {.prose}
 We began by asking why it is hard to define artificial intelligence. The answer is that the definition does several jobs at once — scientific (what counts as an achievement?), philosophical (can machines have minds?), ethical (what moral status do AI systems have?), and political (what should we regulate?) — and changing it changes the answers.
 :::
 
 
-## Implications for AI Research {.build}
+## Implications for AI Research {.book-only}
 
 How we define AI shapes what researchers try to build:
 
@@ -1147,61 +1355,58 @@ How we define AI shapes what researchers try to build:
 What *should* the goal of AI research be? Human-like intelligence? Useful capabilities? Something else entirely?
 :::
 
-## Implications for AI Ethics and Safety {.smaller .build}
+## Implications for AI Ethics and Safety {.build}
 
-| **If AI is...** | **Then key ethical concerns are...** |
+| **If AI is…** | **Then the main ethical worries are…** |
 |------------------|------------------------------------------|
-| A tool | Misuse by humans, bias in design, job displacement, accountability |
-| A rational agent | Alignment with human values, control problems, unintended consequences |
-| Potentially conscious | Moral status, rights, preventing suffering, exploitation |
-| “Just software” | Only human responsibility matters; no special AI ethics needed |
+| A tool | Misuse, bias, job loss, accountability |
+| An agent | Misaligned goals, loss of control |
+| Possibly conscious | Moral status, rights, suffering |
+| “Just software” | Only the people behind it are responsible |
 
-**Examples**:
-
-- If COMPAS is “just software,” only its human designers bear responsibility.
-- If a self-driving car is an “agent,” who is responsible when it crashes?
-- If an LLM might be conscious, do we owe it moral consideration?
-
-How we define AI shapes how we regulate it, deploy it, and hold people accountable for its effects.
+**Try it on COMPAS**: if it is “just software,” its makers and users answer for every wrong score. If it is an “agent,” they will be tempted to blame the machine.
 
 ::: {.box .discussion}
 ### Discussion
 
-Of everything we have covered today, which **one** disagreement would you most want settled before the next capable system ships?
+Of everything today, which **one** disagreement would you most want settled before the next capable system ships?
 :::
 
 ## Key Concepts (1 of 2)
 
 **Ada Lovelace (1815–1852)**
-:   argued machines can only do what they are programmed to do—they cannot *originate* anything. The earliest formal objection to machine intelligence.
+:   argued machines can only do what we order them to do; they cannot *originate* anything.
 
 **Alan Turing (1912–1954)**
-:   proposed the *Turing Test*: if a machine is indistinguishable from a human in conversation, call it intelligent—sidestepping whether machines “really” think.
+:   proposed the *Turing Test*: if a machine cannot be told from a human in conversation, call it intelligent.
 
 **John Searle**
-:   proposed the *Chinese Room*: a system can pass the Turing Test by following rules without genuine understanding. Syntax is not semantics.
+:   proposed the *Chinese Room*: a system can pass the Turing Test by following rules without understanding. Syntax is not semantics.
 
-**Narrow AI**
-:   excels at specific tasks; **general AI (AGI)** would match human flexibility across all domains. Most real systems are narrow.
+**Weak and strong AI**
+:   weak AI simulates a mind; strong AI would have one. **Narrow** AI does specific tasks; **general** AI (AGI) would do any.
+
+**Symbolic and connectionist AI**
+:   symbolic AI follows explicit rules; connectionist AI (neural networks) learns patterns from data.
+
+**Tesler's Theorem**
+:   “AI is whatever hasn't been done yet.” Once a machine can do it, we stop calling it AI.
 
 ## Key Concepts (2 of 2)
 
-**Weak AI**
-:   simulates intelligent behavior without possessing a mind; **strong AI** would have genuine mental states—a distinction with implications for moral status.
+**Proxy**
+:   a measurement that stands in for something else, such as zip code for race or cost for sickness.
 
-**Symbolic AI (GOFAI)**
-:   represents knowledge as explicit rules and logic; **connectionist AI** (neural networks) learns patterns from data—the dominant paradigm today.
+**Disparate treatment and disparate impact**
+:   treating someone worse *because of* their group, versus a neutral-looking rule that *falls harder* on one group.
 
-**Tesler's Theorem / moving goalposts**
-:   “AI is whatever hasn't been done yet.” Once a capability is achieved, it gets reclassified as mere computation.
+**Equal mistakes and equal meaning**
+:   two ideas of a fair score. When groups' rates differ, no imperfect score can satisfy both.
 
-**Dartmouth Conference (1956)**
-:   is where McCarthy, Minsky, and others named and launched “artificial intelligence”—with optimistic timelines that proved wildly premature.
+::: {.box .case}
+### Practice case for Essay 2
 
-::: {.box .discussion}
-### Discussion
-
-How would *you* define artificial intelligence—and does your definition commit you to any position on Lovelace, Turing, or Searle?
+A college uses a program to flag students “at risk of failing.” It is equally accurate for first-generation students and everyone else, but it wrongly flags first-generation students **twice as often**. The college says an extra advising call harms no one. **Is the program fair?** Defend your answer, and reply to the best objection.
 :::
 
 ## Image Credits

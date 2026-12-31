@@ -49,6 +49,7 @@ const W = 1280, H = 720, SAFE_BOTTOM = 28, SAFE_RIGHT = 40, TIGHT = 12;
     await page.evaluate(() => document.fonts.ready);
     // measure and photograph each slide fully built: hidden steps still need room
     await page.addStyleTag({ content: '.reveal .fragment { opacity: 1 !important; visibility: visible !important; }' });
+    await page.evaluate(() => document.querySelectorAll('details.answer').forEach(d => { d.open = true; }));
     const n = await page.evaluate(() => Reveal.getSlides().length);
     const rows = [];
     for (let i = 0; i < n; i++) {
@@ -56,6 +57,7 @@ const W = 1280, H = 720, SAFE_BOTTOM = 28, SAFE_RIGHT = 40, TIGHT = 12;
         const s = Reveal.getSlides()[i];
         const idx = Reveal.getIndices(s);
         Reveal.slide(idx.h, idx.v);
+        s.querySelectorAll('details.answer').forEach(d => { d.open = true; });
         const top = s.getBoundingClientRect().top, left = s.getBoundingClientRect().left;
         let bottom = 0, right = 0, culprit = '';
         for (const el of s.querySelectorAll('*')) {

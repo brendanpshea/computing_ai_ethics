@@ -333,6 +333,12 @@
 | **Racial Bias in Facial Recognition** | Facial recognition systems have higher error rates on darker skin tones; documented for major providers. |
 | **Data Poisoning** | Intentionally corrupting training data to influence system behavior; security vulnerability. |
 | **Adversarial Examples** | Slightly modified inputs fooling AI systems while imperceptible to humans; raises robustness concerns. |
+| **Proxy** | A measurement that stands in for something else, such as zip code for race or cost for sickness; the reason deleting race from data rarely removes bias. |
+| **Statistical, Social, and Moral Bias** | Three meanings of "bias": consistently off target; repeating an unfair pattern from the past; treating someone unfairly whether or not the prediction is accurate. |
+| **Disparate Treatment** | Treating someone worse because of their group; intent matters. |
+| **Disparate Impact** | A neutral-looking rule that falls harder on one group without good reason; intent does not matter (*Griggs v. Duke Power*, 1971). |
+| **Equal Mistakes vs. Equal Meaning** | Two ideas of a fair score: harmless people in every group face the same chance of being wrongly flagged, or the same score signals the same risk for everyone. When groups' rates differ, no imperfect score can satisfy both. |
+| ***Mobley v. Workday*** | Lawsuit (filed 2023) asking whether the maker of hiring software can be liable for discrimination as the employer's agent; undecided at the end of 2026. |
 
 ## Chapter 8: AI and the Future of Human Labor
 
@@ -394,4 +400,7 @@
 | **Creative Work** | Art, writing, design, research; Arendt's paradigm case of meaningful work; increasingly threatened by generative AI. |
 | **Originality** | Capacity to create something new; questioned in age of AI trained on existing works. |
 | **Voice** | Distinctive style and perspective; what generative AI cannot replicate but can simulate. |
-
+| **AI Agent** | A system given a goal that chooses its own steps and uses tools to carry them out, rather than only answering. |
+| **Responsibility Gap** | (Matthias, 2004) the worry that when a machine acts unpredictably, no person had enough control or foresight to be blamed. |
+| **Prompt Injection** | Hiding instructions in text an AI will read, so that it obeys a stranger instead of its user. |
+| **Apprentice Argument** | If AI does the easy work through which beginners learn, and firms stop hiring beginners, no one trains the next experts. |

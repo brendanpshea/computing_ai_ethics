@@ -1,6 +1,7 @@
 # Lecture edit plan, Spring 2027
 
-Status: **proposed, not yet written.** Dates and figures marked † come from web
+Status: **approved Dec. 31, 2026.** Lectures 7 and 8 are written; the rest are
+next. Dates and figures marked † come from web
 summaries read on Dec. 31, 2026, and get checked against the original source
 when the slide is written.
 
@@ -152,6 +153,22 @@ biographies and can stay there. These should move onto a slide:
 | 12 | 1954 comic-book hearings | Quiz question 5 tests it |
 
 Each replaces weaker text on an existing slide, so counts do not change.
+
+## Click to reveal, and trimming busy slides
+
+Lectures 7 and 8 now have 12 click-to-reveal answers, and their busiest slides
+are trimmed. For the other lectures, do both as each one is edited:
+
+| Lecture | Slides over 110 words | Start with |
+|---|---|---|
+| 10 | 18 | 2026: The Warning Shots; Biosecurity Governance; Where Do You Stand |
+| 11 | 14 | Three Theories of Moral Status; Darling's "New Breed"; Acting Under Uncertainty |
+| 1 | 8 | The long quotations (Mill, Luther, Orwell, Plato) |
+| 3, 5, 6 | 6 each | Trust and Safety Queue; Bitcoin; Attorney General's Options |
+| 2, 4, 9, 12 | 2–3 each | Australia; AI Copyright Wars; Environmental Statistics; Nguyen |
+
+Good places for a reveal: how a court ruled, what a study found, and the reply
+to an argument.
 
 ## Essays
 

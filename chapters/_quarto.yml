@@ -51,6 +51,7 @@ format:
   html:
     theme: [cosmo, theme/book.scss, theme/components.scss]
     include-before-body: theme/skip-link.html
+    include-after-body: theme/print-answers.html
     toc: true
     toc-depth: 2
     toc-title: "In this chapter"

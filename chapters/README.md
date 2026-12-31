@@ -120,6 +120,28 @@ then the question about it. Leave it off reference slides (tables of terms,
 profiles, Key Concepts) that students should see whole. For finer control,
 Quarto's own `::: {.incremental}` and `. . .` pauses still work.
 
+### Click to reveal
+
+Put an answer, a result or a surprise behind a bar the reader opens:
+
+```markdown
+::: {.answer}
+### What did the researchers find?
+
+White-associated names were preferred in 85% of tests.
+:::
+```
+
+It opens with a click, with the keyboard, or by advancing the slide, and it
+works on the chapter page too. It always prints open. Use it when students
+should commit to a guess first; never hide something they need in order to
+follow the slide.
+
+### Leaving a section out of the deck
+
+`## Title {.book-only}` keeps a whole section on the chapter page and drops it
+from the slides.
+
 ### Density
 
 reveal.js has a fixed canvas: an overfull slide runs off the bottom. In order

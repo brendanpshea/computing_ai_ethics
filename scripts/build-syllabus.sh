@@ -23,11 +23,11 @@ pandoc "$SRC" \
   --toc --toc-depth=2 \
   --metadata title="Syllabus | PHIL 1150 Computing & AI Ethics | $TERM_NAME" \
   --metadata maintitle="Computing & AI Ethics" \
-  --metadata subtitle="PHIL 1150 · $TERM_NAME · Rochester Community and Technical College" \
+  --metadata subtitle="PHIL 1150-71 · $TERM_NAME · Rochester Community and Technical College" \
   --metadata eyebrow="Course Syllabus" \
   --metadata author="Brendan Shea, PhD" \
   --metadata lang="en" \
-  --metadata description="Syllabus for PHIL 1150 Computing and AI Ethics, $TERM_NAME: grading, proctoring requirements, policies, and the week-by-week course calendar." \
+  --metadata description="Syllabus for PHIL 1150-71 Computing and AI Ethics, $TERM_NAME: grading, proctoring requirements, policies, and the week-by-week course calendar." \
   -o "$OUT"
 
 echo "built $OUT ($(wc -c < "$OUT") bytes)"

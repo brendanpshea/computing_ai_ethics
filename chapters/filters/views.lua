@@ -14,6 +14,9 @@
 --       ## Title {.build} the slide is revealed one step per click (see below).
 --       {.book-only}      (div or span) dropped from the slide view, without
 --                         becoming notes (figures, long tables, asides).
+--       ## Title {.book-only}  the whole section is dropped from the deck.
+--       ::: {.answer}     click-to-reveal: a <details> whose `### Title` is the
+--                         prompt. In the deck the next step also opens it.
 
 local function read(path)
   local f = io.open(path, "r")
@@ -85,6 +88,25 @@ local function part(h)
   return nil
 end
 
+-- Click to reveal. <details> works with a mouse, a keyboard, a screen reader
+-- and no JavaScript; theme/a11y-slides.html ties it to the deck's steps and
+-- opens it for printing.
+local function answer(div)
+  local first = div.content[1]
+  local title = "Reveal the answer"
+  if first and first.t == "Header" then
+    title = pandoc.utils.stringify(first.content)
+    div.content:remove(1)
+  end
+  title = title:gsub("&", "&amp;"):gsub("<", "&lt;")
+  local cls = is_slides and "answer fragment custom" or "answer"
+  local out = pandoc.List({ pandoc.RawBlock("html",
+    '<details class="' .. cls .. '"><summary>' .. title .. "</summary>") })
+  out:insert(pandoc.Div(div.content, pandoc.Attr("", { "answer-body" })))
+  out:insert(pandoc.RawBlock("html", "</details>"))
+  return out
+end
+
 local function view(el)
   if el.classes:includes("slide-only") and not is_slides then return {} end
   if el.classes:includes("book-only") and is_slides then return {} end
@@ -92,6 +114,7 @@ local function view(el)
     el.classes = pandoc.List({ "notes" })
     return el
   end
+  if el.t == "Div" and el.classes:includes("answer") then return answer(el) end
   if el.t == "Div" then return box_title(el) end
   return nil
 end
@@ -130,6 +153,10 @@ local function step(b, first)
   if b.t == "BulletList" or b.t == "OrderedList" then
     return pandoc.Div({ b }, pandoc.Attr("", { "incremental" }))
   end
+  if b.t == "Div" and b.classes:includes("answer") then
+    -- one step shows the closed prompt, the next opens it
+    return pandoc.Div({ b }, pandoc.Attr("", { "fragment" }))
+  end
   if b.t == "Div" then
     b.classes:insert("fragment")
     return b
@@ -140,8 +167,14 @@ end
 local function lead_in(doc)
   if not is_slides then return nil end
   local out, seen, building, first = pandoc.List(), false, false, true
+  local dropping = false   -- inside a `## Title {.book-only}` section
   for _, b in ipairs(doc.blocks) do
-    if b.t == "Header" then
+    if b.t == "Header" and b.level <= 2 then
+      dropping = b.classes:includes("book-only")
+    end
+    if dropping then
+      -- not in the deck
+    elseif b.t == "Header" then
       seen = true
       if b.level <= 2 then
         building, first = b.classes:includes("build"), true
