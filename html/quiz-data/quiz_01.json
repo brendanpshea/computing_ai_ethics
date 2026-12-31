@@ -98,16 +98,16 @@
     },
     {
       "id": "ch01-q08",
-      "question": "George Orwell — author of Animal Farm (1945) and Nineteen Eighty-Four (1949) — was born with what name?",
+      "question": "An architect designs a building with stairs and no ramp, meaning no harm. Which view of technology says that the design still favors some people over others?",
       "options": [
-        "George Arthur Orwell",
-        "Eric Arthur Blair",
-        "Arthur George Prescott",
-        "Eric George Huxley"
+        "Neutral tool: values lie only in the people who use a thing",
+        "Built-in politics: a design can favor some people whatever its maker intended",
+        "Technological progress: newer designs are always fairer",
+        "Amplification: technology only strengthens what people already want"
       ],
       "correct": 1,
-      "explanation": "George Orwell was born Eric Arthur Blair in British India in 1903. He took the pen name 'George Orwell' as an adult. His novels, written under that name, introduced coinages — 'doublethink,' 'memory hole,' 'Big Brother,' 'Newspeak,' 'thoughtcrime' — that have entered the English language as permanent vocabulary for describing political manipulation and propaganda.",
-      "section": "mass-media"
+      "explanation": "Langdon Winner argued that artifacts can have politics even when nobody planned it. On the neutral-tool view, defended by Joseph Pitt, only people hold values. On a third view, Peter-Paul Verbeek's mediation, technology also changes what its users see, want, and feel responsible for.",
+      "section": "printing"
     },
     {
       "id": "ch01-q09",

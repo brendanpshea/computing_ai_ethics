@@ -698,6 +698,52 @@ Printing *did* democratize knowledge and enable new forms of intellectual commun
 Does the printing press bear **responsibility** for the witch trials—or is it just a tool? (The same press enabled the Scientific Revolution *and* mass propaganda.)
 :::
 
+## Just a Tool? {.build}
+
+Did the press *cause* the witch trials, or only print them? Philosophers disagree about what a technology is:
+
+::: {.cards}
+::: {.card .blue}
+**Neutral tool**
+
+Things hold no values. **People** do. Blame the authors and the printers. [@pitt_guns_2014]
+:::
+::: {.card .gold}
+**Built-in politics**
+
+**Design** favors some people. A press is costly and easy to find, so rulers can license it. [@winner_artifacts_1980]
+:::
+::: {.card .green}
+**Mediation**
+
+Tools **change us**. Once people own books, “read it and judge for yourself” seems natural. [@verbeek_moralizing_2011]
+:::
+:::
+
+::: {.answer}
+### Doesn't technology just amplify what people already want?
+
+Only in part. Luther wanted **reform**. He did not want a century of religious war. The press also changed **what people wanted**.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Which view best fits **your phone**?
+:::
+
+::: {.prose}
+The printing press examples here are ours. Each applies a philosopher's general view to a case they were not writing about.
+
+The first view is the one most people start with: “guns don't kill people, people do.” Joseph Pitt is one of its few defenders among philosophers of technology. Most of his colleagues think that a design always makes some actions easier and others harder, and that this is already a way of favoring something [@sep_technology].
+
+Langdon Winner argued that artifacts can have politics, even when nobody planned it. One of his examples comes from the disability rights movement of the 1970s, which pointed out how many buses, buildings, and sidewalks shut people out of public life. He thought this came “more from long-standing neglect than from anyone's active intention” [@winner_artifacts_1980]. The architect who draws stairs and no ramp may mean no harm, and the stairs still keep some people out. (Winner's best-known example, bridges on Long Island supposedly built too low for buses, is disputed by historians [@joerges_1999]. The argument does not depend on it.)
+
+Peter-Paul Verbeek, building on Don Ihde, goes further. If a tool changes what we see and what we feel responsible for, then our intentions are not fixed before we pick it up. His example is the ultrasound scan. It does more than show parents a picture: by revealing a possible condition before birth, it can put a decision in front of them that earlier parents never faced [@verbeek_ultrasound_2008].
+
+Two other views are worth knowing. Jacques Ellul feared that technology as a whole had escaped our control and follows its own logic of efficiency. And some philosophers say that things which act in the world can count as agents, a claim that sounds odd for a printing press and less odd for the AI systems in Lectures 7 and 8.
+:::
+
 ## The Pattern Repeats {.build}
 
 | **Feature** | **Writing** | **Printing** |
@@ -712,12 +758,12 @@ Does the printing press bear **responsibility** for the witch trials—or is it 
 ::: {.box .example}
 ### Emerging Insight
 
-The technology **amplifies human intentions**—both good and bad. The question is always: **Who controls it, and for what ends?**
+Both brought results that **nobody intended**. So ask two questions: **who controls it**, and **what does it change** about the people who use it?
 :::
 
 # Revolution 3: Distance Communication {#distance}
 ::: {.prose}
-The telegraph was, by the standards of its time, magic: news that had traveled at the speed of a rider or a ship now arrived in seconds. The journalist Tom Standage calls it “the Victorian Internet” [@standage_victorian_internet]. Two thinkers, @mill1859liberty and Karl Marx [@marx_capital], read these technologies in sharply contrasting ways: Mill saw a neutral tool enabling individual liberty, while Marx argued that technology serves whoever controls it.
+The telegraph was, by the standards of its time, magic: news that had traveled at the speed of a rider or a ship now arrived in seconds. The journalist Tom Standage calls it “the Victorian Internet” [@standage_victorian_internet]. Two thinkers of the time, @mill1859liberty and Karl Marx [@marx_capital], give us contrasting questions to ask about it. Mill leads us to ask whether anyone is being silenced. Marx leads us to ask who owns the wires.
 :::
 
 ## Revolution 3: The Technologies of the Long 19th Century {.build}
@@ -850,7 +896,7 @@ Mill was a child prodigy, educated by his father. Marx lived in poverty in Londo
 ::: {.box .example}
 ### Why Their Debate Matters
 
-**Technology and power**: is technology neutral, or does it serve whoever owns it?
+**Technology and power**: do new channels make us freer, or do they serve whoever owns them?
 :::
 
 **Caution**: Mill and Marx never debated the telegraph. We use their ideas as lenses.
@@ -896,7 +942,7 @@ Who owns today's media—and does that shape the message?
 - Technology enables **individual liberty**
 - Open contest of ideas (later called the “marketplace of ideas”)
 - Truth emerges, slowly, from **free discussion**
-- Technology is a **neutral tool**
+- *Our reading*: more channels, **more debate**
 :::
 
 :::
@@ -917,7 +963,7 @@ Who owns today's media—and does that shape the message?
 ::::
 
 ::: {.spectrum}
-[**Mill**: Technology is neutral]{.pole} [Same technology, different analyses]{.here} [**Marx**: Technology reflects power]{.pole}
+[**Mill**: Is anyone silenced?]{.pole} [Same technology, different questions]{.here} [**Marx**: Who owns it?]{.pole}
 :::
 
 ## Quote: John Stuart Mill, *On Liberty* (1859) {.build}
@@ -979,7 +1025,7 @@ You do not need to be a Marxist to find this argument troubling. Most major medi
 Is Marx right that whoever **owns the technology** controls the message—or can you think of counterexamples?
 :::
 
-## Social Consequences of Distance Communication {.build}
+## Social Consequences of Distance Communication {.book-only}
 
 :::: {.columns}
 ::: {.column width="48%"}
@@ -1365,7 +1411,7 @@ By 2013 the optimism had faded. Several uprisings devolved into civil wars, and 
 
 # Conclusion: Patterns and Lessons {#patterns}
 ::: {.prose}
-The most important lesson may be about technology and power. Technology is not a neutral tool societies simply pick up and use; its effects are shaped by who controls it, who has access to it, and what system it operates within. “Is this technology good or bad?” is usually the wrong question. The right ones are who controls it, who benefits, who bears the costs, and what governance could make the distribution of benefits more just.
+The most important lesson may be about technology and power. Technology is not a neutral tool societies simply pick up and use; its effects are shaped by who controls it, by what its design makes easy or hard, and by how it changes the people who use it. “Is this technology good or bad?” is usually the wrong question. Better ones ask who controls it, who benefits, who bears the costs, and what kind of people it encourages us to be. A tool that can act on its own raises a further question, and the lectures on AI take it up.
 :::
 
 ## Patterns Across the Revolutions
@@ -1382,13 +1428,20 @@ The table also frames the topics ahead. Free speech, intellectual property, priv
 | Mass Media | Radio, TV | — | Orwell, Arendt | Information vs. Control |
 | The Web | Internet, platforms | Early utopians | (Us?) | Liberation vs. Surveillance |
 
-::: {.box .note}
-### Recurring Themes
+Each promised **liberation**. Each also brought **new forms of control**.
 
-- Each revolution promised **liberation and democratization**
-- Each enabled **new forms of control and manipulation**
-- The optimists and pessimists were **both partially right**
-- The question is always: **Who controls the technology, and for what ends?**
+::: {.box .note}
+### Three questions to ask about any technology
+
+1. Who **controls** it, and for what ends?
+2. What does its **design** make easy or hard?
+3. How does it **change us**?
+:::
+
+**New with AI**: what if the tool can **act on its own**?
+
+::: {.prose}
+The optimists and the pessimists were both partly right. The first question comes from Marx, Orwell, and Arendt. The second is Winner's. The third is Verbeek's, and it is also the question Socrates asked about writing.
 :::
 
 ## You Be the Judge: The Phone Ban
@@ -1426,12 +1479,15 @@ Which thinker would **change their mind** after seeing the last twenty years of 
 :   embraced the printing press as a tool for mass reform; **Erasmus** feared an unfiltered flood of bad ideas. Both turned out to be right.
 
 **Mill**
-:   saw telegraph-era communication as aligned with free markets and progress; **Marx** analyzed how communication infrastructure reflects and reinforces ownership and class power.
+:   argued that truth depends on free and open debate, so new channels can help if no one is silenced; **Marx** analyzed how communication infrastructure reflects and reinforces ownership and class power.
 
 ## Key Concepts (2 of 2)
 
 **Orwell**
 :   (*Nineteen Eighty-Four*) and **Arendt** (*Origins of Totalitarianism*) warned that mass media could become instruments of propaganda and totalitarian control.
+
+**Technology as neutral tool, built-in politics, or mediation**
+:   three views of what technology is: values lie only in the *users* (Pitt), partly in the *design* (Winner), or in how technology *changes* its users (Verbeek).
 
 **Disintermediation**
 :   is the removal of gatekeepers promised by every IT revolution; **reintermediation** is the new gatekeepers—platforms, telecoms, states—that reliably replace them.

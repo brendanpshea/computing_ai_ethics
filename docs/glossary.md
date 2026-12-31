@@ -24,6 +24,9 @@
 | **Normative Ethics** | Branch of philosophy concerned with how we *ought* to act; contrasts with descriptive ethics (what people believe) and metaethics (nature of morality itself). |
 | **Five IT Revolutions** | Writing, Printing Press, Distance Communication, Mass Media, and the Web—each promised liberation while enabling new forms of control. |
 | **Liberation-Control Cycle** | Pattern where each new IT technology promises liberation but paradoxically enables novel forms of control by those who command it. |
+| **Neutral-Tool View** | The view that artifacts hold no values and only their users do; defended by Joseph Pitt, rejected by most philosophers of technology. |
+| **Built-In Politics** | Langdon Winner's view that a design can favor some people or kinds of power, whatever its maker intended. |
+| **Technological Mediation** | Peter-Paul Verbeek's view, building on Don Ihde, that technology changes what we see, want, and feel responsible for. |
 
 ## Chapter 2: Virtue Ethics and Modern Technology
 

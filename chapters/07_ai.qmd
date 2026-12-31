@@ -1370,10 +1370,14 @@ What *should* the goal of AI research be? Human-like intelligence? Useful capabi
 
 **Try it on COMPAS**: if it is “just software,” its makers and users answer for every wrong score. If it is an “agent,” they will be tempted to blame the machine.
 
+::: {.prose}
+Philosophers argued about this before large language models. Bruno Latour held that anything that makes a difference to what happens is an actor, whether or not it is a person. Floridi and J. W. Sanders argued that some artificial systems can be moral agents without having minds, because they act, respond, and adapt [@floridi_sanders_2004]. Sven Nyholm disagrees: a self-driving car acts, but under the supervision and authority of people, so the responsibility remains with them [@nyholm_2018]. Notice that “technology is not neutral” and “technology is an agent” are different claims. COMPAS can carry a bias in its design without being an agent at all.
+:::
+
 ::: {.box .discussion}
 ### Discussion
 
-Of everything today, which **one** disagreement would you most want settled before the next capable system ships?
+Lecture 1 had three views of technology: **neutral tool**, **built-in politics**, and **mediation**. Which ones still work for a system that can **act on its own**?
 :::
 
 ## Key Concepts (1 of 2)
