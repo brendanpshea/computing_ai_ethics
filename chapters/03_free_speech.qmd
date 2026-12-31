@@ -34,10 +34,10 @@ Hands up for each one. **Commit** — no hedging, no phones.
 How many of the four did you mark illegal? Keep your number — we will see who was closest.
 :::
 
-## The Answer: One of Four, and Not the One You Think {.build}
+## The Answer: Only One for Sure {.build}
 
 ::: {.prose}
-*Alvarez* struck down the Stolen Valor Act. *Schenck* itself upheld the conviction of a man for circulating leaflets urging resistance to the draft.
+No constitutional rule turns on crowded theaters. Someone who falsely shouts “fire” and starts a panic could still be charged under ordinary laws, such as those against disorderly conduct. *Alvarez* struck down the Stolen Valor Act. *Schenck* itself upheld the conviction of a man for circulating leaflets urging resistance to the draft.
 :::
 
 | **Speech** | **Status in U.S. law** |
@@ -45,7 +45,7 @@ How many of the four did you mark illegal? Keep your number — we will see who 
 | Burning a flag in protest | **Protected**: *Texas v. Johnson* (1989) |
 | A true threat against a named person | **Not protected** if the speaker was at least reckless (*Counterman v. Colorado*, 2023) |
 | Lying about military honors | **Protected**: *US v. Alvarez* (2012) |
-| “Shouting fire in a crowded theater” | **Not a legal test at all** |
+| “Shouting fire in a crowded theater” | **Not a legal test**, but a false alarm can still bring charges |
 
 ::: {.answer}
 ### Where does the “crowded theater” line come from?
@@ -109,24 +109,32 @@ Liberalism here is a broad family of philosophies, not an American partisan labe
 
 **Key insight**: The threat isn't just government
 
-- **Social tyranny**: “The tyranny of prevailing opinion and feeling”
+- **Social tyranny**: “the tyranny of the prevailing opinion and feeling”
 - Majority opinion can crush dissent without any law
+
+**Radical for his time**: backed votes for women and workers' rights
 
 :::
 
 ::: {.column width="32%"}
+::: {.slide-only}
+![](../images/john_stuart_mill.jpg){.photo width="80%" fig-alt="Studio portrait photograph of an older John Stuart Mill, balding with long side-whiskers, in a dark coat."}
 
+[Mill (1806–1873), c. 1870. Public domain.]{.credit}
+:::
+
+::: {.book-only}
 ::: {.box .note}
 ### John Stuart Mill (1806–1873)
 
 British philosopher, economist, MP. Radical for his time: supported women's suffrage, workers' rights, and extensive free speech protections.
 :::
-
+:::
 :::
 
 ::::
 
-## John Stuart Mill: Champion of Liberty
+## John Stuart Mill: Champion of Liberty {.book-only}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -155,7 +163,7 @@ British philosopher, economist, MP. Radical for his time: supported women's suff
 ## The Harm Principle {.build}
 
 ::: {.prose}
-Applied to speech, the harm principle creates a strong presumption in favor of expression. Offense, disgust, and moral disapproval do not by themselves count as harms — a deliberately demanding standard, in which the burden of proof lies with whoever would restrict speech.
+The harm principle covers everything people do, not only speech. Offense, disgust, and moral disapproval do not by themselves count as harms, and the burden of proof lies with whoever would restrict liberty. It is tempting to say that Mill simply applies this rule to speech, but he gives speech a separate chapter and a separate argument, because he wants to protect it even more. Plenty of speech does cause harm. Mill would still allow most of it, as long as there is time to answer it [@sep_freedom_speech].
 :::
 
 ::: {.box .quote}
@@ -204,49 +212,41 @@ Actions harming others
 :::
 :::
 
-## Why Protect Free Speech? Two Justifications
+## Four Reasons to Protect Speech {.build}
 
-:::: {.columns}
-::: {.column width="48%"}
+::: {.cards .two}
+::: {.card .blue}
+**Truth** (Mill)
 
-::: {.box .note}
-### **Utilitarian / Consequentialist**
+We could be wrong. Open debate helps us find out.
+:::
+::: {.card .green}
+**Autonomy** (Kant's followers)
 
-Free speech produces **good outcomes**:
+Adults have a right to think and speak for themselves.
+:::
+::: {.card .gold}
+**Democracy** (Meiklejohn) [-@meiklejohn_1948]
 
-- Discovery of truth
-- Social and scientific progress
-- Better governance
-- Greater happiness
+Citizens who govern themselves must hear every side.
+:::
+::: {.card .purple}
+**Distrust** (Schauer) [-@schauer_1982]
 
-*Mill's primary approach*
+Speech can do real harm. But governments **censor badly**.
+:::
 :::
 
+::: {.box .discussion}
+### Discussion
+
+Ten thousand **bots** post a true story about a candidate. Which of the four reasons protects them?
 :::
 
-::: {.column width="48%"}
+::: {.prose}
+The first and last reasons look at consequences. The second says that speech is a matter of respect, whatever the consequences. The third can be read either way: free speech helps democracy work, and shutting citizens up also treats them as less than equal members of it [@sep_freedom_speech].
 
-::: {.box .note}
-### **Deontological / Rights-Based**
-
-Free speech is **intrinsically valuable**:
-
-- Respects human autonomy
-- Upholds dignity
-- Enables self-expression
-- Required by respect for persons
-
-*Kantian supplement to Mill*
-:::
-
-:::
-
-::::
-
-::: {.box .alert}
-### Key Point
-
-These justifications can lead to **different conclusions** about hard cases. Both are present in liberal thought.
+These reasons often agree, and it is the disagreements that matter. The democratic argument gives its strongest protection to talk about public affairs and has less to say about art or gossip. The argument from distrust does not claim that speech is special at all. It worries about who would hold the power to restrict it, so it may have less to say when the one doing the restricting is a company. Most of this chapter follows Mill, because he has had the most influence. Keep the other three in mind when his argument runs into trouble.
 :::
 
 ## Mill's Utilitarian Argument for Free Speech {.build}
@@ -258,11 +258,11 @@ These justifications can lead to **different conclusions** about hard cases. Bot
 2. We can never be *certain* that a silenced opinion is false.
 3. Even false opinions, when challenged, help us understand and strengthen true ones.
 4. Free and open debate is the best method for discovering truth.
-- [**C.**]{.therefore} **Therefore, speech should be free except to prevent direct harm.**
+- [**C.**]{.therefore} **Therefore, speech should be free, unless it causes harm too fast for debate to answer.**
 
 :::
 
-**Our task**: Examine the evidence for each premise.
+**Our task**: First the case for each premise. Then we test them.
 
 ## Premise 2: The Fallibility Argument {.build}
 
@@ -283,8 +283,8 @@ The premise that we might be wrong — even about cherished beliefs — is Mill'
 | **Suppressed Idea** | **Later Vindicated** |
 |--------------------------------|----------------------------|
 | Heliocentrism (Galileo) | Scientific consensus |
-| Germ theory of disease | Medical standard |
-| Women's suffrage | Universal norm |
+| Evolution in schools (Tennessee, 1925) | Scientific consensus |
+| Women's suffrage | Law in nearly every country |
 | Abolition of slavery | Moral consensus |
 
 ::: {.box .discussion}
@@ -333,14 +333,68 @@ Just as economic markets let goods compete so that the best tend, over time and 
 
 - Bad ideas are best defeated by **better ideas**, not suppression
 - Suppression drives ideas underground; open debate exposes weaknesses
-- Truth's **real advantage** (Mill): suppressed, it tends to be rediscovered until it takes hold
+- Truth's **real advantage** (Mill): it can be put down many times, but someone tends to **rediscover** it
 
-![](diagrams/03/marketplace-of-ideas.svg){.diagram width="62%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Best Idea Wins."}
+![](diagrams/03/marketplace-of-ideas.svg){.diagram width="62%" fig-alt="Three ideas, A, B and C, each feed into a box labelled Open Debate, which leads to a box labelled Better Ideas, with a question mark."}
+
+## Testing Mill's Argument {.build}
+
+| **Mill says** | **Critics say** | **Mill's side replies** |
+|----------------|------------------------|------------------------|
+| We might be **wrong** | Some things are settled. Must we keep debating whether the Holocaust happened? | People who never argue for a truth forget **why** it is true |
+| Debate finds **truth** | False stories can reach more people than true ones | Censors make mistakes too. Which is **worse**? |
+| Answer bad speech with **more speech** | Not everyone is heard, or believed | Then fix **access**, not speech |
+
+::: {.answer}
+### Did Mill think that truth always wins?
+
+No. He called it a “**pleasant falsehood**” that truth always triumphs over persecution. His claim is only that open debate beats letting a censor decide.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Which row is the **biggest** problem for Mill?
+:::
+
+::: {.prose}
+Few philosophers today believe that open debate leads reliably to the truth. Too much is known about how badly people reason, and about whose word tends to be doubted. It is not clear that Mill believed it either. On a more careful reading, he argues that no better method is available, since the alternative is an official who decides what is true and silences the rest [@sep_freedom_speech].
+
+The evidence about falsehood needs care too. A large study of Twitter found that false news reached more people, and faster, than true news, and that human users, not bots, did most of the spreading [@vosoughi_misinformation]. A later analysis of the same data compared stories that had reached the same number of people, and the difference in speed and shape disappeared. False stories did still tend to reach more people [@juul_ugander_2021]. The critic's point survives, in a smaller form.
+:::
+
+## Mill's Blind Spots {.build}
+
+::: {.box .quote}
+### Mill, *On Liberty*, chapter 1 [@mill1859liberty]
+
+“Despotism is a legitimate mode of government in dealing with barbarians, provided the end be their improvement …”
+:::
+
+- His principle covered only a **“civilized community”**
+- He worked for most of his career at the **East India Company**, which ruled much of India
+- **The problem**: who gets to decide who is “civilized”?
+
+::: {.answer}
+### Does this sink his argument?
+
+Critics disagree. Some say: drop the exception and **keep the principle**. Others say the exception shows **who the theory was built for**.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Who gets told today that they are **not ready** for free speech?
+:::
+
+::: {.prose}
+Mill's argument for free speech warns against assuming that we cannot be wrong. The exception for “barbarians” seems to assume exactly that about a whole people. He meant it as a limit in time: foreign rule was justified only if it prepared people to govern themselves, and he criticized officials who ruled for profit [@sep_colonialism]. The people being ruled were not asked. That history is one reason later critics, including MacKinnon and Matsuda below, look first at who is left out when someone describes an “open” debate.
+:::
 
 ## The Deontological Argument for Free Speech {.build}
 
 ::: {.prose}
-The second argument shifts from consequences to rights. Even if censoring a view had no bad epistemic effects, it would still be wrong, because it treats adults as children who cannot be trusted to evaluate ideas for themselves. That conflicts with the Kantian idea, which Mill endorses in modified form, that persons have a dignity demanding they be treated as ends in themselves.
+The second argument shifts from consequences to rights. Even if censoring a view had no bad epistemic effects, it would still be wrong, because it treats adults as children who cannot be trusted to evaluate ideas for themselves. That conflicts with the Kantian idea that persons have a dignity demanding they be treated as ends in themselves. This is not Mill's argument. He says he will “forego any advantage” from “the idea of abstract right, as a thing independent of utility” [@mill1859liberty]. He does value people who think for themselves, but as a part of human well-being, not as a right that comes before it.
 :::
 
 ::: {.box .argument}
@@ -355,7 +409,7 @@ The second argument shifts from consequences to rights. Even if censoring a view
 
 - Connected to **Kant**: Treating persons as ends, not merely means
 - Censorship is **paternalistic**—“We know better than you what you should hear”
-- Also present in Mill, though less emphasized
+- **Not Mill's view**: he argues from *utility*, not “abstract right”
 
 # Threats to Free Speech {#threats}
 ::: {.prose}
@@ -496,16 +550,16 @@ Even Mill recognized **limits** on permissible speech:
 **The difference**: Context and **imminent danger**
 :::
 
-**Mill's principle**: Speech that **directly incites** imminent harm to specific others may be restricted.
+**Mill's principle**: Harmful speech may be restricted when there is **no time to answer it**.
 
 - **Context matters**: The same words can be protected or prohibited
-- **Imminence matters**: Distant or speculative harms don't justify restriction
+- **Time matters**: The newspaper claim may do harm too, but others can reply
 - **Directness matters**: Incitement vs. mere advocacy
 
 ## Categories of Unprotected Speech (U.S. Law)
 
 ::: {.prose}
-Each of these categories identifies a concrete harm — a person attacked, a reputation destroyed, money taken by deception — rather than an idea that offends. That is Mill's harm principle doing legal work: American doctrine restricts speech for what it does to identifiable people, not for what it says.
+Each of these categories identifies a concrete harm — a person attacked, a reputation destroyed, money taken by deception — rather than an idea that offends. That fits Mill's harm principle, though obscenity is an awkward case, and American courts reached these categories by their own route.
 :::
 
 | Category | Definition | Example |
@@ -578,9 +632,9 @@ The point of free speech protections, these theorists argue, is not speech itsel
 
 :::
 
-**Key theorists**: Catharine MacKinnon [@mackinnon1993only], Mari Matsuda [@matsuda_words_wound], Jeremy Waldron [@waldron2012harm]
+**Key theorists**: MacKinnon [@mackinnon1993only], Matsuda [@matsuda_words_wound], Langton [@langton_1993]
 
-**The irony**: Protecting free speech may require restricting some speech.
+**Langton**: You can speak and still be silenced, if your “no” does not **count** as a refusal.
 
 ::: {.book-only}
 ::: {.box .profile}
@@ -598,7 +652,7 @@ American legal scholar and a founder of Critical Race Theory [@matsuda_words_wou
 ::: {.box .profile}
 ### Jeremy Waldron (b. 1953)
 
-New Zealand-born legal and political philosopher, who offers perhaps the most rigorous liberal defense of hate speech laws [@waldron2012harm]. What hate speech attacks, he argues, is not feelings but the social standing of its targets as equal members of society; protecting them from this dignitary harm is required by the liberal commitment to equal citizenship.
+New Zealand-born legal and political philosopher (see the next section), who offers perhaps the most rigorous liberal defense of hate speech laws [@waldron2012harm]. What hate speech attacks, he argues, is not feelings but the social standing of its targets as equal members of society; protecting them from this dignitary harm is required by the liberal commitment to equal citizenship.
 :::
 
 ::: {.box .case}
@@ -608,9 +662,34 @@ Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,
 :::
 :::
 
-## Critiques of the Silencing Argument {.build}
+## A Different Argument: Equal Standing {.build}
 
-- **Premise 2 challenge**: Does speech really “silence”? Empirical question.
+::: {.box .argument}
+### Argument 4: Waldron's Argument from Dignity [@waldron2012harm]
+
+1. Everyone needs **assurance** that society will treat them as an equal.
+2. Public hate speech, like a sign saying “Muslims Out!”, attacks that assurance.
+3. This is harm to a person's **standing**, not just hurt feelings.
+- [**C.**]{.therefore} **Therefore, the law may restrict it.**
+:::
+
+**Silencing** says: restrict some speech *for the sake of speech*.
+
+**Waldron** says: free speech matters, and **equality** can outweigh it.
+
+::: {.box .discussion}
+### Discussion
+
+Is that sign **offense** or **harm**? What would Mill say?
+:::
+
+::: {.prose}
+It is easy to run these two arguments together. The silencing argument claims that a true friend of free speech should want some restrictions. Waldron does not need that claim. He accepts that a hate speech law costs something in free expression and argues that the cost can be worth paying, because hate speech works like defamation of a whole group [@sep_hate_speech]. So an objection to one argument may leave the other untouched. Showing that targets of abuse still speak up would hurt the silencing argument. It would not answer Waldron.
+:::
+
+## Critiques of Restricting Speech {.build}
+
+- **Does it really “silence”?** That needs evidence
 
 - **Slippery slope**: Who decides what counts as “silencing”? Risk of abuse.
 
@@ -621,9 +700,9 @@ Amnesty International's 2018 "Troll Patrol" study had volunteers hand-label 288,
 - **Enforcement problems**: Rules often used against the vulnerable they aim to protect
 
 ::: {.answer}
-### What would Mill likely say?
+### Who gets the last word?
 
-Better to err on the side of more speech.
+**Mill**: when unsure, allow more speech. **His critics**: “more speech” only helps people who are **heard and believed**.
 :::
 
 ::: {.book-only}
@@ -639,7 +718,7 @@ Better to err on the side of more speech.
 The broadcast era's scarcity rationale justified content regulations like the Fairness Doctrine that would be unconstitutional if applied to print media. The elimination of the doctrine in 1987 reflected changing technological conditions but may have contributed to contemporary media polarization. Technological change repeatedly forces reconsideration of how abstract principles translate into concrete policy.
 :::
 
-## Millian Principles Meet Technology {.build}
+## Millian Principles Meet Technology {.book-only}
 
 ![](../images/gen/03/printing-press.png){.illus fig-alt="A hand printing press lifting a freshly printed sheet."}
 
@@ -838,7 +917,7 @@ Should platforms be more like newspapers (liable) or phone companies (neutral)?
 ## Arguments for Platform Regulation {.build}
 
 ::: {.box .argument}
-### Argument 4: The Public Square Argument
+### Argument 5: The Public Square Argument
 
 1. Meaningful free speech requires access to forums where public discourse occurs.
 2. Social media platforms have become the **primary forums** for public discourse.
@@ -964,7 +1043,7 @@ Should governments be able to force platforms to carry (and pay for) news?
 ## The Algorithmic Amplification Problem {.build}
 
 ::: {.prose}
-A platform that algorithmically pushes vaccine misinformation to maximize engagement is doing something qualitatively different from failing to remove it: it is editorially endorsing it with a massive amplification budget. Whether amplification should face the same legal scrutiny as moderation is a live question in platform regulation.
+A platform that algorithmically pushes vaccine misinformation to maximize engagement is doing something qualitatively different from failing to remove it: it is choosing an audience for it, which looks more like publishing. Whether amplification should face the same legal scrutiny as moderation is a live question in platform regulation.
 :::
 
 ![](../images/gen/03/megaphone-feed.png){.illus fig-alt="A megaphone lifting one speech bubble high above a crowd of many small ones."}
@@ -1027,7 +1106,7 @@ Which call would you be **least comfortable defending in public**? Is the call w
 ## New Frontiers: AI-Generated Speech {.build}
 
 ::: {.prose}
-Neither of Mill's arguments maps cleanly onto AI. An AI system is not a person with dignity who deserves to express itself, and it has no epistemic stake in truth-seeking; yet a model that confidently produces plausible misinformation at scale degrades the environment the marketplace of ideas depends on.
+Neither the argument from truth nor the argument from autonomy maps cleanly onto AI. An AI system is not a person with dignity who deserves to express itself, and it has no epistemic stake in truth-seeking; yet a model that confidently produces plausible misinformation at scale degrades the environment the marketplace of ideas depends on.
 :::
 
 ![](../images/gen/03/empty-lectern.png){.illus fig-alt="A lectern with a microphone and a speech bubble floating above it, with no speaker behind it."}
@@ -1042,9 +1121,9 @@ Chatbots, AI assistants, deepfakes: **Who is “speaking”?**
 - What about AI-generated misinformation at scale?
 
 ::: {.box .alert}
-### Mill's Framework: A Problem
+### A problem for both arguments
 
-Mill's arguments assume **human speakers** with:
+They assume **human speakers** with:
 
 - Autonomy and dignity (autonomy argument)
 - Capacity to contribute to truth-seeking (utilitarian argument)
@@ -1111,10 +1190,10 @@ Users attempt to bypass AI safety restrictions through clever prompting:
 Mill's framework for free speech remains valuable but requires updating for digital contexts. The marketplace of ideas metaphor assumes conditions — including rough equality of access and audience rationality — that may not hold in algorithmic environments optimized for engagement over truth. Nevertheless, Mill's core insights about fallibility, the value of intellectual conflict, and the dangers of concentrated control over expression remain highly relevant.
 :::
 
-## Objections to the Millian Framework
+## Objections to the Millian Framework {.book-only}
 
 ::: {.prose}
-A large study of Twitter cascades found that false news reached more people, and faster, than true news, and that human users, not bots, did most of the spreading [@vosoughi_misinformation].
+We tested Mill's argument early in the chapter. After the cases about platforms and AI, two of those objections look stronger than they did.
 :::
 
 :::: {.columns}
@@ -1122,7 +1201,7 @@ A large study of Twitter cascades found that false news reached more people, and
 ::: {.box .objection}
 ### Objection 1: The Marketplace Fails
 
-- Truth does *not* always win—misinformation spreads faster
+- Truth does *not* always win: false stories can reach more people
 - Cognitive biases favor emotionally resonant falsehoods
 - Attention economy rewards extremism, not accuracy
 - “More speech” can drown out truth rather than reveal it
@@ -1158,13 +1237,13 @@ On power imbalances, he would likely argue that they justify structural reforms 
 :   (*On Liberty*, 1859) gives the classic liberal defense: suppressing even false speech is wrong because (a) the suppressed view might be true, (b) even false views sharpen our grasp of the truth by collision, and (c) unchallenged truths become dead dogma.
 
 **The harm principle**
-:   Mill holds that the only legitimate reason to restrict speech is preventing direct harm to others—not offense, immorality, or bad taste.
+:   Mill holds that the only legitimate reason to restrict anyone's *liberty* is to prevent harm to others, not offense or immorality. He protects *speech* even more: harmful speech is allowed if there is time to answer it.
 
 **The marketplace of ideas**
 :   The metaphor, attached to Mill's argument by later writers and U.S. courts, that free competition among ideas tends over time to produce truth. Critics argue this assumes rational audiences and equal access that social media does not provide.
 
-**Silencing speech**
-:   Paradoxically, some speech (harassment, flooding the zone) can suppress other speech—a challenge Mill's framework did not fully address.
+**Silencing and dignity**
+:   two arguments for restricting hate speech. *Silencing* (MacKinnon, Langton): some speech stops others from speaking or being understood. *Dignity* (Waldron): it attacks people's standing as equals.
 
 ## Key Concepts (2 of 2)
 
@@ -1172,7 +1251,7 @@ On power imbalances, he would likely argue that they justify structural reforms 
 :   (US, 1996) gives platforms immunity from liability for user content, enabling growth but insulating platforms from accountability for harms they amplify.
 
 **Algorithmic amplification**
-:   Platforms don't just host speech—they rank, promote, and recommend it. This is a form of editorial power that Mill's government-focused framework did not anticipate.
+:   Platforms don't just host speech—they rank, promote, and recommend it. This is a form of editorial power that Mill, who worried about governments and public opinion, did not anticipate.
 
 **Hate speech**
 :   Speech that targets groups on protected characteristics. Whether it causes cognizable harm—and whether prohibiting it is compatible with Mill—is a live debate.

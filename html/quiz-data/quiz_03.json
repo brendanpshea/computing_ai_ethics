@@ -7,15 +7,15 @@
   "questions": [
     {
       "id": "ch03-q01",
-      "question": "John Stuart Mill published On Liberty in 1859. Which other landmark work was published in the same year?",
+      "question": "Alexander Meiklejohn gives a different reason from Mill's for protecting speech. What is it?",
       "options": [
-        "Karl Marx's Das Kapital",
-        "Charles Darwin's On the Origin of Species",
-        "Harriet Taylor's The Enfranchisement of Women",
-        "Jeremy Bentham's Introduction to the Principles of Morals and Legislation"
+        "Truth always wins in the end",
+        "Governments make too many mistakes when they censor",
+        "Speech never does any harm",
+        "Citizens who govern themselves need to hear every side"
       ],
-      "correct": 1,
-      "explanation": "On Liberty was published in 1859, the same year as Darwin's On the Origin of Species — a coincidence that underscores the intellectual ferment of the Victorian era. Mill had been developing the ideas in the book for years in collaboration with Harriet Taylor.",
+      "correct": 3,
+      "explanation": "Meiklejohn's argument is from democracy. Mill argues from truth, the Kantian argument is from autonomy, and Schauer's is from distrust: even if speech does harm, governments censor badly. Mill himself did not think that truth always wins. He called that idea a 'pleasant falsehood.'",
       "section": "mill"
     },
     {
@@ -67,7 +67,7 @@
         "Structural silencing"
       ],
       "correct": 2,
-      "explanation": "Mill coined the term social tyranny to describe the pressure that society itself — through public opinion, ostracism, and reputational harm — can bring to bear on individuals who express unpopular views. He considered this form of suppression potentially more dangerous than legal censorship because it operates invisibly and pervasively.",
+      "explanation": "Mill used the term social tyranny to describe the pressure that society itself — through public opinion, ostracism, and reputational harm — can bring to bear on individuals who express unpopular views. He considered this form of suppression potentially more dangerous than legal censorship because it operates invisibly and pervasively.",
       "section": "mill"
     },
     {
@@ -76,7 +76,7 @@
       "options": [
         "'The only purpose for which power can be rightfully exercised over any member of a civilized community is to prevent harm to others.'",
         "'If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.'",
-        "'The remedy for harmful speech is more speech, not enforced silence.'",
+        "'The remedy to be applied is more speech, not enforced silence.'",
         "'Liberty consists in doing what one desires, and is not restrained by law, custom, or the opinion of others.'"
       ],
       "correct": 1,
@@ -114,12 +114,12 @@
       "question": "Justice Louis Brandeis is associated with which dictum about harmful speech?",
       "options": [
         "'Clear and present danger is the only legitimate test for restricting speech.'",
-        "'The remedy for harmful speech is more speech, not enforced silence.'",
+        "'The remedy to be applied is more speech, not enforced silence.'",
         "'Congress shall make no law abridging the freedom of speech or of the press.'",
         "'It is the right of the viewers and listeners, not the right of the broadcasters, which is paramount.'"
       ],
       "correct": 1,
-      "explanation": "Brandeis's famous dictum — that the remedy for harmful speech is more speech, not enforced silence — articulates what is sometimes called the counter-speech doctrine. It holds that the correct response to dangerous or false ideas is to rebut them in open debate rather than to suppress them.",
+      "explanation": "Brandeis's famous dictum — that where there is time for discussion, 'the remedy to be applied is more speech, not enforced silence' (Whitney v. California, 1927) — articulates what is sometimes called the counter-speech doctrine. It holds that the correct response to dangerous or false ideas is to rebut them in open debate rather than to suppress them.",
       "section": "limits"
     },
     {
@@ -150,15 +150,15 @@
     },
     {
       "id": "ch03-q13",
-      "question": "When the Reagan-era FCC eliminated the Fairness Doctrine in 1987, what was one documented consequence?",
+      "question": "What does the chapter say about the end of the Fairness Doctrine in 1987 and the rise of partisan media?",
       "options": [
-        "A sharp increase in defamation lawsuits against broadcast networks",
-        "The rise of partisan talk radio and, eventually, outlets like Fox News and MSNBC",
-        "Broadcaster consolidation that reduced the total number of radio stations",
-        "A Supreme Court challenge that was eventually struck down in 1993"
+        "Partisan media grew afterward, but it is hard to show that the repeal caused it",
+        "The repeal is proven to have caused it",
+        "Partisan media declined after the repeal",
+        "Partisan media had already disappeared by 1987"
       ],
-      "correct": 1,
-      "explanation": "The elimination of the Fairness Doctrine removed the requirement that broadcasters present contrasting viewpoints on controversial issues. One widely observed consequence was the rise of unapologetically partisan talk radio, which laid the groundwork for cable outlets like Fox News and MSNBC and contributed to the erosion of a shared factual baseline in American public discourse.",
+      "correct": 0,
+      "explanation": "Partisan talk radio, and later Fox News and MSNBC, grew after 1987. But cable and the internet were breaking up audiences at the same time, so the repeal may have caused the change or only removed one obstacle to it. That one event followed another does not show that the first caused the second.",
       "section": "history"
     },
     {
@@ -235,14 +235,14 @@
       "type": "multiple",
       "question": "Which of the following are objections to Mill's marketplace of ideas discussed in the chapter? Select all that apply.",
       "options": [
-        "Misinformation spreads faster than correction, and the attention economy rewards extremism",
+        "False stories can reach more people than true ones, and the attention economy rewards extremism",
         "Mill's harm principle is internally inconsistent and self-refuting",
         "Power imbalances mean formal speech rights do not translate into real ability to speak",
         "Mill plagiarised the harm principle from earlier utilitarian writers",
         "Corporate flooding, bots, and radical inequality in reach distort the marketplace"
       ],
       "correct": [0, 2, 4],
-      "explanation": "The chapter presents two main objections to the marketplace of ideas model. First, the marketplace fails empirically: misinformation spreads faster than correction and the attention economy rewards outrage and extremism over accuracy. Second, power imbalances — corporate resources, bots, and vastly unequal reach — mean that formal equality of speech rights does not produce substantive equality of voice.",
+      "explanation": "The chapter presents two main objections to the marketplace of ideas model. First, the marketplace fails empirically: false stories can reach more people than true ones, and the attention economy rewards outrage and extremism over accuracy. Second, power imbalances — corporate resources, bots, and vastly unequal reach — mean that formal equality of speech rights does not produce substantive equality of voice.",
       "section": "objections"
     },
     {

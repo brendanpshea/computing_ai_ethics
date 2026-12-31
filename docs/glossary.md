@@ -87,8 +87,8 @@
 | **Fallibility Argument** | All silencing of discussion assumes infallibility; we have been wrong before and cannot know in advance which heretical ideas prove correct. |
 | **Dead Dogma** | Unchallenged beliefs held without understanding; knowing the belief is true but not *why* it is true. |
 | **Devil's Advocate** | Presenting contrary arguments to sharpen thinking; even wrong arguments strengthen understanding if one must defend against them. |
-| **Marketplace of Ideas** | Metaphor comparing ideas to goods competing freely in markets; assumes truth has natural advantage in fair competition. |
-| **Social Tyranny** | Suppression through social pressure, ostracism, and informal sanctions rather than formal law; "tyranny of prevailing opinion." |
+| **Marketplace of Ideas** | Metaphor comparing ideas to goods competing freely in markets; the phrase is later than Mill, who denied that truth always wins. |
+| **Social Tyranny** | Suppression through social pressure, ostracism, and informal sanctions rather than formal law; "the tyranny of the prevailing opinion." |
 | **Cancel Culture** | Modern manifestation of social pressure; public criticism and withdrawal of support in response to statements or actions. |
 | **Deplatforming** | Removal of user or content from social media platform; exercise of corporate power over speech. |
 | **Terms of Service** | Private rules governing platform use; resemble law but created and enforced by corporations rather than democratic process. |
@@ -104,6 +104,10 @@
 | **Prior Restraint** | Government blocking speech before publication; considered especially harmful form of censorship. |
 | **Sedition** | Speech inciting rebellion or opposition to government; historically restricted but increasingly protected. |
 | **Blasphemy Laws** | Laws prohibiting defamation of religious figures or beliefs; common historically, rare in liberal democracies now. |
+| **Democratic Argument for Free Speech** | Citizens who govern themselves must be able to hear every side; associated with Alexander Meiklejohn. |
+| **Argument from Distrust** | Speech can do real harm, but governments are too likely to abuse or botch the power to censor; associated with Frederick Schauer. |
+| **Silencing Argument** | Some speech keeps others from speaking, or from having their words count (MacKinnon, Langton), so restricting it can serve free speech. |
+| **Dignity Argument (Waldron)** | Public hate speech attacks people's assurance that they will be treated as equals, and equality can outweigh free speech. |
 
 ## Chapter 4: Intellectual Property in the Digital Age
 

@@ -54,7 +54,7 @@
 <g id="node5" class="node">
 <title>best</title>
 <path fill="#f1e9dc" stroke="#9a6408" stroke-width="1.4" d="M448,-94C448,-94 333,-94 333,-94 327,-94 321,-88 321,-82 321,-82 321,-70 321,-70 321,-64 327,-58 333,-58 333,-58 448,-58 448,-58 454,-58 460,-64 460,-70 460,-70 460,-82 460,-82 460,-88 454,-94 448,-94"/>
-<text text-anchor="middle" x="390.5" y="-72.2" font-family="IBM Plex Sans" font-size="16.00" fill="#1b2430">Best Idea Wins</text>
+<text text-anchor="middle" x="390.5" y="-72.2" font-family="IBM Plex Sans" font-size="16.00" fill="#1b2430">Better Ideas?</text>
 </g>
 <!-- debate&#45;&gt;best -->
 <g id="edge4" class="edge">
