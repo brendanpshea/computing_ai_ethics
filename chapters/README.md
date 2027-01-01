@@ -147,6 +147,8 @@ from the slides.
 reveal.js has a fixed canvas: an overfull slide runs off the bottom. In order
 of preference: trim the text; put two boxes side by side in columns; add
 `{.smaller}` to the slide heading; add `{.dense}`; split the slide.
+The opposite also exists: add `{.roomy}` to a slide with little on it, to enlarge
+its text, tables and cards so that it fills the screen.
 A slide that overflows at `.dense` must be split. `check-slides.js` reports
 every overflow and how many slides use each tier, so creeping density is visible.
 

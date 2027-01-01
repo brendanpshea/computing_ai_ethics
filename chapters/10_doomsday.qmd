@@ -51,7 +51,7 @@ How we frame AI risk determines which problems get resources, which communities 
 
 **Lecture 2 (Virtues)**: Vallor's technomoral virtues — humility, justice, courage, care — return as a compass through real uncertainty.
 
-**Lecture 7 (AI)**: The alignment problem and superintelligence are the foundation for Section I.
+**Lecture 7 (AI)**: Russell wanted machines that are **unsure** of their goals. Today: what happens without them.
 
 **Lecture 9 (Impact)**: From present-day harms to speculative future catastrophes — which deserve priority?
 

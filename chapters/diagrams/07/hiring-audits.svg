@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="676.8pt" height="212.328pt" viewBox="0 0 676.8 212.328" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 212.328 
+L 676.8 212.328 
+L 676.8 0 
+L 0 0 
+L 0 212.328 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 432.664078 55.6146 
+L 570.48466 55.6146 
+L 570.48466 32.1714 
+L 432.664078 32.1714 
+z
+" clip-path="url(#p2ebdc5bc4e)" style="fill: #9a6408"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 432.664078 92.2446 
+L 236.984854 92.2446 
+L 236.984854 68.8014 
+L 432.664078 68.8014 
+z
+" clip-path="url(#p2ebdc5bc4e)" style="fill: #6a3093"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 432.664078 128.8746 
+L 393.008155 128.8746 
+L 393.008155 105.4314 
+L 432.664078 105.4314 
+z
+" clip-path="url(#p2ebdc5bc4e)" style="fill: #6a3093"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 432.664078 165.5046 
+L 328.648544 165.5046 
+L 328.648544 142.0614 
+L 432.664078 142.0614 
+z
+" clip-path="url(#p2ebdc5bc4e)" style="fill: #6a3093"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 432.664078 202.1346 
+L 423.562718 202.1346 
+L 423.562718 178.6914 
+L 432.664078 178.6914 
+z
+" clip-path="url(#p2ebdc5bc4e)" style="fill: #4f5967"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 432.664078 208.728 
+L 432.664078 3.6 
+" clip-path="url(#p2ebdc5bc4e)" style="fill: none; stroke: #1b2430; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1b2430" x="153.12233" y="48.093" transform="rotate(-0 153.12233 48.093)">GPT-3.5 (2023)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #9a6408" x="576.985631" y="48.093" transform="rotate(-0 576.985631 48.093)">2.1 points</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1b2430" x="153.12233" y="84.723" transform="rotate(-0 153.12233 84.723)">Llama 3.1 8B (2024)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #6a3093" x="230.483883" y="84.723" transform="rotate(-0 230.483883 84.723)">3.0 points</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1b2430" x="153.12233" y="121.353" transform="rotate(-0 153.12233 121.353)">GPT-4o mini (2024)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #6a3093" x="386.507184" y="121.353" transform="rotate(-0 386.507184 121.353)">0.6 points</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1b2430" x="153.12233" y="157.983" transform="rotate(-0 153.12233 157.983)">GLM 5.1 (2026)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #6a3093" x="322.147573" y="157.983" transform="rotate(-0 322.147573 157.983)">1.6 points</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #1b2430" x="153.12233" y="194.613" transform="rotate(-0 153.12233 194.613)">GPT-5.4 mini (2026)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #4f5967" x="417.061748" y="194.613" transform="rotate(-0 417.061748 194.613)">no clear gap</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #6a3093" x="422.912621" y="17.5194" transform="rotate(-0 422.912621 17.5194)">← favors Black-sounding names</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #9a6408" x="442.415534" y="17.5194" transform="rotate(-0 442.415534 17.5194)">favors white-sounding names →</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2ebdc5bc4e">
+   <rect x="3.6" y="3.6" width="669.6" height="205.128"/>
+  </clipPath>
+ </defs>
+</svg>

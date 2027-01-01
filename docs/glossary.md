@@ -295,24 +295,24 @@
 | Term | Definition |
 |------|-----------|
 | **Artificial Intelligence (AI)** | Umbrella term for computer systems performing tasks requiring human intelligence; definition contested and changes as systems improve. |
-| **Alan Turing** | Computer scientist (1912–1954); father of computer science; proposed Turing Test as way to approach question of machine thought. |
-| **Turing Test** | Imitation Game: test of machine intelligence by whether it can convince human interrogator it is human; behavior-based approach sidesteps metaphysical questions. |
-| **Ada Lovelace** | First computer programmer (1815–1852); wrote notes on Babbage's Analytical Engine; argued machines cannot originate, only follow instructions. |
-| **John McCarthy** | Computer scientist (1927–2011); coined "artificial intelligence" at 1956 Dartmouth Conference; developed LISP language. |
+| **Alan Turing** | Mathematician (1912–1954); a founder of computer science; proposed the Turing Test as a way to approach the question of machine thought. |
+| **Turing Test** | Imitation Game: if people questioning a machine by text cannot tell it from a person, we have the same reason to say it thinks as we have for other people. Passing is evidence of thinking; failing proves nothing. |
+| **Ada Lovelace** | Mathematician (1815–1852), often called the first computer programmer; wrote notes on Babbage's Analytical Engine; said it could not "originate" anything, a remark Turing later named "Lady Lovelace's Objection." |
+| **John McCarthy** | Computer scientist (1927–2011); coined "artificial intelligence" in the 1955 proposal for the Dartmouth workshop; developed the LISP language. |
 | **Marvin Minsky** | Co-founder MIT AI Lab (1927–2016); worked on early neural networks then symbolic AI; developed frames for knowledge representation. |
 | **Tesler's Theorem** | "AI is whatever hasn't been done yet"; as AI systems succeed, we reclassify them as "not really AI." |
 | **Moving Goalposts Problem** | Paradox that successful AI gets reclassified as mere computation; makes AI a moving target. |
-| **Narrow vs. General AI** | Narrow: excels at single task (chess); General: performs any intellectual task; we currently have only narrow AI. |
-| **Weak vs. Strong AI** | Weak: simulates intelligence; Strong: actually has consciousness/mind; philosophical divide remains unresolved. |
+| **Narrow vs. General AI** | Narrow: does one kind of task (chess); general: does any intellectual task a person could. Chatbots blur the line, and whether any system is general yet is disputed. |
+| **Weak vs. Strong AI** | Weak: acts as if it had a mind; strong: actually has one. Searle's terms; whether any machine could be strong AI is unresolved. |
 | **Symbolic AI (GOFAI)** | "Good Old-Fashioned AI"; approach using rules and logic; dominant 1950s–1980s; failed to achieve general intelligence. |
 | **Connectionist AI** | Neural networks and learning-based approaches; contrasts with symbolic approaches; now dominant. |
 | **Tool vs. Agent** | Tool: controlled by humans for tasks; Agent: acts autonomously toward goals; modern AI increasingly agent-like. |
-| **Dartmouth Conference** | 1956 conference coining "artificial intelligence" and predicting rapid progress; optimism proved premature. |
+| **Dartmouth Conference** | 1956 workshop that launched AI as a field under that name; its predictions of rapid progress proved premature. |
 | **Logic Theorist** | Early AI program (1956) proving mathematical theorems; claimed as first AI program. |
 | **General Problem Solver** | Early attempt at domain-general reasoning (1959); influenced by means-ends analysis. |
 | **SHRDLU** | Natural language understanding system in blocks world (1970); demonstrated language comprehension within constrained domain. |
 | **AI Winter** | Period of reduced funding and interest due to unmet expectations; first winter 1974–1980, second 1987–1993. |
-| **Expert Systems** | Knowledge-based systems encoding human expertise as rules (MYCIN, DENDRAL); failed due to knowledge bottleneck. |
+| **Expert Systems** | Programs storing specialists' knowledge as if-then rules (DENDRAL, 1960s; MYCIN, 1970s; a commercial boom in the 1980s); failed wherever the rules ran out. |
 | **Knowledge Bottleneck** | Challenge of extracting and encoding expertise; expert systems proved too labor-intensive to maintain. |
 | **Machine Learning (ML)** | Instead of hand-coding rules, systems learn patterns from data; dominant AI paradigm. |
 | **Supervised Learning** | Learning from labeled examples (data + correct answers); used for classification and regression. |
@@ -324,16 +324,16 @@
 | **AlexNet** | Deep learning network (2012) dramatically reducing ImageNet error rate; sparked deep learning revolution. |
 | **ImageNet** | Large image dataset used for computer vision benchmarking; ~14M labeled images. |
 | **Computer Vision** | Systems recognizing images, faces, objects; major AI application area; raises privacy and bias concerns. |
-| **Facial Recognition** | Computer vision task identifying people from images; increasingly used for surveillance; problematic for racial bias. |
+| **Facial Recognition** | Computer vision task identifying people from images; increasingly used for surveillance; error rates have differed by race and gender. |
 | **Medical Imaging** | AI diagnosing diseases from medical images (tumors, diabetic retinopathy); raises accuracy and liability questions. |
 | **Autonomous Vehicles (AVs)** | Self-driving cars that navigate without human control; decision pipeline: sense, perceive, predict, plan, act. |
 | **Trolley Problem** | Philosophical dilemma: who should die in unavoidable accident; relevant to AV ethics. |
 | **DARPA Grand Challenges** | 2004–2005 competitions for autonomous vehicles; spurred development of self-driving technology. |
 | **Waymo** | Google's self-driving car company; operating robotaxi services. |
-| **Cruise** | General Motors' self-driving car company; operating in San Francisco. |
+| **Cruise** | General Motors' self-driving car company; GM shut down its robotaxi service in 2024. |
 | **Object Detection** | Identifying and locating objects in images; foundational to autonomous vehicles and robotics. |
 | **Prediction Systems** | AI making consequential decisions about people: COMPAS (recidivism), credit scoring, hiring, healthcare, insurance. |
-| **COMPAS** | Widely used recidivism prediction system; criticized for racial bias; case study in AI fairness. |
+| **COMPAS** | Widely used score predicting who will be arrested again; harmless Black defendants were wrongly flagged more often, yet a high score meant roughly the same risk for everyone; case study in AI fairness. |
 | **Recommendation Systems** | AI predicting what user wants (Netflix, YouTube, Amazon, TikTok); uses collaborative filtering, content-based, or hybrid approaches. |
 | **Collaborative Filtering** | Recommendation approach: people like you liked X, so you might like it too. |
 | **Content-Based Filtering** | Recommendation approach: you liked X, so you might like similar items. |
@@ -342,29 +342,32 @@
 | **Natural Language Processing (NLP)** | AI understanding and generating human language; includes machine translation, question answering, text generation. |
 | **Transformer Architecture** | Neural network architecture (2017) enabling efficient processing of sequences; foundation for large language models. |
 | **Large Language Model (LLM)** | Neural networks trained on vast text; can generate human-like text and perform diverse language tasks. |
-| **GPT (Generative Pre-trained Transformer)** | OpenAI's LLM series (GPT-3, GPT-4); demonstrates remarkable language abilities; raises questions about understanding vs. pattern matching. |
-| **ChatGPT** | Conversational interface to GPT models; achieved 1M users in record time; sparked AI hype and concerns. |
+| **GPT (Generative Pre-trained Transformer)** | OpenAI's series of large language models; raises questions about understanding vs. pattern matching. |
+| **ChatGPT** | Chatbot released by OpenAI in November 2022; brought large language models to the general public. |
 | **Generative AI** | AI systems generating new content (text, images, code, music); distinguished from discriminative AI. |
-| **John Searle** | Philosopher (1932–); Chinese Room argument: syntax (symbol manipulation) ≠ semantics (meaning); strong AI is false. |
-| **Chinese Room Argument** | Searle's thought experiment: person following rules manipulating Chinese characters can pass Turing Test without understanding. |
-| **Daniel Dennett** | Philosopher of mind; functionalist: if something functions like a mind, it *is* a mind; defends AI possibility. |
-| **David Chalmers** | Philosopher; identifies "hard problem" of consciousness: why does mental processing feel like something? |
+| **John Searle** | Philosopher (1932–2025); Chinese Room argument: following rules for symbols (syntax) is not enough for meaning (semantics), so running a program is not by itself enough for a mind. |
+| **Chinese Room Argument** | Searle's thought experiment: a person following rules for Chinese symbols could give perfect answers without understanding Chinese. Replies: the whole system understands; a body would supply meaning; a mind is how something works. |
+| **Daniel Dennett** | Philosopher of mind (1942–2024); functionalist: what makes something a mind is what it does, not what it is made of. |
+| **David Chalmers** | Philosopher (1966–); identifies the "hard problem" of consciousness: why does mental processing feel like something? Holds that a silicon copy of a brain's organization would be conscious. |
 | **Stuart Russell** | AI researcher; *Artificial Intelligence: A Modern Approach* standard textbook; AI safety advocate. |
-| **Luciano Floridi** | Philosopher of information; argues AI achieves "agency without intelligence"—effective action without understanding. |
+| **Luciano Floridi** | Philosopher of information; argues AI achieves "agency without intelligence": effective action without understanding. Critics question both halves. |
 | **Alignment Problem** | Challenge of ensuring AI systems behave as intended; central concern in AI safety. |
 | **AI Safety** | Research field concerned with ensuring AI systems don't cause harm; includes alignment, robustness, transparency. |
 | **Interpretability (Explainability)** | Making AI decisions understandable to humans; "black box" problem. |
 | **Black Box Problem** | Some AI systems (deep learning) make decisions but their reasoning is opaque; problematic for accountability. |
 | **Bias in AI** | Training data reflects historical discrimination; systems trained on biased data perpetuate discrimination. |
-| **Racial Bias in Facial Recognition** | Facial recognition systems have higher error rates on darker skin tones; documented for major providers. |
+| **Racial Bias in Facial Recognition** | Many facial recognition systems have had higher error rates for darker-skinned people, especially women; the best recent systems have much smaller gaps, but performance varies widely by product and photo quality. |
 | **Data Poisoning** | Intentionally corrupting training data to influence system behavior; security vulnerability. |
 | **Adversarial Examples** | Slightly modified inputs fooling AI systems while imperceptible to humans; raises robustness concerns. |
 | **Proxy** | A measurement that stands in for something else, such as zip code for race or cost for sickness; the reason deleting race from data rarely removes bias. |
 | **Statistical, Social, and Moral Bias** | Three meanings of "bias": consistently off target; repeating an unfair pattern from the past; treating someone unfairly whether or not the prediction is accurate. |
 | **Disparate Treatment** | Treating someone worse because of their group; intent matters. |
 | **Disparate Impact** | A neutral-looking rule that falls harder on one group without good reason; intent does not matter (*Griggs v. Duke Power*, 1971). |
-| **Equal Mistakes vs. Equal Meaning** | Two ideas of a fair score: harmless people in every group face the same chance of being wrongly flagged, or the same score signals the same risk for everyone. When groups' rates differ, no imperfect score can satisfy both. |
+| **Equal Mistakes vs. Equal Meaning** | Two ideas of a fair score: harmless people in every group face the same chance of being wrongly flagged (Hellman stresses such mistakes), or the same score signals the same risk for everyone (defended by Hedden). When groups' rates differ, no imperfect score can satisfy both. |
 | ***Mobley v. Workday*** | Lawsuit (filed 2023) asking whether the maker of hiring software can be liable for discrimination as the employer's agent; undecided at the end of 2026. |
+| **Functionalism** | View that a mind is defined by how it works, not what it is made of, so a machine that worked the right way would have one. |
+| **Octopus Test** | Bender and Koller's thought experiment: an octopus learns the patterns of messages on a cable but not what they mean, so text alone cannot teach meaning. |
+| **Stochastic Parrot** | Critical name for a language model that strings words together by pattern, without meaning. Contested by evidence that some models build an inner picture of what the words describe. |
 
 ## Chapter 8: AI and the Future of Human Labor
 

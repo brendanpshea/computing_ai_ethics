@@ -73,6 +73,8 @@ $box-kinds: (
   border-left: 0.22em solid var(--c);
 }
 .therefore { font-weight: 700; color: $blue; }
+// A numbered premise ("1.", "P1", "C.") is its own marker: no bullet beside it.
+li:has(> .therefore:first-child), li:has(> p:first-child > .therefore:first-child) { list-style: none; }
 
 // ---- Click to reveal ---------------------------------------------------------
 //   ::: {.answer}
@@ -172,10 +174,23 @@ table, .reveal table {
   border-left: 2px solid $blue;
 }
 .steps.across ol { flex-direction: row; }
-.steps.across li { flex: 1; }
+.steps.across li, .reveal .steps.across li { flex: 1; padding: 2.3em 0.6em 0.5em; text-align: center; }
+.steps.across li::before { left: 50%; top: 0.45em; transform: translateX(-50%); }
 .steps.across li:not(:last-child)::after {
   left: 100%; top: 50%; height: 0; width: 0.5em;
   border-left: 0; border-top: 2px solid $blue;
+}
+
+// ---- Roomy: `## Title {.roomy}` -- a slide with little on it --------------
+// Larger tables and looser lists, so a short slide fills the screen and reads
+// from the back row. Deck only; the book page keeps its normal size.
+.reveal .slides section.roomy {
+  font-size: 1.08em;
+  h2 { font-size: 1.3em; }
+  table { font-size: 0.89em; }
+  .card { font-size: 0.95em; }
+  th, td { padding: 0.5em 0.7em; }
+  > ul > li, > ol > li { margin-bottom: 0.45em; }
 }
 
 // ---- Tape: a strip of cells with a read/write head --------------------------

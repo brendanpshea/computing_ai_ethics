@@ -7,80 +7,80 @@
   "questions": [
     {
       "id": "ch07-q01",
-      "question": "Ada Lovelace (1815–1852) published what are widely regarded as the first computer algorithms in 1843. In what form did she publish them?",
+      "question": "Lovelace wrote that the Analytical Engine 'has no pretensions whatever to originate anything.' Which is the most accurate reading?",
       "options": [
-        "A standalone paper titled 'Notes on the Analytical Engine' in the Royal Society's Philosophical Transactions",
-        "Supplementary notes — published under her initials 'A.A.L.' — appended to a translation of an Italian article about Babbage's machine",
-        "A co-authored paper with Charles Babbage in the Cambridge Mathematical Journal",
-        "A private letter to Babbage published posthumously in 1880"
+        "Lovelace argued that no machine could ever be intelligent",
+        "Lovelace thought the engine was useless",
+        "Lovelace thought the engine could only handle numbers, never music",
+        "Lovelace was describing one machine; Turing later turned the remark into a general objection"
       ],
-      "correct": 1,
-      "explanation": "Lovelace contributed extensive notes — published under her initials 'A.A.L.' in 1843 — to a translation of Luigi Menabrea's article about Babbage's Analytical Engine. Her notes were longer than the original article and contained the first algorithm intended to be processed by a machine. The U.S. Department of Defense named the Ada programming language in her honor in 1980.",
-      "section": "history-ai"
+      "correct": 3,
+      "explanation": "The remark was about Babbage's Analytical Engine. Lovelace even imagined that the engine might one day compose music. Turing discussed the remark in 1950 as a general objection to machine intelligence and named it after Lovelace.",
+      "section": "classical-debates"
     },
     {
       "id": "ch07-q02",
-      "question": "Alan Turing published 'Computing Machinery and Intelligence' — in which he proposed the Imitation Game — in which year?",
+      "question": "Why does Turing think we should treat a machine that passes the test as thinking?",
       "options": [
-        "1936",
-        "1945",
-        "1950",
-        "1956"
+        "Because the machine's wiring copies a human brain",
+        "Because we judge that other people think only by how they act and talk, and it is unfair to demand more from a machine",
+        "Because passing proves the machine is conscious",
+        "Because thinking is defined as winning games"
       ],
-      "correct": 2,
-      "explanation": "Turing's 1950 paper opened with the question 'Can machines think?' and immediately replaced it with the more precise Imitation Game. His 1936 work established the theoretical foundations of computation (the Universal Turing Machine). The 1956 Dartmouth Conference coined the term 'artificial intelligence' six years later.",
+      "correct": 1,
+      "explanation": "We never see inside another person's mind. We follow what Turing called the 'polite convention' that everyone thinks. A machine that talks just like a thinking person gives us the same kind of evidence.",
       "section": "classical-debates"
     },
     {
       "id": "ch07-q03",
       "question": "A hospital algorithm chose patients for extra care by predicting each patient's future cost. Why did this disadvantage Black patients?",
       "options": [
-        "The algorithm used race as one of its inputs",
         "Less money was spent on Black patients with the same illnesses, so they looked healthier than they were",
+        "The algorithm used race as one of its inputs",
         "The algorithm was bad at predicting cost",
         "Black patients were left out of the data"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "The algorithm never looked at race, and it predicted cost well. The trouble was the target. Cost stood in for sickness, and because less was spent on Black patients with the same illnesses, the stand-in misled. The error was in the question the math was asked, not in the math.",
       "section": "fair-decisions"
     },
     {
       "id": "ch07-q04",
-      "question": "In Turing's Imitation Game, when does a machine count as having passed the test?",
+      "question": "A chess engine cannot hold a conversation, so it would fail the Turing Test. What follows?",
       "options": [
-        "When a machine can solve any mathematical problem a human can solve",
-        "When an interrogator communicating by text cannot reliably distinguish the machine from a human",
-        "When a machine can write original poetry that expert judges rate superior to human poetry",
-        "When a machine can physically perform any task a human can perform"
+        "The chess engine is not artificial intelligence",
+        "The chess engine certainly does not think",
+        "Nothing much: passing is evidence of thinking, but failing proves nothing",
+        "The Turing Test has been passed by every chatbot"
       ],
-      "correct": 1,
-      "explanation": "The Imitation Game involves a text-only interrogator asking questions to a hidden human and a hidden machine. If the interrogator cannot reliably tell which is which, Turing argued we have no grounds to deny the machine intelligence. He predicted that by 2000, machines would fool 30% of interrogators after five minutes — a prediction roughly borne out by later competitions.",
+      "correct": 2,
+      "explanation": "Turing offered passing as good evidence of thinking, not as a requirement for it. A dog would fail too.",
       "section": "classical-debates"
     },
     {
       "id": "ch07-q05",
-      "question": "John Searle published his Chinese Room argument — one of the most influential philosophical critiques of AI — in which year?",
+      "question": "Which claim is Searle actually making with the Chinese Room?",
       "options": [
-        "1950",
-        "1968",
-        "1980",
-        "1997"
+        "Running the right program is not, by itself, enough to have a mind",
+        "No machine of any kind could ever think",
+        "Computers give wrong answers in Chinese",
+        "Only humans can follow rules"
       ],
-      "correct": 2,
-      "explanation": "Searle published 'Minds, Brains, and Programs' in 1980. The Chinese Room imagines a person in a room following rules to respond to Chinese symbols without understanding Chinese — arguing that a computer similarly manipulates symbols without genuine semantic understanding. The argument targets 'Strong AI': the claim that a program running on a computer could actually think.",
+      "correct": 0,
+      "explanation": "Searle says brains are machines, and brains think. The target is the claim that running the right program is enough by itself, which Searle called strong AI.",
       "section": "classical-debates"
     },
     {
       "id": "ch07-q06",
-      "question": "In Searle's Chinese Room argument, a person follows rulebook instructions to produce correct Chinese responses without understanding Chinese. What philosophical conclusion does this support?",
+      "question": "'You may not understand Chinese, but you plus the rule book plus the room might.' Which reply to Searle is this, and how does Searle answer it?",
       "options": [
-        "That machine translation will always be inferior to human translation",
-        "That a system can produce apparently intelligent behavior without genuine semantic understanding — undermining the case for Strong AI",
-        "That intelligence requires a physical body, not just information processing",
-        "That Chinese is too structurally complex for symbol-manipulation systems to process"
+        "The body reply; camera signals are only more symbols",
+        "The system reply; Searle agrees and gives up the argument",
+        "Dennett's reply; a storm model is not wet",
+        "The system reply; memorize the whole book, and you still would not know Chinese"
       ],
-      "correct": 1,
-      "explanation": "The Chinese Room is an argument against Strong AI — the view that running the right program is sufficient for genuine understanding or consciousness. The person in the room is functionally equivalent to a computer: both manipulate symbols according to rules. Searle concludes that syntax (symbol manipulation) is not sufficient for semantics (meaning), so no computer program, however sophisticated, genuinely understands anything.",
+      "correct": 3,
+      "explanation": "The system reply says understanding belongs to the whole, not a part, just as no single brain cell understands English. Searle answers that if you memorized the book you would be the whole system and still not understand. Critics say the memorizer would then hold two minds.",
       "section": "classical-debates"
     },
     {
@@ -111,55 +111,55 @@
     },
     {
       "id": "ch07-q09",
-      "question": "AlexNet's victory in the 2012 ImageNet competition is considered a watershed moment in AI history because it:",
+      "question": "A model trained only on lists of moves turned out to contain a picture of the game board, and changing that picture changed its next move. Why does this matter to the debate about understanding?",
       "options": [
-        "Was the first time an AI system outperformed humans at image recognition",
-        "Demonstrated that deep neural networks could dramatically reduce image-recognition error rates, launching the deep learning era",
-        "Proved that AI could understand the semantic content of images, not just classify them by surface statistics",
-        "Was the first application of graphics processing units (GPUs) to any computational problem"
+        "It proves that chatbots are conscious",
+        "It shows that the model had secretly been shown the board",
+        "It is evidence that a model can do more than memorize which words or moves follow which",
+        "It proves Searle right"
       ],
-      "correct": 1,
-      "explanation": "AlexNet reduced the ImageNet error rate by nearly half compared to previous approaches, demonstrating that deep convolutional neural networks — trained on large datasets using GPUs — could leapfrog the previous state of the art. The three enabling factors were vastly more training data, much more computing power (GPUs), and better training algorithms like dropout and batch normalization.",
-      "section": "history-ai"
+      "correct": 2,
+      "explanation": "The finding counts against the idea that such models learn only surface patterns. It does not settle the question: the model was small, the game simple, and having a picture of a board may still fall short of understanding one.",
+      "section": "classical-debates"
     },
     {
       "id": "ch07-q10",
-      "question": "IBM Watson for Oncology was launched in 2013 with promises to transform cancer treatment. What eventually happened to it?",
+      "question": "Why did IBM's Watson for Oncology give some advice that its own documents called 'unsafe and incorrect'?",
       "options": [
-        "It was successfully deployed in over 500 hospitals worldwide and became a standard of care",
-        "It was quietly abandoned by hospital after hospital between 2017 and 2020 after internal documents revealed it gave unsafe and incorrect treatment recommendations",
-        "It was rebranded as 'Watson Health' and pivoted successfully to drug discovery research",
-        "It was acquired by Google and integrated into the DeepMind Health division"
+        "It had been trained on made-up cases written by a few doctors, not on real patients",
+        "It was attacked by hackers",
+        "It was a chess program used for the wrong job",
+        "Hospitals used it without paying"
       ],
-      "correct": 1,
-      "explanation": "Internal IBM documents leaked to STAT News revealed that Watson for Oncology had recommended 'unsafe and incorrect' treatments. The core problem was a 'knowledge bottleneck': the system had been trained on a limited set of cancer cases that did not reflect the diversity of real patients. Hospital after hospital quietly abandoned it between 2017 and 2020 — a cautionary tale about marketing AI capabilities ahead of validation.",
+      "correct": 0,
+      "explanation": "The system reproduced the preferences and blind spots of the few specialists who wrote its cases. Like the expert systems of the 1980s, it failed because what those people knew was not all of medicine.",
       "section": "history-ai"
     },
     {
       "id": "ch07-q11",
-      "question": "Ada Lovelace's objection to machine intelligence — that machines 'have no power of originating anything' — holds that:",
+      "question": "What is the octopus story meant to show?",
       "options": [
-        "Machines cannot be trusted with decisions affecting human welfare",
-        "Machines can only execute what they are explicitly programmed to do and cannot produce genuinely new ideas",
-        "Machine intelligence will always be faster than human intelligence but lacks creativity",
-        "Machines cannot achieve consciousness because they lack biological substrates"
+        "Animals are smarter than computers",
+        "Octopuses can pass the Turing Test",
+        "Language models need more electricity",
+        "A system that learns only which words follow which has no way to learn what the words mean"
       ],
-      "correct": 1,
-      "explanation": "Lovelace argued that the Analytical Engine could only do what it was told — it had no power to originate ideas. This objection retains force in debates about large language models: Bender, Gebru, McMillan-Major and Shmitchell (2021) describe LLMs as “stochastic parrots” that recombine training data patterns rather than generating genuinely novel understanding. Turing's response was that programs produce outputs that surprise their creators, and learning systems modify their behavior through experience.",
+      "correct": 3,
+      "explanation": "The octopus picks up the patterns in messages on a cable but has never met the things the messages are about. Bender and Koller conclude that words alone cannot teach meaning. Critics point out that newer chatbots also learn from pictures, sound, and human ratings.",
       "section": "classical-debates"
     },
     {
       "id": "ch07-q12",
-      "question": "The transformer architecture — the technical foundation of GPT and other modern large language models — was introduced in a landmark 2017 paper. What is that paper's title?",
+      "question": "Floridi says AI has 'agency without intelligence.' Which criticism does the chapter raise?",
       "options": [
-        "'Deep Learning for Natural Language Processing'",
-        "'Attention Is All You Need'",
-        "'A Universal Approximator for Sequence-to-Sequence Tasks'",
-        "'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'"
+        "Dishwashers are in fact intelligent",
+        "AI never affects anyone's life",
+        "Making sensible conversation about anything may itself take some intelligence, so the dishwasher comparison may fail",
+        "Floridi thinks machines should be punished for their mistakes"
       ],
-      "correct": 1,
-      "explanation": "'Attention Is All You Need' (Vaswani et al., 2017) introduced the transformer architecture, which replaced recurrent neural networks with a self-attention mechanism. This enabled much faster parallel training on large corpora. GPT-1 and BERT (both 2018) applied the transformer to language modeling; GPT-3 (2020) demonstrated emergent capabilities at scale; and the architecture underlies virtually every major language model today.",
-      "section": "history-ai"
+      "correct": 2,
+      "explanation": "Dennett's side doubts the 'without intelligence' half, as in this answer. Maud van Lier adds that a chatbot acts only together with people, who ask the questions and judge the answers, and that team is not without intelligence.",
+      "section": "modern-views"
     },
     {
       "id": "ch07-q13",
@@ -176,74 +176,71 @@
     },
     {
       "id": "ch07-q14",
-      "question": "The distinction between 'Narrow AI' and 'Artificial General Intelligence (AGI)' is that:",
+      "question": "Why does Russell want machines that are unsure what people want?",
       "options": [
-        "Narrow AI operates locally on a device; AGI requires cloud computing and massive parallel processing",
-        "Narrow AI excels at one specific task; AGI would match or surpass human performance across the full range of intellectual domains",
-        "Narrow AI relies exclusively on rule-based programming; AGI relies exclusively on neural networks",
-        "Narrow AI is already commercially deployed; AGI is a theoretical concept that scientists consider scientifically impossible"
+        "A machine that might be wrong has a reason to ask, accept correction, and let itself be switched off",
+        "Unsure machines use less power",
+        "Unsure machines cannot be biased",
+        "So that no one can be blamed for what they do"
       ],
-      "correct": 1,
-      "explanation": "Narrow AI systems — including GPT-4, AlphaFold, and every deployed commercial AI — excel at specific tasks but fail outside them. AGI would perform any intellectual task a human can, transferring knowledge and reasoning across domains. Every AI system that exists today is narrow. Whether AGI is achievable, and when, is one of the most actively debated questions in the field.",
+      "correct": 0,
+      "explanation": "A machine certain of a fixed goal has a reason to resist being stopped. Uncertainty gives it a reason to defer to us. A strong objection remains: people want different things, and some want cruel things.",
       "section": "modern-views"
     },
     {
       "id": "ch07-q15",
-      "question": "A 2016 ProPublica study of COMPAS — an algorithmic risk-assessment tool used in U.S. criminal sentencing — found that:",
+      "question": "In a simulation of New York City bail decisions, an algorithm could have jailed about 42% fewer people with no more missed court dates. What is the best lesson to draw?",
       "options": [
-        "COMPAS was 94% accurate across all demographic groups, significantly outperforming human judges",
-        "COMPAS falsely flagged Black defendants as future criminals at nearly twice the rate of white defendants",
-        "COMPAS systematically under-predicted recidivism among high-income defendants of all races",
-        "COMPAS was less accurate than a coin flip for any defendant, regardless of demographics"
+        "Algorithms are always fairer than judges",
+        "The algorithm could tell who was guilty",
+        "The right comparison is with the human decisions the tool would replace, which have flaws of their own",
+        "Judges should be abolished"
       ],
-      "correct": 1,
-      "explanation": "ProPublica's 'Machine Bias' investigation found that COMPAS falsely labeled Black defendants as future criminals at nearly double the rate for white defendants — even after controlling for criminal history and other variables. The company that built COMPAS disputed the methodology, but the case sparked a major debate about algorithmic fairness and due process: how do you appeal a sentencing recommendation you cannot see or understand?",
-      "section": "why-definitions-matter"
+      "correct": 2,
+      "explanation": "The study is the best case for such tools, but it was a simulation, and it predicted who would miss court, not who was guilty. It shows that refusing to use a tool is also a choice with costs.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q16",
       "type": "multiple",
-      "question": "Which of the following are among the four key distinctions the chapter uses to categorize different conceptions of AI? Select all that apply.",
+      "question": "A 2026 audit found that newer chatbots no longer favored white-sounding names, and some slightly favored Black-sounding ones. Which conclusions are reasonable? Select all that apply.",
       "options": [
-        "Narrow AI vs. Artificial General Intelligence (AGI)",
-        "Weak AI vs. Strong AI",
-        "Symbolic AI (GOFAI) vs. Connectionist AI",
-        "Tool AI vs. Agent AI",
-        "Conscious AI vs. Philosophical Zombie AI"
+        "A hiring tool should be tested again whenever it changes",
+        "A small gap in the other direction is still a gap",
+        "Bias in hiring tools has been permanently solved",
+        "One study, especially a preprint, should not settle the question"
       ],
-      "correct": [0, 1, 2, 3],
-      "explanation": "The chapter's Table 7.2 presents four distinctions: Narrow vs. General (breadth of capability), Weak vs. Strong (genuine mentality or simulation), Symbolic vs. Connectionist (rule-based vs. learned patterns), and Tool vs. Agent (passive instrument vs. autonomous actor). 'Conscious vs. Philosophical Zombie AI' is not one of the chapter's four distinctions, though philosophical zombie arguments do appear in consciousness debates.",
-      "section": "modern-views"
+      "correct": [0, 1, 3],
+      "explanation": "The direction of the bias moved between versions, which is a reason to keep testing. The audit had not yet been formally reviewed, and another recent study still found Black men scored lower.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q17",
       "type": "multiple",
-      "question": "Which of the following are accurately described in the chapter as high-stakes domains where AI algorithmic decision-making raises ethical concerns? Select all that apply.",
+      "question": "Which of these support 'equal meaning' as the right idea of fairness? Select all that apply.",
       "options": [
-        "Criminal justice (COMPAS recidivism risk scores)",
-        "Employment (résumé screeners that predict job fit)",
-        "Healthcare (diagnostic AI that predicts disease probability)",
-        "Highway speed-limit optimization (traffic management algorithms)",
-        "Finance (credit scoring and loan-default risk)"
+        "If a score means different things for different groups, people are treated differently because of their group",
+        "Unequal mistakes can happen even when a prediction is perfectly fair",
+        "Harmless people in one group should not be jailed far more often than in another",
+        "Evening out the mistakes means holding people with the same risk to different standards"
       ],
-      "correct": [0, 1, 2, 4],
-      "explanation": "The chapter's table of prediction and classification systems lists criminal justice (COMPAS), finance (credit scoring), employment (résumé screeners), healthcare (diagnostic AI), insurance, and social services. It names four common concerns: bias, opacity, feedback loops, and due process. Highway speed-limit optimization is not one of the chapter's examples.",
-      "section": "modern-views"
+      "correct": [0, 1, 3],
+      "explanation": "The first two are Hedden's reasons, and the fourth is the main objection to equal mistakes. The third is the heart of the case for equal mistakes, which Hellman defends.",
+      "section": "fair-decisions"
     },
     {
       "id": "ch07-q18",
       "type": "multiple",
-      "question": "Which of the following accurately describe the history of AI as presented in the chapter? Select all that apply.",
+      "question": "Which statements fit where the chapter says the evidence points? Select all that apply.",
       "options": [
-        "The Logic Theorist (1956) was an early symbolic AI program that proved mathematical theorems",
-        "AlexNet's 2012 ImageNet victory nearly halved the image-recognition error rate compared to previous methods",
-        "IBM Watson for Oncology was abandoned by multiple hospitals after being found to recommend unsafe treatments",
-        "The first AI Winter (1974–1980) was triggered by AlphaGo's 2016 victory, which was seen as a research dead end",
-        "GPT-3 (2020) demonstrated emergent capabilities that surprised even its creators"
+        "Experts are split on whether AI understands",
+        "A score can be accurate and still unfair",
+        "Because we don't know whether AI understands, questions about fairness should wait",
+        "People, not programs, have to choose which kind of fairness matters and answer for it"
       ],
-      "correct": [0, 1, 2, 4],
-      "explanation": "The Logic Theorist, AlexNet's breakthrough, Watson's failure, and GPT-3's emergent capabilities are all accurately described in the chapter. The first AI Winter (1974–1980) was triggered by the Lighthill Report and DARPA funding cuts — not by AlphaGo, which didn't exist until 2016, more than a decade after the second AI Winter had already ended.",
-      "section": "history-ai"
+      "correct": [0, 1, 3],
+      "explanation": "Whether AI understands is open. But it already helps decide about people, so getting fairness right cannot wait for the answer.",
+      "section": "why-definitions-matter"
     },
     {
       "id": "ch07-q19",
@@ -261,15 +258,16 @@
     {
       "id": "ch07-q20",
       "type": "matching",
-      "question": "Match each AI concept to its correct description.",
+      "question": "Match each thinker to the view.",
       "pairs": [
-        { "left": "Weak AI",            "right": "Simulates intelligent behavior without possessing genuine mental states or understanding" },
-        { "left": "Strong AI",          "right": "Actually has genuine mental states — real understanding, not mere symbol manipulation" },
-        { "left": "Symbolic AI (GOFAI)", "right": "Uses explicit rules and knowledge representation; the approach of early expert systems" },
-        { "left": "Connectionist AI",   "right": "Neural networks that learn statistical patterns from data, without explicit programmed rules" }
+        { "left": "Turing", "right": "If it talks just like someone who thinks, treat it as thinking" },
+        { "left": "Searle", "right": "Running the right program is not enough for a mind" },
+        { "left": "Dennett", "right": "A mind is how something works, not what it is made of" },
+        { "left": "Floridi", "right": "AI gets things done without understanding them" },
+        { "left": "Chalmers", "right": "Zombies are conceivable, yet a silicon copy of your brain would be conscious" }
       ],
-      "explanation": "These four concepts define the key intellectual fault lines in AI theory. Weak vs. Strong is a philosophical distinction about genuine mentality. Symbolic vs. Connectionist is a technical distinction about how knowledge is represented. Deep learning systems like GPT are connectionist (weak) AI — they learn patterns from data but, by Searle's argument, do not genuinely understand what they process.",
-      "section": "modern-views"
+      "explanation": "Turing looks at behavior. Searle looks for meaning behind the symbols. Dennett looks at how the whole thing works. Floridi sets the question of minds aside. Chalmers is often quoted against machine minds, but actually holds that the right silicon organization would be conscious.",
+      "section": "classical-debates"
     }
   ]
 }

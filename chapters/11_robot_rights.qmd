@@ -49,7 +49,7 @@ Taking AI moral status seriously does not mean answering it quickly. The most de
 
 **Lecture 2 (Virtues)**: Vallor's **humility** — neither **confident denial** nor **credulous attribution**.
 
-**Lecture 7 (AI)**: **Alignment** asks what AI should *do*; today, whether it can *matter morally*.
+**Lecture 7 (AI)**: We asked whether AI can **understand**. Today: whether it can *matter morally*.
 
 **Lecture 8 (Work)**: AI as a **tool affecting workers**; today, whether AI itself can be **wronged**.
 
@@ -217,6 +217,8 @@ The pattern is striking: current large language models score high on the criteri
 
 ::: {.prose}
 Chalmers's zombie is not merely a good actor: it is stipulated to be physically and functionally identical to a conscious person, atom for atom, and still to have no inner life. If that is genuinely conceivable, behavior cannot be the final arbiter of consciousness, and therefore not of moral status.
+
+Zombies are often used to argue that no machine could be conscious. Chalmers does not draw that conclusion. Zombies are conceivable, Chalmers holds, but not possible under our laws of nature, and a machine organized just like a brain would have experiences like ours [@chalmers_qualia_1995].
 :::
 
 ## The Hard Problem and AI Moral Status {.build}
@@ -227,6 +229,7 @@ Why this matters for AI moral status:
 - Behavior still does not close the **explanatory gap**
 - A **philosophical zombie** — behaviorally identical, no inner experience — is at least conceivable
 - If zombies are possible, **behavior alone cannot prove consciousness**
+- But Chalmers thinks a **silicon copy of your brain** *would* be conscious [@chalmers_qualia_1995]
 
 ::: {.box .alert}
 ### The Uncomfortable Implication
@@ -472,7 +475,31 @@ Fiction records *anxieties* about technology, not evidence. A compelling story i
 The philosophical debate spans several sub-debates: the nature of mind, the adequacy of behavioral tests, what grounds moral consideration, and how much skepticism about current systems is warranted. The main positions follow in roughly historical order.
 :::
 
-## Turing's Imitation Game (1950) {.build}
+## From Understanding to Feeling {.build}
+
+![](../images/gen/11/chinese-room.png){.illus fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
+
+**Lecture 7 asked**: does a chatbot *understand*? Experts are split.
+
+**Today asks**: does it *feel* anything? Three old ideas, one new question:
+
+- **Turing**: if it acts just like us, treat it like us
+- **Searle**: the right program is not *enough* for a mind
+- **The critics**: the whole system, or a body, might be
+
+::: {.box .alert}
+### Why feeling is harder to test
+
+A chatbot learned to talk from **people describing their feelings**. So “I'm scared” is just what it would say, *whether or not* anything is felt.
+:::
+
+::: {.box .discussion}
+### Discussion
+
+Could something **understand** and feel nothing? Could it **feel** and understand nothing? Give an example of each.
+:::
+
+## Turing's Imitation Game (1950) {.book-only}
 
 ::: {.box .concept}
 ### The Imitation Game (Turing)
@@ -493,7 +520,7 @@ Turing's modest claim: if a machine *behaves* just like a thinking being, “can
 Turing did not claim the test proved inner experience, only that consistent behavioral indistinguishability was a reasonable practical criterion. The hard problem, he tacitly acknowledged, might never yield to behavior alone. Large language models are trained explicitly to mimic human conversation, so a system optimized to pass the test gives us less evidence of inner experience, not more. Training on the test undermines its evidential value.
 :::
 
-## Searle's Chinese Room (1980) {.build}
+## Searle's Chinese Room (1980) {.book-only}
 
 ![](../images/gen/11/chinese-room.png){.illus fig-alt="A person in a closed room consults a large book; a slip of symbols enters through one slot and another leaves through a second slot."}
 
@@ -515,7 +542,7 @@ Searle [@searle_minds_brains]:
 Searle targets the assumption that getting the input-output mapping right suffices for understanding. The person in the room gets it right, and understands nothing.
 :::
 
-## Discussion: Does the Chinese Room Apply to LLMs?
+## Discussion: Does the Chinese Room Apply to LLMs? {.book-only}
 
 ::: {.box .discussion}
 ### Discussion
@@ -528,7 +555,7 @@ Searle's argument was designed for rule-based symbolic AI. How well does it appl
 
 :::
 
-## Responses to Searle {.build}
+## Responses to Searle {.book-only}
 
 :::: {.columns}
 ::: {.column width="48%"}
