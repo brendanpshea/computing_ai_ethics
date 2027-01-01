@@ -136,6 +136,8 @@ $presentation-block-margin: 0.5em;
   column-gap: 2em;
   .csl-entry { break-inside: avoid; overflow-wrap: anywhere; margin-bottom: 0.45em; padding-left: 1.5em; text-indent: -1.5em; }
 }
+// A long list (30 or more sources) needs a fourth column to stay on one slide.
+.reveal div.references:has(> .csl-entry:nth-child(30)) { columns: 4; column-gap: 1.3em; font-size: 0.48em; }
 .reveal .credits { font-size: 0.68em; line-height: 1.35; }
 
 @media print {

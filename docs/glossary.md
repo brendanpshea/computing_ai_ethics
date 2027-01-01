@@ -373,10 +373,10 @@
 
 | Term | Definition |
 |------|-----------|
-| **Labor** | Cyclical survival activities leaving nothing behind; necessary but futile; consumed as produced (Arendt). |
-| **Work** | Creating durable objects outlasting the maker; builds world of human artifice (Arendt). |
-| **Action** | Disclosing oneself through deeds in public sphere; politics, speech, initiative (Arendt). |
-| **Hannah Arendt** | Political philosopher (1906–1975); *The Human Condition* distinguishes labor, work, action; analyzes technology's role. |
+| **Labor** | (Arendt) activity that keeps us alive, such as cooking or cleaning. Its results are used up, so it never ends. |
+| **Work** | (Arendt) making lasting things that outlive their maker and build up a shared world. |
+| **Action** | (Arendt) speaking and acting with others in public. It leaves no object, but Arendt ranked it highest because it shows who we are. |
+| **Hannah Arendt** | Political philosopher (1906–1975). *The Human Condition* separates labor, work, and action, and warns of “a society of laborers without labor.” |
 | **Animal Laborans** | Arendt's term for human in state of labor; biological being focused on survival. |
 | **Homo Faber** | Arendt's term for human as maker; creates durable objects; builds world. |
 | **Meaningful Work** | Work providing autonomy, competence, relatedness, beneficence; more than just employment. |
@@ -388,48 +388,43 @@
 | **Beneficence** | Contributing to something beyond oneself; helping others; gives work purpose. |
 | **Self-Determination Theory** | (Ryan & Deci) psychological theory: autonomy, competence, relatedness are psychological needs; satisfying them enables flourishing. |
 | **Ryan & Deci** | Psychologists developing self-determination theory; research shows need satisfaction enables well-being and engagement. |
-| **Martela & Ryan** | Researchers identifying four pathways to meaningful work: autonomy, competence, relatedness, beneficence. |
-| **Identity and Self-Expression** | Work provides means of expressing self; "what do you do?" is primary identity question. |
+| **Martela & Riekki** | Researchers who found that autonomy, competence, relatedness, and beneficence each go with finding work meaningful (Finland, India, and the United States, 2018). |
 | **Job Displacement** | Elimination of job category due to automation; raises economic and existential concerns. |
 | **Deskilling** | Reduction of skill requirements in job; AI handles complex work, humans execute; undermines craft. |
 | **Harry Braverman** | Author of *Labor and Monopoly Capital* (1974); argued industrial management systematically breaks skilled trades into simple, monitorable steps — cheaper to staff, easier to control, emptier to perform. |
 | **Alienation** | (Marx, *Economic and Philosophic Manuscripts of 1844*) separation of the worker from the product, the activity, species-being, and other people. Each has a contemporary echo in AI-mediated and algorithmically managed work. |
 | **Species-Being** | (Marx) the human capacity for free, conscious, creative production; the dimension of alienation that makes degraded work a degradation of the person, not just of the job. |
 | **Replacement Scenario** | AI eliminates jobs entirely; different sectors face different timelines and risks. |
-| **Deskilling Scenario** | AI handles meaningful aspects; humans do routine execution; work becomes labor. |
-| **Augmentation Scenario** | Optimistic scenario where AI handles labor, freeing humans for meaningful work. |
-| **Luddites** | 1811 textile workers; smashed machines that deskilled craft; concerned with *quality* of work, not just employment. |
-| **Charlie Chaplin** | Filmmaker; *Modern Times* (1936) depicts worker as literal machine cog; captures deskilling anxiety. |
-| **McKinsey Report** | Estimates 400–800 million workers could be displaced globally by 2030. |
-| **Truck Drivers** | About 2.2 million U.S. heavy-truck drivers (3.5 million on the industry's broader count) facing potential displacement from autonomous vehicles; middle-class income without college degree. |
-| **Amazon Warehouse Workers** | Low-wage workers tracked by handheld scanners and software; algorithmically determined pace; constrained bathroom breaks; case study of deskilling. |
+| **Deskilling Scenario** | The job stays but the skill goes: a person checks or carries out what a machine has decided. |
+| **Augmentation Scenario** | AI helps workers do their jobs better. In one study of support agents, the newest workers gained most. |
+| **Luddites** | English textile workers (1811–1816) who smashed machines used to undercut their trades. They objected to how machines were used, not to technology itself. |
+| **Charlie Chaplin** | Filmmaker. In *Modern Times* (1936) an assembly line drives a worker to a breakdown. |
+| **McKinsey Report** | A 2017 report with *scenarios* in which 400–800 million workers could be displaced worldwide by 2030. It was not a count, and no loss on that scale has shown up yet. |
+| **Truck Drivers** | About 2.2 million Americans drive heavy trucks (3.5 million on the industry's broader count). Driverless trucks now carry freight, but in very small numbers so far. |
+| **Amazon Warehouse Workers** | Workers whose pace is tracked by scanners and software. A case of lost autonomy. California fined Amazon \$5.9 million in 2024 under its quota law, which Amazon disputed. |
 | **Algorithmic Management** | AI systems making decisions about worker pace, assignment, and behavior; undermines autonomy. |
-| **Internal Goods** | (MacIntyre) excellences intrinsic to practice; good at arithmetic is external; understanding is internal. |
-| **External Goods** | (MacIntyre) benefits extrinsic to practice; money, status, power; important but don't constitute practice. |
-| **Practice** | (MacIntyre) coherent form of cooperative human activity with internal goods and standards of excellence. |
+| **Internal Goods** | (MacIntyre) rewards you can get only by taking part in a practice, such as a chess player's pleasure in a fine combination. |
+| **External Goods** | (MacIntyre) rewards such as money, status, and power, which can be had in many other ways. |
+| **Practice** | (MacIntyre) a shared activity with its own standards of excellence. A practice need not be a job: chess, gardening, and family life can count. |
 | **Eudaimonia** | Flourishing; highest human good; realized through virtuous activity in meaningful practices. |
-| **Floridian Enveloping** | Luciano Floridi's concept that we adapt work environments to AI limitations; AI determines work structure. |
-| **Radiologist Case Study** | Before AI: interprets images using expertise; after: reviews AI-flagged cases; diagnostic skill lost. |
-| **Writer Case Study** | Before AI: crafts prose through revision; after: edits AI drafts; loses writerly voice and creative process. |
-| **Designer Case Study** | Before AI: envisions and creates original designs; after: tweaks AI outputs; loses artistic vision. |
-| **Programmer Case Study** | Before AI: architects solutions and solves problems; after: prompts and debugs AI code; loses architectural thinking. |
-| **Chilling Effect on Intellectual Development** | If AI does thinking, humans don't develop thinking skills; analogous to calculator debate but deeper. |
-| **Skill Atrophy** | Loss of abilities through disuse; if deskilled workers never practice, they cannot develop or maintain expertise. |
-| **Utilitarian Ethics and Work** | Maximum preference satisfaction; meaningful work satisfies deep preferences but competes with consumer preferences. |
-| **Deontological Ethics and Work** | Persons deserve treatment as ends; meaningful work treats as ends; deskilling treats as means. |
-| **Virtue Ethics and Work** | Flourishing requires exercising virtues through practices; automation eliminates sites of virtue development. |
-| **Dignity and Work** | Kantian respect for persons requires enabling meaningful work; deskilling violates dignity. |
+| **Enveloping** | Luciano Floridi's idea that we reshape *environments* to suit machines, as a dishwasher is a box built around a simple spraying arm. |
+| **Radiologist Case Study** | Geoffrey Hinton said in 2016 to stop training radiologists. Ten years later they are in short supply, because the job is more than reading images. |
+| **Skill Atrophy** | Losing an ability by not using it. Studies of doctors who used AI and then lost it disagree about whether this happens. |
+| **Dignity and Work** | (Kant) workers must be treated as persons with judgment of their own, not as tools. This tells us how to treat workers, not that everyone must work. |
 | **Right to Meaningful Work** | Debate whether this is positive right (something owed) or negative right (freedom from interference). |
 | **Job Guarantee** | Policy proposal to ensure employment for all at living wage; addresses job displacement directly. |
 | **Universal Basic Income (UBI)** | Policy proposal for unconditional cash transfer to all citizens; alternative approach to job displacement. |
-| **Techno-Utopianism** | Vision that technology solves human problems without moral costs; often dismisses concerns about deskilling. |
-| **Techno-Pessimism** | Vision that technology undermines human flourishing; concerns about inevitable deskilling. |
-| **Technology Bias** | Humans tend to overestimate technology benefits and underestimate costs; relevant to AI and work debates. |
 | **Social Choice** | How we deploy technology reflects values; AI could augment or deskill depending on implementation. |
-| **Creative Work** | Art, writing, design, research; Arendt's paradigm case of meaningful work; increasingly threatened by generative AI. |
+| **Creative Work** | Art, writing, design, and research. Much of it is done for its own sake, and AI can now imitate much of it cheaply. |
 | **Originality** | Capacity to create something new; questioned in age of AI trained on existing works. |
 | **Voice** | Distinctive style and perspective; what generative AI cannot replicate but can simulate. |
 | **AI Agent** | A system given a goal that chooses its own steps and uses tools to carry them out, rather than only answering. |
-| **Responsibility Gap** | (Matthias, 2004) the worry that when a machine acts unpredictably, no person had enough control or foresight to be blamed. |
+| **Responsibility Gap** | (Matthias, 2004) the worry that when a machine acts unpredictably, no person had enough control or foresight to be blamed. Nyholm and Kiener deny it. |
 | **Prompt Injection** | Hiding instructions in text an AI will read, so that it obeys a stranger instead of its user. |
 | **Apprentice Argument** | If AI does the easy work through which beginners learn, and firms stop hiring beginners, no one trains the next experts. |
+| **Goods of Work** | (Gheaus and Herzog) goods other than money that people get from work: excellence, contribution, community, and recognition. |
+| **Post-Work** | The view that a good life needs less paid work, and that the goods of work can be found elsewhere (Kathi Weeks, John Danaher). |
+| **John Danaher** | Philosopher; *Automation and Utopia* (2019) argues that we should welcome machines that take over work. |
+| **Kathi Weeks** | Political theorist; *The Problem with Work* (2011) asks why paid work is treated as a duty. |
+| **Delegation Argument** | If you set something to work for your benefit and it can't answer for itself, you answer for the harm it does. |
+| **Responsibility Abundance** | (Kiener) when AI does harm, often many people can be held to answer, not too few. |

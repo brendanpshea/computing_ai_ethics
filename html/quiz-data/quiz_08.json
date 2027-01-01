@@ -2,85 +2,85 @@
   "id": "ch08",
   "chapter": 8,
   "title": "Chapter 8 Quiz: AI and the Future of Human Labor",
-  "description": "Twenty questions on Hannah Arendt, Marx, the Luddites, Self-Determination Theory, and AI's impact on work.",
+  "description": "Twenty questions on what work is for, whether AI will replace, deskill, or lift up workers, and who answers when an AI agent acts.",
   "chapter_url": "../chapters/08_work.html",
   "questions": [
     {
       "id": "ch08-q01",
-      "question": "Hannah Arendt's 'The Human Condition' (1958) distinguishes three fundamental human activities. Which of the following correctly describes 'labor' (animal laborans) in her framework?",
+      "question": "Maria cooks dinner for her family. By nine o'clock it has all been eaten, and tomorrow she will cook again. In Hannah Arendt's terms, this is:",
       "options": [
-        "The fabrication of durable objects — tools, buildings, artworks — that enter the world and persist beyond their maker",
-        "Cyclical, biological maintenance activity (eating, cleaning, cooking) that consumes its products as fast as they are made and leaves nothing permanent behind",
-        "Self-disclosure through speech and public participation — the realm of politics and human relationships",
-        "Strategic planning and management of large-scale productive enterprises within market economies"
+        "Work, because it takes skill",
+        "Labor, because it keeps people alive and leaves nothing behind",
+        "Action, because others are involved",
+        "Alienation, because she is not paid"
       ],
       "correct": 1,
-      "explanation": "In Arendt's framework, labor (animal laborans) is the activity that sustains biological life — it is cyclical and repetitive, its products consumed as fast as they are made, leaving no trace in the world. By contrast, work (homo faber) fabricates durable objects, and action (bios politikos) is public life. The concern about AI is that it could reduce what is now work or action down to the level of labor — or eliminate even that.",
+      "explanation": "For Arendt, labor meets the needs of life, and its results are used up almost as soon as they are made. Calling it labor is not an insult. It is what keeps us alive.",
       "section": "what-is-work"
     },
     {
       "id": "ch08-q02",
-      "question": "In Arendt's framework from 'The Human Condition,' 'action' (bios politikos) refers to:",
+      "question": "Which statement matches how Arendt compared work and action?",
       "options": [
-        "Using tools to fabricate lasting objects and institutions",
-        "Cyclical maintenance of biological life through bodily activity",
-        "Self-disclosure through speech and public participation — the realm of politics and human relationships",
-        "Strategic planning and entrepreneurship within competitive market economies"
+        "Action makes the longest-lasting objects, so it matters most",
+        "Work and action are two names for the same thing",
+        "Labor matters most, because without it we would die",
+        "Work makes the things that last longest, but action matters most, because it shows who we are"
       ],
-      "correct": 2,
-      "explanation": "Action (bios politikos) is Arendt's most distinctively human category: it is through speech and public action that we reveal who we are, not merely what we can do. The ancient Greek polis was built around this kind of life. Arendt feared that modern society — and potentially AI — could colonize the space of action, reducing humans to mere biological reproducers (labor) or tool-users (work) rather than agents in a shared political world.",
+      "correct": 3,
+      "explanation": "Durability belongs to work, which builds a world that outlives its makers. Action leaves no object behind, but Arendt ranked it highest because in it we show others who we are.",
       "section": "what-is-work"
     },
     {
       "id": "ch08-q03",
-      "question": "Karl Marx identified four forms of alienation in capitalist labor. Which of the following is NOT one of them?",
+      "question": "Writing in 1958, Arendt warned of “a society of laborers without labor.” What was she worried about?",
       "options": [
-        "Alienation from the product of labor (the object belongs to the capitalist, not the maker)",
-        "Alienation from one's body (forced sedentary or physically unnatural work conditions)",
-        "Alienation from the activity of labor itself (work is compelled, not freely chosen)",
-        "Alienation from one's species-being (distinctively human capacities reduced to mere survival)"
+        "Machines would free us from toil after we had forgotten what else life is for",
+        "There would be too few workers to run the factories",
+        "Workers would go on strike",
+        "Machines would break down and leave us helpless"
       ],
-      "correct": 1,
-      "explanation": "Marx's four forms of alienation are: alienation from the product of labor, from the activity of labor, from one's species-being (Gattungswesen — the distinctively human capacity for free, conscious activity), and from other workers (competition replacing solidarity). Alienation from the body is not one of his four categories, though his analysis does connect to bodily degradation under industrial conditions.",
-      "section": "meaningful-work-ethics"
+      "correct": 0,
+      "explanation": "Her worry was not that the machines would fail but that they would succeed. A society that honors labor above everything else may not know what to do once labor is gone.",
+      "section": "what-is-work"
     },
     {
       "id": "ch08-q04",
-      "question": "Self-Determination Theory (SDT), developed by Edward Deci and Richard Ryan, identifies three core psychological needs that work can fulfill or frustrate. Which of the following is NOT one of the three?",
+      "question": "Dev works in a warehouse where an app sets the pace and the order of every task. Which of Marx's four alienations fits this most directly?",
       "options": [
-        "Autonomy — acting from one's own values rather than external compulsion",
-        "Competence — developing genuine skills through meaningful challenges",
-        "Security — stable employment and protection from financial risk",
-        "Relatedness — meaningful connection to others through shared purpose"
+        "From the product, because Dev doesn't own the boxes",
+        "From other people, because Dev works alone",
+        "From the activity, because Dev doesn't direct the work",
+        "From nature, because the work is indoors"
       ],
       "correct": 2,
-      "explanation": "SDT's three core needs are autonomy, competence, and relatedness. Financial security is important but is not one of SDT's three intrinsic needs — it is an external good, in MacIntyre's terms. SDT research shows that even well-paid work can be deeply unsatisfying when it frustrates autonomy (micromanagement), competence (deskilling), or relatedness (isolation). Amazon's fulfillment centers illustrate this: workers are paid above minimum wage but their autonomy, competence, and relatedness are all systematically frustrated.",
-      "section": "meaningful-work-ethics"
+      "explanation": "Being cut off from the activity means that you do not direct your own work. Others of the four may apply too, but pace and order set by someone or something else is the clearest case of this one.",
+      "section": "what-is-work"
     },
     {
       "id": "ch08-q05",
-      "question": "The Luddites — English textile workers who destroyed mechanical looms in 1811–1812 — are often mischaracterized. What was their actual grievance?",
+      "question": "Why does the chapter say that the Luddites “had an argument”?",
       "options": [
-        "They opposed all technology on religious grounds and sought a return to subsistence farming",
-        "They were skilled craftsmen whose accumulated craft knowledge was being made worthless — they protested deskilling and economic displacement, not technology in principle",
-        "They were factory owners who feared mechanized competition from abroad",
-        "They were labor organizers who used machine-breaking as a bargaining tactic for higher wages"
+        "They showed that machines never make goods cheaper",
+        "They objected to how machines were used to undercut their trades, not to technology itself",
+        "They proved that weaving by hand was faster",
+        "They wanted to return to farming"
       ],
       "correct": 1,
-      "explanation": "The Luddites were skilled framework knitters and weavers whose life's knowledge — technique, judgment, material feel — was made worthless by mechanical looms. They were not anti-technology in principle; they were protesting the specific way technology was being deployed to de-skill and dispossess them. The chapter uses them as a historical mirror: today's knowledge workers face an analogous threat from AI that can replicate cognitive skills rather than physical ones.",
+      "explanation": "Calling someone a “Luddite” today suggests a fear of technology. The originals were skilled workers who objected to machinery used to undercut them. The other side had a point too: cheap cloth helped nearly everyone who wore clothes.",
       "section": "what-is-work"
     },
     {
       "id": "ch08-q06",
-      "question": "Alasdair MacIntyre's distinction between 'internal goods' and 'external goods' holds that:",
+      "question": "One argument says: jobs are the main place where people find skill, community, and recognition, so we should protect jobs and not just replace the paycheck. Which reply is the strongest?",
       "options": [
-        "Intrinsic motivators are more powerful than social rewards like recognition or prestige",
-        "Internal goods — like the surgeon's satisfaction in performing a perfect procedure — can only be obtained by genuinely practicing the craft; money cannot buy them",
-        "External goods are more valuable because they can be accumulated and exchanged",
-        "Internal goods are private psychological states; external goods are objective measures of performance"
+        "People do not really need community",
+        "Jobs don't pay enough",
+        "Machines can already do every job",
+        "Jobs may be the main source only because they take up most of our time, so less work could let us find these goods elsewhere"
       ],
-      "correct": 1,
-      "explanation": "For MacIntyre, a practice has internal goods that are only accessible from inside the practice itself: the chess player's appreciation of an elegant move, the craftsman's pride in work well done, the clinician's judgment developed over years of cases. These cannot be obtained by any other route. External goods — money, status, fame — can be obtained without engaging in the practice at all. The worry about AI-enabled deskilling is that workers may retain access to external goods (wages) while losing access to internal ones.",
+      "correct": 3,
+      "explanation": "The reply accepts that people need these goods. It questions whether a job is the right place to get them, or only the usual place. That is the heart of the debate between those who would save work and those who would have less of it.",
       "section": "meaningful-work-ethics"
     },
     {
@@ -98,28 +98,28 @@
     },
     {
       "id": "ch08-q08",
-      "question": "According to the chapter's table of deskilling examples, what does a programmer risk losing when the job shifts from architecting solutions to prompting and debugging AI?",
+      "question": "A 2025 study found that doctors who got used to an AI helper found fewer growths once it was switched off. A 2026 study found no lasting loss of skill. What is the best conclusion?",
       "options": [
-        "Their legal rights in the code they write",
-        "The craft of problem-solving",
-        "The chance to work with other programmers",
-        "Their protection from automated dismissal"
+        "Deskilling is a real possibility, but it has not been settled",
+        "AI always destroys skill",
+        "The second study proves that the first was faked",
+        "AI is useless to doctors"
       ],
-      "correct": 1,
-      "explanation": "The table pairs each profession with what is lost: the radiologist's diagnostic skill, the writer's voice and creative process, the designer's artistic vision, and the programmer's problem-solving craft. In each case the worker may still have a job, but the meaningful work has been hollowed out. That is what separates deskilling from outright replacement.",
+      "correct": 0,
+      "explanation": "The first study compared before and after, with only 19 doctors, so something else may have changed. When two studies disagree, the honest answer is to keep looking, not to pick the one you like.",
       "section": "ai-transform-work"
     },
     {
       "id": "ch08-q09",
-      "question": "In the chapter's case study of Amazon warehouses, what sets the pace of work?",
+      "question": "A company gave 5,179 support agents an AI helper. Who improved the most?",
       "options": [
-        "Negotiation between workers and their shift supervisors",
-        "An algorithm, with no human judgment about workflow",
-        "The workers themselves, within a weekly target",
-        "Government safety regulators"
+        "The most experienced agents",
+        "The managers",
+        "The newest and least skilled agents",
+        "Everyone improved by the same amount"
       ],
-      "correct": 1,
-      "explanation": "The case study describes an algorithmically determined pace with no human judgment about workflow. Workers describe feeling like “robots” or “appendages to machines.” The chapter uses it to show that people can keep their jobs while losing autonomy, competence, and relatedness, the three needs identified by Self-Determination Theory.",
+      "correct": 2,
+      "explanation": "New and low-skilled agents solved about 34% more problems per hour, while the most skilled changed little. The tool seems to have passed along what the best workers already did. That turns the deskilling story around.",
       "section": "ai-transform-work"
     },
     {
@@ -137,138 +137,136 @@
     },
     {
       "id": "ch08-q11",
-      "question": "When AI handles routine diagnostic tasks and a radiologist's new role is primarily to 'confirm or override AI recommendations,' the chapter frames this as an example of:",
+      "question": "The Apprentice Argument says that if AI does the easy work, no one will become an expert. Which finding would most weaken it?",
       "options": [
-        "Replacement — AI eliminating a profession entirely",
-        "Augmentation — AI enhancing the radiologist's capabilities beyond what either could achieve alone",
-        "Deskilling — transforming skilled, judgment-intensive work into lower-skill monitoring of automated systems",
-        "The Luddite fallacy — an unfounded fear that technology reduces meaningful employment"
+        "Beginners who use AI become experts faster than those who don't",
+        "Experts are paid more than beginners",
+        "Some firms have stopped hiring beginners",
+        "AI is cheaper than a beginner"
       ],
-      "correct": 2,
-      "explanation": "Deskilling is the chapter's second scenario, between outright replacement and genuine augmentation. The radiologist remains employed but has lost the core of what made the work meaningful: the development of diagnostic perceptual skill, clinical autonomy, and the internal goods of expert practice. By MacIntyre's framework, the external goods (wages) remain, but the internal goods (craft) are gone. The same pattern appears across writing, graphic design, and software development.",
+      "correct": 0,
+      "explanation": "The argument depends on the claim that doing the easy version is how people become experts. If beginners can learn as well or better with AI doing that part, the first step fails. The other findings fit the argument or support it.",
       "section": "ai-transform-work"
     },
     {
       "id": "ch08-q12",
-      "question": "The 'responsibility gap' is offered as an objection to the claim that whoever puts an agent to work answers for what it does. What is the objection?",
+      "question": "Andreas Matthias says there can be a “responsibility gap.” How does Maximilian Kiener disagree?",
       "options": [
-        "Agents never cause serious harm",
-        "Blame requires control and foresight, and sometimes no person had either",
-        "Agents should be punished in place of people",
-        "Only governments can be held responsible for machines"
+        "Kiener says that the machine itself should be punished",
+        "Kiener says that there are often too many people who can be held to answer, not too few",
+        "Kiener says that only governments can be responsible",
+        "Kiener says that AI never causes harm"
       ],
       "correct": 1,
-      "explanation": "If nobody chose the act and nobody could have predicted it, blaming someone seems unfair. The chapter's reply is that someone did choose to release a system they could not predict. A further question is whether paying for a harm is the same as being to blame for it.",
+      "explanation": "Matthias argues that blame needs control and foresight, and that sometimes nobody has them. Kiener argues that the maker, the seller, and the user may all owe an answer. The hard part is sorting out who owes what.",
       "section": "ai-agents"
     },
     {
       "id": "ch08-q13",
-      "question": "A 2026 Stanford study found that employment among workers aged 22–25 in the most AI-exposed jobs was about 19% below where it would otherwise be. Which statement describes this finding accurately?",
+      "question": "A Stanford study found that employment for workers aged 22–25 in the most AI-exposed jobs was about 19% below where it would otherwise be. A study in Denmark found no change in average pay or hours. How can both be true?",
       "options": [
-        "It proves that AI caused mass layoffs of young workers",
-        "It shows that experienced workers were hit hardest",
-        "It shows that AI has shrunk employment across the whole economy",
-        "It is a pattern that comes mostly from reduced hiring, and the authors do not claim it proves cause"
+        "One of them must have made up its data",
+        "Denmark has no AI",
+        "The Stanford study counted only older workers",
+        "An average across all workers can hide a problem among beginners"
       ],
       "correct": 3,
-      "explanation": "The gap reflects fewer young people being hired more than people being laid off. Experienced workers show no comparable gap, there is no widespread displacement, and the authors call the evidence descriptive. The chapter's worry is the missing first rung: if no one hires beginners, no one trains the next experts.",
-      "section": "ai-agents"
+      "explanation": "The two studies ask different questions about different countries. An average can stay flat while one small group does worse. The Stanford authors also call their finding a pattern, not a proven cause.",
+      "section": "ai-transform-work"
     },
     {
       "id": "ch08-q14",
-      "question": "The concept of 'enveloping,' associated with Luciano Floridi, describes what phenomenon in human-AI interaction?",
+      "question": "Two songs sound exactly the same. One was written by a grieving person and one came from a prompt. Someone who says the first is better art is claiming that:",
       "options": [
-        "AI systems gradually enclosing humans within machine-mediated social environments",
-        "Humans adapting their own behavior, expectations, and cognitive habits to suit the limitations of AI systems",
-        "The process by which AI training data absorbs and reproduces the characteristics of human examples",
-        "AI systems that surround human decision-making with algorithmic recommendations and prompts"
+        "Only the sound of a song matters",
+        "AI can't make songs that sound good",
+        "How and why a thing was made is part of its value",
+        "Songs should be free"
       ],
-      "correct": 1,
-      "explanation": "Floridi's concept of 'enveloping' describes how humans reshape themselves to fit AI systems rather than the other way around. A customer service worker adopts the scripted responses the AI system expects; a doctor adjusts her diagnostic language to match what the clinical AI can process; a writer structures her prose for AI readability. The concern is that this adaptation erodes the very human judgment and creativity that were supposed to be complemented by AI.",
+      "correct": 2,
+      "explanation": "The songs sound the same, so the difference has to lie somewhere other than the sound. This person thinks the process matters: art is someone saying something to someone. Someone who thinks only the result matters would call the songs equal.",
       "section": "can-ai-work"
     },
     {
       "id": "ch08-q15",
-      "question": "According to Self-Determination Theory, which of the three core needs is most directly frustrated by algorithmic workplace management systems that micromanage workers through constant tracking and an algorithm-set pace?",
+      "question": "In Aristotle's view, what is the point of being busy?",
       "options": [
-        "Competence — because constant monitoring prevents skill development",
-        "Autonomy — because micromanagement and algorithmic surveillance remove the worker's genuine agency and self-direction",
-        "Relatedness — because monitoring creates distrust between workers and managers",
-        "Security — because workers fear being flagged and terminated by automated systems"
+        "To have leisure, for better things such as thought, friendship, and public life",
+        "To earn as much money as possible",
+        "To obey the gods",
+        "There is none, because work is the highest good"
       ],
-      "correct": 1,
-      "explanation": "Autonomy — the need to act from one's own values rather than external compulsion — is most directly frustrated by algorithmic micromanagement. When an algorithm sets the pace, monitors every movement, and can terminate without human review, the worker has essentially no agency. Competence and relatedness are also frustrated in Amazon-style environments, but the defining violation is the complete removal of self-direction.",
+      "correct": 0,
+      "explanation": "Aristotle says that we are busy for the sake of leisure. The hard question for him is who did the work. In his city it was largely slaves, women, and laborers. Anyone who defends leisure today has to say who will pay for it.",
       "section": "meaningful-work-ethics"
     },
     {
       "id": "ch08-q16",
       "type": "multiple",
-      "question": "Which of the following are Hannah Arendt's three fundamental human activities from 'The Human Condition' (1958)? Select all that apply.",
+      "question": "Which of these are activities that a philosopher like MacIntyre could count as a practice, even though no one is paid? Select all that apply.",
       "options": [
-        "Labor (animal laborans) — cyclical biological maintenance that leaves nothing permanent",
-        "Work (homo faber) — fabrication of durable objects and institutions that persist in the world",
-        "Craft (techne) — the development of skill and excellence through sustained practice",
-        "Action (bios politikos) — political life, speech, and self-disclosure in the public realm",
-        "Production — the transformation of raw materials into commodities for economic exchange"
+        "Learning to play chess well",
+        "Taking a pill",
+        "Raising a child",
+        "Tending a garden with skill",
+        "Receiving a monthly check"
       ],
-      "correct": [0, 1, 3],
-      "explanation": "Arendt's three activities are labor, work, and action. 'Craft' and 'production' are not her categories. Craft is related to what Arendt calls work (homo faber makes durable things), but the three-part distinction is philosophically precise: labor (biological cycles), work (durable fabrication), action (public/political life). Collapsing work and craft misses Arendt's point about the political realm as irreducibly distinct from making things.",
-      "section": "what-is-work"
+      "correct": [0, 2, 3],
+      "explanation": "A practice is a shared activity with its own standards of excellence, and its rewards come from taking part. Chess, parenting, and skilled gardening can all qualify. This is why the virtue argument supports skilled activity, but not necessarily a job.",
+      "section": "meaningful-work-ethics"
     },
     {
       "id": "ch08-q17",
       "type": "multiple",
-      "question": "Which of the following are among the three core psychological needs identified by Self-Determination Theory (SDT)? Select all that apply.",
+      "question": "Which findings fit the claim that most people would NOT simply stop working if they had free money? Select all that apply.",
       "options": [
-        "Autonomy — acting from one's own values, not external compulsion or algorithmic surveillance",
-        "Financial security — earning enough to meet basic needs and plan for the future",
-        "Competence — developing genuine skills through mastery experiences and real challenges",
-        "Relatedness — meaningful connection to others through shared purpose and collaboration",
-        "Status — recognition and social prestige derived from one's professional role"
+        "Swedish lottery winners cut their earnings only a little",
+        "Americans given $1,000 a month worked about one to two hours less a week",
+        "Some jobs feel pointless to the people who do them",
+        "Toll collectors have mostly disappeared"
       ],
-      "correct": [0, 2, 3],
-      "explanation": "SDT's three core needs are autonomy, competence, and relatedness. Financial security and status are important human concerns but are not part of SDT's framework — they correspond to what MacIntyre calls 'external goods.' SDT research consistently shows that intrinsic need satisfaction (autonomy, competence, relatedness) predicts well-being and engagement more reliably than salary alone.",
+      "correct": [0, 1],
+      "explanation": "Both studies followed people who got money without strings, and most kept working, though somewhat less. Keep the limit in mind: they lived where nearly everyone else still had a job.",
       "section": "meaningful-work-ethics"
     },
     {
       "id": "ch08-q18",
       "type": "multiple",
-      "question": "The chapter describes three broad scenarios for how AI might transform work. Which of the following accurately describe those three scenarios? Select all that apply.",
+      "question": "Which of these are examples of AI lifting workers up (augmentation), and not of replacement or deskilling? Select all that apply.",
       "options": [
-        "Replacement — AI eliminates jobs entirely, displacing workers into unemployment or retraining",
-        "Deskilling — AI reduces skilled, judgment-intensive work to lower-skill monitoring and override of automated outputs",
-        "Augmentation — AI handles the routine labor so humans can focus on higher-level judgment, creativity, and relationships",
-        "Compensation — AI displaces some jobs but automatically creates enough new jobs to maintain overall employment levels",
-        "Automation — AI processes work so efficiently that paid employment becomes optional for most people"
+        "A new nurse uses an AI helper that explains each suggestion, and learns faster",
+        "A toll plaza removes its booths and its staff",
+        "A lawyer lets AI sort documents and spends the time with clients",
+        "A designer now only clicks “approve” on finished images"
       ],
-      "correct": [0, 1, 2],
-      "explanation": "The chapter's three scenarios are replacement (job elimination), deskilling (skilled work → labor), and augmentation (humans + AI flourishing together). 'Compensation' refers to the economic debate about whether automation creates as many jobs as it destroys — a real debate, but not one of the chapter's three named scenarios. 'Automation making work optional' is speculative and not one of the three.",
+      "correct": [0, 2],
+      "explanation": "In the first and third cases the person can do more, or do it better. The toll plaza is replacement. The designer still has a job but no longer uses the skill, which is deskilling.",
       "section": "ai-transform-work"
     },
     {
       "id": "ch08-q19",
       "type": "matching",
-      "question": "Match each thinker to the concept or work most closely associated with them in the chapter.",
+      "question": "Match each thinker to the idea.",
       "pairs": [
-        { "left": "Hannah Arendt",         "right": "The Human Condition (1958) — labor, work, and action as three distinct human activities" },
-        { "left": "Karl Marx",              "right": "Alienation — four ways capitalist production separates workers from their humanity" },
-        { "left": "Alasdair MacIntyre",     "right": "Internal goods vs. external goods — only genuine practice can yield the goods internal to a craft" },
-        { "left": "Edward Deci & Richard Ryan", "right": "Self-Determination Theory — autonomy, competence, and relatedness as core human needs in work" }
+        { "left": "Hannah Arendt", "right": "Labor, work, and action are different things" },
+        { "left": "Karl Marx", "right": "Workers can be cut off from their product, activity, nature, and each other" },
+        { "left": "John Danaher", "right": "We should welcome machines that take over work" },
+        { "left": "Alasdair MacIntyre", "right": "Some rewards come only from taking part in a practice" }
       ],
-      "explanation": "These four thinkers provide the chapter's ethical frameworks for evaluating work and its transformation by AI. Arendt gives a phenomenology of what work is. Marx gives an analysis of how capitalism distorts work. MacIntyre gives a virtue-ethics account of what makes craft valuable. Deci and Ryan give empirical psychological grounding for why the internal goods of work matter for human flourishing.",
+      "explanation": "These four pull in different directions. Arendt and Marx ask what work is and how it goes wrong. MacIntyre explains what skilled activity gives us. Danaher says we can live well without paid work.",
       "section": "meaningful-work-ethics"
     },
     {
       "id": "ch08-q20",
       "type": "matching",
-      "question": "Match each worker category or workplace to the AI-related scenario the chapter associates with it.",
+      "question": "Match each case to what it is evidence of.",
       "pairs": [
-        { "left": "U.S. truck drivers", "right": "Replacement — autonomous vehicles could displace drivers entirely" },
-        { "left": "Radiologists", "right": "Deskilling — diagnostic craft reduced to confirming or overriding AI recommendations" },
-        { "left": "Amazon fulfillment center workers", "right": "Algorithmic management — the pace of work is set by software, with no human judgment about workflow" },
-        { "left": "Writers and journalists", "right": "Deskilling — creative authority potentially replaced by prompting, editing, and fact-checking AI content" }
+        { "left": "Toll collectors", "right": "A job that has mostly disappeared" },
+        { "left": "Support agents with an AI helper", "right": "Beginners gaining the most" },
+        { "left": "Doctors with the AI switched off", "right": "A possible loss of skill" },
+        { "left": "Radiologists since 2016", "right": "A prediction of job loss that failed" }
       ],
-      "explanation": "The chapter uses these four examples to illustrate different facets of AI's impact on work. Trucking illustrates outright replacement. Radiology illustrates high-skill deskilling. Amazon warehouses illustrate the human cost of algorithmic management even without full automation. Writing and journalism illustrate how knowledge work — not just physical labor — can be deskilled by generative AI.",
+      "explanation": "One technology can do different things in different jobs. This is why the chapter asks what was counted, and for whom, before drawing a general conclusion.",
       "section": "ai-transform-work"
     }
   ]
