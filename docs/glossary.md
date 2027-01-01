@@ -229,7 +229,7 @@
 | **Associational Privacy** | Freedom to associate privately without disclosure of membership or affiliations. |
 | **Intellectual Privacy** | Protection of private thoughts and beliefs; freedom from compelled speech. |
 | **Contextual Integrity** | Helen Nissenbaum's theory: privacy is about appropriate information flows for particular contexts (medical info appropriate in hospital, not gossip). |
-| **Warren & Brandeis** | Authors of seminal 1890 article "The Right to Privacy"; response to photographs and tabloid journalism. |
+| **Warren & Brandeis** | Authors of the 1890 article "The Right to Privacy," which made famous the phrase "the right to be let alone" (first used by Judge Thomas Cooley). |
 | **Fourth Amendment** | U.S. constitutional protection against unreasonable searches; foundational to privacy rights. |
 | **Reasonable Expectation of Privacy** | Katz v. United States (1967) standard: person has privacy right where they reasonably expect privacy. |
 | **Third-Party Doctrine** | US legal principle that information shared with third parties loses Fourth Amendment protection; limited for phone location data by *Carpenter* (2018) and *Chatrie* (2026). |
@@ -238,39 +238,42 @@
 | **COPPA** | Children's Online Privacy Protection Act; restricts data collection from children under 13. |
 | **FERPA** | Family Educational Rights and Privacy Act; protects student education records. |
 | **Sectoral Approach** | U.S. privacy regulation by sector (health, finance, education, etc.); contrast with comprehensive approach. |
-| **GDPR (General Data Protection Regulation)** | Comprehensive EU privacy regulation (2018); regulates data collection, use, and rights; highest privacy protection globally. |
+| **GDPR (General Data Protection Regulation)** | The EU's general privacy law (adopted 2016, in force 2018); covers nearly all personal data and gives people rights to see, move, and erase it. |
 | **PIPL (Personal Information Protection Law)** | Chinese comprehensive privacy law (2021); prioritizes state control and national security over individual rights. |
 | **CCPA/CPRA** | California's comprehensive privacy laws; gives consumers rights to access, delete, and opt out of data sales. |
 | **Right to Erasure (Right to Be Forgotten)** | GDPR Article 17; right to request removal of personal information; Google Spain v. AEPD (2014) precedent. |
 | **Data Portability** | GDPR right to obtain and reuse personal data across services; enables switching platforms. |
-| **Consent Requirements** | GDPR principle requiring explicit, informed consent for data processing; "opt-in" rather than "opt-out" default. |
-| **Judith Jarvis Thomson** | Philosopher arguing privacy is not distinct right but reducible to property and bodily rights. |
-| **Richard Posner** | Economist arguing strong privacy is inefficient because it conceals information others have legitimate interests in knowing. |
+| **Consent Requirements** | Under the GDPR, a company needs a lawful reason to use personal data. Consent is one such reason, and it must be freely given, specific, and informed. |
+| **Judith Jarvis Thomson** | Philosopher who argued that the right to privacy is a cluster of other rights, over one's property and one's person, and not a right of its own. |
+| **Richard Posner** | Judge and economist who argued that privacy often hides what others have a fair reason to know, and that computer screening costs most people little. |
 | **Helen Nissenbaum** | Philosopher developing "contextual integrity" as framework for privacy; focuses on appropriateness of information flows. |
-| **James Rachels** | Philosopher arguing privacy is constitutive of personhood and enables different relationships. |
+| **James Rachels** | Philosopher who argued that control over who knows what about us is what makes different kinds of relationships possible. |
+| **T. M. Scanlon** | Philosopher who replied to Thomson that privacy protects our special interest in having zones where we are not observed. |
+| **Carissa Véliz** | Philosopher who argues that privacy matters because personal data gives others power over us, and that it is a shared concern. |
+| **Amitai Etzioni** | Communitarian who argued that privacy must be weighed against the common good, and may be limited when the threat is serious and no gentler way will do. |
 | **Daniel Solove** | Privacy scholar emphasizing "aggregation problem": innocent data considered together can create damaging profiles. |
-| **Nothing to Hide Argument** | Common excuse for accepting surveillance ("if you have nothing to hide, nothing to fear"); countered by aggregation and chilling effects. |
-| **Chilling Effect** | Self-censorship and behavioral restriction from knowledge of surveillance; prevents expression and freedom. |
+| **Nothing to Hide Argument** | The claim that surveillance costs innocent people little or nothing. The best version weighs a small loss for most people against a large gain in safety; critics reply that it ignores aggregation, error, and the power it gives the watchers. |
+| **Chilling Effect** | Avoiding legal speech, reading, or meetings because one might be watched. |
 | **Privacy Paradox** | Observed gap between stated privacy concerns and actual privacy-protective behaviors; people say they value privacy but don't act accordingly. |
 | **Bounded Rationality** | Cognitive limitations preventing fully rational decision-making; explains privacy paradox. |
 | **Temporal Discounting** | Psychological tendency to favor immediate gratification over future consequences; privacy harms are abstract and distant. |
-| **Data Broker** | Company collecting and selling personal data; ~5,000 brokers globally hold ~1,500+ databases on average American. |
-| **Clearview AI** | Facial recognition company scraped 30+ billion photos from web without consent; case study in privacy violation. |
+| **Data Broker** | Company that collects personal data about people it has no direct dealings with, and sells it; may hold 1,500 or more facts about each US consumer. |
+| **Clearview AI** | Facial recognition company that collected roughly 50 billion photos from the web without consent and sells searches to police. |
 | **Algorithmic Surveillance** | Use of algorithms and AI for monitoring and collecting behavioral data at scale. |
-| **Fair Information Practice Principles (FIPPs)** | 1973 foundational principles for data privacy: notice, choice, access, security, enforcement. |
+| **Fair Information Practice Principles (FIPPs)** | Principles from a 1973 US report: no secret record systems, a right to see and correct one's record, no new use without consent, and reliable, protected data. The FTC's 1998 version is notice, choice, access, security, and enforcement. |
 | **FISA (Foreign Intelligence Surveillance Act)** | 1978 law creating secret court for surveillance warrants; attempted to regulate NSA surveillance. |
 | **ECPA (Electronic Communications Privacy Act)** | 1986 law with problematic "180-day rule" giving less protection to older stored communications. |
 | **USA PATRIOT Act** | Post-9/11 law expanding government surveillance; Section 215 enabled bulk phone metadata collection. |
 | **National Security Letter** | Government demand for records without judicial oversight; used extensively post-9/11. |
 | **Bulk Collection** | NSA mass collection of communications metadata; revealed by Snowden 2013. |
 | **Edward Snowden** | NSA contractor who revealed classified surveillance programs (PRISM, Upstream, XKeyscore) in 2013. |
-| **PRISM Program** | NSA program enabling direct access to tech company servers and data; revealed by Snowden. |
+| **PRISM Program** | NSA program under Section 702 in which companies must hand over the messages of chosen foreign targets; revealed by Snowden in 2013. Companies denied giving "direct access" to their servers. |
 | **Upstream Collection** | NSA mass surveillance tapping fiber optic cables worldwide; revealed by Snowden. |
 | **XKeyscore** | NSA surveillance tool capturing "nearly everything a user does on the Internet"; revealed by Snowden. |
 | **USA FREEDOM Act** | 2015 law ending bulk phone metadata collection; partial response to Snowden revelations. |
-| **Cambridge Analytica** | Political consulting firm that harvested 87 million Facebook profiles using "This Is Your Digital Life" app; used for political microtargeting. |
-| **Psychographic Profiling** | Creating detailed psychological profiles of individuals based on data; used for targeted manipulation. |
-| **Surveillance Capitalism** | Shoshana Zuboff's framework: extraction of human experience as data for profit; behavioral modification at scale. |
+| **Cambridge Analytica** | Political consulting firm that obtained 87 million Facebook profiles through a quiz app. Its claims to influence voters were later judged to be exaggerated. |
+| **Psychographic Profiling** | Sorting people by personality or values, based on data about them, in order to aim messages at them. How well it works is disputed. |
+| **Surveillance Capitalism** | Shoshana Zuboff's name for the business of collecting data on behavior to predict and shape it for profit. Critics doubt that it is new or as effective as claimed. |
 | **Behavioral Surplus** | Data beyond what's needed for service improvement; used to create prediction products for manipulation. |
 | **Prediction Products** | Intelligence sold to business customers predicting and influencing future behavior. |
 | **Shoshana Zuboff** | Scholar of surveillance capitalism; conceptualizes modern data extraction as systematic exploitation. |

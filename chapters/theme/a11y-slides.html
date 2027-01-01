@@ -1,6 +1,7 @@
 <script>
 // Reveal.js ships a viewport that blocks pinch-zoom, an icon-only menu link and
 // a scrolling menu panel that the keyboard cannot reach. Repair all three.
+// Also shorten the web addresses on the References slide to the word "Link".
 (function () {
   function fix() {
     document.querySelectorAll('meta[name="viewport"]').forEach(function (m) {
@@ -12,6 +13,12 @@
     });
     document.querySelectorAll(".slide-menu-panel").forEach(function (p) {
       p.setAttribute("tabindex", "0");
+    });
+    document.querySelectorAll(".csl-entry a").forEach(function (a) {
+      if (!/^https?:/.test(a.textContent)) return;
+      var work = a.closest(".csl-entry").textContent.replace(a.textContent, "").replace(/\s+/g, " ").trim();
+      a.textContent = "Link";
+      a.setAttribute("aria-label", "Link: " + work);
     });
   }
   // Click-to-reveal answers: advancing the slide opens them, stepping back closes

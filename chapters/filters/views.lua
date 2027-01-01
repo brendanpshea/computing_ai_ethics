@@ -107,12 +107,27 @@ local function answer(div)
   return out
 end
 
+-- Bracketed citations inside speaker notes are dropped from the deck, so its
+-- References slide lists only the works cited on the slides themselves. The book
+-- view keeps every citation.
+local function uncite(inlines)
+  local out = pandoc.List()
+  for _, x in ipairs(inlines) do
+    if x.t == "Cite" and x.citations[1].mode ~= "AuthorInText" then
+      if #out > 0 and out[#out].t == "Space" then out:remove(#out) end
+    else
+      out:insert(x)
+    end
+  end
+  return pandoc.Inlines(out)
+end
+
 local function view(el)
   if el.classes:includes("slide-only") and not is_slides then return {} end
   if el.classes:includes("book-only") and is_slides then return {} end
   if el.t == "Div" and el.classes:includes("prose") and is_slides then
     el.classes = pandoc.List({ "notes" })
-    return el
+    return el:walk({ Inlines = uncite })
   end
   if el.t == "Div" and el.classes:includes("answer") then return answer(el) end
   if el.t == "Div" then return box_title(el) end
