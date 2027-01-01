@@ -165,7 +165,7 @@
 |------|-----------|
 | **Cryptocurrency** | Digital currency using cryptography for security and operating on decentralized network; no central authority required. |
 | **Bitcoin** | First and most well-known cryptocurrency; created January 3, 2009 by pseudonymous "Satoshi Nakamoto." |
-| **Satoshi Nakamoto** | Pseudonymous creator of Bitcoin whose identity remains unknown; estimated holdings (~1.1M BTC) worth $100–135 billion at current prices, never moved. |
+| **Satoshi Nakamoto** | Pseudonymous creator of Bitcoin whose identity remains unknown; thought to hold about 1.1 million BTC (roughly $50 billion in December 2026), never moved. |
 | **Blockchain** | Distributed public ledger recording transactions; immutable chain of blocks each containing cryptographic hash of previous block. |
 | **Decentralization** | Absence of single point of control or failure; power distributed across network of nodes; foundational crypto principle. |
 | **Peer-to-Peer (P2P)** | Direct transactions between parties without intermediary institution; contrasts with traditional banking model. |
@@ -177,12 +177,12 @@
 | **Block Reward** | New cryptocurrency created and awarded to miner who discovers valid block; gradually decreases (halving every ~4 years in Bitcoin). |
 | **Halving** | Event reducing new Bitcoin block rewards by 50%; occurs approximately every 4 years; eventually all 21M Bitcoin mined by ~2140. |
 | **Smart Contracts** | Self-executing code on blockchain enforcing agreements; enables complex transactions without intermediaries. |
-| **Money** | Social technology functioning as medium of exchange, store of value, and unit of account; value based on collective belief. |
+| **Money** | Whatever works as a medium of exchange, store of value, and unit of account. Theories differ on what it is at bottom: a valuable thing, a promise, or a creature of the state. |
 | **Fiat Currency** | Currency with value derived from government decree rather than intrinsic value or backing by commodity. |
 | **Commodity Money** | Currency with intrinsic value (gold, shells); historically common before fiat systems. |
 | **Representative Money** | Currency backed by commodity reserves (gold standard); 19th–20th century standard. |
 | **Central Bank** | Government institution managing money supply and monetary policy; modern banking system built on trust in central banks. |
-| **Fractional Reserve Banking** | Banking system where banks lend out most deposits (keep only fraction as reserve); enables credit creation but vulnerable to runs. |
+| **Fractional Reserve Banking** | Banking in which banks hold only a small part of deposits as cash and create money by lending; the U.S. reserve requirement has been zero since 2020. |
 | **Bank Run** | Mass withdrawal of deposits when confidence in bank fails; 2008 financial crisis demonstrated systemic risk. |
 | **Sound Money** | Concept of currency resisting inflation and maintaining value; gold and Bitcoin positioned as "sound money" against fiat inflation. |
 | **Inflation** | Increase in money supply reducing purchasing power; arguably hidden tax on savers and wage-earners. |
@@ -190,7 +190,13 @@
 | **Monetary Inflation** | Growth in money supply (what Bitcoin maximalists object to); distinct from price inflation. |
 | **Financial Privacy** | Ability to conduct transactions without surveillance; cash enabled this; cryptocurrency promises to restore it digitally. |
 | **Financial Inclusion** | Access to banking services; ~1.3 billion adults globally lack bank access; cryptocurrency can provide access via internet. |
-| **Friedrich Hayek** | Austrian economist (1899–1992); advocated "denationalization of money" and competition in currencies. |
+| **Friedrich Hayek** | Austrian-British economist (1899–1992); argued that private currencies should compete, each issuer adjusting supply to keep its value steady. |
+| **Commodity Theory of Money** | Money is, or stands in for, a valuable thing such as gold. |
+| **Credit Theory of Money** | Money is a record of promises: who owes what to whom. |
+| **State Theory of Money (Chartalism)** | Money depends on public authority: it is what the state issues and accepts. |
+| **Resistance Money** | Bailey, Rettler, and Warmke's term: Bitcoin is most valuable to people whose governments watch, block, or seize money unjustly. |
+| **Greater Fool Argument** | An asset that pays nothing can only bring a gain if someone later pays more for it. |
+| **GENIUS Act** | U.S. law on stablecoins, signed July 2025 and in effect from January 18, 2027; requires safe reserves, but holders are not insured. |
 | **Murray Rothbard** | Libertarian economist; advocated full commodity money and rejected central banking. |
 | **Cypherpunk Movement** | 1990s movement of cryptographers and privacy advocates; slogan: "Privacy is necessary for an open society in the electronic age." |
 | **Timothy May** | Cypherpunk founder; envisioned cryptographic technologies enabling anonymous economic transactions. |
