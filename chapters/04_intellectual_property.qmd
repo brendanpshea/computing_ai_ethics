@@ -69,7 +69,7 @@ We will come back to this, along with the catch: Disney still holds trademarks o
 
 # Introduction: Intellectual Property in the Digital Age {#intro}
 ::: {.prose}
-Computers are at their core copy machines, and networks distribute those copies globally for nothing, so nearly everything a computer does collides with traditional IP law's assumptions. Whether IP systems serve their stated purpose, or have been captured by incumbents, is a central debate of this chapter.
+Computers are at their core copy machines, and networks distribute those copies globally for nothing, so nearly everything a computer does collides with traditional IP law's assumptions. Whether IP systems serve their stated purpose, or have been captured by incumbents, is a central debate of this chapter. We hear from IP's critics, its reformers, and its defenders.
 :::
 
 ## Connections to Previous Lectures {.build}
@@ -208,7 +208,7 @@ Did Edison's patents protect innovation—or lock down technology others could h
 ::: {.column width="40%"}
 ![](../images/edison.jpg){.photo fig-alt="Black-and-white studio portrait of Thomas Edison as an older man: white hair, dark three-piece suit and bow tie, seated in an armchair and looking at the camera."}
 
-[Thomas A. Edison, c. 1877–1880. Public domain.]{.credit}
+[Thomas A. Edison, c. 1922. Public domain.]{.credit}
 :::
 ::::
 
@@ -271,43 +271,37 @@ An author writes a book at 35 and dies at 75. **How long is it protected?**
 
 :::
 
-**Key observation**: IP terms have **consistently expanded**, always justified by “encouraging creativity”—but is that what's actually happening?
+**Key observation**: US copyright terms **grew again and again** until 1998, and have not grown since. Did the longer terms encourage more creativity?
 
 # Philosophical Foundations {#justifications}
 ::: {.prose}
 Three traditions offer competing answers to why IP rights should exist at all, each with different policy consequences. A Lockean thinks IP should track the labor invested; a utilitarian cares only whether the system produces more creation than the alternatives; a Hegelian thinks certain authorial rights are inalienable regardless of economics.
 :::
 
-## A Philosophical Puzzle: Can You Own an Idea?
+## Jefferson, Continued: So Is He Against IP? {.build}
 
-:::: {.columns}
-::: {.column width="55%"}
-::: {.box .note}
-### Jefferson's Paradox
-
-- Take my **car** and I lose it; copy my **idea** and I still have it
-- Ideas are **non-rivalrous**—sharing doesn't diminish them
-- IP law creates **artificial scarcity** where none exists
-:::
+Take my **car** and I lose it. Copy my **idea** and I still have it. Does Jefferson conclude that nobody should own ideas? Read on.
 
 ::: {.box .quote}
-### Thomas Jefferson, 1813
+### The same letter, a few lines later (bold added)
 
-“He who receives an idea from me, receives instruction himself without lessening mine; as he who lights his taper at mine, receives light without darkening me.”
-:::
+“Inventions then cannot, in nature, be a subject of property. Society **may** give an exclusive right to the profits arising from them, **as an encouragement** to men to pursue ideas which may produce utility…” [@jefferson_mcpherson]
 :::
 
-::: {.column width="40%"}
-![](../images/plato_bust.jpg){.photo fig-alt="Front view of a marble bust of Plato: a bearded man with wavy hair and a calm, serious expression, against a pale blue background."}
+::: {.answer}
+### So what is he rejecting?
 
-[Plato (428–348 BCE), Roman marble copy. Musei Capitolini, Rome. Public domain.]{.credit}
+A **natural right** to own an idea. He allows IP as a **tool** that society may use, or not, depending on whether it helps.
 :::
-::::
+
+::: {.prose}
+The candle passage is often quoted alone, as if Jefferson opposed IP. He goes on to say that society may grant or refuse such rights "according to the will and convenience of the society," and he notes that countries without patents seemed to him as inventive as England. So he would reject Locke's argument, which comes next, and judge the incentive argument by its results.
+:::
 
 ## Justification 1: Locke's Labor Theory {.build}
 
 ::: {.prose}
-Locke added a proviso: appropriation is justified only so long as "enough and as good" is left for others. In the physical world that runs out; in the world of ideas it never does. So even if the labor theory justifies some IP rights, it justifies none of the strongest, which stop others building on existing ideas.
+Locke added a proviso: appropriation is justified only so long as "enough and as good" is left for others. The two sides use this proviso in opposite ways. Critics say that a right which stops others from building on an idea does not leave "enough and as good." Defenders such as Adam Moore reply that a new song or invention takes nothing away from anyone: before it existed, nobody had it, so nobody is made worse off when its maker controls it [@sep_intellectual_property]. Critics answer that a patent also binds a second inventor who reached the same idea independently.
 :::
 
 ::: {.box .argument}
@@ -315,7 +309,7 @@ Locke added a proviso: appropriation is justified only so long as "enough and as
 
 1. People have a **natural right** to the fruits of their labor.
 2. Intellectual creations are the product of **mental labor**.
-3. Therefore, creators have a natural right to **control their creations**.
+- [**C.**]{.therefore} **Therefore, creators have a natural right to control their creations.**
 :::
 
 **The Lockean proviso**: ...as long as “enough and as good” is left for others
@@ -329,7 +323,7 @@ Locke added a proviso: appropriation is justified only so long as "enough and as
 ## Justification 2: Utilitarian / Incentive Theory {.build}
 
 ::: {.prose}
-The incentive argument is how IP is most commonly defended in courts, legislatures, and economics textbooks. It is also the most testable, and the evidence is messier than the theory: in pharmaceuticals, patents do appear necessary to sustain R&D, but elsewhere industries have thrived for centuries without meaningful IP.
+The incentive argument is how IP is most commonly defended in courts, legislatures, and economics textbooks. It is also the most testable, and the evidence is messier than the theory: patents seem to matter a great deal for drugs, which are expensive to develop and cheap to copy, while some other fields have thrived without much IP.
 :::
 
 ::: {.box .argument}
@@ -358,12 +352,40 @@ The incentive argument is how IP is most commonly defended in courts, legislatur
 
 **Restaurant cuisine.** Recipes cannot be copyrighted, yet fine dining innovates continuously. Ferran Adrià's techniques at El Bulli were freely copied worldwide, and his restaurant remained the most coveted reservation on earth.
 
-**Stand-up comedy.** Once a joke is told publicly anyone can repeat it, and lawsuits are unheard of. Comedians keep producing new material, policed by a norm against joke theft.
+**Stand-up comedy.** Once a joke is told publicly anyone can repeat it, and lawsuits are rare. Comedians keep producing new material, policed by a norm against joke theft.
 
 **Sports strategy.** A coach who invents a new play cannot patent it; opponents adopt it the following week. Coaching innovation continues unabated.
 
-In none of these cases has the absence of IP stifled creation. It has forced them to compete on ongoing innovation rather than past monopoly.
+Creation continues in all four fields. But be careful with the lesson. New dishes and jokes are cheap to make, and being first pays. A new drug takes years and a great deal of money, and a rival can copy the pill quickly. The four cases show that IP is not always needed, not that it is never needed.
 :::
+:::
+
+## Does It Work? The Opera Test {.build}
+
+::: {.box .case}
+### Italy, 1801
+
+Under French rule, **Lombardy and Venetia** got copyright: the composer's life plus 10 years. Six other Italian states had none until the 1820s. Before 1801, both groups made about the **same** number of new operas: 1.6 and 1.4 a year per state.
+:::
+
+**Predict**: what happened to the number of new operas by 1820?
+
+::: {.answer}
+### With copyright, and without
+
+**With: about three times as many** (4.6 a year). **Without: up by half.** The operas written under copyright were also more popular and lasted longer.
+:::
+
+::: {.answer}
+### Later laws protected operas long after the composer's death. Did that help too?
+
+**No.** The researchers found no gain in more or better operas. [@giorcelli_moser_opera]
+:::
+
+**So who is right?** Having copyright helped. Making it longer and longer did not.
+
+::: {.prose}
+Economists Michela Giorcelli and Petra Moser studied 2,598 operas that premiered between 1770 and 1900. History gave them something close to an experiment, because Napoleon's armies, not the composers, decided which states got the law. It is still one art form in one country two centuries ago, so it does not settle what copyright does for software or video today.
 :::
 
 ## Justification 3: Personality / Expression Theory {.build}
@@ -417,12 +439,46 @@ Society grants a temporary monopoly, the creator gets compensation, and the publ
 
 ![](../images/gen/04/enclosure.png){.illus fig-alt="A fence is built around an open meadow, leaving a narrowing gap."}
 
-**Is this bargain still working?** Terms keep **extending**; enforcement **expanding**; IP concentrating in **fewer hands**.
+**Is this bargain still working?** Critics say terms grew too long and IP is held by **too few**. Defenders say the bargain holds: every January 1, more old works become **free for all**.
 
 ::: {.box .quote}
 ### James Boyle, *The Public Domain*
 
 “We are in the middle of a second enclosure movement... ‘the enclosure of the intangible commons of the mind.’” [@boyle_public_domain]
+:::
+
+## In Defense of IP {.build}
+
+::: {.cards}
+::: {.card .blue}
+**Robert Merges**
+
+Owning your work lets you **live by it** and shape your own life. But rights must be **in proportion** to what you made, and must leave the public domain alone.
+:::
+::: {.card .green}
+**Adam Moore**
+
+Before you wrote the song, no one had it. If you control it, **who is worse off** than before? If no one is, who can complain?
+:::
+::: {.card .gold}
+**A working illustrator**
+
+“A big company could take my drawing and sell it tomorrow. Copyright is the **one tool** I have against them.”
+:::
+:::
+
+::: {.box .objection}
+### A critic replies
+
+Someone else may have the same idea **on their own**, and a patent still stops them. And many creators must **sign their rights away** to get paid at all.
+:::
+
+[The illustrator is imaginary. Merges [-@merges_justifying_ip]; Moore in @sep_intellectual_property.]{.caption}
+
+::: {.prose}
+Law professor Robert Merges builds his defense on Locke, Kant, and Rawls. From Locke he takes the idea that work can earn ownership, from Kant that owning things helps people carry out their own plans, and from Rawls that property must fit within a fair society. His defense has limits built in: a right should be proportionate to what the creator contributed, and nothing may be removed from the public domain. A person can accept all of this and still think that today's terms are too long.
+
+Philosopher Adam Moore argues from harm. If your control over a new work leaves nobody worse off than before you made it, he says, others have no grounds for complaint.
 :::
 
 # Digital Disruption and Adaptation {#digital}
@@ -433,7 +489,7 @@ IP law was built on assumptions about the physical world: that copying is expens
 ## How Digital Technology Changed Everything
 
 ::: {.prose}
-Digital technology severed content from carrier. A music file is not an object but a pattern of numbers, copyable perfectly at negligible cost.
+Digital technology severed content from carrier. A music file is not an object but a pattern of numbers, copyable perfectly at negligible cost. Copies stopped being scarce, and attention became the scarce thing. Suing every person who shares a file is close to impossible, so the industry turned to platforms, laws, locks, and in the end to cheap legal services.
 :::
 
 ![](../images/gen/04/copy-machine.png){.illus fig-alt="One sheet of paper goes into a copying machine and a tall stack of identical sheets comes out."}
@@ -460,42 +516,17 @@ Digital technology severed content from carrier. A music file is not an object b
 :::
 ::::
 
-**The economic shift**:
+**How the industry fought back**:
 
-- Scarcity moves from **copies** to **attention**
-- Value shifts from **content** to **platforms**
-- Old business models collapse
-
-**Key insight**: IP law was designed for a world of **physical scarcity** that no longer exists.
-
-## The Internet's Challenge to Copyright
-
-:::: {.columns}
-::: {.column width="48%"}
-**What the internet did**:
-
-- Made everyone a potential **publisher**
-- Made copying **trivially easy**
-- Made distribution **global and instant**
-- Made enforcement nearly impossible at individual level
-:::
-
-::: {.column width="48%"}
-**Industry responses**:
-
-- **Litigation** (sue individuals, platforms)
-- **Legislation** (DMCA, SOPA/PIPA attempts)
-- **Technology** (DRM, copy protection)
-- **New business models** (streaming, subscriptions)
-:::
-::::
-
-**The cultural shift**: A generation grew up treating digital content as essentially free.
+- **Lawsuits** against platforms and individuals
+- **New laws**: the DMCA passed (1998); SOPA and PIPA failed (2012)
+- **Digital locks** (DRM)
+- **New business models**: downloads, then streaming
 
 ## Case Study: Napster and the P2P Revolution {.build}
 
 ::: {.prose}
-Shawn Fanning wrote Napster as a student at Northeastern University, and at its peak it claimed about 80 million registered users. Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, with the value in platforms rather than labels or artists.
+Shawn Fanning wrote Napster as a student at Northeastern University, and at its peak it claimed about 80 million registered users. Napster killed not piracy but the CD business model: the iTunes Music Store (2003) and Spotify (2008) showed consumers would pay for convenient legal access, and by the 2020s streaming had restored growth, though musicians and labels still argue over how the money is shared.
 :::
 
 ![](../images/gen/04/peer-to-peer.png){.illus fig-alt="Six laptops linked in a ring, with a musical note travelling along one of the links."}
@@ -510,7 +541,7 @@ Shawn Fanning wrote Napster as a student at Northeastern University, and at its 
 **The outcome**: Napster shut down in 2001, but technology moved on (Kazaa, BitTorrent, etc.)
 :::
 
-**The aftermath**: Music industry revenue **collapsed** (then recovered via streaming); demonstrated that **law couldn't stop technology**; led to iTunes, Spotify, and the streaming model.
+**The aftermath**: Music industry revenue **collapsed** (then recovered via streaming); showed that **shutting one service didn't stop file sharing**; led to iTunes, Spotify, and the streaming model.
 
 ::: {.box .discussion}
 ### Discussion
@@ -547,25 +578,26 @@ The EFF and others argue the law shifted power from content owners to manufactur
 :::
 ::::
 
-**Key insight**: DMCA shifted power from **owners** to **manufacturers**.
+**Critics say**: the DMCA moved power from **people who own devices** to **companies that make them**. **Defenders say**: without locks, few would sell films and games online at all.
 
 ## Streaming and the New Distribution Model
 
 ::: {.prose}
-Streaming reveals a gap between formal IP rights and economic power. An independent musician owns the copyright to their recordings but, to reach listeners, must accept terms set by a near-monopolist. The right is present; the bargaining power to extract value from it is not.
+Streaming reveals a gap between formal IP rights and economic power. An independent musician owns the copyright to their recordings but, to reach listeners, must accept terms set by a few giant services. Spotify alone has roughly three in ten of the world's paying music subscribers. The musician has the right, but little bargaining power. Spotify does not pay a fixed price per stream: it pays out about 70 percent of its revenue, divided by each rights holder's share of all streams, and labels then pay artists under their own contracts.
 :::
 
 **The shift**: From **ownership** to **access**
 
-**How streaming changed IP**: Users don't “own” content—they **rent access**. Platforms can **remove content at will**. Artists earn fractions of a cent per play. Catalog value concentrated in **platforms**, not creators.
+**How streaming changed IP**: Users don't “own” content—they **rent access**. Platforms can **remove content at will**. Artists often earn a fraction of a cent per play.
 
 | **Metric** | **Value** |
 |------------------------|------------------------------------|
-| Spotify pay per stream | \$0.003–\$0.005 (varies by country) |
-| Streams needed for \$1 | 200–330 streams |
-| Minimum threshold (since 2024) | 1,000 streams per track per year to earn royalties |
+| How Spotify pays | About 70% of revenue goes to rights holders, split by **share of streams** |
+| What that averages per stream | Roughly \$0.003–\$0.005 (an estimate, not a set rate) |
+| Streams needed for \$1 | Roughly 200–330 |
+| Minimum (since 2024) | 1,000 streams per track per year |
 
-**Who won?** Platforms and major labels, not necessarily artists or consumers.
+**Who won?** Many artists say: the platforms and big labels. Others say: listeners, and an industry that piracy had nearly sunk.
 
 ::: {.box .discussion}
 ### Discussion
@@ -575,23 +607,59 @@ Is “access to everything” better than “owning some things”?
 
 # Critiques and Abuses of IP {#critiques}
 ::: {.prose}
-Critical IP scholars like Peter Drahos, Cory Doctorow, and Tim Wu argue that contemporary IP law often serves concentrated corporate power rather than its stated goals of promoting innovation and creativity. Case studies including Disney's copyright extensions, pharmaceutical patent abuses, and patent trolls show how IP can become a tool for rent-seeking rather than innovation.
+Critics such as Peter Drahos, Cory Doctorow, and Rebecca Giblin argue that IP law today often serves corporate power rather than its stated goals. This section presents their case and the strongest replies to it. Most of these critics are reformers: they want IP repaired, not ended.
+:::
+
+## Keep It, Fix It, or Scrap It?
+
+::: {.cards}
+::: {.card .blue}
+**Keep it**
+
+Creators **earn** their rights, and the incentive works. Abuses are a reason to enforce the rules better.
+
+*Merges (within limits), Moore*
+:::
+::: {.card .gold}
+**Fix it**
+
+IP is useful, but it has grown **too long, too broad**, and too easy for big firms to misuse.
+
+*Boyle, Drahos, Doctorow and Giblin*
+:::
+::: {.card .red}
+**Scrap it**
+
+Being **first to market**, secrecy, and added services reward creators enough. IP mostly blocks the next idea.
+
+*Boldrin and Levine*
+:::
+:::
+
+::: {.box .discussion}
+### Pick a side, then watch for trouble
+
+Choose one now. As we go through the next cases, write down the **one case that is hardest for your side**.
+:::
+
+::: {.prose}
+Economists Michele Boldrin and David Levine argue for the third view: being first, along with secrecy and add-on services, is incentive enough [@boldrin_levine_monopoly; @sep_intellectual_property]. The hardest case for them is a new drug, which is costly to invent and cheap to copy. They and others have proposed paying for research in other ways, such as prizes or public funding. The hardest case for the first view may be a retroactive extension, and for the middle view the question of who decides how much protection is enough.
 :::
 
 ## Peter Drahos: Information Feudalism
 
 ::: {.prose}
-The mechanism was leverage: IP protection was bundled with access to wealthy-country markets, so countries that wanted trade had to accept terms written by their partners' corporate lobbies. Drahos calls the result "IP feudalism" because it creates hierarchies between owners (lords) and those who must pay for medicines, seeds, and software (serfs).
+The mechanism was leverage: IP protection was bundled with access to wealthy-country markets, so countries that wanted trade had to accept terms written by their partners' corporate lobbies. Drahos and John Braithwaite call the result "information feudalism" because, they argue, it creates hierarchies between owners (lords) and those who must pay for medicines, seeds, and software (serfs).
 :::
 
-**Key work**: *Information Feudalism* [@drahos_information_feudalism]
+**Key work**: *Information Feudalism*, with John Braithwaite [@drahos_information_feudalism]
 
-**Core argument**:
+**Their argument**:
 
 - IP has been **globalized** through trade agreements (TRIPS, etc.)
-- Driven by small number of **powerful corporations**, not public interest
+- A small number of **powerful corporations** drove this, not the public interest
 - Creates new feudal relationships: **IP lords and IP serfs**
-- Developing countries forced to adopt strong IP regimes
+- Developing countries were pressed to adopt strong IP rules
 
 **The mechanism**:
 
@@ -599,22 +667,21 @@ The mechanism was leverage: IP protection was bundled with access to wealthy-cou
 - Threaten **trade sanctions** for non-compliance
 - **Ratchet up** protection globally
 
-**Key insight**: IP expansion is about **market control**, not innovation.
+**A defender replies**: countries **chose** to join, and got trade in return. The rules also let them **override a patent** to protect public health (Doha Declaration, 2001).
 
-## Cory Doctorow: Chokepoint Capitalism
+## Doctorow and Giblin: Chokepoint Capitalism
 
 ![](../images/gen/04/chokepoint.png){.illus fig-alt="An hourglass whose narrow waist lets only a few boxes pass from the wide top to the bottom."}
 
-**Key work**: *Chokepoint Capitalism* [@doctorow_chokepoint]
+**Key work**: *Chokepoint Capitalism* [@doctorow_chokepoint], by Rebecca Giblin and Cory Doctorow
 
 :::: {.columns}
 ::: {.column width="52%"}
-**Core argument**:
+**Their argument**:
 
 - Big Tech and Big Content built “**chokepoints**”: bottlenecks they control
-- IP law helps **maintain** them
 - Creators are squeezed between powerful buyers and sellers
-- The problem isn't piracy but **monopsony** (buyer power)
+- The problem is **monopsony** (buyer power)
 :::
 
 ::: {.column width="44%"}
@@ -627,26 +694,13 @@ The mechanism was leverage: IP protection was bundled with access to wealthy-cou
 :::
 ::::
 
-**The solution**: not stronger IP, but **competition policy** and **interoperability mandates**.
+**Their solution**: not stronger IP, but more **competition**.
 
-## Tim Wu: IP and the Attention Economy
+**A defender replies**: then the problem is **market power**, not IP. Without copyright, creators would have even less to bargain with.
 
-**Key works**: *The Master Switch* [@wu_master_switch], *The Attention Merchants* [@wu_attention_merchants]
-
-**Core insights**:
-
-- Communication technologies follow a cycle: **open → closed → regulated → disrupted**
-- IP is a tool for **maintaining closure**
-- **Attention** is the real scarce resource; IP controls access to attention
-
-**The pattern**:
-
-1. New technology promises **openness**
-2. Incumbents use IP to establish **control**
-3. **Consolidation** follows
-4. Until next **disruption**
-
-**Application to Big Tech**: Platforms use IP (and IP-adjacent tools like ToS, APIs) to maintain dominance.
+::: {.prose}
+Legal scholar Tim Wu adds a longer history. In *The Master Switch* [-@wu_master_switch] he describes a cycle in which telephone, film, radio, and television each began open, were closed by powerful firms, and reopened only after disruption. Control over IP can be one of the tools used to close a system, though it is only part of his story.
+:::
 
 ## Case Study: Disney and Copyright Extension {.build}
 
@@ -658,7 +712,9 @@ The mechanism was leverage: IP protection was bundled with access to wealthy-cou
 
 **The lobbying**: Disney among largest lobbyists for copyright extension; Sonny Bono Act sometimes called “Mickey Mouse Protection Act.”
 
-**The critique**: **Retroactive extension** can't incentivize creation already done—pure rent-seeking.
+**The critique**: a **retroactive extension** can't encourage work already done.
+
+**The defense**: it matched **European** terms, so US works got equal protection there. The Supreme Court upheld it in 2003, 7–2. [@eldred_v_ashcroft]
 
 **The catch**: Disney still holds **trademarks** on Mickey and copyrights on **later versions**.
 
@@ -675,7 +731,7 @@ Should corporations be able to own characters indefinitely through trademark?
 ::: {.box .case}
 ### The Pharma IP Problem
 
-Each approved drug costs \$1–2B to develop. Patents grant **20-year monopoly pricing**, so many can't afford life-saving drugs.
+A new drug costs roughly **\$1 billion** to develop (estimates vary widely). A patent lets its owner charge **without competition**, so many people can't afford the drug.
 :::
 
 ::: {.answer}
@@ -688,10 +744,12 @@ About \$100 a year.
 
 **The tension**:
 
-- Without patents, less incentive for R&D (utilitarian argument)
-- With patents, people die from lack of access (harm)
+- **Without** patents, fewer new drugs may be invented, and people die
+- **With** patents, some can't afford the drugs that exist, and people die
 
-**Globally**: TRIPS forces developing countries to respect pharma patents.
+::: {.prose}
+A patent lasts 20 years from the date the application was *filed*. Testing and approval use up many of those years, so the time a company can sell without competition is much shorter, though extensions and extra patents can add to it. The cost figure is a median of \$1.1 billion from a 2020 study that counts failed drugs; other estimates run from a few hundred million dollars to several billion [@wouters_drug_cost]. Under TRIPS most countries must protect drug patents, but the 2001 Doha Declaration confirmed that a government may license a generic without the owner's consent.
+:::
 
 ## Case Study: Patent Trolls and Strategic Litigation
 
@@ -715,7 +773,7 @@ About \$100 a year.
 
 **Example**: Personal Audio LLC sued podcasters over “episodic content distribution” patents.
 
-**The harm**: Innovation tax; discourages small innovators; resources wasted on litigation.
+**The harm**: a tax on innovation; money spent on lawsuits. **A defender replies**: a small inventor with no factory can still **sell a patent** to someone able to enforce it.
 
 ## The “Enshittification” Connection
 
@@ -729,7 +787,7 @@ About \$100 a year.
 - **ToS as law**: Platforms can change rules unilaterally
 - **API control / Copyright claims**: Cut off competitors, silence criticism
 
-**Key insight**: IP isn't just about protecting creation—it's about **controlling markets**.
+**Doctorow's point**: IP can protect creators, and it can also be used to **control markets**.
 
 ::: {.box .discussion}
 ### Discussion
@@ -883,11 +941,7 @@ Artificial intelligence creates two clusters of IP problems that existing law is
 
 **The basic question**: Is training AI on copyrighted works infringement?
 
-**How LLMs are trained**:
-
-- Ingest **massive amounts** of text (books, websites, code)
-- Learn **statistical patterns**
-- Generate new text based on patterns
+An AI model is trained on **huge amounts** of text, learns **patterns** in it, and uses them to write new text.
 
 | Position | Argument |
 |--------------|----------------------------------------------|
@@ -895,7 +949,22 @@ Artificial intelligence creates two clusters of IP problems that existing law is
 | **Fair use** | Transformative purpose; doesn't substitute for originals |
 | **New paradigm** | Copyright not designed for this; need new rules |
 
-**The stakes**: If training requires licensing, **only large companies** can afford it.
+::: {.cards .two}
+::: {.card .blue}
+**“Ask us first”**
+
+Even if it is **legal**, is it **fair**? Artists ask for **consent, credit, and pay**, above all when the tool then competes with them.
+:::
+::: {.card .gold}
+**“Let it learn”**
+
+People learn from books without paying each author again. And if every work needs a license, perhaps **only giant firms** could build AI.
+:::
+:::
+
+::: {.prose}
+The legal question and the moral question can come apart. The three justifications help here. A Lockean asks whether a company may profit from labor it did not do or pay for. The personality theory asks whether a model that imitates an artist's style harms something personal, even if it copies no single work. The incentive theory asks whether people will keep writing and drawing if a machine trained on their work undersells them, and whether society would lose useful tools if training were restricted. The comparison with human learning is disputed too: a student does not read millions of books in weeks, or sell a copy of what they learned to everyone at once.
+:::
 
 ## Case Study: The AI Copyright Wars {.build}
 
@@ -979,7 +1048,7 @@ The fight is turning less on *what models learn* than on **how the corpus was ac
 ## AI-Generated Content: Who Owns It? {.build}
 
 ::: {.prose}
-Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough." Open questions include how curation and selection count, and different countries may reach different conclusions.
+Purely AI-generated content enters the public domain at once, so a publisher has reason to obscure the AI's role in order to claim protection, leaving courts to decide how much human input is "enough." When the Supreme Court declines a case, it is not agreeing with the lower court. It simply leaves that decision in place. Open questions include how curation and selection count, and different countries may reach different conclusions.
 :::
 
 ![](../images/gen/04/robot-easel.png){.illus fig-alt="A robot at an easel with an empty canvas, a human hand with a pencil at the edge, and an empty picture frame floating between them."}
@@ -988,17 +1057,14 @@ Purely AI-generated content enters the public domain at once, so a publisher has
 
 **Current US position**:
 
-- Copyright requires **human authorship**: settled when the Supreme Court declined to review *Thaler v. Perlmutter* (March 2026)
-- Purely AI-generated works are **not copyrightable**
-- Human contributions **may be**, case by case
+- **Purely AI-generated** works get no copyright: an appeals court said so in *Thaler v. Perlmutter* (2025), and the Supreme Court **declined to hear the case** [@thaler_v_perlmutter]
+- **Human contributions** may get it, case by case
 
 ::: {.answer}
 ### Does a detailed prompt make you the author?
 
-**No.** Prompts alone, however detailed, do not make you an author.
+**The Copyright Office says no**, not with today's tools. An artist who used more than **600 prompts** on one image is challenging that in court (*Allen v. Perlmutter*).
 :::
-
-**Implication**: AI art may be **public domain by default**.
 
 ::: {.box .discussion}
 ### Discussion
@@ -1034,7 +1100,7 @@ Part 2 of the Copyright Office's report on copyright and artificial intelligence
 ## Key Concepts (1 of 2)
 
 **Locke's labor theory**
-:   holds that creators deserve property rights over work that mixes their mental labor with the world—the most intuitive foundation for copyright and patent.
+:   holds that creators deserve property rights over work that mixes their mental labor with the world—an intuitive foundation for copyright and patent.
 
 **Utilitarian / incentive theory**
 :   justifies IP not by desert but by social benefit: exclusive rights incentivize creation that benefits everyone.
@@ -1048,16 +1114,16 @@ Part 2 of the Copyright Office's report on copyright and artificial intelligence
 ## Key Concepts (2 of 2)
 
 **Fair use**
-:   permits unauthorized use for criticism, commentary, education, and parody; the key test courts apply is *transformativeness*.
+:   permits unauthorized use for criticism, commentary, education, and parody; courts weigh four factors, including whether the new use is *transformative* and whether it harms the market for the original.
 
 **DMCA (1998)**
-:   criminalized circumvention of digital locks, prioritizing enforcement over fair use and blocking repair, security research, and accessibility.
+:   made it illegal to break digital locks. Critics say it blocks fair use, repair, security research, and accessibility.
 
 **Copyleft**
 :   (GPL) uses copyright's own mechanics to keep software open: any derivative must also remain open—IP turned into a tool for the commons.
 
 **Enshittification**
-:   (Doctorow & Giblin) describes how IP and platform lock-in allow companies to progressively extract value from users and creators once competition is foreclosed.
+:   (Doctorow) describes how platforms get worse step by step: good to users first, then to business customers, then only to themselves.
 
 ::: {.box .discussion}
 ### Discussion
@@ -1068,7 +1134,7 @@ If you could redesign IP law from scratch, what would you prioritize: creator in
 ## Image Credits
 
 ::: {.credits}
-**Photographs.** Thomas A. Edison, c. 1877–1880: public domain. Plato (428–348 BCE), Roman marble copy, Musei Capitolini, Rome: public domain. Title background: generated for this course.
+**Photographs.** Thomas A. Edison, c. 1922, by Louis Fabian Bachrach: public domain. Title background: generated for this course.
 
 **Diagrams.** The copyright-terms chart is drawn from the source in `chapters/diagrams/04/`; the author in it is imaginary. Property types and the IP social contract are built from page components.
 

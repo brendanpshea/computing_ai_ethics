@@ -125,7 +125,7 @@
 | **Novelty** | Requirement that patented invention must be new and not previously disclosed. |
 | **Non-Obviousness** | Requirement that patent be non-obvious to someone skilled in the relevant field. |
 | **Genericide** | Process where trademark becomes generic term (aspirin, escalator, zipper) and loses trademark protection. |
-| **Thomas Jefferson** | U.S. founder and thinker; skeptical of intellectual property; compared ideas to light transmission. |
+| **Thomas Jefferson** | U.S. founder; compared sharing an idea to lighting one candle from another. Denied any natural right to own ideas, but said society may grant one as an encouragement. |
 | **John Locke** | English philosopher (1632–1704); labor theory of property forms basis for some IP arguments. |
 | **Statute of Anne** | First copyright law (1710); London: 14 years renewable once. |
 | **Berne Convention** | 1886 international treaty harmonizing copyright protection across countries. |
@@ -142,19 +142,22 @@
 | **Personality/Expression Theory** | Justification for IP: creative works embody creator's personality; stronger in European tradition than U.S. |
 | **Moral Rights (Droit Moral)** | Rights to attribution (credit) and integrity (no distortion); stronger in Europe than U.S. copyright system. |
 | **James Boyle** | Contemporary scholar of intellectual property; coined phrase "enclosure of the intangible commons of the mind." |
-| **Peter Drahos** | Scholar who frames contemporary IP expansion as "information feudalism" driven by powerful corporations. |
+| **Robert Merges** | Law professor who defends IP using Locke, Kant, and Rawls; holds that rights should be in proportion to what the creator contributed. |
+| **Adam Moore** | Philosopher who defends IP: if controlling a new work leaves no one worse off than before, no one has grounds to complain. |
+| **Boldrin and Levine** | Economists who would end patents and copyright; argue that being first to market is incentive enough. |
+| **Peter Drahos** | Scholar who, with John Braithwaite, argues that global IP rules amount to "information feudalism" that favors powerful corporations. |
 | **Information Feudalism** | Metaphor for IP system where corporations function as feudal lords controlling knowledge and imposing obligations. |
 | **Cory Doctorow** | Contemporary technologist and writer; critiques IP overreach and advocates interoperability. |
-| **Chokepoint Capitalism** | Doctorow's concept of digital bottlenecks that corporations control to extract value from creators. |
-| **Tim Wu** | Scholar of attention economy and technology cycles; shows IP as tool for maintaining monopoly control. |
+| **Chokepoint Capitalism** | Rebecca Giblin and Cory Doctorow's term for powerful firms controlling the bottleneck between creators and audiences. |
+| **Tim Wu** | Legal scholar; describes a cycle in which open communication systems are closed by powerful firms, then reopened by disruption. |
 | **Napster** | Peer-to-peer file-sharing platform (1999–2001) that enabled music sharing; shut down by recording industry lawsuit. |
 | **Streaming Model** | Distribution through access (Netflix, Spotify) rather than ownership; users rent access, platforms control content. |
 | **Monopoly** | Exclusive right to make, use, and sell a patented invention during patent term. |
 | **Monopsony** | Market situation where single powerful buyer exercises control; Doctorow argues platforms create monopsony control over creators. |
 | **Disney** | Company engaged in extensive copyright extension lobbying; Sonny Bono Act sometimes called "Mickey Mouse Protection Act." |
 | **Sonny Bono Act** | 1998 U.S. law extending copyright term by 20 years; retroactively lengthened protection for works already created. |
-| **Retroactive Extension** | Extending copyright term on works already created cannot incentivize future creation; pure rent-seeking. |
-| **Pharmaceutical Patents** | Patents on drugs that extend monopoly pricing capacity; raise ethical issues around access to medicine in poorer countries. |
+| **Retroactive Extension** | Lengthening copyright on works that already exist. Critics say it cannot encourage work already done; defenders say it matched European terms. |
+| **Pharmaceutical Patents** | Patents that let a drug maker sell without competition; raise a conflict between paying for new drugs and access to existing ones. |
 
 ## Chapter 5: The Political Philosophy of Cryptocurrency
 

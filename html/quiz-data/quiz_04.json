@@ -33,29 +33,29 @@
     },
     {
       "id": "ch04-q03",
-      "question": "Who launched Napster in 1999 as a student at Northeastern University?",
+      "question": "What does Robert Merges, a defender of intellectual property, say about its limits?",
       "options": [
-        "Sean Parker",
-        "Shawn Fanning",
-        "Linus Torvalds",
-        "Lawrence Lessig"
+        "Creators should control their work forever",
+        "Rights should be in proportion to what the creator contributed",
+        "IP should be replaced by prizes and public funding",
+        "Only patents can be justified, not copyright"
       ],
       "correct": 1,
-      "explanation": "Shawn Fanning developed Napster as a Northeastern University student; Sean Parker was his co-founder. At its peak, Napster had over 80 million registered users and indexed hundreds of millions of songs. Courts found Napster liable for contributory copyright infringement, forcing its shutdown in 2001.",
-      "section": "digital"
+      "explanation": "Merges defends IP from Locke, Kant, and Rawls, but says that rights should be proportionate to the contribution and should never take anything out of the public domain. Ending IP is closer to the view of Boldrin and Levine.",
+      "section": "justifications"
     },
     {
       "id": "ch04-q04",
-      "question": "At its peak, approximately how many registered users did Napster have?",
+      "question": "What did the study of Italian opera find about copyright?",
       "options": [
-        "2 million",
-        "10 million",
-        "80 million",
-        "500 million"
+        "Copyright had no effect on opera",
+        "States with copyright produced more and better operas, but longer terms after the composer's death added nothing",
+        "Copyright reduced the number of new operas",
+        "The longer the copyright lasted, the more operas were written"
       ],
-      "correct": 2,
-      "explanation": "Napster reached over 80 million registered users and indexed hundreds of millions of songs before being shut down by court order in 2001. The scale of its adoption made the recording industry's revenue collapse a pivotal moment — and forced the music business to eventually pivot toward streaming models like iTunes (2003) and Spotify (2008).",
-      "section": "digital"
+      "correct": 1,
+      "explanation": "After 1801, new operas roughly tripled in the two states with copyright and rose by about half in the others. Extending protection further beyond the composer's life brought no more or better operas. The result supports having copyright, but not ever-longer terms.",
+      "section": "justifications"
     },
     {
       "id": "ch04-q05",
@@ -72,16 +72,16 @@
     },
     {
       "id": "ch04-q06",
-      "question": "Lawrence Lessig co-founded Creative Commons — the system of flexible copyright licenses — in which year?",
+      "question": "In the \"Keep It, Fix It, or Scrap It?\" comparison, which argument belongs to the \"scrap it\" view?",
       "options": [
-        "1991",
-        "1998",
-        "2001",
-        "2007"
+        "Creators have a natural right to what they make",
+        "Copyright lasts too long and should be shortened",
+        "Being first to market, secrecy, and added services already reward creators enough",
+        "Countries should be required to adopt strong IP rules"
       ],
       "correct": 2,
-      "explanation": "Creative Commons was founded in 2001 by Lawrence Lessig and others as a response to what Lessig called 'permission culture.' The organization created a suite of licenses ranging from CC0 (public domain dedication) to CC BY-NC-ND (non-commercial, no derivatives, attribution required), allowing creators to share on their own terms without the all-or-nothing choice of full copyright.",
-      "section": "alternatives"
+      "explanation": "Economists Michele Boldrin and David Levine argue that being first is incentive enough, so patents and copyright are not needed. Shortening copyright is a \"fix it\" view, and the natural right to what you make is a \"keep it\" argument.",
+      "section": "critiques"
     },
     {
       "id": "ch04-q07",
@@ -93,7 +93,7 @@
         "It has not yet entered the public domain"
       ],
       "correct": 1,
-      "explanation": "Steamboat Willie entered the public domain on January 1, 2024 — nearly 100 years after its 1928 release. The repeated copyright extensions that delayed this are a prime example of retroactive term extension: works already created cannot be incentivized to be created again, so the extensions served primarily to maintain corporate revenue streams rather than to encourage new creativity.",
+      "explanation": "Steamboat Willie entered the public domain on January 1, 2024 — nearly 100 years after its 1928 release. The repeated copyright extensions that delayed this are a prime example of retroactive term extension: works already created cannot be incentivized to be created again, so critics say the extensions mainly protected existing revenue. Defenders reply that the 1998 law matched European terms.",
       "section": "intro"
     },
     {
@@ -119,7 +119,7 @@
         "Patent trolls extracting licensing fees from operating companies"
       ],
       "correct": 1,
-      "explanation": "Peter Drahos (b. 1955) coined 'information feudalism' to describe how the TRIPS Agreement (1994) forced developing nations to adopt strong IP regimes as a condition of trade access — effectively requiring them to pay rents to wealthy IP-holding countries, much as medieval peasants paid to use land owned by lords.",
+      "explanation": "Peter Drahos and John Braithwaite use 'information feudalism' to argue that the TRIPS Agreement (1994) pressed developing nations to adopt strong IP regimes as a condition of trade access — effectively requiring them to pay rents to wealthy IP-holding countries, much as medieval peasants paid to use land owned by lords.",
       "section": "critiques"
     },
     {
@@ -150,15 +150,15 @@
     },
     {
       "id": "ch04-q12",
-      "question": "As of 2024, how much does Spotify pay rights holders per stream?",
+      "question": "How does Spotify decide how much to pay rights holders?",
       "options": [
-        "$0.10–$0.15 per stream",
-        "$0.01–$0.05 per stream",
-        "$0.003–$0.005 per stream",
-        "$0.0001–$0.0003 per stream"
+        "It pays the same fixed price for every stream",
+        "It pays out about 70% of its revenue, divided by share of total streams",
+        "It pays each artist a yearly salary",
+        "It pays only for songs that reach the charts"
       ],
-      "correct": 2,
-      "explanation": "Spotify's per-stream rate is approximately $0.003–$0.005, meaning an artist needs roughly 200–330 streams to earn one dollar. A track must reach 1,000 streams in 12 months just to qualify for payment at all. The chapter uses these numbers to illustrate Cory Doctorow's 'chokepoint capitalism': platforms have enormous leverage over creators who depend on their distribution.",
+      "correct": 1,
+      "explanation": "Spotify pays by share of streams, not by a set rate. The often-quoted $0.003–$0.005 per stream is an average that results from this. The money goes to rights holders, often labels, who then pay artists under their own contracts.",
       "section": "digital"
     },
     {
@@ -171,7 +171,7 @@
         "Copyleft contributors"
       ],
       "correct": 1,
-      "explanation": "Non-Practicing Entities (NPEs) — widely called 'patent trolls' — hold patents purely as litigation weapons. Because defending a patent lawsuit typically costs $0.6–3 million, many companies settle for $100,000–$500,000 rather than fight. Billions of dollars annually flow to NPE shareholders and their lawyers rather than to the inventors the patent system was designed to reward.",
+      "explanation": "Non-Practicing Entities (NPEs) — widely called 'patent trolls' — own patents but make no products. Because defending a patent lawsuit typically costs $0.6–3 million, many companies settle for $100,000–$500,000 rather than fight. Defenders point out that selling to such a company can be the only way for a small inventor to earn from a patent.",
       "section": "bigtech"
     },
     {
@@ -242,7 +242,7 @@
         "The Supreme Court ruled in 2023 that AI training data is always covered by fair use"
       ],
       "correct": [0, 1, 2],
-      "explanation": "All three of the first statements are accurate as of December 2026. The Copyright Office's human-authorship requirement is established guidance, and the Supreme Court declined to review Thaler v. Perlmutter in March 2026, settling it. The New York Times suit is ongoing, with no fair-use ruling yet. The second statement captures the crucial distinction from Bartz v. Anthropic (2025): Judge Alsup held that training on the books was “exceedingly transformative” fair use, and that scanning lawfully purchased print books was fair use — but that downloading and keeping more than seven million pirated books was not. Anthropic then paid $1.5 billion to settle over precisely that conduct. Beware the common shorthand that “courts ruled AI training is fair use”: it is too coarse, and it drops the part that actually cost a company one and a half billion dollars. The fourth statement is false — no Supreme Court ruling exists. The first appeals ruling, Thomson Reuters v. Ross (3d Cir., September 2026), rejected fair use, but for a non-generative legal research tool.",
+      "explanation": "All three of the first statements are accurate as of December 2026. The Copyright Office's human-authorship requirement is established guidance, and the Supreme Court declined to review Thaler v. Perlmutter in March 2026, which left an appeals court's ruling in place without deciding the question itself. The New York Times suit is ongoing, with no fair-use ruling yet. The second statement captures the crucial distinction from Bartz v. Anthropic (2025): Judge Alsup held that training on the books was “exceedingly transformative” fair use, and that scanning lawfully purchased print books was fair use — but that downloading and keeping more than seven million pirated books was not. Anthropic then paid $1.5 billion to settle over precisely that conduct. Beware the common shorthand that “courts ruled AI training is fair use”: it is too coarse, and it drops the part that actually cost a company one and a half billion dollars. The fourth statement is false — no Supreme Court ruling exists. The first appeals ruling, Thomson Reuters v. Ross (3d Cir., September 2026), rejected fair use, but for a non-generative legal research tool.",
       "section": "ai"
     },
     {
