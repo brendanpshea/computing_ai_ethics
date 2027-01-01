@@ -2,274 +2,269 @@
   "id": "ch09",
   "chapter": 9,
   "title": "Chapter 9 Quiz: AI and Its Environmental and Social Impact",
-  "description": "Twenty questions on AI's material costs, environmental impact, medical applications, governance failures, and global inequality.",
+  "description": "Twenty questions on four debates: whether my own AI use matters, whether medical AI helps patients, whether an algorithm may govern, and whether AI from abroad brings development or dependence.",
   "chapter_url": "../chapters/09_impact.html",
   "questions": [
     {
       "id": "ch09-q01",
-      "question": "Kate Crawford's 'The Atlas of AI' (2021) argues that AI should be understood as:",
+      "question": "A company builds a data center that lowers its customers' costs. The noise and the strain on the local power grid fall on neighbors who never use the service. Economists call the neighbors' burden:",
       "options": [
-        "A neutral tool whose ethical implications depend entirely on how humans choose to deploy it",
-        "A planetary-scale system of extraction, classification, and control — not weightless software but physical infrastructure with real environmental and social costs",
-        "A fundamentally transformative force that will ultimately reduce global inequality through democratized access to knowledge",
-        "A set of mathematical techniques that can be evaluated independently of the economic systems that produce them"
+        "An externality",
+        "A rebound effect",
+        "A capability",
+        "A projection"
       ],
-      "correct": 1,
-      "explanation": "Crawford physically visited lithium mines in Nevada, data centers, Amazon warehouses, and computer recycling facilities to document AI's material reality. Her core argument is that AI is not virtual or weightless — it is a planetary system of extraction (mining), processing (data centers), classification (labor), and disposal (e-waste), with costs externalized onto communities that receive few of the benefits.",
+      "correct": 0,
+      "explanation": "An externality is a cost that falls on someone outside the deal. The company and its customers made the deal, and the neighbors did not.",
       "section": "material-system"
     },
     {
       "id": "ch09-q02",
-      "question": "In July 2022, Microsoft's data centers in West Des Moines, Iowa drew about 11.5 million gallons of water. Roughly what share of the local water utility's supply was that?",
+      "question": "Kate Crawford traced AI back to mines, warehouses, and data centers. What does this show by itself?",
       "options": [
-        "Less than 0.1%",
-        "About 6%",
-        "About 30%",
-        "More than half"
-      ],
-      "correct": 1,
-      "explanation": "The cluster used roughly 6% of everything the West Des Moines Water Works supplied that month, according to the utility's records as reported by the Associated Press. Evaporative cooling towers consume the water they use: it leaves as vapor. The case shows how AI's costs can be local even when its benefits are global.",
-      "section": "environment"
-    },
-    {
-      "id": "ch09-q03",
-      "question": "The Democratic Republic of Congo supplies approximately what percentage of the world's cobalt — a material essential for the batteries and circuit boards powering AI hardware?",
-      "options": [
-        "About 20%",
-        "About 40%",
-        "About 75%",
-        "About 95%"
+        "That AI does more harm than good",
+        "That AI should be banned until it uses no minerals",
+        "That AI is a physical industry with real costs, so it makes sense to ask whether a use is worth it",
+        "That cobalt is mined mainly for AI chips"
       ],
       "correct": 2,
-      "explanation": "The DRC supplies roughly three-quarters of the world's mined cobalt, making it indispensable to AI hardware supply chains. The DRC is simultaneously one of the world's poorest countries, with severe safety and environmental problems in cobalt mining — including child labor and toxic runoff. This geographic and economic concentration exemplifies what Crawford calls the extractive logic of AI: essential materials drawn from impoverished communities to power technology whose benefits accrue elsewhere.",
+      "explanation": "Hospitals and bicycles have supply chains too. Showing the costs does not settle whether they are worth paying. And cobalt goes mainly into rechargeable batteries.",
       "section": "material-system"
     },
     {
-      "id": "ch09-q04",
-      "question": "The 'Jevons Paradox' (or 'rebound effect'), applied to AI, predicts that:",
+      "id": "ch09-q03",
+      "question": "Google reported that a typical text prompt uses about 0.24 watt-hours, less than nine seconds of television. Which conclusion does this number support?",
       "options": [
-        "More efficient AI models will gradually replace less efficient ones, reducing total energy consumption over time",
-        "Efficiency improvements in AI computing will lead to higher total energy use, because cheaper processing enables more widespread deployment",
-        "The Jevons effect applies to 19th-century coal economies but not to digital industries",
-        "AI will eventually reach an efficiency plateau beyond which further optimization yields no additional energy savings"
+        "AI as a whole uses almost no electricity",
+        "One ordinary text prompt is a very small use of energy, according to the company's own measurement",
+        "Making a video with AI uses the same amount",
+        "Independent researchers have confirmed the figure for all AI companies"
       ],
       "correct": 1,
-      "explanation": "Jevons observed in 1865 that more efficient steam engines led to more coal use, not less, because efficiency made steam power economically viable in more applications. Applied to AI: cheaper inference leads to more queries, more applications, and more total energy consumption. The chapter's examples include LED lighting (efficiency gain → more lights installed for longer), fuel-efficient cars (1970s oil crisis → more total miles driven), and jet engines (efficiency gain → dramatic increase in flights).",
+      "explanation": "The number is a middle case, for text only, measured by the company itself. It says nothing about the total, which depends on how many prompts and other tasks there are.",
+      "section": "environment"
+    },
+    {
+      "id": "ch09-q04",
+      "question": "Sam says: \"AI got ten times more efficient, so its total energy use must be falling.\" What is the best reply?",
+      "options": [
+        "Correct, because efficiency always lowers total use",
+        "Wrong, because efficiency always raises total use",
+        "Wrong, because efficiency never changes anything",
+        "It depends on how much more people use it once it gets cheaper"
+      ],
+      "correct": 3,
+      "explanation": "This is the rebound effect. Some rebound is normal. It may eat up part of the savings or all of them, so you have to check the total and not only the energy per prompt.",
       "section": "environment"
     },
     {
       "id": "ch09-q05",
-      "question": "DeepMind's AlphaFold system achieved a major scientific breakthrough in 2020 by:",
+      "question": "According to the No-Difference Argument, based on Walter Sinnott-Armstrong's work, why is my one prompt not wrong?",
       "options": [
-        "Defeating human physicians at diagnosing rare cancers from MRI scans with 98% accuracy",
-        "Solving the protein folding problem — accurately predicting three-dimensional protein structures for hundreds of millions of proteins — and making results freely available",
-        "Developing a novel antibiotic effective against antibiotic-resistant bacteria",
-        "Becoming the first AI system granted autonomous medical decision-making authority by the FDA"
+        "Climate change is not a serious problem",
+        "My one act does not make any harm more likely or worse",
+        "AI companies have promised to use clean energy",
+        "Only people who break the law can do wrong"
       ],
       "correct": 1,
-      "explanation": "The protein folding problem — predicting a protein's three-dimensional structure from its amino acid sequence — had been one of the most difficult unsolved problems in structural biology for 50 years. AlphaFold solved it with dramatic accuracy in 2020, then made predictions for hundreds of millions of proteins freely available. This accelerates drug discovery, vaccine development, and basic biology research — the chapter uses it as a proof of concept for AI delivering broad social value.",
-      "section": "medicine"
+      "explanation": "The argument accepts that climate change is serious. It says that one small act, by itself, changes nothing that anyone will ever feel.",
+      "section": "environment"
     },
     {
       "id": "ch09-q06",
-      "question": "In 2026, the FDA's public list of AI-enabled medical devices reached about how many entries?",
+      "question": "What does Sinnott-Armstrong think we ARE required to do about climate change?",
       "options": [
-        "223",
-        "650",
-        "1,700",
-        "4,200"
+        "Nothing at all",
+        "Give up every activity that uses energy",
+        "Work to get governments to act",
+        "Buy only efficient products"
       ],
       "correct": 2,
-      "explanation": "The FDA approved 6 AI-enabled medical devices in 2015 and 223 in 2023 alone, and its public list reached about 1,700 devices by late 2026. The FDA itself cautions that the list is not a comprehensive inventory but a keyword-derived sample drawn from public authorization summaries, so even the official count is a constructed artifact. Roughly three-quarters are radiology devices: adoption is real but highly concentrated.",
-      "section": "medicine"
+      "explanation": "He is not telling us to relax. He thinks the real duty is political, and that worrying only about private purity can distract us from it.",
+      "section": "environment"
     },
     {
       "id": "ch09-q07",
-      "question": "Virginia Eubanks' 'Automating Inequality' (2018) documented a recurring pattern in digital public-sector systems. What was that pattern?",
-      "options": [
-        "Government AI systems were consistently more accurate and fairer than human bureaucrats at allocating scarce resources",
-        "Digital tools managing scarce public resources reproduced and intensified existing inequalities — creating what she called a 'digital poorhouse'",
-        "Automation of welfare systems reduced administrative costs by 60% while improving benefit delivery accuracy",
-        "Public AI systems were more transparent than private-sector AI because they were subject to FOIA requests"
+      "type": "matching",
+      "question": "Match each reply to the No-Difference Argument with its main idea.",
+      "pairs": [
+        { "left": "John Broome", "right": "A tiny chance of a huge harm still counts as expected harm" },
+        { "left": "Derek Parfit", "right": "I can share in a wrong that we do together" },
+        { "left": "Virtue ethics", "right": "Waste can show a careless character" },
+        { "left": "Sinnott-Armstrong's own view", "right": "The duty is to change policy, not to avoid each small act" }
       ],
-      "correct": 1,
-      "explanation": "Eubanks documented systems in Indiana (welfare), Los Angeles (homeless housing), and Allegheny County (child welfare) and found the same pattern in each: digital tools designed to manage scarce resources reproduced and intensified existing inequalities. Poor families generate more data simply by being poor (interactions with social services, healthcare, housing assistance), making them more visible to algorithmic surveillance and more vulnerable to algorithmic error.",
-      "section": "governance"
+      "explanation": "Broome denies that a small act does no harm. Parfit asks what the group does. Virtue ethics looks at the person and not only at the result.",
+      "section": "environment"
     },
     {
       "id": "ch09-q08",
-      "question": "In 2021, a government scandal in the Netherlands brought down the Dutch cabinet after a fraud-detection algorithm:",
+      "question": "What is the lesson of the West Des Moines water case, according to the chapter?",
       "options": [
-        "Was found to have been secretly designed to favor politically connected applicants for childcare benefits",
-        "Incorrectly flagged thousands of families for childcare benefit fraud — disproportionately those with dual nationality — pushing many into bankruptcy",
-        "Calculated benefit amounts incorrectly due to a programming error, overpaying roughly 40,000 recipients",
-        "Exposed a corruption scheme in which civil servants had accepted bribes to exempt certain families from review"
+        "A local rule led a company to change its design",
+        "Users solved the problem by typing fewer prompts",
+        "Data centers caused the city's lawn-watering bans",
+        "The city refused to allow any data centers"
       ],
-      "correct": 1,
-      "explanation": "The Dutch childcare benefits scandal ('toeslagenaffaire') began when an automated fraud-detection system falsely flagged tens of thousands of families. The algorithm disproportionately targeted families with dual nationality. Many were required to repay years of benefits they had legitimately received, pushing them into bankruptcy. The Prime Minister and full cabinet resigned in January 2021. The case is now a canonical example of algorithmic governance failure.",
-      "section": "governance"
+      "correct": 0,
+      "explanation": "The city set a condition: no more buildings unless peak water use fell. Microsoft then announced a design that uses almost no water. The watering bans had a different cause, farm runoff in the rivers.",
+      "section": "environment"
     },
     {
       "id": "ch09-q09",
-      "question": "Ruha Benjamin's concept of the 'New Jim Code' — from 'Race After Technology' (2019) — refers to:",
+      "question": "In a Kenyan study, clinicians with AI help made fewer errors. In a later randomized trial, patients with and without AI help recovered at about the same rate. What should we conclude?",
       "options": [
-        "A set of proposed regulations updating civil rights law for the algorithmic era",
-        "Ostensibly neutral technical systems that encode racial hierarchy, making discrimination harder to see and challenge because it presents itself as objective computation",
-        "A grassroots movement of Black software engineers reforming hiring practices in the technology industry",
-        "The pattern of facial recognition systems producing higher false-positive rates for Black faces"
+        "The first study must have been faked",
+        "The AI harmed patients",
+        "AI can never help in medicine",
+        "Fewer errors and healthier patients are different things, so both need to be measured"
       ],
-      "correct": 1,
-      "explanation": "Benjamin's 'New Jim Code' (a play on 'Jim Crow') argues that the problem is not simply biased people building biased systems. Systems trained on data generated by unjust social arrangements will reproduce those arrangements — and the technical framing ('objective algorithm') makes the injustice harder to see and challenge than overt discrimination. The 'code' has a double meaning: computer code and the social codes that structure racial hierarchy.",
-      "section": "inequality"
-    },
-    {
-      "id": "ch09-q10",
-      "question": "Amartya Sen's capabilities framework, articulated in 'Development as Freedom' (1999), holds that genuine development means:",
-      "options": [
-        "Ensuring that all countries eventually achieve the same per-capita income as the wealthiest nations",
-        "Expanding people's real freedoms and capabilities to live lives they have reason to value — not merely increasing GDP",
-        "Maximizing global economic growth so that its benefits eventually trickle down to the world's poorest people",
-        "Providing universal access to digital technology as the precondition for all other development goals"
-      ],
-      "correct": 1,
-      "explanation": "Sen's capabilities approach was developed partly in response to purely income-based measures of development. He argued that GDP growth can coexist with malnutrition, illiteracy, disease, and political oppression — and that real development requires expanding substantive freedoms: the ability to be healthy, educated, politically engaged, and to exercise genuine choice. The chapter uses this framework to ask whether AI deployments expand or contract the real capabilities of the communities they affect.",
-      "section": "inequality"
-    },
-    {
-      "id": "ch09-q11",
-      "question": "What led Microsoft toward a data-center cooling design that consumes almost no water, according to the West Des Moines case study?",
-      "options": [
-        "A federal ban on evaporative cooling towers",
-        "A condition set by the city, which would approve more facilities only if peak water demand fell substantially",
-        "A consumer boycott of Microsoft's AI products",
-        "A court order following lawn-watering bans in central Iowa"
-      ],
-      "correct": 1,
-      "explanation": "In 2023 the city told Microsoft it would approve more facilities only if peak water demand fell substantially; in 2024 Microsoft announced a closed-loop design. The chapter's lesson is that local regulatory pressure, not corporate conscience alone, produced the change. The lawn-watering bans of 2025 and 2026 are a distractor: they were caused by nitrate from farm runoff, not by the data centers.",
-      "section": "environment"
-    },
-    {
-      "id": "ch09-q12",
-      "question": "The OECD AI Principles, adopted by more than 50 countries, identify which of the following as a core requirement for responsible AI governance?",
-      "options": [
-        "AI systems should be developed exclusively by democratically elected public bodies",
-        "Transparency — AI systems should be explainable and understandable to those they affect",
-        "All AI training data should be open-source and freely accessible to the public",
-        "Nations should restrict AI development to a small number of government-certified firms"
-      ],
-      "correct": 1,
-      "explanation": "The OECD AI Principles (2019) include: inclusive growth and well-being, respect for human rights and democratic values, transparency and explainability, robustness and security, and accountability. Transparency — the requirement that AI systems be explainable — is central because it enables the other principles: you cannot hold a system accountable, contest its decisions, or assess its fairness if you cannot understand how it works.",
-      "section": "governance"
-    },
-    {
-      "id": "ch09-q13",
-      "question": "On the World Bank's current line of $3.00 per day, about how many people live in extreme poverty?",
-      "options": [
-        "200 million (about 1 in 40)",
-        "800 million (about 1 in 10)",
-        "1.6 billion (about 1 in 5)",
-        "3.7 billion (nearly half of humanity)"
-      ],
-      "correct": 1,
-      "explanation": "The World Bank counts 811 million people, about 1 in 10, in 2026, and more than 7 in 10 of them live in Sub-Saharan Africa. About 3.7 billion people live on less than $8.30 per day, a different and higher line. The World Bank raised the extreme-poverty line to $3.00 in 2025; nobody became poorer that day, but the count changed because the definition did.",
-      "section": "inequality"
-    },
-    {
-      "id": "ch09-q14",
-      "question": "In the chapter's case study of a hospital using AI for triage and appointment prioritization, what structural flaw can emerge if the training data reflects historical inequities?",
-      "options": [
-        "The AI will recommend the most expensive treatments to maximize hospital revenue",
-        "Low historical utilization by disadvantaged groups gets encoded as lower need, causing the algorithm to underestimate their risk and perpetuate historical under-treatment",
-        "The AI will refuse to recommend treatments not covered by standard insurance plans",
-        "Patients with chronic conditions will be systematically over-triaged, creating bottlenecks in the system"
-      ],
-      "correct": 1,
-      "explanation": "The structural flaw is that historical under-treatment looks, in the data, like lower need. If Black patients historically received less care — due to discrimination, poverty, or distrust of the medical system — their lower utilization gets encoded as a signal that they need less care. The algorithm then ranks them lower than their actual clinical risk warrants. This is not a bug in the code; it is a faithful reflection of historical injustice, automated and laundered through the appearance of technical objectivity.",
+      "correct": 3,
+      "explanation": "\"More accurate\" is a fact about the machine or the clinician. \"Healthier\" is a fact about the patient. The first does not guarantee the second.",
       "section": "medicine"
     },
     {
-      "id": "ch09-q15",
-      "question": "Data centers used about 415 TWh of electricity in 2024. Roughly what share of world electricity use was that?",
+      "id": "ch09-q10",
+      "question": "In the Swedish breast-screening trial, AI support:",
       "options": [
-        "Less than 0.1%",
-        "About 1.5%",
-        "About 6%",
-        "About 12%"
+        "Replaced all of the radiologists",
+        "Found more cancers and cut the time doctors spent reading scans",
+        "Found fewer cancers but cost less",
+        "Made no difference to anything that was measured"
       ],
       "correct": 1,
-      "explanation": "The IEA puts data centers at about 1.5% of world electricity in 2024 and projects a rough doubling to about 950 TWh, or 3%, by 2030. The chapter's point is that this footprint is not apocalyptic by itself, but it compounds other pressures on already-stressed energy and water systems. A projection is also not a prediction: it assumes the trend meets no obstacles.",
-      "section": "environment"
+      "explanation": "Screening with AI found 29% more cancers and cut reading work by 44%. Radiologists still made the decisions.",
+      "section": "medicine"
     },
     {
-      "id": "ch09-q16",
-      "type": "multiple",
-      "question": "Which of the following are components of what Kate Crawford calls AI's full 'supply chain' or material system? Select all that apply.",
+      "id": "ch09-q11",
+      "question": "An AI is less accurate for one group of patients than for others. But it is still better for that group than the care they have now. Why does this matter?",
       "options": [
-        "Mining and extraction of rare earth minerals and cobalt for chips and batteries",
-        "Data centers consuming electricity and fresh water",
-        "Low-wage data labeling, content moderation, and warehouse work",
-        "E-waste and the burden of obsolete hardware on communities",
-        "The carbon offsets purchased by AI companies to neutralize their emissions"
+        "Refusing the AI would leave even that group worse off",
+        "It proves that the AI is perfectly fair",
+        "It means no one needs to measure results by group",
+        "It shows that accuracy does not matter"
       ],
-      "correct": [0, 1, 2, 3],
-      "explanation": "Crawford's supply-chain analysis covers the physical extraction layer (mines), the infrastructure layer (data centers), the hidden labor layer (data labelers, content moderators, warehouse workers), and the waste layer (e-waste from obsolete ASICs and devices). Carbon offsets are not part of her supply chain analysis — she is skeptical of claims that purchasing offsets meaningfully neutralizes AI's environmental footprint.",
-      "section": "material-system"
+      "correct": 0,
+      "explanation": "\"Worse than what?\" is the key question. If everyone gains, even Rawls, who looks at those who do worst, could favor using it while it is improved.",
+      "section": "medicine"
     },
     {
-      "id": "ch09-q17",
-      "type": "multiple",
-      "question": "Which of the following describe harms documented in Virginia Eubanks' 'Automating Inequality' or in related case studies in the chapter? Select all that apply.",
+      "id": "ch09-q12",
+      "question": "Your clinic is offered a device that \"the FDA has cleared.\" What does this NOT always tell you?",
       "options": [
-        "Indiana's automated welfare eligibility system drove up denials, many recorded as “failure to cooperate” after a fax went astray",
-        "Oregon's automated parole system released thousands of people by mistake",
-        "The Netherlands childcare fraud algorithm disproportionately flagged families with dual nationality, pushing many into bankruptcy",
-        "A U.S. federal AI system successfully overturned racial bias in criminal sentencing by 2020",
-        "Allegheny County's child welfare predictive model drew disproportionately on data generated by poverty itself"
+        "That it may legally be sold",
+        "That the FDA has looked at it",
+        "That a trial showed patients do better with it",
+        "That it is a medical device"
       ],
-      "correct": [0, 2, 4],
-      "explanation": "Indiana's welfare automation, the Dutch childcare benefits scandal, and Allegheny County's child welfare model are all discussed in the chapter. The Oregon parole and federal sentencing items are invented. In each real case, a digital tool for managing public services fell hardest on people with the least power to contest it.",
+      "correct": 2,
+      "explanation": "Many devices are cleared because they are similar to one already on the market. That does not always require a trial showing better results for patients.",
+      "section": "medicine"
+    },
+    {
+      "id": "ch09-q13",
+      "question": "What is John Danaher's main worry about \"algocracy\"?",
+      "options": [
+        "Algorithms are always less accurate than people",
+        "Algorithms cost too much for governments",
+        "Algorithms will refuse to follow orders",
+        "Even good decisions may lack legitimacy if citizens can't understand them or take part"
+      ],
+      "correct": 3,
+      "explanation": "Legitimacy is about the right to decide. A decision can be correct and still be made by someone, or something, without that right.",
       "section": "governance"
     },
     {
-      "id": "ch09-q18",
-      "type": "multiple",
-      "question": "Which of the following accurately describe environmental or resource impacts of AI infrastructure as discussed in the chapter? Select all that apply.",
+      "id": "ch09-q14",
+      "question": "Suppose the Dutch system had told people openly, \"You were picked because you are not Dutch.\" What is this example meant to show?",
       "options": [
-        "Data centers used roughly 415 TWh of electricity in 2024, about 1.5% of the world total",
-        "The IEA projects that data-center electricity use will roughly double by 2030",
-        "The Jevons Paradox predicts that AI efficiency gains will reduce total energy consumption",
-        "More than 2,500 GW of projects sit stalled in grid connection queues worldwide",
-        "In the United States, data centers account for close to half of projected electricity demand growth through 2030"
+        "Openness makes any decision fair",
+        "Being open is not enough, because a clear reason can still be an unjust one",
+        "Secret systems are better than open ones",
+        "Nationality is a good sign of fraud"
       ],
-      "correct": [0, 1, 3, 4],
-      "explanation": "The four correct items are IEA figures from the chapter. The Jevons Paradox predicts the opposite of the remaining option: efficiency gains lead to more total use, not less, because lower costs drive broader deployment.",
-      "section": "environment"
+      "correct": 1,
+      "explanation": "This supports critics of Danaher such as Anton Volkov: what matters in the end is whether people's rights are respected. But openness still helps, because nobody can object to a reason they were never told.",
+      "section": "governance"
+    },
+    {
+      "id": "ch09-q15",
+      "type": "multiple",
+      "question": "Which of these were part of what went wrong in the Dutch childcare benefits scandal? Choose all that apply.",
+      "options": [
+        "Not being Dutch was treated as a sign of risk",
+        "Officials could not explain why a family had been picked",
+        "Parents were given free lawyers and quick appeals",
+        "People had to repay everything, even for small mistakes"
+      ],
+      "correct": [0, 1, 3],
+      "explanation": "The harm came from a mix of an unjust algorithm, a harsh law, and officials who presumed guilt. Appeals mostly failed.",
+      "section": "governance"
+    },
+    {
+      "id": "ch09-q16",
+      "question": "Later research on Allegheny County's child-welfare score found that racial gaps in investigations shrank. Which detail should make us careful about giving the algorithm all the credit?",
+      "options": [
+        "The county never used the score",
+        "The studies looked only at the Netherlands",
+        "In one study, the gap was smaller because workers could overrule the score",
+        "The score was based on coin flips"
+      ],
+      "correct": 2,
+      "explanation": "The score alone would have left a gap of 20 points. Decisions by workers who had the score left a gap of 9. Also, two authors of the other study helped to build the tool, which they openly say.",
+      "section": "governance"
+    },
+    {
+      "id": "ch09-q17",
+      "question": "In the Nigerian study, students who had after-school lessons with an AI tutor were compared with students who got nothing extra. Why does this limit what we can conclude?",
+      "options": [
+        "The gain might come from six weeks of extra lessons and not from the AI",
+        "It proves that the AI tutor did not work",
+        "Nigerian students cannot be compared with each other",
+        "The students in the program got worse at English"
+      ],
+      "correct": 0,
+      "explanation": "Scores really did rise. But to learn what the AI added, you would compare it with six weeks of extra lessons without AI.",
+      "section": "inequality"
+    },
+    {
+      "id": "ch09-q18",
+      "question": "A friend says: \"Using any foreign AI is colonialism.\" Which reply comes from the chapter's case AGAINST that claim?",
+      "options": [
+        "Poor countries have no history of colonialism",
+        "AI companies never make a profit abroad",
+        "Data has no value",
+        "Colonialism used force, and depending on others is not always bad if you can leave"
+      ],
+      "correct": 3,
+      "explanation": "Critics of the data colonialism argument say that buying a service is not conquest. Defenders answer that a country with no money and no alternatives may not really be free to refuse.",
+      "section": "inequality"
     },
     {
       "id": "ch09-q19",
-      "type": "matching",
-      "question": "Match each scholar to the book and central concept they are known for in the chapter.",
-      "pairs": [
-        { "left": "Kate Crawford",    "right": "The Atlas of AI (2021) — AI as a planetary system of extraction, not neutral software" },
-        { "left": "Virginia Eubanks", "right": "Automating Inequality (2018) — digital tools creating a 'digital poorhouse' for marginalized communities" },
-        { "left": "Ruha Benjamin",    "right": "Race After Technology (2019) — the 'New Jim Code' encoding racial hierarchy in technical systems" },
-        { "left": "Amartya Sen",      "right": "Development as Freedom (1999) — development as expanding real human capabilities, not just GDP" }
+      "question": "How would Amartya Sen judge an AI tutor in a poor country?",
+      "options": [
+        "By how many people downloaded it",
+        "By whether it leaves people with more real choices in their lives",
+        "By whether it raises the country's total income",
+        "By whether it was built locally"
       ],
-      "explanation": "These four scholars provide the chapter's critical framework for evaluating AI's social impact. Crawford supplies the material critique. Eubanks supplies the public-sector case studies. Benjamin supplies the racial justice analysis. Sen supplies the normative standard for what genuine development looks like — against which AI deployments can be evaluated.",
+      "correct": 1,
+      "explanation": "For Sen, development means expanding the real freedoms people enjoy. Income and technology matter as means to that end. The test can favor AI or count against it.",
       "section": "inequality"
     },
     {
       "id": "ch09-q20",
       "type": "matching",
-      "question": "Match each AI environmental concern to the specific statistic or example the chapter uses to illustrate it.",
+      "question": "Match each of the chapter's four tests to the question it asks.",
       "pairs": [
-        { "left": "Growing electricity demand", "right": "Data centers: about 415 TWh in 2024, projected to roughly double by 2030" },
-        { "left": "Local water consumption", "right": "West Des Moines: about 6% of the utility's supply in July 2022" },
-        { "left": "Raw material extraction", "right": "DRC: roughly three-quarters of the world's mined cobalt" },
-        { "left": "Rebound effect (Jevons)", "right": "Cheaper AI leads to more queries and applications, increasing total energy use" }
+        { "left": "Cost", "right": "What does it use up, and where?" },
+        { "left": "Benefit", "right": "Who is measurably better off, and who measured?" },
+        { "left": "Legitimacy", "right": "Can the people affected understand it, appeal, and refuse?" },
+        { "left": "Justice", "right": "Do the people who pay also gain?" }
       ],
-      "explanation": "These four cases cover different parts of AI's footprint: electricity, local water, raw materials, and the dynamic that keeps efficiency gains from reducing total consumption. Together they support the chapter's argument that AI's environmental impact requires institutional responses, not just individual choices.",
-      "section": "environment"
+      "explanation": "A project can pass one test and fail another. The Dutch system looked efficient, and it failed the test of legitimacy.",
+      "section": "conclusion"
     }
   ]
 }

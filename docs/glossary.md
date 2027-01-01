@@ -428,3 +428,29 @@
 | **Kathi Weeks** | Political theorist; *The Problem with Work* (2011) asks why paid work is treated as a duty. |
 | **Delegation Argument** | If you set something to work for your benefit and it can't answer for itself, you answer for the harm it does. |
 | **Responsibility Abundance** | (Kiener) when AI does harm, often many people can be held to answer, not too few. |
+
+## Chapter 9: AI and Its Environmental and Social Impact
+
+| Term | Definition |
+|------|-----------|
+| **Externality** | A cost (or benefit) that falls on someone outside the deal, such as neighbors of a data center. |
+| **Kate Crawford** | Author of *The Atlas of AI* (2021); argues that AI is a physical industry built on mining, energy, and human labor. |
+| **Externalized Cost Argument** | Those who decide to build AI do not bear many of its costs, so they have little reason to count them. The sharing of costs is therefore a moral problem. |
+| **No-Difference Argument** | My one small act makes no harm more likely or worse, so it is not wrong. Based on Walter Sinnott-Armstrong, who adds that we must push governments to act. |
+| **Expected Harm** | The chance of a harm multiplied by its size. John Broome argues that even tiny emissions do expected harm. |
+| **Collective Harm** | Harm done by many acts together. Derek Parfit argues that I can share in it even if my part alone makes no difference. |
+| **Rebound Effect** | When something becomes cheaper to use, people use more of it, which eats up part of the savings. |
+| **Jevons Paradox** | A rebound so large that it cancels all the savings. Economists disagree about how often this happens. |
+| **Projection** | What would happen if a trend continued. Not the same as a prediction. |
+| **Randomized Trial** | A test in which chance decides who gets the new treatment, so that the groups can be fairly compared. |
+| **Outcome** | What happens to the patient, as opposed to how accurate the machine or the doctor was. |
+| **Worst-Off Objection** | (from Rawls) A tool that is good on average may still be unjust if it leaves the worst-off group worse off than before. |
+| **Algocracy** | Rule by algorithm. John Danaher's term for systems in which algorithms shape public decisions. |
+| **Opacity Argument** | Power is legitimate only if citizens can understand it and take part in it. Many algorithms can't be understood, so rule by them is not legitimate. |
+| **Legitimacy** | Having the *right* to decide. A decision can be correct and still not be legitimate. |
+| **Dutch Childcare Benefits Scandal** | About 26,000 parents were wrongly accused of fraud. A risk-scoring system treated not being Dutch as a sign of risk. The government resigned in 2021. |
+| **Digital Poorhouse** | (Virginia Eubanks) Automated welfare systems that watch and discipline poor people instead of helping them. |
+| **Allegheny Family Screening Tool** | A score that helps staff near Pittsburgh decide which child-abuse calls to investigate. Later studies found smaller racial gaps, partly because workers could overrule it. |
+| **Data Colonialism** | (Couldry and Mejias) The view that taking data from people repeats the colonial pattern: resources flow out, while profit and control stay elsewhere. |
+| **Masakhane** | A network of African researchers building language technology by Africans, for Africans. |
+| **Capabilities** | (Amartya Sen) What people are really able to do and be. Development means expanding them. |

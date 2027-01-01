@@ -11,7 +11,7 @@ format:
 ---
 
 ::: {.prose}
-This lecture examines artificial intelligence not merely as software but as a material and social system embedded in supply chains, energy infrastructures, medical institutions, bureaucracies, and global labor markets. We ask how AI can help or hinder the management of collective problems such as climate change, public health, democratic governance, and global poverty. Its benefits and harms are not distributed evenly: systems that improve efficiency or prediction in one place can shift environmental burdens, surveillance risks, or economic dependency onto others. We develop a framework for evaluating AI in terms of sustainability, justice, and public accountability, drawing on @crawford_atlas_ai, @eubanks_automating_inequality, @benjamin_race_technology, @noble_algorithms_oppression, and @sen_development_freedom.
+This lecture asks what AI costs, what it gives, and who decides. It is built around four debates. Does it matter whether *I* use AI, when its costs come from billions of uses? Does medical AI make patients healthier, or only make doctors look better on a test? May a government let an algorithm decide about its citizens? And when a poor country adopts AI built somewhere else, is that development or dependence? Well-informed people disagree about all four. In each debate we look at the best argument on each side, and then at what the evidence can and cannot settle.
 :::
 
 ## Before We Begin: Point at the Cloud {.build}
@@ -36,512 +36,367 @@ In a building with a street address, a parking lot, and a fence. It draws power 
 Name one **physical thing** your last message needed. Then one further upstream. Keep going, and notice where you stop.
 :::
 
-## Central Questions
+## Central Questions {.build .roomy}
 
-- How can AI worsen environmental harms even while being advertised as a "smart" or "clean" technology?
-- When does AI improve medicine and research, and when does it amplify bias, opacity, or unequal access?
-- Can AI strengthen democratic governance, or does it primarily expand surveillance and bureaucratic control?
-- Will AI reduce poverty and inequality, or deepen existing asymmetries of wealth, language, energy, and compute?
-- What ethical principles should guide AI when the stakes are collective rather than merely individual?
+1. Does **my** use of AI matter, or only everyone's together?
+2. Does medical AI make patients **healthier**?
+3. May a **government** let an algorithm decide?
+4. Is AI from abroad **development**, or **dependence**?
 
 ::: {.box .alert}
 ### The Big Idea
 
-AI should be judged not only by whether it works, but by how it redistributes benefits, risks, resources, and decision-making power.
+Don't ask only whether AI **works**. Ask who **gains**, who **pays**, and who got to **decide**.
 :::
 
-## Connections to Previous Lectures {.build}
+## Connections to Previous Lectures {.book-only}
 
-**Lecture 1 (History)**: Information revolutions promised liberation and concentrated power. AI extends that into energy, logistics, medicine, and government.
+**Lecture 1 (History)**: Earlier information revolutions promised liberation and also concentrated power.
 
-**Lecture 6 (Privacy)**: Medical and civic AI rely on mass data collection, unevenly regulated and unequally distributed.
+**Lecture 6 (Privacy)**: Medical and government AI run on personal data, often collected from people who had little choice.
 
-**Lecture 7 (AI)**: Not just what AI *is*, but what world it helps build.
+**Lecture 7 (AI)**: We saw that a prediction can be accurate and still unfair, and that there is more than one meaning of "fair."
 
-**Lecture 8 (Work)**: Beyond jobs, AI reshapes poverty, dependency, and global bargaining power.
-
-::: {.box .discussion}
-### Discussion
-
-Is AI best understood as a set of tools, or as a new social infrastructure?
-:::
+**Lecture 8 (Work)**: We asked what AI does to jobs in rich countries. Here we ask what it does to everyone else.
 
 # Part I: AI Is Not "Virtual" {#material-system}
+
 ::: {.prose}
-Most discussions of AI treat it as pure information: weightless, placeless, detached from the physical world. That framing is not just imprecise; it is ethically dangerous. It invites us to evaluate AI purely on what it produces while ignoring everything required to make that output possible.
+Many discussions treat AI as pure information: weightless, placeless, and detached from the physical world. That makes it easy to judge AI only by what comes out of it, and to forget everything that goes in.
 :::
 
-## Against the Myth of Immaterial Intelligence {.build}
+## Against the Myth of Immaterial Intelligence {.roomy}
 
-![](../images/gen/09/data-center-building.png){.illus fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
+Every answer on your screen rests on a long physical chain.
 
-AI is often treated as pure information: weightless and placeless.
+::: {.steps .across}
+1. **Mining** Copper, silicon, rare earths
+2. **Chips** Factories, assembly, shipping
+3. **Data centers** Power, water, land
+4. **People** Labeling, moderation, repair
+5. **Waste** Worn-out hardware
+:::
 
-**But AI depends on:**
-
-- Energy-intensive computation and cooling
-- Water, land, and grid capacity for data centers
-- Mineral extraction, chip fabrication, and global logistics
-- Human labor for labeling, moderation, maintenance, and repair
-- Public institutions that regulate, subsidize, and deploy it
-
-@crawford_atlas_ai argues that AI is best understood as a planetary-scale system of extraction, classification, and control.
+@crawford_atlas_ai followed this chain in person, visiting mines, warehouses, and data centers. Her conclusion: AI is not a cloud. It is an **industry**.
 
 ::: {.box .discussion}
 ### Discussion Question
 
-Why do we talk about "the cloud" as if it had no location and no environmental cost?
+Why do we call it "the cloud"? Who is helped by that name?
+:::
+
+::: {.prose}
+Nothing in this picture shows that AI is *bad*. Hospitals, libraries, and bicycles also have supply chains. It shows that AI has costs, so that the question "is it worth it?" makes sense. Be careful, too, about which costs belong to AI. Cobalt mining in the Democratic Republic of the Congo is often shown as the hidden face of AI, and its dangers are real. But cobalt goes mainly into rechargeable batteries, for phones, laptops, and cars. Data centers use some of it, yet AI is not the main reason it is mined.
 :::
 
 ::::: {.book-only}
 ::: {.box .profile}
 ### Kate Crawford (1974–present)
 
-A senior principal researcher at Microsoft Research and a Research Professor at USC Annenberg. Her 2021 book *The Atlas of AI* is the most comprehensive critical account of AI as a material system [@crawford_atlas_ai]. She visited the sites that make AI possible, from lithium mines in Nevada to data centers in the American West, Amazon warehouses, and recycling facilities in Asia, to document what the marketing language of "the cloud" obscures.
-
-Crawford argues that AI is not neutral but a system that extends existing structures of power and extraction. AI is not simply bad on her account: it just cannot be understood or governed without understanding what it is materially and politically.
+An Australian scholar who works at Microsoft Research and studies the social and political effects of AI. Her 2021 book *The Atlas of AI* is the best-known critical account of AI as a physical system [@crawford_atlas_ai]. She argues that AI is not neutral: it extends existing structures of power and extraction. Critics of this approach reply that it counts AI's costs with great care and says much less about its benefits, so that it can tell us what to watch for but not, by itself, whether AI is worth having.
 :::
 :::::
 
-## A Systems View of AI
+## Who Gains, and Who Pays?
 
-::: {.prose}
-AI requires energy-intensive computation and cooling in massive data centers, water to keep them from overheating, and land and grid capacity competed for with other uses. It is built from minerals extracted through supply chains whose costs fall on communities far from where the AI is used, and it relies on human labor at every stage: miners, data labelers, content moderators, technicians.
-:::
+![](diagrams/09/benefits-burdens.svg){.diagram width="54%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
 
-::: {.steps .across}
-1. **Mining & Materials** Cobalt, lithium, copper, rare earths
-2. **Chips & Hardware** Fabrication, assembly, shipping
-3. **Data Centers** Electricity, water, land, grid access
-4. **Models & Apps** Prediction, ranking, generation, control
-5. **E-Waste & Burdens** Pollution, disposal, unequal local impacts
-:::
-
-The ethical question is never just "What does the model do?" It is also: **What infrastructure makes it possible, and who pays the hidden costs?**
-
-## AI Infrastructure Begins with Physical Machines
-
-:::: {.columns}
-::: {.column width="50%"}
-
-::: {.box .note}
-### Why This Matters
-
-- AI runs in **server racks**, not in the cloud
-- Physical infrastructure creates **energy**, **water**, and **land-use** burdens
-- Costs are local even when the benefits are global
-- This makes AI an environmental ethics issue, not just a software ethics issue
-
-:::
-
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_servers.jpg){.photo fig-alt="A dark equipment cabinet seen from the front, packed with rack-mounted servers and tangled with green, black and grey network and power cables, a few status lights glowing."}
-
-[Servers in a rack. CC BY-SA 3.0, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-## Why Collective Harms Are Hard to See {.build}
-
-::: {.prose}
-This structure of immediate, visible benefits and delayed, dispersed, often invisible costs resists individual decision-making, because no individual's choice looks significant in isolation. Hence the need for institutional ethics: collective standards enforced through regulation, procurement policy, reporting requirements, and democratic oversight.
-:::
-
-![](../images/gen/09/query-drops.png){.illus fig-alt="A row of speech bubbles each letting a drop fall into a shared basin whose water line is highlighted."}
-
-Many AI harms are **distributed**, **delayed**, and **offloaded**.
-
-- A chatbot query feels trivial to the user, but scales across millions of users and large infrastructures.
-- Benefits are often immediate and visible: speed, convenience, novelty.
-- Costs are often indirect: emissions, water consumption, labor exploitation, grid congestion.
-- The people who benefit are often not the same people who bear the costs.
-
-::: {.box .concept}
-### Moral lesson
-
-Individual convenience can mask collective harm. That is why environmental and social impact require institutional, not merely personal, ethics.
-:::
+The people who get the **benefits** are often not the people who carry the **costs**. Economists call such a cost an **externality**: it falls on someone outside the deal.
 
 ::::: {.book-only}
 ::: {.box .argument}
 ### The Externalized Cost Argument
 
-1. An AI system's benefits (speed, convenience, capability, profit) accrue mainly to its users and the firms that build it.
-2. Many of that system's costs (mining hazards, water and grid strain near data centers, electronic waste) fall on communities that are neither users nor shareholders.
-3. Parties who decide whether to build a system, but do not bear its costs, have no reliable incentive to weigh those costs accurately.
-4. A decision procedure that systematically underweights real costs to identifiable people is unjust, however efficient it is.
-- [**∴**]{.therefore} The uneven distribution of AI's benefits and burdens is an ethical problem in its own right, and one that better consumer purchasing choices cannot fix.
+- [**1.**]{.therefore} The benefits of an AI system go mainly to its users and to the firms that build it.
+- [**2.**]{.therefore} Many of its costs fall on people who are neither.
+- [**3.**]{.therefore} People who decide whether to build something, but do not bear its costs, have little reason to count those costs fully.
+- [**4.**]{.therefore} A way of deciding that regularly ignores real costs to real people is unfair to them.
+- [**C.**]{.therefore} **Therefore, how AI's benefits and burdens are shared is a moral problem, and not only a matter of efficiency.**
 :::
 
 ::: {.prose}
-Economists call such a cost an *externality*: a cost of production borne by someone outside the transaction. The third premise does the real work, and it is a claim about incentives, not bad faith: even a scrupulous company has no market signal telling it how much harm it causes in a Congolese mining town, because that harm never appears on its balance sheet.
+The third premise does the real work. It is a claim about incentives, not about bad people: even a careful company gets no market signal telling it how much harm it causes to someone who is not its customer. Notice also what the argument does *not* show. It does not show that the costs outweigh the benefits, or that the people who pay get nothing back. A town may gain tax revenue from a data center. The conclusion is that somebody should have to count both, and that those who pay should have a say.
 :::
 :::::
 
-# Part II: Environment and Climate Change {#environment}
-::: {.prose}
-AI's relationship to the environment is genuinely two-sided. AI systems contribute to environmental problems through their energy and material demands; they may also help address them through better prediction and resource management. Understanding both sides is more useful than either dismissing AI's environmental costs or accepting "AI for climate" uncritically.
-:::
-
-## AI's Environmental Footprint
+# Part II: Does My Use Matter? {#environment}
 
 ::: {.prose}
-No single metric like carbon emissions captures AI's environmental impact, and each dimension raises distinct ethical and policy questions.
+AI uses electricity, water, and land. But each of us uses a very small share of the total. That makes AI a good test of an old puzzle in ethics: can I be doing wrong by adding a drop to a flood?
 :::
 
-:::: {.columns}
-::: {.column width="76%"}
-| **Dimension** | **Why it matters** |
-|----------------|--------------------------------------------|
-| Electricity | Training and inference require large and growing power loads |
-| Water | Cooling systems can place pressure on local water supplies |
-| Materials | Chips depend on extraction, fabrication, and transport chains |
-| Land & grids | Hyperscale facilities compete for physical space and grid capacity |
-| Waste | Hardware turnover creates disposal and recycling burdens |
+## Guess the Number: One Prompt {.build .roomy}
+
+How much electricity does **one ordinary text prompt** use? Pick something in your home that uses about the same amount.
+
+::: {.answer}
+### What Google says
+
+A typical text prompt to its Gemini system uses about **0.24 watt-hours**, less than **nine seconds of television** [@google_ai_footprint_2025].
 :::
 
-::: {.column width="21%"}
-![](../images/gen/09/cooling-tower.png){ fig-alt="A cooling tower breathing out vapour, fed by a pipe that ends in a water drop."}
-:::
-::::
+**Read that number with care:**
 
-The key mistake is to think of AI as only a question of software efficiency. It is also a question of **infrastructure politics**.
-
-## Current Environmental Statistics {.build}
+- The company measured **itself**.
+- It covers **text** only. Video and long AI agent tasks can use far more.
+- It is the **middle** case, not the total.
 
 ::: {.prose}
-The International Energy Agency (IEA) is the standard reference here. A projection is not a prediction: it says what would happen if a trend met no obstacles, and here the obstacles are visible: over 2,500 GW of projects are stalled in grid queues worldwide [@iea_electricity_2026]. The fastest growth is in AI-focused data centers, whose use rose about 50% in 2025 alone [@iea_key_questions_ai_2026].
+Ten such prompts a day for a year would come to less than one kilowatt-hour, or less than a single load in an electric clothes dryer. Google also reported that the energy for a typical prompt fell 33-fold in one year. No major company publishes enough data for outsiders to check such figures fully. The International Energy Agency warns that demanding uses, such as video generation and long reasoning tasks, can take hundreds or even thousands of times as much energy as simple text [@iea_key_questions_ai_2026].
 :::
+
+## But So Many Drops {.build}
 
 ::: {.answer}
 ### What share of the world's electricity do data centers use?
 
-About **1.5%**: roughly **415 TWh in 2024**, rising to about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_key_questions_ai_2026].
+About **1.5%**: roughly **415 TWh in 2024**, and about **485 TWh** in 2025 [@iea_energy_and_ai_2025; @iea_key_questions_ai_2026].
 :::
 
 ![](diagrams/09/datacenter-power.svg){.diagram width="50%" fig-alt="Bars of data center electricity use worldwide in terawatt-hours. 2024, about 415. 2025, about 485. 2030, about 950, a projection."}
 
-- By 2030, roughly double: **3%** of the world's electricity [@iea_key_questions_ai_2026]
-- **United States**: data centers are close to **half** of projected growth in demand [@iea_electricity_2026]
+- This counts **all** data centers, for video, email, and banking as well as AI.
+- By 2030 it may roughly **double**, to **3%** [@iea_key_questions_ai_2026].
+- In the **United States**, data centers make up close to **half** of expected growth in demand [@iea_electricity_2026].
 
-**The point**: not apocalyptic by itself, but it adds pressure to stressed energy and water systems.
+::: {.prose}
+The International Energy Agency (IEA) is the standard source here. A projection is not a prediction: it says what would happen if a trend met no new obstacles, and here the obstacles are visible. Over 2,500 GW of energy projects are stalled in grid queues worldwide [@iea_electricity_2026]. The fastest growth is in data centers built for AI, whose electricity use rose about 50% in 2025 alone [@iea_key_questions_ai_2026]. So both facts are true at once. Each use is tiny, and the total is large and growing.
+:::
 
-::::: {.book-only}
-::: {.box .case}
-### Case Study: Data Centers and Water in West Des Moines, Iowa (2022–2026)
+## "It's Not My Fault" {.build .roomy}
 
-Microsoft operates a cluster of data centers in West Des Moines. In July 2022 the cluster drew about 11.5 million gallons of water, roughly 6% of everything the West Des Moines Water Works supplied that month, per the utility's own records as reported by the Associated Press in 2023. Evaporative cooling towers are cheap and effective, but they consume the water they use: it leaves as vapor.
+Walter Sinnott-Armstrong asked whether it is wrong to take a gas-guzzling car out for a fun Sunday drive [-@sinnott_armstrong_fault_2005]. Put a prompt in place of the drive:
 
-The city responded not by refusing data centers but by setting a condition: in 2023 it told Microsoft it would approve more facilities only if peak water demand fell substantially. In 2024 Microsoft announced a closed-loop design that consumes almost none of its water; the next buildings are slated to use it. Local regulatory pressure, not corporate conscience alone, produced the change.
+::: {.box .argument}
+### The No-Difference Argument
 
-The case also carries a warning about evidence. When central Iowa's water utility imposed mandatory lawn-watering bans in June 2025 and June 2026, much online commentary blamed the data centers. The bans were in fact triggered by near-record nitrate concentrations in the rivers, driven by farm runoff. Both things are true at once: the water draw was real, and the most viral local water story had a different cause.
+- [**1.**]{.therefore} An act is wrong because of harm only if it makes some harm more likely or worse.
+- [**2.**]{.therefore} Climate harm comes from billions of acts. My one prompt changes nothing that anyone will ever feel.
+- [**C.**]{.therefore} **Therefore, my one prompt is not wrong.**
+:::
+
+He is **not** saying "relax." He thinks we have a real duty: to get **governments** to act.
+
+::: {.prose}
+Sinnott-Armstrong wrote about cars in 2005, not about AI. The application is ours. He accepts that climate change is a serious moral problem, and he allows that skipping the drive may be admirable. His claim is that it is not *required*. He also thinks that focusing on private purity can be a distraction: a person who never drives for fun but never votes or speaks up has missed the real obligation.
+:::
+
+## Three Replies {.build .roomy}
+
+::::: {.cards}
+::: {.card .blue}
+**Small harm is still harm**
+
+Each bit of carbon adds a little **risk**. The chance is small, but the harm is huge, and it falls on many people. (John Broome)
+:::
+
+::: {.card .gold}
+**We did it together**
+
+Ask what **we** are doing. I can share in a wrong even if my part alone made no difference. (Derek Parfit)
+:::
+
+::: {.card .green}
+**What kind of person?**
+
+Waste can show **carelessness**, even when it harms no one. (Virtue ethics, Lecture 2)
 :::
 :::::
 
-## The Rebound Problem {.build}
+::: {.box .discussion}
+### Your turn
+
+Which reply is strongest? Does it also forbid **watching television** for nine seconds?
+:::
 
 ::: {.prose}
-The rebound effect, also called the Jevons paradox, is a well-documented pattern in which efficiency improvements raise total resource use because cheaper systems get deployed more widely. The upshot is a test for any sustainability claim: if emissions per query fell 40%, ask what happened to the number of queries.
+Broome argues that each person's emissions certainly do *expected* harm: multiply a very small chance by a very large harm, and the result is not zero [@broome_denialism_2019]. This answers premise 2. But it cuts both ways. If a prompt does a tiny expected harm, a prompt that helps you learn something may easily do more good than that. Parfit argued that "my act made no difference" is a mistake when I am part of a group whose acts together do great harm [@parfit_reasons_persons]. This answers premise 1. The hard question for him is which group I belong to: people who use AI, people who use electricity, or people who are alive?
+
+Notice where the two sides meet. Both think that the largest duties here concern *rules and institutions*: how power is generated, where data centers are built, and who has to report what. That is where the rest of this debate belongs.
 :::
+
+## Does Efficiency Solve It? {.build .roomy}
 
 ![](../images/gen/09/rebound-cars.png){.illus fig-alt="A long queue of identical small cars on a road."}
 
-::: {.box .concept}
-### Efficiency is not the same as reduction
+AI is getting more efficient very quickly. Will that fix the problem?
 
-Technologies can become more efficient while total resource use still rises if demand expands faster than efficiency improves.
+- **The rebound effect**: when something gets cheaper to use, people use more of it.
+- Some rebound is **normal**. It can eat up part of the savings.
+- Sometimes it eats up **all** of them. Then it is called the **Jevons paradox**.
+
+::: {.box .note}
+### So always ask
+
+"Energy **per prompt** fell." Good. What happened to the **number** of prompts?
 :::
 
-**Applied to AI:**
-
-- Models become cheaper per query
-- Firms deploy them in more products and at larger scales
-- Total inference volume rises dramatically
-- Aggregate electricity and hardware demand still grows
-
-This is why "smaller and cheaper models" can be environmentally ambiguous: lower unit cost may increase total use.
-
-## Training vs. Inference {.build}
-
-Early public discussion focused on the cost of **training** frontier models.
-
-::: {.answer}
-### Over the long run, which can cost more: training or everyday use?
-
-Recent evidence suggests that **inference**, the everyday use, can be the larger long-run burden.
+::: {.prose}
+In 1865 the economist William Stanley Jevons noticed that better steam engines had not reduced Britain's use of coal. They had made coal useful in more places, so more was burned. Economists agree that rebound happens. They disagree about how often it cancels the whole gain. For data centers, the total has so far kept rising while the energy per task fell sharply. But that is something we observe, not a law of nature, and part of the growth would have come anyway.
 :::
+
+## Could AI Help the Climate? {.build}
 
 :::: {.columns}
-::: {.column width="76%"}
-| **Stage** | **Main cost pattern** | **Ethical relevance** |
-|----------------|----------------------|----------------------|
-| Training | Large one-time or periodic compute spikes | Concentrated in frontier firms and labs |
-| Inference | Ongoing cost per query or use | Scales with mass adoption and everyday use |
-| Deployment | Integration into search, office tools, medicine, government | Converts technical possibility into social impact |
+::: {.column width="48%"}
+::: {.box .pro}
+### The hope
+
+- Balance power grids, cut waste, and spot fires early.
+- The IEA estimates that **existing** AI tools could cut energy emissions by about **5%** by 2035, far more than data centers add [@iea_energy_and_ai_2025].
+:::
 :::
 
-::: {.column width="21%"}
-![](../images/gen/09/bonfire-and-candles.png){ fig-alt="One large bonfire beside a long row of small candles."}
-:::
-::::
-
-The environmental story is therefore not just about spectacular training runs. It is about what happens when AI becomes ordinary infrastructure.
-
-## Who Gets the Benefits and Who Bears the Burdens?
-
-![](diagrams/09/benefits-burdens.svg){.diagram width="54%" fig-alt="Four boxes. AI Infrastructure (data centers, chips, models) in the middle points to three others: Users and Firms (speed, convenience, profit) above it, and Local Communities (water, land, grid strain) and Global Supply Chains (mining, labor, e-waste) below it. A dashed arrow labeled demand returns from Users and Firms to AI Infrastructure."}
-
-One reason AI ethics is politically difficult: the people receiving the **benefits** are often not the people absorbing the **costs**.
-
-## A Climate Case for Skepticism {.build}
-
-![](../images/gen/09/green-billboard.png){.illus fig-alt="A billboard showing a green leaf, with a smoking chimney behind it."}
-
+::: {.column width="48%"}
 ::: {.box .objection}
-### The skeptical view
+### The catch
 
-Much "AI for climate" rhetoric is marketing. The same firms that promise optimization and sustainability are driving demand for energy, chips, and cloud infrastructure at extraordinary scale.
+- That is what **could** happen if the tools were used widely.
+- The IEA says nothing now makes sure that they **will** be.
+- The costs are already here. The gains are still a **forecast**.
 :::
-
-**Skeptical questions:**
-
-- Are the climate benefits real, or merely pilot projects and demos?
-- Are firms comparing AI's footprint to realistic alternatives?
-- Are they disclosing full environmental costs, including hardware and water?
-
-This objection does not prove AI cannot help with climate. It shows why environmental claims need evidence rather than branding.
-
-## AI Can Also Help with Climate {.build}
-
-:::: {.columns}
-::: {.column width="48%"}
-**Mitigation uses**
-
-- Grid balancing and demand forecasting
-- Building-efficiency optimization
-- Materials discovery
-- Precision agriculture and logistics
-
 :::
-
-::: {.column width="48%"}
-**Adaptation uses**
-
-- Wildfire and flood prediction
-- Disaster response coordination
-- Crop-risk forecasting
-- Early-warning systems for extreme events
-
-:::
-
 ::::
 
-The environmental question is therefore *comparative*: do specific uses of AI reduce enough harm to justify their material costs?
+"AI" covers both wildfire detection and junk advertising. Judge the **use**, not the word.
+
+::: {.prose}
+Two easy slogans fail here. "AI is an environmental disaster" and "AI will save the climate" are both claims about a category whose members have little in common except a technique. A fair judgment compares a particular use with what would happen without it. Even then, a good total is not the end of the matter, because the harms may fall on one group and the gains on another.
+:::
+
+## Case: The Town That Said "Only If" {.build}
 
 ::: {.box .case}
-### Example
+### West Des Moines, Iowa
 
-If AI helps an electric grid shift demand away from peak hours, that may reduce blackouts, lower costs, and make it easier to integrate renewables. This is a stronger climate case than merely using AI to generate more content more efficiently.
+In July 2022, Microsoft's data centers used about **11.5 million gallons** of water, roughly **6%** of what the local utility supplied that month.
 :::
 
-## AI and Climate Adaptation: Disaster Detection from Space
+- The city didn't say no. It said: **no more buildings unless you use less water at peak times**.
+- In 2024 Microsoft announced a **closed-loop** design that uses almost none.
+- **A warning about evidence**: in 2025 and 2026 people online blamed data centers for lawn-watering bans. The real cause was **farm runoff** in the rivers.
 
-:::: {.columns}
-::: {.column width="50%"}
+What changed the outcome was not a million users typing less. It was **one town with a rule**.
 
-::: {.box .note}
-### Potential Benefit
-
-- Satellite imagery and machine learning can help detect **wildfires**, smoke plumes, and changing risk conditions
-- Faster detection can improve evacuation, containment, and resource allocation
-- This is one of the clearest examples of AI serving a genuine public good
-
-:::
-
-::: {.box .alert}
-### But
-
-Public value depends on who has access to the tools, the data, and the response capacity.
-:::
-
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_wildfire_satellite.jpg){.photo fig-alt="Satellite view of the western United States and the Pacific coast, with swirls of cloud over the ocean and a faint haze of smoke drifting inland from California."}
-
-[NASA wildfire satellite image. CC BY 2.0, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-## Thought Question: When Is "AI for Climate" Ethically Justified? {.build}
-
+::::: {.book-only}
 ::: {.prose}
-"AI is an environmental disaster" and "AI will save the climate" are claims about a category containing wildfire detection systems and advertising-copy generators, things with nothing in common but the technique used to build them. Comparative justification is necessary, not sufficient: a system could pass the test in aggregate while the harms fall on one population and the benefits on another.
+The water figures come from the utility's own records, as reported by the Associated Press in 2023. Evaporative cooling is cheap and effective, but it consumes the water it uses, because the water leaves as vapor. In 2023 the city told Microsoft that it would approve more facilities only if peak water demand fell substantially; the closed-loop design was announced the next year. The watering bans of June 2025 and June 2026 were triggered by near-record nitrate levels in the rivers. Both things are true at once: the water draw was real, and the most popular local story about water had a different cause.
+:::
+:::::
+
+## You Be the Judge: Rochester's Pause {.build}
+
+![](../images/gen/09/data-center-building.png){.illus fig-alt="A windowless building with a fence, a power pylon and rooftop cooling units."}
+
+::: {.box .case}
+### November 2026
+
+Rochester's city council voted **5–1** to pause data centers for a year while it studies them. No one had applied to build one [@kttc_rochester_2026].
 :::
 
-![](../images/gen/09/balance-scale.png){.illus fig-alt="A level balance scale with a server rack in one pan and a flame and a small tree in the other."}
+- **For**: write the rules **before** a deal is on the table.
+- **Against**: a year is too long, and it could slow employers such as **Mayo Clinic** that run their own data centers.
 
 ::: {.box .discussion}
-### Discussion Question
+### Vote, then justify
 
-Suppose an AI system consumes substantial energy but improves wildfire detection, flood planning, or grid balancing. What standard should we use to judge whether it is justified?
+Pause, allow, or allow **with conditions**? Who should have the last word: the council, neighbors, or people who need the service?
 :::
-
-Possible answers:
-
-- Net emissions reduced over time
-- Lives saved or harms averted
-- Benefits distributed fairly
-- Full environmental costs publicly disclosed
-
-Which of these is necessary? Which are sufficient?
-
-# Part III: Medicine and Research {#medicine}
-::: {.prose}
-Medicine is often presented as AI's strongest case: the domain where the benefits are most tangible and hardest to dismiss as convenience or commercial gain. That makes medical AI worth taking seriously on its merits, and worth examining critically, because the stakes of getting it wrong are correspondingly high.
-:::
-
-## Why Medicine Looks Like AI's Best Case
-
-AI appears especially attractive in medicine because the stakes are tangible:
-
-- Better diagnosis and triage
-- Faster image analysis
-- More efficient paperwork and workflow
-- Drug discovery and protein-structure prediction
-- Potentially improved access in under-resourced settings
-
-Unlike many AI use cases, medical gains can be stated in terms of **reduced suffering**, **fewer missed diagnoses**, and **accelerated research**.
-
-## Current Medical AI Statistics
 
 ::: {.prose}
-Asking how a statistic was constructed, not merely how large it is, is among this chapter's most transferable skills. What looks like a census is really a search result: the best public inventory available, but with an error bar it never displays.
+Feelings about data centers changed quickly in 2026. In January, 39% of American adults told Pew that data centers were mostly bad for the environment. By the summer it was 54%, and half said they were mostly bad for home energy costs [@pew_datacenters_2026]. A poll tells us what people think, not what is true: Pew did not measure anyone's electric bill. But in a democracy, what people think about a project next door is part of what makes a decision about it legitimate.
 :::
 
-- Stanford HAI reports that the FDA approved **223 AI-enabled medical devices in 2023**, up from just **6 in 2015** [@stanford_ai_index_2025].
-- The FDA's public list reached about **1,700 AI-enabled devices** by late 2026 and is updated several times a year [@fda_ai_medical_devices_2026]. Roughly **three-quarters are radiology** devices—the adoption is real but highly concentrated.
-- Read that list carefully: the FDA itself cautions it is **not a comprehensive inventory**, but a keyword-derived sample drawn from public authorization summaries. Even our regulatory statistics are constructed artifacts.
-
-## Current Medical AI Statistics: Where the Devices Are
-
-- Of those, **radiology dominates** the field: 1,295 devices (December 2026 list), followed by cardiovascular and neurology applications.
-
-| **FDA panel (lead)** | **Count** |
-|--------------------------------------------|----------------|
-| Radiology | 1295 |
-| Cardiovascular | 164 |
-| Neurology | 76 |
-| Anesthesiology | 34 |
-| Gastroenterology–Urology | 31 |
-
-## AI in Research: The AlphaFold Example
+# Part III: Does Medical AI Help Patients? {#medicine}
 
 ::: {.prose}
-AlphaFold broke through at the 2020 CASP competition, and the public database built from it now holds roughly 200 million predicted structures. In 2024 the work received the Nobel Prize in Chemistry. Faster discovery is not better distribution.
+Medicine is often called AI's best case, because better health is something nearly everyone wants. It is also a field with strict habits about evidence, so we can ask a clear question. When AI is tested on real patients, are they better off?
 :::
 
-::: {.box .quote}
-### A scientific success story
+## Two Countries, Two Results {.build}
 
-Protein-structure prediction was a longstanding problem in biology. @jumper_alphafold_2021 showed that deep learning could produce a major breakthrough.
+**Sweden**: 106,000 women had breast scans, read **with** or **without** AI support [@masai_lancet_2026]. **Kenya**: AI checked clinicians' notes during ordinary visits [@korom_penda_2025].
+
+![](diagrams/09/medical-trials.svg){.diagram width="78%" fig-alt="Bar chart in two groups. Sweden, breast screening with AI compared to without: cancers found, 29 percent more; scan reading work for doctors, 44 percent less. Kenya, clinic visits with AI compared to without: errors in diagnosis, 16 percent fewer; errors in treatment, 13 percent fewer."}
+
+::: {.answer}
+### Kenya's clinicians made fewer mistakes. Were their patients healthier?
+
+In a later randomized trial, **no clear difference**. Treatment failed for about **2 in 100** patients, with or without AI [@agweyu_kenya_trial_2026].
 :::
 
-**Why this matters ethically:**
+::: {.prose}
+In the Swedish trial, called MASAI, AI sorted scans by risk and marked suspicious spots, and radiologists made the decisions. Screening with AI found 29% more cancers and cut the reading work by 44%, without more false alarms. The final results, in 2026, counted cancers that appeared *between* screenings, the ones that had been missed. There were 1.55 per 1,000 women with AI and 1.76 without. That shows AI was no worse. The difference was too small to be sure it was better [@masai_lancet_2026].
 
-- It shows AI can genuinely accelerate science
-- Benefits may spill over into drug discovery and biomedical research
-- It strengthens the case that some AI applications create broad social value
+In Kenya, Penda Health and OpenAI first studied about 40,000 visits at 15 clinics. Independent doctors who reviewed them found 16% fewer diagnostic errors and 13% fewer treatment errors with AI [@korom_penda_2025]. Then came a stronger test: a randomized trial with 9,691 patients, funded by the Gates Foundation. The AI was safe, and clinicians' records and treatment plans improved. But patients recovered at about the same rate [@agweyu_kenya_trial_2026].
+:::
 
-But scientific promise does not erase concerns about access, patenting, data control, and who can benefit from these advances.
+## Why Didn't Better Care Mean Better Health? {.build .roomy}
 
-## Medical Imaging: A Domain Where AI Already Matters
+- **Most got well anyway.** With so few failures, there was little room to improve.
+- **Mistakes don't always matter.** Some errors never reach the patient.
+- **Advice isn't medicine.** A right diagnosis helps only if the patient can get, and take, the treatment.
 
-:::: {.columns}
-::: {.column width="50%"}
+::: {.box .concept}
+### The lesson
+
+Ask what was **measured**. "More accurate" is a fact about the **machine**. "Healthier" is a fact about the **patient**.
+:::
+
+::: {.prose}
+These are possible explanations, not findings of the trial. It may also be that two weeks was too short a time to see a benefit. "No clear difference" is not the same as "proof that it does nothing." But it is a good reason to be careful when a headline moves from "AI beats doctors on a test" to "AI will save lives."
+:::
+
+## Reading the FDA's List {.roomy}
+
+::: {.build}
+- The FDA lists about **1,700** AI-enabled medical devices it has allowed on the market. About **three in four** are for **radiology** [@fda_ai_medical_devices_2026].
+- The FDA says the list is **not complete**. It is built partly by searching for key words.
+- Many devices are **cleared** because they are similar to one already sold. That doesn't always require a trial showing that patients do better.
+:::
 
 ::: {.box .note}
-### Why Radiology Leads
+### A question to carry with you
 
-- Images are abundant, standardized, and machine-readable
-- Many tasks involve classification, segmentation, and anomaly detection
-- Human oversight remains essential, especially in high-stakes cases
-
+"The FDA cleared it" answers one question. What question does it **not** answer?
 :::
 
-::: {.box .alert}
-### Main Ethical Risk
-
-If clinicians over-trust AI systems, error can become harder to detect rather than easier to prevent.
-:::
-
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_ct_scan.jpg){.photo fig-alt="A grainy black-and-white early CT scan of a human head in cross-section, built from visible square pixels: a bright oval skull around a darker, mottled brain."}
-
-[First CT scan brain image. CC BY 4.0, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-## Risks of Medical AI
-
+::::: {.book-only}
 ::: {.prose}
-The most serious risks arise when systems perform well on average but unevenly across populations. Consider a system with 95% accuracy overall but 82% for patients with darker skin: deploying it without acknowledging that disparity is an ethical failure, not merely a technical limitation.
-:::
-
-| **Risk** | **Why it matters** |
-|---------------|---------------------------------------------|
-| Bias in training data | Underrepresented groups may receive worse predictions or care |
-| Opacity | Clinicians and patients may not understand why a recommendation was made |
-| Overreliance | Automation bias can reduce professional vigilance |
-| Privacy & consent | Medical datasets are intimate and difficult to fully anonymize |
-| Access inequality | Advanced systems may benefit wealthy institutions first |
-
-WHO's central lesson: AI in health should be governed by human rights, public accountability, and the needs of health workers and patients, not just technical performance [@who_ai_health_2021].
-
-## Diagnosis, Research, and Care Are Not the Same Problem
-
-Medical AI is often discussed as if it were one thing. In practice, its ethical profile differs by domain.
-
-| **Domain** | **Promise** | **Main risk** |
-|----------------|-------------------|-------------------------|
-| Diagnostics | Faster or more accurate classification | Overtrust, false confidence, bias |
-| Research | Discovery, pattern-finding, protein structures | Unequal access, IP concentration |
-| Administration | Lower paperwork burden, scheduling, triage | Dehumanization, hidden errors, access barriers |
-
-The strongest arguments for medical AI usually concern **augmentation**. The strongest objections concern replacing professional judgment or hiding institutional scarcity behind algorithms.
-
-## Case Study: Scarcity and Triage {.build}
-
-![](../images/gen/09/triage-queue.png){.illus fig-alt="A line of figures waiting at a counter that has only two open slots."}
-
-A hospital uses AI to prioritize appointments, flag likely no-shows, and rank patients by risk.
-
-**Possible benefit:**
-
-- Limited staff and equipment are used more efficiently
-- Some patients receive earlier intervention
-
-**Possible danger:**
-
-- The model may treat past under-treatment as evidence of lower need
-- Social disadvantage can become encoded as "lower compliance" or "higher cost"
-- The algorithm seems objective, so no one asks why resources are scarce
-
-::: {.box .alert}
-### Key distinction
-
-AI may allocate scarce care more efficiently. That is not the same thing as making the system more just.
+On the December 2026 list, 1,295 devices were in radiology, 164 in cardiovascular medicine, 76 in neurology, 34 in anesthesiology, and 31 in gastroenterology and urology. Stanford's AI Index counts 223 newly authorized AI devices in 2023, up from 6 in 2015 [@stanford_ai_index_2025]. Asking how a statistic was made, and not only how large it is, is one of the most useful habits in this chapter. What looks like a census is really a search result.
 :::
 
 ::: {.prose}
-In that last case scarcity itself has been depoliticized.
+AI's strongest success in the life sciences may lie in research, not in clinics. AlphaFold predicts the shapes of proteins, a problem that had resisted biologists for decades [@jumper_alphafold_2021]. Its public database holds about 200 million predicted structures, and the work shared the 2024 Nobel Prize in Chemistry. The predictions are free to use. Whether the medicines that may come from them will be affordable is a separate question.
+:::
+:::::
+
+## Good on Average, Worse for Some {.build .roomy}
+
+Suppose an AI reads scans **better than doctors do on average**, but is **less accurate for one group** of patients. Use it?
+
+::::: {.cards .two}
+::: {.card .blue}
+**Use it**
+
+More people live. Holding it back also has victims. We just can't see their faces. (Mill would add up all the lives.)
+:::
+
+::: {.card .gold}
+**Not yet**
+
+It asks one group to carry the risk for everyone else's benefit. Fix it first. (Rawls would look at those who do worst.)
+:::
+:::::
+
+::: {.box .concept}
+### Before you choose, ask
+
+Worse than **what**? Worse than **other patients** get, or worse than **they get now**?
+:::
+
+::: {.prose}
+That last question matters a great deal. If the AI is less accurate for some patients than for others, but still better for them than the care they have now, then refusing it makes *everyone* worse off, including the group we meant to protect. Even Rawls's principle would favor using it while we improve it. If it makes that group worse off than they are now, he would object, however many others gain. A single average hides the difference, so the first duty is to measure results for each group and publish them. The World Health Organization's guidance asks for this kind of openness, and for clear responsibility when things go wrong [@who_ai_health_2021].
 :::
 
 ## You Be the Judge: The Hospital Board {.build}
@@ -564,400 +419,298 @@ Your rural hospital can fund **one**: an imaging system that reads scans in seco
 Name the **person** your choice leaves worse off, and what you owe them. “Nobody” is not an answer.
 :::
 
-## Thought Question: What Should Count as Success in Medical AI? {.build}
+# Part IV: May an Algorithm Govern? {#governance}
 
-::: {.box .discussion}
-### Discussion Question
-
-If a medical AI system improves average accuracy but performs noticeably worse for one vulnerable group, should it still be deployed?
-:::
-
-This question forces a choice between competing standards:
-
-- overall utility,
-- equal treatment,
-- protection of the worst-off,
-- or informed patient choice.
-
-Different ethical frameworks give different answers.
-
-# Part IV: Good Governance {#governance}
 ::: {.prose}
-Democratic governance has always faced a tension between efficiency and legitimacy. Efficient government decides quickly, cheaply, with uniform rule application; legitimate government makes decisions citizens can understand, contest, and hold accountable. AI intensifies the tension by promising efficiency at precisely the level where legitimacy requirements are most demanding: large-scale, consequential, population-affecting decisions.
+Governments decide who gets benefits, who is investigated, and which family gets a visit. They must decide millions of cases, with too little money and too few staff. Algorithms promise speed and the same rule for everyone. Is that enough?
 :::
 
-## What Would Good AI Governance Mean? {.build}
-
-**Good governance** means more than efficiency. Public institutions must also protect:
-
-- Fairness and non-discrimination
-- Transparency and explainability
-- Contestability and due process
-- Democratic legitimacy
-- Privacy and civil liberties
-
-The OECD AI Principles explicitly include **inclusive growth**, **human rights and democratic values**, **transparency**, **robustness**, and **accountability** [@oecd_ai_principles_2024].
-
-::: {.box .discussion}
-### Discussion Question
-
-Which matters more in public administration: making decisions quickly, or making them explainably and appealably? Can a government really do both well at scale?
-:::
-
-## AI in Government: Promise and Danger
-
-:::: {.columns}
-::: {.column width="48%"}
-**Potential benefits**
-
-- Faster public-service delivery
-- Fraud detection and auditing
-- Translation and accessibility
-- Better emergency planning
-
-:::
-
-::: {.column width="48%"}
-**Risks**
-
-- Opaque administrative decisions
-- Automated exclusion from benefits
-- Surveillance and social sorting
-- Reduced human accountability
-
-:::
-
-::::
-
-OECD notes that governments are cautious adopters precisely because public decisions affect rights, not merely convenience [@oecd_ai_government_2026].
-
-::: {.box .case}
-### Example
-
-An AI translation tool in a public-benefits office might help non-English speakers access services more effectively. But an automated risk-scoring system for benefits fraud could make exclusion faster and harder to contest.
-:::
-
-## Governance Is a Political, Not Merely Technical, Problem
-
-:::: {.columns}
-::: {.column width="50%"}
-
-::: {.box .note}
-### Why institutions matter
-
-- AI systems used by governments should be **auditable** and **contestable**
-- Public-sector automation should not replace democratic responsibility
-- "Efficient" decisions can still be unjust, unappealable, or illegitimate
-
-:::
-
-::: {.box .alert}
-### Lesson from Eubanks
-
-Automation in welfare and child-protection systems often disciplines the poor rather than solving poverty [@eubanks_automating_inequality].
-:::
-
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_parliament.jpg){.photo fig-alt="A wide-angle view into the empty Scottish Parliament debating chamber: curved rows of wooden desks with small screens and dark chairs, under a timber-beam roof hung with lights."}
-
-[Scottish Parliament chamber. CC BY-SA 4.0, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-## A Public-Sector Checklist
-
-| **Question** | **Why ask it?** |
-|--------------------|----------------------------------------|
-| Can citizens appeal the decision? | If not, errors become harder to correct |
-| Can the system be explained? | Public power should not hide behind black boxes |
-| Is the model audited for bias? | Unequal burdens often fall on already-vulnerable groups |
-| Is data collection proportionate? | Administrative convenience does not override rights |
-| Does human review remain meaningful? | "Human in the loop" should not be a fiction |
-
-## Efficiency vs. Legitimacy
+## Case: The Dutch Benefits Scandal {.build}
 
 ![](../images/gen/09/service-window.png){.illus fig-alt="Papers pass quickly under a stamp on a conveyor belt; beside it an older person with a cane waves at an empty service window."}
 
-:::: {.columns}
-::: {.column width="48%"}
-**Efficiency logic**
+The Dutch tax office used a **risk-scoring system** to look for fraud in childcare benefits.
 
-- Faster decisions
-- Lower administrative cost
-- More cases processed
-- Uniform rule application
+- It treated **not being Dutch** as a sign of risk.
+- About **26,000 parents** were wrongly accused. Many were told to repay **tens of thousands of euros**.
+- Officials couldn't say **why** a family had been picked. Appeals mostly failed.
+- In January 2021 the government **resigned**.
 
+::: {.box .discussion}
+### Who did this?
+
+The algorithm, the officials, or the law that made people repay everything for a small mistake?
 :::
 
-::: {.column width="48%"}
-**Legitimacy logic**
+::::: {.book-only}
+::: {.prose}
+The wrongful accusations ran from about 2005 to 2019. The risk-scoring system, which learned from past cases, was in use for part of that time. The Dutch data protection authority found that the tax office's use of nationality was unlawful and discriminatory, and Amnesty International described how the system worked in detail [@amnesty_xenophobic_2021]. Families lost homes, jobs, and marriages, and more than a thousand children from affected families were placed in care. A parliamentary inquiry reported in December 2020 under the title *Unprecedented Injustice* [@dutch_parliament_ongekend_onrecht_2020].
 
-- Citizens must be heard
-- Reasons must be intelligible
-- Errors must be reversible
-- Public power must remain accountable
+Blame is shared in this case. The law demanded full repayment for even minor errors. Officials presumed guilt. Courts accepted it for years. The algorithm did not invent any of this. But it chose the targets, and it made the choice hard to question.
+:::
+:::::
 
+## The Argument Against "Algocracy" {.build .roomy}
+
+**Algocracy** means rule by algorithm. John Danaher sees a threat in it, even when it makes *good* decisions [-@danaher_algocracy_2016].
+
+::: {.box .argument}
+### The Opacity Argument
+
+- [**1.**]{.therefore} Power over citizens is legitimate only if they can understand it and take part in it.
+- [**2.**]{.therefore} Algorithms are becoming too complex for citizens, and even officials, to understand.
+- [**C.**]{.therefore} **Therefore, rule by such algorithms is not legitimate.**
 :::
 
-::::
-
-Democratic governance cannot be reduced to throughput. A state that decides more quickly is not necessarily a state that decides more justly.
-
-## A Governance Triangle
-
-![](diagrams/09/governance-triangle.svg){.diagram width="72%" fig-alt="A triangle with Efficiency (speed, scale, cost) at the top, Fairness (equal treatment, non-discrimination) at the lower left, and Accountability (explanation, appeal, responsibility) at the lower right. A circle marked AI sits in the middle. Each side carries a trade-off label: speed versus equal treatment, speed versus explanation and appeal, equal treatment versus appeal."}
-
-Public-sector AI almost always claims to improve one corner of the triangle. The political question is what gets sacrificed when efficiency is pursued without equal attention to fairness and accountability.
-
-## Why Bureaucratic AI Often Targets the Vulnerable {.build}
+**Legitimate** means having the *right* to decide. A decision can be **correct** and still not be legitimate.
 
 ::: {.prose}
-The algorithm did not create the inequality; it automated and laundered it. Be precise, though, about what automation is responsible for: blaming the algorithm is sometimes accurate and sometimes a way of avoiding the political question.
+Compare a wise stranger who walks into your home and starts making good decisions for your family. You could agree with each decision and still object: who asked you? Danaher considers two ways out. We might resist, and keep algorithms out of public decisions, but then we lose their benefits. Or we might accommodate them, by making them easier to understand and check, but he doubts that this will keep up as they grow more complex. He finds no easy solution. The version above is simplified.
 :::
+
+## Is Being Hard to Understand the Real Problem? {.build .roomy}
+
+- **People are hard to understand too.** Can you see inside a judge's head, or a caseworker's?
+- **We accept much that we don't understand**, such as tests for drug safety, when someone trustworthy checks them.
+- **The deeper wrong may lie elsewhere.** Anton Volkov argues that opacity alone doesn't make power illegitimate. What matters is whether people's **rights** are respected [-@volkov_algocracy_2025].
+
+::: {.box .concept}
+### Try it on the Dutch case
+
+Suppose the system had been **perfectly clear**: "You were picked because you are not Dutch." Would that have been fine?
+:::
+
+::: {.prose}
+Clearly not. So openness is not enough. But openness still matters, for a practical reason: nobody can object to a reason they have never been told. A good defender of Danaher can also reply to the first point. A judge must give reasons in public, can be questioned, and can be reversed on appeal. A caseworker has a supervisor and a name.
+:::
+
+## Eubanks: Who Gets Tested On? {.build .roomy}
 
 ![](../images/gen/09/sieve-screening.png){.illus fig-alt="A sieve letting most figures fall through while a few red ones are caught on top."}
 
-@eubanks_automating_inequality identifies a recurring pattern:
+Virginia Eubanks studied automated systems in American welfare offices [-@eubanks_automating_inequality]. She saw a pattern:
 
-1. Governments face scarcity, political pressure, or distrust.
-2. They introduce automated screening, ranking, or fraud detection.
-3. The burdens fall most heavily on those already dependent on public systems.
-4. Automation then appears to solve a technical problem, while the underlying political problem remains intact.
+1. Money for the poor is **short**.
+2. A system is brought in to **sort** people or catch cheats.
+3. It watches **those who need help**, because only they are in its data.
+4. The shortage now looks like a **technical** problem.
 
-In this sense, AI can become a technology for making exclusion look neutral.
+**Indiana** automated its welfare office. Denials rose by more than **half**, often for "failure to cooperate" when paperwork was lost. The state cancelled the contract.
 
 ::::: {.book-only}
 ::: {.box .profile}
 ### Virginia Eubanks (1972–present)
 
-A political scientist at the University at Albany, SUNY, and author of *Automating Inequality* (2018) [@eubanks_automating_inequality]. Through case studies in welfare, child protective services, and healthcare allocation, she documents a recurring pattern: digital tools introduced to manage scarce public resources tend to reproduce and intensify existing inequalities.
-
-Eubanks identifies a "digital poorhouse": automated systems that discipline and surveil poor people rather than helping them. When Indiana automated and privatized welfare eligibility under a 2006 contract with IBM and its partners, denials rose by more than half, many recorded as "failure to cooperate" after a fax went astray; the state cancelled the contract in 2009. Allegheny County's child-welfare model drew disproportionately on social-services data, which poor families generate simply by being poor, to rank families for investigation.
-:::
-
-::: {.box .case}
-### Case Study: The Dutch Childcare Benefits Scandal (2005–2021)
-
-Between roughly 2005 and 2019, the Dutch tax administration used a self-learning, largely undocumented risk-classification system to find suspected fraud in childcare benefit applications. It used dual nationality as an input variable, in violation of Dutch and European non-discrimination law. Families it flagged were treated as fraudsters rather than people who might have made a paperwork error, and agency policy required full repayment of every benefit received.
-
-About 26,000 parents were wrongly accused, with repayment demands typically running from €20,000 to €60,000. Families lost homes and businesses; in more than 1,600 cases children were removed by youth-protection services. Appeals were slow and largely futile, because the model's outputs carried the authority of an objective finding while its reasoning was inaccessible even to the officials relying on it.
-
-A parliamentary inquiry reported in December 2020 under the title *Unprecedented Injustice* [@dutch_parliament_ongekend_onrecht_2020], and in January 2021 the Dutch cabinet resigned. Nothing about the system was technically exotic; what made it catastrophic was institutional: no explanation, no workable appeal, a presumption of guilt, and a discriminatory variable nobody outside the agency could see. Automated harms are far cheaper to inflict than to undo.
+A political scientist at the University at Albany, SUNY, and author of *Automating Inequality* (2018) [@eubanks_automating_inequality]. She calls automated welfare systems a "digital poorhouse": they watch and discipline poor people instead of helping them. Indiana's contract with IBM and its partners was signed in 2006 and cancelled in 2009. Her third example, a child-welfare tool in Allegheny County, Pennsylvania, is the one that later researchers have studied most closely.
 :::
 :::::
 
-# Part V: Poverty and Global Inequality {#inequality}
+## Allegheny County: What Happened Next {.build .roomy}
+
+The county around **Pittsburgh** uses a score to help staff decide which child-abuse calls to investigate. Eubanks warned that it would mistake **being poor** for **being a bad parent**.
+
+::::: {.cards .two}
+::: {.card .green}
+**Later studies**
+
+- Racial gaps in who was investigated **shrank** after the tool arrived [@rittenhouse_afst_2024].
+- The score **alone** would have left a 20-point gap. With workers free to **overrule** it, the gap was 9 [@cheng_disparities_2022].
+:::
+
+::: {.card .gold}
+**But notice**
+
+- Two authors of the first study **built** the tool, and say so.
+- In the second, the gain came from **people**, not from the score.
+- Poor families still fill the **data**.
+:::
+:::::
+
+What should we compare an algorithm with: **perfect justice**, or the **people it replaces**?
+
 ::: {.prose}
-The most consequential questions about AI's social impact may be global rather than national. Claims that AI will transform human welfare need careful evaluation: not just whether particular applications provide value, but whether AI development as a whole reproduces or disrupts the structural inequalities that generate poverty.
+Both studies matter, and they do not quite say the same thing. Rittenhouse, Putnam-Hornstein, and Vaithianathan compared decisions before and after the tool. They found that the gap between Black and white children shrank, both in which calls were investigated and in which children were then removed from home. Cheng and colleagues compared what the score *alone* would have done with what workers did when they had the score. The score alone would have produced a gap of 20 percentage points in investigations. The workers' decisions produced a gap of 9. They reached it by looking at the whole situation and by correcting for what they saw as the tool's limits.
+
+So the tool did not do what critics most feared, and part of the reason is that human beings were free to disagree with it. Eubanks's deeper objection is not answered by either study. She asks why a poor family's use of public services should be evidence about them at all, when a rich family's private therapist leaves no record.
 :::
 
-## The Optimistic Case: AI for Development {.build}
+## A Checklist for Public Algorithms {.roomy}
 
-![](../images/gen/09/farmer-phone.png){.illus fig-alt="A figure in a crop field holds up a phone showing a sun and a raincloud."}
-
-Advocates often argue that AI can help reduce poverty by improving:
-
-- Translation across language barriers
-- Crop and weather advice for farmers
-- Low-cost diagnostics
-- Educational tutoring and administrative access
-- Infrastructure planning and service delivery
-
-This is not empty hype. In some contexts, AI really can extend scarce expertise or improve coordination.
-
-::: {.box .case}
-### Example
-
-A mobile agricultural assistant that gives farmers localized weather alerts and crop advice may provide real value where agricultural extension services are thin. The ethical question is whether the tool strengthens local capacity or creates new dependence on outside platforms.
-:::
-
-## The Structural Critique {.build}
-
-![](../images/gen/09/tethered-house.png){.illus fig-alt="A small house tied by a long cable across a river to a distant tower."}
-
-**But development gains depend on underlying power relations.**
-
-- Who owns the models, cloud infrastructure, and chips?
-- Whose languages and contexts are represented in training data?
-- Which countries bear the environmental costs of extraction, energy use, and disposal?
-- Who captures the profits when AI systems are deployed at scale?
-
-@sen_development_freedom reminds us that development is not merely GDP growth. It concerns real capabilities, agency, and freedom.
+| **Ask** | **The Dutch case** | **Allegheny County** |
+|-----------------|--------------------------|--------------------------|
+| Can people learn **why**? | No | Partly; its design is public |
+| Can they **appeal**? | Mostly in vain | A person decides, not the score |
+| Can staff **overrule** it? | Little real human check | Yes, and they do |
+| Was it **checked** by outsiders? | Only after the harm | Yes, more than once |
 
 ::: {.box .discussion}
 ### Discussion Question
 
-If a country gains better AI services but loses control over its data, public institutions, and technical infrastructure, has it really become more developed?
+If all four answers were "yes," would anything still be wrong with letting an algorithm help decide?
 :::
-
-## Current Poverty and Inequality Statistics {.build}
 
 ::: {.prose}
-Those figures deserve exactly the scrutiny we gave the FDA's device list. Nobody became poorer the day the poverty line moved; the count changed because the definition did. That is not a reason to dismiss poverty statistics, but a reason to ask of any headline figure who drew the line, in what currency, and for what year.
+Many governments have agreed to similar rules. The OECD's AI Principles, adopted by about fifty governments and the European Union, call for human rights, transparency, robustness, and accountability [@oecd_ai_principles_2024]. Principles are easier to sign than to keep. The Netherlands had signed them too.
 :::
 
-![](../images/gen/09/moving-line.png){.illus fig-alt="A hand pushing the crossbar of a measuring pole upward past a row of figures."}
-
-::: {.answer}
-### How many people live on less than \$3.00 a day?
-
-In 2026, **811 million people** (**about 1 in 10**), a rate unchanged since 2019. The World Bank raised its extreme-poverty line to \$3.00 in 2025 [@worldbank_poverty_planet_2026].
-:::
-
-- **Nearly half** of humanity, about **3.7 billion people**, lives on less than \$8.30 per day [@worldbank_poverty_planet_2026].
-- **Sub-Saharan Africa** is home to **more than 7 in 10** of the world's extreme poor [@worldbank_poverty_update_2025].
-
-::: {.box .alert}
-### Implication
-
-If AI development reproduces existing hierarchies of infrastructure, capital, and expertise, it is unlikely by itself to reduce global inequality.
-:::
-
-## What "AI for Development" Often Leaves Out {.build}
-
-![](../images/gen/09/language-gap.png){.illus fig-alt="A conveyor belt feeding one large round speech bubble into a machine while small odd-shaped bubbles fall off the belt."}
-
-The optimistic story usually emphasizes applications. The critical story asks about preconditions.
-
-- Reliable electricity is still absent or unstable in many places.
-- Low-resource languages are underrepresented in major models.
-- Cloud infrastructure and frontier compute remain concentrated in a handful of firms and countries.
-- Local institutions may be asked to depend on proprietary systems they cannot inspect or govern.
-
-This means that AI can widen dependency even when it improves some services at the margin.
-
-## From Poverty Reduction to Capability Expansion {.build}
+# Part V: Development or Dependence? {#inequality}
 
 ::: {.prose}
-The sentence in the box is a paraphrase of Sen's central claim in *Development as Freedom*, not a quotation. Output is a proxy; capability is what the proxy stands for. Separate the two and you can ask a question no productivity statistic answers: whether the people an AI system touches end up with more genuine options than before.
+Most AI is built by a few companies in a few rich countries. Most of the world's people live elsewhere. Some see AI as a chance for poorer countries to leap ahead. Others see an old pattern in a new form.
 :::
+
+## The Hope: Help That Arrives {.build}
+
+![](../images/gen/09/farmer-phone.png){.illus fig-alt="A figure in a crop field holds up a phone showing a sun and a raincloud."}
+
+**Nigeria**
+
+- Students met after school for six weeks with an AI tutor and a teacher. Their English scores rose clearly [@desimone_nigeria_2025].
+
+**India**
+
+- In 2025 the government texted AI rain forecasts to **38 million farmers**.
+- The forecasts caught a **three-week break** in the monsoon.
+- In a survey, **a third to a half** said they changed their plans [@india_monsoon_2025].
+
+Not having enough teachers or forecasts is a harm too. Waiting is not **free**.
+
+::: {.prose}
+The World Bank researchers who ran the Nigerian program compared its effect to nearly two years of ordinary schooling. In India, the forecasts combined Google's and a European weather center's AI models with a century of Indian rain records. They came up to four weeks ahead. A farmer who plants too early may lose the seed when the rain stops, so a month's notice is worth real money. An earlier experiment in 250 Indian villages, with a different kind of forecast, found that farmers who got good advance notice did change what they planted [@burlig_monsoon_2024].
+:::
+
+## Read the Good News Carefully {.build .roomy}
+
+- **Who measured it?** In both cases, mostly the people who **ran** the program.
+- **Compared with what?** In Nigeria, the other students got **nothing extra**. Was it the AI, or six weeks of extra lessons?
+- **Will it last?** Six weeks is not a school career.
+
+::: {.box .note}
+### Fair is fair
+
+We asked these questions about **critics'** evidence too. A hard question isn't a refutation. It tells us what to find out **next**.
+:::
+
+::: {.prose}
+The education researcher Betsy Wolf has criticized the Nigerian study's comparison with "two years of schooling," and has pointed out that one of its tests asked about AI itself, which only one group had been using. The effect on English alone was smaller than the headline number, though still large for such a short program. For India, the estimates of how much money farmers gained are projections and not measurements.
+:::
+
+## The Worry: Data Colonialism {.build}
+
+![](../images/gen/09/tethered-house.png){.illus fig-alt="A small house tied by a long cable across a river to a distant tower."}
+
+Nick Couldry and Ulises Mejias call the new pattern **data colonialism** [-@couldry_mejias_2019].
+
+::: {.box .argument}
+### The Argument, Simplified
+
+- [**1.**]{.therefore} In colonial economies, poor regions gave raw materials and labor, while profit and control went abroad.
+- [**2.**]{.therefore} In AI, many poor regions give data and low-paid labor, while profit and control go abroad.
+- [**C.**]{.therefore} **Therefore, AI repeats the colonial pattern, even when it is useful.**
+:::
+
+Colonial railways were useful too. The question was **whose** they were.
+
+::: {.prose}
+Couldry and Mejias argue that human life itself, turned into data, is the raw material now being taken. Others apply the idea to AI in particular: most of the world's languages are poorly served by the largest models, and much of the labeling and content moderation that makes them work is done for low pay in countries such as Kenya and the Philippines. A country that runs its schools and clinics on another country's AI may also find that prices, rules, and values are set somewhere else.
+:::
+
+## Is It Really Colonialism? {.build .roomy}
+
+- **Colonialism used force.** Buying a service is not conquest. Can the country say **no**?
+- **Everyone depends on others.** Few countries make their own vaccines or phones. Is that always bad?
+- **Who pays for independence?** Refusing foreign AI may cost the poorest students and farmers **now**.
+- **There is a third way.** **Masakhane** is a network of African researchers who build language tools **by Africans, for Africans**.
+
+::: {.box .concept}
+### A better question than "foreign or local?"
+
+Could they **leave**? Dependence is dangerous when there is no way out.
+:::
+
+::: {.prose}
+A defender of the argument has good replies. Force is not the only form of power: a country with no money, no data centers, and no time may be free to refuse only on paper. And the vaccine comparison has its own lesson, because during the COVID-19 pandemic the countries that made vaccines were mostly served first. So the two sides may be closer than they look. Both can accept useful help from abroad while asking for local skills, local data, and a real choice of suppliers.
+:::
+
+## Sen's Test: Are People Freer? {.build}
 
 ![](../images/gen/09/crossroads.png){.illus fig-alt="A figure holding a compass where a path divides into four."}
 
 ::: {.box .quote}
 ### Amartya Sen
 
-Development is not just higher output. It is an expansion of what people are actually able to do and be.
+"Development can be seen, it is argued here, as a process of expanding the real freedoms that people enjoy." [@sen_development_freedom]
 :::
 
-Applied to AI, this shifts the question from:
+Sen calls these real freedoms **capabilities**: what people are actually able to **do** and **be**.
 
-- "Does this system raise productivity?"
+- **It can favor AI**: a girl in Nigeria who now writes English well has more choices.
+- **It can count against AI**: a farmer who can't question the system, or leave it, has fewer.
 
-to:
+Count **options**, not apps.
 
-- Does it expand human capabilities?
-- Does it strengthen local agency and institutional capacity?
-- Does it reduce dependency, or deepen it?
-
-That is a better ethical test for global-development claims than raw adoption numbers.
-
-## A Global Value-Flow Diagram
-
-::: {.steps .across}
-1. **Extraction & Labor** minerals, labeling, moderation\
-*Costs often concentrated in poorer regions*
-2. **Compute & Models** cloud, chips, training\
-*Control concentrated in a few firms and states*
-3. **Value Capture** profits, patents, platform power\
-*Benefits often captured upstream*
+::::: {.book-only}
+::: {.prose}
+Sen, an economist and philosopher born in India in 1933, won the 1998 Nobel prize in economics. His point is that income is a means. Two people with the same income can have very different real choices if one of them is ill, or cannot read, or is not allowed to work. The test does not tell us in advance whether AI helps. It tells us what to look for, and it lets the same tool pass in one place and fail in another. Sen also counts taking part in decisions as one of the freedoms that matter. So being *given* a good tool is not the same as having a say in it.
 :::
 
-This is the core concern behind talk of **extractive AI** or **AI colonialism**: unequal inputs, unequal control, unequal rewards.
+::: {.box .note}
+### When the line moves
 
-## Thought Question: Development for Whom? {.build}
+In 2026 about **811 million people**, about 1 in 10, lived on less than \$3.00 a day, and nearly half of humanity lived on less than \$8.30 [@worldbank_poverty_planet_2026]. More than 7 in 10 of the world's extremely poor people lived in Sub-Saharan Africa [@worldbank_poverty_update_2025]. The World Bank had raised its line for extreme poverty to \$3.00 in 2025. Nobody became poorer the day the line moved. The count changed because the definition did. Of any headline number, ask who drew the line.
+:::
+:::::
+
+## You Be the Judge: The Minister's Choice {.build .roomy}
+
+![](../images/gen/09/language-gap.png){.illus fig-alt="A conveyor belt feeding one large round speech bubble into a machine while small odd-shaped bubbles fall off the belt."}
+
+::: {.box .case}
+### You run the schools in a poor country
+
+A foreign company offers every student an AI tutor, **free for five years**. A local team could build one in the children's **own languages**. It would take **four years**.
+:::
+
+- Today's ten-year-olds can't wait four years.
+- After year five, the company sets the **price**.
 
 ::: {.box .discussion}
-### Discussion Question
+### Decide, then justify
 
-If an AI system genuinely improves service delivery in a poor country but creates long-term dependence on foreign platforms, cloud providers, and proprietary models, is that development or a new form of dependency?
+Take the offer, refuse it, or **bargain**? Name **one condition** you would insist on.
 :::
 
-The answer depends on what we think matters most:
+# Part VI: Conclusion {#conclusion}
 
-- immediate welfare gains,
-- long-term institutional autonomy,
-- democratic control,
-- or distributive justice.
+## Where the Evidence Points {.build}
 
-## Hidden Labor and Extraction
+| **Debate** | **Fairly clear** | **Still open** |
+|---------------|--------------------------|------------------------------|
+| **My use** | One text prompt is tiny. Rules matter more than private guilt. | Is a tiny share of a big harm wrong? |
+| **Medicine** | AI can help with narrow, well-tested tasks. | When do fewer errors mean better health? |
+| **Government** | No reasons and no appeal is a recipe for disaster. | Could a fair, clear algorithm have the **right** to decide? |
+| **Development** | Some gains are real. So is the imbalance of power. | How much dependence is too much? |
 
-::: {.prose}
-Cobalt is critical to the lithium-ion batteries and electronics that underpin AI hardware, and the Democratic Republic of Congo produces roughly three-quarters of the world's mined supply, often under dangerous conditions with severe environmental impacts.
+::: {.box .concept}
+### What the four share
+
+The technology rarely settles the question. **Who can check it, and who can say no**, often does.
 :::
 
-:::: {.columns}
-::: {.column width="50%"}
+## Four Questions for Any AI Project {.build .roomy}
 
-::: {.box .note}
-### The material underside of AI
-
-- Advanced computation depends on global extractive supply chains
-- Mineral extraction and industrial processing are often far from where AI systems are used
-- The benefits of AI tend to be concentrated, while environmental and labor costs are dispersed
-
-:::
-
-::: {.box .alert}
-### Justice Question
-
-Can an "AI for good" project still be unjust if it is built on exploitative labor or extractive infrastructures?
-:::
-
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_cobalt_miners.jpg){.photo fig-alt="Two men at an open-pit mine in the Democratic Republic of Congo: one bends to fill a sack with rocks, the other carries a heavy sack on his shoulder, in front of a bare red-brown excavated hillside."}
-
-[Artisanal cobalt miners in the DRC. CC BY 2.5, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-## The End of the Lifecycle: E-Waste and Disposal
-
-:::: {.columns}
-::: {.column width="50%"}
-
-::: {.box .note}
-### Why disposal matters
-
-- Hardware has a lifecycle; replacement creates downstream waste burdens
-- Recycling systems are uneven and often labor-intensive
-- Disposal is another point where wealthy users can offload harms onto poorer communities
-
-:::
-
-@crawford_atlas_ai is useful here: AI's planetary costs do not end when the query is answered.
-:::
-
-::: {.column width="47%"}
-![](../images/ai_env_ewaste.jpg){.photo fig-alt="Close-up of shredded electronic waste: a dense mass of small fragments of black plastic, green circuit board, yellow components and gold-coloured metal pins."}
-
-[Electronic waste sorting. CC0, via Wikimedia Commons.]{.credit}
-:::
-
-::::
-
-# Part VI: Conclusion
-
-::: {.prose}
-AI must be evaluated not only by what it does but by how it redistributes benefits, risks, resources, and decision-making power. Its impacts on the environment, medicine, governance, and global inequality are not secondary concerns to address after the technology is built; they are constitutive of what it is for.
-:::
-
-## A Framework for Evaluating AI's Social Impact
-
-| **Test** | **Question** |
+| **Test** | **Ask** |
 |------------------|------------------------------------------|
-| Sustainability | What are the energy, water, material, and waste costs? |
-| Human benefit | Who actually gains in health, safety, knowledge, or opportunity? |
-| Legitimacy | Is the system transparent, contestable, and democratically accountable? |
-| Justice | Are benefits and burdens distributed fairly across groups and countries? |
+| **Cost** | What does it use up, and where? |
+| **Benefit** | Who is measurably better off? Who measured? |
+| **Legitimacy** | Can the people affected understand it, appeal, and refuse? |
+| **Justice** | Do the people who pay also gain? |
 
-This framework will let us distinguish between genuinely beneficial AI applications and applications that merely shift costs onto others.
+::: {.box .discussion}
+### Try it now
+
+Pick one AI tool you used this week. Which question is **hardest** to answer? What would you need to know?
+:::
 
 ::::: {.book-only}
 ::: {.box .profile}
@@ -969,81 +722,46 @@ Benjamin's *Race After Technology* (2019) extended the analysis to facial recogn
 :::
 :::::
 
-## The Strongest Arguments on Each Side {.build}
+## Key Ideas: Costs and Medicine
 
-:::: {.columns}
-::: {.column width="48%"}
+**Externality**
+:   a cost that falls on someone outside the deal.
 
-::: {.box .pro}
-### Why AI may be socially valuable
+**No-Difference Argument**
+:   my one act changes nothing anyone will notice, so it isn't wrong (Sinnott-Armstrong).
 
-- Can improve forecasting, diagnosis, and coordination
-- May extend scarce expertise to underserved populations
-- Can accelerate scientific discovery
-- Sometimes helps address real collective-action problems
-
-:::
-
-:::
-
-::: {.column width="48%"}
-
-::: {.box .objection}
-### Why AI may deepen injustice
-
-- Externalizes environmental and labor costs
-- Centralizes control over data, compute, and infrastructure
-- Makes exclusion and surveillance appear objective
-- Risks substituting technical management for political judgment
-
-:::
-
-:::
-
-::::
-
-The real task is not to choose simple optimism or pessimism. It is to identify which uses of AI are genuinely worth building, under what constraints, and for whose benefit.
-
-## Key Concepts (1 of 2)
-
-**Kate Crawford**
-:   argues that AI is not immaterial intelligence but a material system built from extraction, labor, logistics, and planetary infrastructure [@crawford_atlas_ai].
+**Expected harm**
+:   a small chance of a large harm still counts (Broome).
 
 **Rebound effect**
-:   efficiency gains can coexist with higher total resource use when cheaper systems are deployed more widely.
+:   when something gets cheaper to use, people use more of it. If this cancels all the savings, it is the **Jevons paradox**.
 
-**WHO's AI-for-health framework**
-:   emphasizes human rights, public benefit, accountability, and the needs of patients and health workers [@who_ai_health_2021].
+**Outcome**
+:   what happens to the patient, and not only how accurate the machine is.
 
-**OECD AI Principles**
-:   identify inclusive growth, democratic values, transparency, robustness, and accountability as core norms for trustworthy AI [@oecd_ai_principles_2024].
+## Key Ideas: Power and Development
 
-## Key Concepts (2 of 2)
+**Algocracy**
+:   rule by algorithm (Danaher).
 
-**Virginia Eubanks**
-:   shows that automated decision systems often manage and punish the poor rather than solving poverty [@eubanks_automating_inequality].
+**Legitimacy**
+:   having the *right* to decide, and not just deciding well.
 
-**Safiya Umoja Noble**
-:   and **Ruha Benjamin** show that algorithmic systems can reproduce racial hierarchy while presenting themselves as neutral or objective [@noble_algorithms_oppression; @benjamin_race_technology].
+**Digital poorhouse**
+:   automated systems that watch and punish the poor instead of helping them (Eubanks).
 
-**Amartya Sen**
-:   argues that development should be understood in terms of capabilities and freedom, not just aggregate output [@sen_development_freedom].
+**Data colonialism**
+:   a pattern in which poor regions supply data and labor while profit and control go abroad (Couldry and Mejias).
 
-**AI colonialism / extractive AI**
-:   the pattern in which data, labor, energy, and materials are drawn from vulnerable populations while benefits and control are centralized elsewhere.
-
-::: {.box .discussion}
-### Discussion
-
-If AI can simultaneously improve medicine, intensify resource use, and deepen inequality, what standards should determine when it ought to be built or deployed?
-:::
+**Capabilities**
+:   what people are really able to do and be (Sen).
 
 ## Image Credits
 
 ::: {.credits}
-**Photographs.** Servers in a rack: CC BY-SA 3.0, via Wikimedia Commons. NASA wildfire satellite image: CC BY 2.0, via Wikimedia Commons. First CT scan brain image: CC BY 4.0, via Wikimedia Commons. Scottish Parliament chamber: CC BY-SA 4.0, via Wikimedia Commons. Artisanal cobalt miners in the DRC: CC BY 2.5, via Wikimedia Commons. Electronic waste sorting: CC0, via Wikimedia Commons. Title background: generated title graphic (`chapters/theme/titles/09.svg`).
+**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/09/`. The supply-chain row is built from the course's step component.
 
-**Diagrams.** Drawn for this course from the sources in `chapters/diagrams/09/`. The supply-chain and value-flow rows are built from the course's step component.
+**AI-generated illustrations.** The spot illustrations in this chapter (the cloud-pointing figure, the queue of cars, the data-center building, the hospital choice, the service window, the sieve, the farmer with a phone, the tethered house, the crossroads, and the language gap) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheets 09-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
 
-**AI-generated illustrations.** The spot illustrations in this chapter (including the cloud-pointing figure, the data-center building, the query drops, the cooling tower, the bonfire and candles, the queue of cars, the balance scale, the green billboard, the triage queue, the hospital choice, the sieve, the farmer with a phone, the tethered house, the language gap, the crossroads, and the moving poverty line) were generated with Google Gemini in December 2026 from the prompts published in `chapters/prompts.md`, sheets 09-A and S27-A. They depict no real person and are decorative: nothing in them is needed to follow the argument.
+**Title background.** Generated title graphic (`chapters/theme/titles/09.svg`).
 :::
