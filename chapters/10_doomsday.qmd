@@ -86,7 +86,7 @@ Unlike ordinary catastrophes (wars, pandemics, economic crashes), existential ri
 - Extinction or permanent totalitarian lock-in has no recovery path
 - This asymmetry means even *small* probabilities of existential risk may warrant very large responses
 
-@ord_precipice_2020 estimates the probability of existential catastrophe this century at roughly 1-in-6 — “a Russian roulette with the future of humanity.”
+@ord_precipice_2020 estimates the probability of existential catastrophe this century at roughly 1 in 6, the same odds as Russian roulette.
 
 ## The Superintelligence Argument {.build}
 
@@ -103,10 +103,10 @@ Unlike ordinary catastrophes (wars, pandemics, economic crashes), existential ri
 @bostrom_superintelligence
 :::
 
-The key question is not *whether* such a system could exist, but what it would *want* — and whether we could ensure it pursues goals that are good for us.
+Two questions follow. **Could** such a system exist? Critics doubt it. And if it did, what would it **want**, and could we make sure its goals are good for us?
 
 ::: {.prose}
-An AI smart enough to improve its own design could use each improvement to make itself smarter still, producing a vastly superhuman system too quickly for human oversight or course-reversal. The argument has logical force, but its empirical premises are genuinely uncertain: we do not know whether recursive self-improvement is feasible with any near-term architecture, or whether a "fast takeoff" is likelier than gradual improvement over decades.
+An AI smart enough to improve its own design could use each improvement to make itself smarter still, producing a vastly superhuman system too quickly for human oversight or course-reversal. The argument has logical force, but its empirical premises are genuinely uncertain: we do not know whether recursive self-improvement is feasible with any near-term architecture, or whether a "fast takeoff" is likelier than gradual improvement over decades. The philosopher David Thorstad gives five reasons for doubt. Among them: good ideas get harder to find as the easy ones are used up, and a process with many steps is held back by its slowest one [@thorstad_singularity_2025].
 :::
 
 ## Foundational Thesis 1: Orthogonality
@@ -389,7 +389,7 @@ The existential-risk argument assumes AI will soon reach or surpass human-level 
 [@narayanan_snake_oil_2024]
 :::
 
-First ask: **can these systems actually do what their creators claim?**
+First ask: **can these systems actually do what their creators claim?** In a 2025 essay they add that AI is a **normal technology**: powerful, slow to spread, and something people can keep under control [@narayanan_kapoor_normal_technology_2025].
 
 ::: {.prose}
 Current systems can be excellent at specific tasks and still be narrow, and healthcare, criminal justice, and child welfare are all high-stakes settings. Their book turns on a distinction the word "AI" hides. Generative AI genuinely works and is improving; predictive AI, sold to forecast who will commit a crime or default on a loan, often fails to beat simple statistical baselines while being marketed as though it does. Lumping them together lets vendors borrow the credibility of the first to sell the second.
@@ -431,8 +431,8 @@ Movements whose assumptions are entangled with AI existential-risk talk:
 | **S**ingularitarianism | A technological singularity is coming |
 | **C**osmism | Our destiny is to colonize the cosmos |
 | **R**ationalism | Community around LessWrong and MIRI |
-| **E**ffective Altruism | Maximize impartial good, counting future people |
-| **A**I safety (longtermist) | Preventing AI x-risk is a top moral priority |
+| **E**ffective **A**ltruism | Maximize impartial good, counting future people |
+| **L**ongtermism | Shaping the far future is a top moral priority |
 :::
 
 Their charge: it imports contested assumptions about who counts, what progress means, and whose lives matter. [@gebru_torres_tescreal_2024]
@@ -570,11 +570,11 @@ Human Rights Watch argues that fully autonomous weapons cannot reliably apply th
 - Current U.S. Air Force armed drone (remotely piloted)
 - Carries Hellfire missiles and 500 lb bombs
 - Widely used in counterterrorism operations, including the 2020 Soleimani strike
-- Next-generation variants are semi-autonomous and fully autonomous
+- A person decides when it fires
 
 :::
 
-**Trajectory**: remotely piloted → semi-autonomous → fully autonomous. Each step raises ethical stakes around accountability.
+**The worry**: later systems may need less and less human input. Each step makes it harder to say who is accountable.
 :::
 
 ::: {.column width="47%"}
@@ -589,10 +589,10 @@ Human Rights Watch argues that fully autonomous weapons cannot reliably apply th
 
 ![](../images/gen/10/human-hand-lever.png){.illus fig-alt="A hand on a lever, with a second identical lever that nobody is holding."}
 
-::: {.box .quote}
-### Paul Scharre, *Army of None* (2018)
+::: {.box .note}
+### Paul Scharre, *Army of None* (2018): the question, paraphrased
 
-“The decision to take human life is among the most profound moral decisions a person can make. Should we make machines capable of making that decision?”
+Deciding to take a life is one of the gravest choices a person can make. How much of that choice, if any, should we hand to a machine?
 :::
 
 Scharre's analysis:
@@ -628,7 +628,7 @@ When an autonomous weapon kills a civilian in violation of IHL, who bears legal 
 | The machine | Machines cannot be held morally or legally responsible; they have no agency |
 | The programmer | Wrote the algorithm months/years in advance; could not foresee this specific situation |
 | The commander | Deployed the system, but if truly autonomous, did not control this individual act |
-| The manufacturer | Designed hardware; typically shielded by commercial or sovereign immunity |
+| The manufacturer | Designed the hardware; contracts and legal defenses often limit its liability |
 | The state | Possible under international law, but individual accountability disappears entirely |
 
 :::
@@ -650,7 +650,7 @@ A loitering munition with **no human in the loop** attacks a retreating fighter.
 - **The machine**: no agency to hold
 - **The programmer**: wrote the targeting logic two years and one war ago
 - **The commander**: launched it but did not choose this target
-- **The manufacturer**: shielded by contract and sovereign immunity
+- **The manufacturer**: often protected by contract and legal defenses
 - **The state**: can be liable while no individual ever is
 
 ::: {.box .discussion}
@@ -840,8 +840,6 @@ The existential-risk debate is also a question about how to reason under deep un
 ::: {.box .concept}
 ### Longtermism — MacAskill (2022)
 
-“We are living at the most important time in history … the decisions we make now could lock in outcomes for billions of years.”
-
 1. Future people matter as much as present people
 2. With low discount rates, the long-run future holds *vastly* more people
 3. So improving civilization's long-run path is among our *most* important tasks
@@ -853,7 +851,7 @@ The existential-risk debate is also a question about how to reason under deep un
 If humanity lasts a million years at today's population, roughly 10^14^ future people exist. A mere 0.001% cut in extinction risk “saves” about a billion expected lives.
 
 ::: {.prose}
-These four are the core claims of the position. The discount rate in the second is a temporal one (how much less we count people who live later), and the tasks in the third are moral tasks.
+These four are the core claims of the position. Longtermism does not require believing that ours is the most important time in history. MacAskill has argued that this is quite unlikely to be true [@macaskill_hinge_2022]. The discount rate in the second is a temporal one (how much less we count people who live later), and the tasks in the third are moral tasks.
 :::
 
 ## The Expected Value Argument and Pascal's Mugging {.smaller .build}
@@ -1048,7 +1046,7 @@ You have \$1 billion to allocate to reducing AI-related risks. How would you spl
 :   Bender & Gebru's term for an LLM that produces statistically plausible text without understanding, semantics, or genuine intentions.
 
 **TESCREAL**
-:   Gebru & Torres's acronym for the ideological bundle (Transhumanism, Extropianism, Singularitarianism, Cosmism, Rationalism, Effective Altruism, AI safety) whose assumptions are embedded in mainstream x-risk discourse.
+:   Gebru & Torres's acronym for the ideological bundle (Transhumanism, Extropianism, Singularitarianism, Cosmism, Rationalism, Effective Altruism, Longtermism) whose assumptions are embedded in mainstream x-risk discourse.
 
 **Longtermism**
 :   The view that shaping the long-run future is our most important moral task, because future people vastly outnumber people alive today. Championed by MacAskill; challenged by Torres.
